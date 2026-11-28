@@ -3874,6 +3874,7 @@
       });
       Sound.correct();
       toast(n ? '네 문장을 표현집에 담았어요 ★ 내일 첫 복습이 올라와요' : '이미 표현집에 담긴 문장이에요 ★');
+      renderDrill();
     });
     $('#bdFinal10').addEventListener('click', function () { startBuildup(set.id, true); });
     $('#bdAgain2').addEventListener('click', function () { startBuildup(set.id, false); });
@@ -4334,6 +4335,7 @@
       });
       Sound.correct();
       toast(n ? n + '문장을 표현집에 담았어요 ★' : '이미 표현집에 담긴 문장이에요 ★');
+      renderDrill();
     });
     $('#kdAgain').addEventListener('click', function () { startKdlg(t.id); });
     $('#kdMission').addEventListener('click', function () {
