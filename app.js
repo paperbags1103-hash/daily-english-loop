@@ -8,6 +8,7 @@
   /* =========================================================
    * 0. utils
    * ======================================================= */
+  var APP_VERSION = '2.1.4';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -272,43 +273,141 @@
   var TTS = {
     ready: 'speechSynthesis' in window,
     voice: null,
+    loads: 0,
+    _tok: 0,
+    DEFAULT_RATE: 0.95,   /* 기본 속도: 1.0은 기계적으로 들려 살짝 늦춰 또렷하게 */
+    FAST_RATE: 1.2,       /* 연음 '빠르게' 비교용 상한 */
+    /* 자연스러운 미국식 원어민 음성 이름 (iOS·macOS·Chrome·Windows) */
+    GOOD_NAMES: ['ava', 'samantha', 'allison', 'nicky', 'aaron', 'evan', 'nathan', 'joelle', 'zoe', 'susan',
+      'serena', 'google us english', 'google us', 'microsoft aria', 'microsoft jenny', 'microsoft guy',
+      'microsoft michelle', 'microsoft andrew', 'microsoft emma', 'microsoft brandon', 'microsoft ashley'],
+    /* iOS에 기본 내장된 장난감·효과음 음성 — 낭독에 고르면 어색하다 */
+    BAD_NAMES: ['albert', 'bad news', 'bahh', 'bells', 'boing', 'bubbles', 'cellos', 'wobble', 'zarvox',
+      'trinoids', 'whisper', 'fred', 'junior', 'ralph', 'kathy', 'princess', 'agnes', 'vicki', 'grandma',
+      'grandpa', 'rocko', 'shelley', 'deranged', 'hysterical', 'jester'],
+
+    /* 음성 하나의 점수 — en-US · 원어민 · 고품질(향상된/프리미엄)일수록 높다 */
+    scoreVoice: function (v) {
+      if (!v) return -1;
+      var name = String(v.name || '');
+      var lower = name.toLowerCase();
+      var uri = String(v.voiceURI || '').toLowerCase();
+      var lang = String(v.lang || '').replace(/_/g, '-').toLowerCase();
+      if (lang.indexOf('en') !== 0) return -1;
+      var s = lang.indexOf('en-us') === 0 ? 100 : (lang.indexOf('en-gb') === 0 ? 30 : 10);
+      if (/(premium|enhanced|neural|natural)/.test(lower + ' ' + uri)) s += 80;
+      for (var i = 0; i < this.GOOD_NAMES.length; i++) {
+        if (lower.indexOf(this.GOOD_NAMES[i]) !== -1) { s += 35; break; }
+      }
+      for (var j = 0; j < this.BAD_NAMES.length; j++) {
+        if (lower.indexOf(this.BAD_NAMES[j]) !== -1) { s -= 400; break; }
+      }
+      if (v.localService) s += 2;
+      if (v['default']) s += 1;
+      return s;
+    },
+
     pick: function () {
-      if (!this.ready) return;
-      var vs = window.speechSynthesis.getVoices() || [];
-      var en = vs.filter(function (v) { return /^en[-_]/i.test(v.lang); });
-      var prefer = ['Google US English', 'Samantha', 'Microsoft Aria', 'Microsoft Jenny', 'Microsoft Zira', 'Karen', 'Moira', 'Daniel', 'Alex'];
-      for (var p = 0; p < prefer.length; p++) {
-        for (var i = 0; i < en.length; i++) {
-          if (en[i].name && en[i].name.indexOf(prefer[p]) !== -1) { this.voice = en[i]; return; }
-        }
+      if (!this.ready) return null;
+      var list = [];
+      try { list = window.speechSynthesis.getVoices() || []; } catch (e) { list = []; }
+      this.loads = list.length;
+      var best = null, bestScore = 0;
+      for (var i = 0; i < list.length; i++) {
+        var sc = this.scoreVoice(list[i]);
+        if (sc > bestScore) { bestScore = sc; best = list[i]; }
       }
-      for (var j = 0; j < en.length; j++) {
-        if (/en[-_]US/i.test(en[j].lang)) { this.voice = en[j]; return; }
-      }
-      this.voice = en[0] || null;
+      if (best) this.voice = best;
+      return this.voice;
     },
-    speak: function (text, rate, onEnd) {
+
+    /* 지금 고른 목소리 설명 (설정 화면 표시용) */
+    voiceLabel: function () {
+      var v = this.voice || this.pick();
+      if (!v) return '브라우저 기본 음성';
+      return String(v.name || '기본 음성') + ' · ' + String(v.lang || 'en-US').replace(/_/g, '-');
+    },
+
+    /* 소리 내어 읽기 좋은 문장으로 다듬기: 빈칸·기호·따옴표 */
+    speakable: function (text) {
+      var s = String(text == null ? '' : text);
+      s = s.replace(/<[^>]*>/g, ' ');
+      s = s.replace(/[\u2018\u2019\u02BC]/g, "'").replace(/[\u201C\u201D]/g, '"');
+      s = s.replace(/[\u2013\u2014]/g, ', ');
+      s = s.replace(/_{2,}/g, ' ');
+      s = s.replace(/[→←↑↓⇒•·※☆★✓✔…]/g, ' ');
+      s = s.replace(/\s+\/\s+/g, ' or ');
+      s = s.replace(/&/g, ' and ');
+      s = s.replace(/%/g, ' percent');
+      s = s.replace(/\s+/g, ' ').trim();
+      return s;
+    },
+
+    /* 속도: 기본 0.95, '천천히' 0.72~0.75, '빠르게' 1.2 */
+    tuneRate: function (rate) {
+      var r = (typeof rate === 'number' && isFinite(rate) && rate > 0) ? rate : 1;
+      if (r >= 1.15) return this.FAST_RATE;
+      if (r >= 1) return this.DEFAULT_RATE;
+      if (r >= 0.82) return Math.max(0.9, Math.min(0.95, r));
+      if (r >= 0.68) return Math.max(0.72, Math.min(0.75, r));
+      return Math.max(0.6, r);
+    },
+
+    speak: function (text, rate, onEnd, opts) {
       if (!this.ready) { toast('이 브라우저는 음성 재생을 지원하지 않아요.'); return; }
-      try { window.speechSynthesis.cancel(); } catch (e) { }
-      if (!this.voice) this.pick();
-      var u = new SpeechSynthesisUtterance(String(text).replace(/_+/g, ' '));
-      u.lang = 'en-US';
-      u.rate = rate || 1;
-      u.pitch = 1;
-      if (this.voice) u.voice = this.voice;
-      if (onEnd) { u.onend = onEnd; u.onerror = onEnd; }
-      try { window.speechSynthesis.speak(u); } catch (e) { }
+      var synth = window.speechSynthesis;
+      var say = this.speakable(text);
+      if (!say) { if (onEnd) onEnd(); return; }
+      var self = this;
+      var exact = !!(opts && opts.exact);
+      var tok = (this._tok = (this._tok || 0) + 1);
+
+      var fire = function () {
+        if (tok !== self._tok) { if (onEnd) onEnd(); return; }   /* 더 새 요청이 있으면 버린다 */
+        var v = self.voice || self.pick();
+        var u = new SpeechSynthesisUtterance(say);
+        u.lang = (v && /^en[-_]/i.test(String(v.lang || ''))) ? String(v.lang).replace(/_/g, '-') : 'en-US';
+        u.rate = exact ? rate : self.tuneRate(rate);
+        u.pitch = 1;
+        u.volume = 1;
+        if (v) u.voice = v;
+        if (onEnd) { u.onend = onEnd; u.onerror = onEnd; }
+        try { synth.speak(u); } catch (e) { if (onEnd) onEnd(); }
+      };
+
+      try {
+        if (synth.speaking || synth.pending) {
+          synth.cancel();
+          /* iOS는 cancel 직후 바로 speak하면 소리가 묻히므로 잠깐 띄운다 */
+          setTimeout(fire, 60);
+        } else {
+          fire();
+        }
+      } catch (e) { fire(); }
     },
+
     stop: function () {
       if (!this.ready) return;
+      this._tok = (this._tok || 0) + 1;
       try { window.speechSynthesis.cancel(); } catch (e) { }
     },
   };
+
+  /* iOS Safari는 음성 목록을 늦게 채운다.
+   * — 이벤트(voiceschanged) + 재시도로 목록이 준비된 뒤 en-US 고품질 음성을 고른다. */
   if (TTS.ready) {
     TTS.pick();
-    if (typeof window.speechSynthesis.onvoiceschanged !== 'undefined') {
-      window.speechSynthesis.onvoiceschanged = function () { TTS.pick(); };
+    var synthRef = window.speechSynthesis;
+    var onVoices = function () { TTS.pick(); };
+    synthRef.onvoiceschanged = onVoices;
+    if (typeof synthRef.addEventListener === 'function') {
+      try { synthRef.addEventListener('voiceschanged', onVoices); } catch (e) { }
     }
+    (function retryVoices(n) {
+      TTS.pick();
+      var ok = TTS.voice && /^en[-_]/i.test(String(TTS.voice.lang || ''));
+      if (!ok && n < 12) setTimeout(function () { retryVoices(n + 1); }, n < 4 ? 300 : 1200);
+    })(0);
   }
 
   var SR = window.SpeechRecognition || window.webkitSpeechRecognition || null;
@@ -517,7 +616,7 @@
     var runs = c.preps ? '지금까지 ' + c.preps + '번 예열했어요. ' : '';
     return '<div class="card call-banner">' +
       '<div class="cb-ico">📞</div>' +
-      '<div class="cb-text"><b>전화 회화 시작</b><p>' + runs + '5분 입 풀기 + 3초 반응 워밍업 뒤에 「' + esc(m.label) + '」 미션으로 시중이가 전화를 걸어요.</p></div>' +
+      '<div class="cb-text"><b>전화 회화 시작</b><p>' + runs + '5분 입 풀기 + 10초 반응 워밍업 뒤에 「' + esc(m.label) + '」 미션으로 시중이가 전화를 걸어요.</p></div>' +
       '<button class="btn btn-sky btn-sm" data-call-start>시작</button></div>';
   }
 
@@ -580,11 +679,14 @@
     html += '<div class="seg" style="margin:0">' + [20, 30, 50].map(function (g) {
       return '<button data-goal="' + g + '" class="' + (state.dailyGoal === g ? 'active' : '') + '">' + g + '</button>';
     }).join('') + '</div></div>';
+    html += '<div class="setting-row"><div><b>낭독 음성</b><small>' + esc(TTS.voiceLabel()) + '</small></div>';
+    html += '<button class="btn btn-soft btn-sm" id="btnVoiceTest">미리 듣기</button></div>';
     html += '<div class="setting-row"><div><b>학습 데이터</b><small>이 기기의 브라우저에만 저장돼요</small></div>';
     html += '<button class="btn btn-soft btn-sm" id="btnBackup">백업</button></div>';
     html += '<div class="setting-row"><div><b>진도 초기화</b><small>XP·연속일·레슨 기록이 모두 지워져요</small></div>';
     html += '<button class="btn btn-danger btn-sm" id="btnReset">초기화</button></div>';
-    html += '<p class="m-sub" style="margin:16px 0 0;font-size:12px">Daily Lingo v2.0.0 · 음성은 브라우저 내장 음성합성(TTS)을 사용하며, 학습 기록은 서버로 전송되지 않아요.</p>';
+    html += '<p class="m-sub" style="margin:14px 0 0;font-size:11.5px">아이폰에서 목소리가 어색하면 설정 › 손쉬운 사용 › 콘텐츠 말하기 › 음성 › 영어(미국)에서 ‘향상된 품질’ 음성을 내려받아 주세요. 이 앱이 가장 자연스러운 en-US 음성을 골라 씁니다.</p>';
+    html += '<p class="m-sub" style="margin:16px 0 0;font-size:12px">Daily Lingo v' + APP_VERSION + ' · 음성은 브라우저 내장 음성합성(TTS)을 사용하며, 학습 기록은 서버로 전송되지 않아요.</p>';
     openModal(html);
     $('#swSound').addEventListener('click', function () {
       state.muted = !state.muted;
@@ -603,6 +705,10 @@
       });
     });
     $('#btnBackup').addEventListener('click', function () { closeModal(); switchTab('ai'); });
+    $('#btnVoiceTest').addEventListener('click', function () {
+      TTS.pick();
+      TTS.speak('Hi! Nice to meet you. How can I help you today?', 0.95);
+    });
     $('#btnReset').addEventListener('click', function () {
       if (!window.confirm('학습 기록을 모두 지울까요? 되돌릴 수 없어요.')) return;
       var muted = state.muted, goal = state.dailyGoal, custom = state.customUnits;
@@ -1407,9 +1513,9 @@
 
     var html = '<div class="page-head"><h1>🎤 실전 섀도잉</h1><p>원어민 음성을 듣고 그대로 따라 말해 보세요. 마이크로 유사도까지 확인할 수 있어요.</p></div>';
     html += '<div class="card wu-banner"><div class="wu-banner-top"><span class="wu-banner-ico">⚡</span><div>';
-    html += '<b>통화 전 3초 반응 워밍업</b><p>한국어 상황을 보고 3초 안에 영어로 반응하는 5문장 세트예요. 입을 푼 뒤 통화 미션으로 바로 이어가세요.</p></div></div>';
+    html += '<b>통화 전 10초 반응 워밍업</b><p>한국어 상황을 보고 10초 안에 영어로 반응하는 5문장 세트예요. 입을 푼 뒤 통화 미션으로 바로 이어가세요.</p></div></div>';
     var wuStats = state.warmup || { runs: 0, fast: 0 };
-    html += '<div class="wu-banner-foot"><span class="wu-banner-stat">지금까지 ' + (wuStats.runs || 0) + '세트 · 3초 안에 반응 ' + (wuStats.fast || 0) + '문장</span>';
+    html += '<div class="wu-banner-foot"><span class="wu-banner-stat">지금까지 ' + (wuStats.runs || 0) + '세트 · 10초 안에 반응 ' + (wuStats.fast || 0) + '문장</span>';
     html += '<button class="btn btn-primary btn-sm" data-warmup="1">워밍업 시작</button></div></div>';
     html += '<div class="filter-row">';
     html += '<button class="chip-filter ' + (shadowFilter === 'all' ? 'active' : '') + '" data-filter="all">전체 ' + all.length + '</button>';
@@ -1694,7 +1800,7 @@
     L.push('');
     L.push('■ 진행 규칙 (영어 초급 맞춤)');
     L.push('- 말하는 속도는 아주 천천히, 또박또박 (평소의 70% 정도). 한 문장은 8단어 이내로.');
-    L.push('- 한 번에 질문은 하나만. 내가 대답할 틈을 3초 이상 주세요.');
+    L.push('- 한 번에 질문은 하나만. 내가 대답할 틈을 10초 이상 주세요.');
     L.push('- 내가 못 알아들으면 같은 말을 더 천천히 한 번만 다시 해 주세요.');
     L.push('- 한국어 설명 대신 더 쉬운 영어 단어로 바꿔서 다시 말해 주세요.');
     L.push('- 내가 대답하면 짧게 반응해 주고, 자연스럽게 다음 상황으로 이어 주세요. 통화는 3분 정도.');
@@ -1759,7 +1865,7 @@
     html += '<div class="btn-row"><button class="btn btn-sky btn-sm" id="startCallPrep">📞 전화 회화 시작</button>';
     html += '<button class="btn btn-ghost btn-sm" id="copyCallMission">📋 미션 복사</button>';
     html += issueLinkHtml(buildCallMission(), 'btn-ghost btn-sm', '📌 이슈로 보내기');
-    html += '<button class="btn btn-ghost btn-sm" id="aiWarmupBtn">⚡ 3초 워밍업</button></div></div>';
+    html += '<button class="btn btn-ghost btn-sm" id="aiWarmupBtn">⚡ 10초 워밍업</button></div></div>';
 
     html += '<div class="card ai-card"><div class="ai-head"><div class="ai-num">2</div><div>';
     html += '<h3>오늘 학습·오답 리포트</h3><p class="ai-sub">복사해서 AI 비서에게 붙여넣으면 취약한 표현을 분석해 줘요.</p></div></div>';
@@ -1979,8 +2085,9 @@
   }
 
   /* =========================================================
-   * 12. 3초 반응 워밍업 (통화 전 입풀기)
+   * 12. 10초 반응 워밍업 (통화 전 입풀기)
    * ======================================================= */
+  var WARM_COUNTDOWN_SEC = 10;   /* 문장당 반응 시간(초) — 워밍업·전화 예열 공통 */
   var Warmup = null;
 
   function warmupStats() {
@@ -1992,7 +2099,7 @@
     if (!WARMUP_SETS.length) { toast('워밍업 문장을 불러오지 못했어요.'); return; }
     var idx = 0, st = warmupStats();
     for (var i = 0; i < WARMUP_SETS.length; i++) if (WARMUP_SETS[i].id === st.lastSet) idx = i;
-    Warmup = { setIdx: idx, idx: 0, phase: 'choose', paused: false, remain: 3, elapsed: 0, fast: 0, hint: 0, timer: null, startedAt: 0, totalSec: 0 };
+    Warmup = { setIdx: idx, idx: 0, phase: 'choose', paused: false, remain: 10, elapsed: 0, fast: 0, hint: 0, timer: null, startedAt: 0, totalSec: 0 };
     $('#warmup').classList.remove('hidden');
     document.body.style.overflow = 'hidden';
     renderWarmup();
@@ -2032,7 +2139,7 @@
     stopWarmupClock();
     W.phase = 'count';
     W.paused = false;
-    W.remain = 3;
+    W.remain = 10;
     W.elapsed = 0;
     W.hint = 0;
     renderWarmup();
@@ -2063,7 +2170,7 @@
     var ring = $('#wuRing'), num = $('#wuCount'), pb = $('#wuPause');
     if (num) num.textContent = String(Math.max(0, Math.ceil(W.remain)));
     if (ring) {
-      ring.style.setProperty('--p', String(Math.max(0, Math.min(100, (W.remain / 3) * 100))));
+      ring.style.setProperty('--p', String(Math.max(0, Math.min(100, (W.remain / WARM_COUNTDOWN_SEC) * 100))));
       ring.classList.toggle('paused', !!W.paused);
     }
     if (pb) pb.textContent = W.paused ? '▶︎ 계속' : '⏸ 일시정지';
@@ -2076,11 +2183,11 @@
     if (el) el.textContent = W.elapsed.toFixed(1);
     var ring = $('#wuRing');
     if (ring) {
-      ring.style.setProperty('--p', String(Math.max(0, Math.min(100, (W.elapsed / 3) * 100))));
-      ring.classList.toggle('over', W.elapsed >= 3);
+      ring.style.setProperty('--p', String(Math.max(0, Math.min(100, (W.elapsed / WARM_COUNTDOWN_SEC) * 100))));
+      ring.classList.toggle('over', W.elapsed >= WARM_COUNTDOWN_SEC);
     }
     var late = $('#wuLate');
-    if (late) late.hidden = W.elapsed < 3;
+    if (late) late.hidden = W.elapsed < WARM_COUNTDOWN_SEC;
   }
 
   function warmupRevealHtml(item) {
@@ -2158,8 +2265,8 @@
       sub.textContent = '통화 직전 5문장';
       dots.innerHTML = '';
       var ch = '<div class="wu-choose">';
-      ch += '<h2>⚡ 3초 반응 워밍업</h2>';
-      ch += '<p class="wu-lead">한국어 상황을 읽고 <b>3초 안에</b> 영어로 반응해 보세요. 5문장이면 입이 풀리고, 바로 통화 미션으로 이어갈 수 있어요.</p>';
+      ch += '<h2>⚡ 10초 반응 워밍업</h2>';
+      ch += '<p class="wu-lead">한국어 상황을 읽고 <b>10초 안에</b> 영어로 반응해 보세요. 5문장이면 입이 풀리고, 바로 통화 미션으로 이어갈 수 있어요.</p>';
       WARMUP_SETS.forEach(function (s, i) {
         var last = (state.warmup && state.warmup.lastSet === s.id) ? '<span class="s-last">최근</span>' : '';
         ch += '<button class="wu-set" data-wu-set="' + i + '">';
@@ -2190,7 +2297,7 @@
       dh += '<div class="wu-emoji">🎉</div>';
       dh += '<h2>' + total + '문장 완료!</h2>';
       dh += '<p class="wu-lead">' + esc(set.title) + ' 세트 · ' + W.totalSec + '초 만에 입을 풀었어요.</p>';
-      dh += '<div class="wu-score"><div><b>' + (W.fast || 0) + '/' + total + '</b><small>3초 안에 반응</small></div>';
+      dh += '<div class="wu-score"><div><b>' + (W.fast || 0) + '/' + total + '</b><small>10초 안에 반응</small></div>';
       dh += '<div><b>' + (warmupStats().runs || 0) + '</b><small>누적 세트</small></div></div>';
       dh += '<p class="wu-note">이제 통화 미션을 시중이에게 넘길 차례예요. 전화 회화를 시작하면 5분 예열이 이어집니다.</p></div>';
       body.innerHTML = dh;
@@ -2208,14 +2315,14 @@
 
     var h = '<div class="wu-stage">';
     h += '<div class="wu-top"><div class="wu-ko">이 상황이면, 영어로</div>' +
-      (item ? starBtnHtml({ en: item.en, ko: item.ko, pron: item.pron || '', src: '3초 워밍업' }) : '') + '</div>';
+      (item ? starBtnHtml({ en: item.en, ko: item.ko, pron: item.pron || '', src: '10초 워밍업' }) : '') + '</div>';
     h += '<p class="wu-prompt">' + esc(item ? item.ko : '') + '</p>';
     if (W.phase === 'count') {
-      h += '<div class="wu-ring" id="wuRing" style="--p:100"><div><b id="wuCount">3</b><small>초</small></div></div>';
+      h += '<div class="wu-ring" id="wuRing" style="--p:100"><div><b id="wuCount">10</b><small>초</small></div></div>';
       h += '<p class="wu-hintline">' + (W.paused ? '잠깐 멈췄어요. 준비되면 계속하세요.' : '지금 바로 말해 보세요!') + '</p>';
     } else {
       h += '<div class="wu-ring" id="wuRing" style="--p:0"><div><b id="wuElapsed">0.0</b><small>초</small></div></div>';
-      h += '<p class="wu-hintline wu-late" id="wuLate" hidden>3초가 지났어요 · 그래도 끝까지 말해 보세요</p>';
+      h += '<p class="wu-hintline wu-late" id="wuLate" hidden>10초가 지났어요 · 그래도 끝까지 말해 보세요</p>';
     }
     h += '<div class="wu-reveal" id="wuReveal">' + warmupRevealHtml(item) + '</div>';
     h += '</div>';
@@ -2238,13 +2345,13 @@
   }
 
   /* =========================================================
-   * 12-b. 전화 회화 시작 · 5분 입 풀기 예열 + 3초 반응 워밍업
-   *   버튼 한 번 → 5분 카운트다운이 도는 동안 3초 반응 워밍업이 자동 진행
+   * 12-b. 전화 회화 시작 · 5분 입 풀기 예열 + 10초 반응 워밍업
+   *   버튼 한 번 → 5분 카운트다운이 도는 동안 10초 반응 워밍업이 자동 진행
    *   → 끝나면 통화 미션을 ①채팅 복사 또는 ②GitHub 이슈로 AI 비서에게 전달
    *   이슈에는 레슨명·표현·역할만 담고 이름·전화번호 같은 개인정보는 넣지 않는다.
    * ======================================================= */
   var CALL_PREP_SEC = 300;      /* 5분 */
-  var CALL_WARM_COUNT = 3;      /* 문장당 3초 반응 */
+  var CALL_WARM_COUNT = WARM_COUNTDOWN_SEC;  /* 문장당 10초 반응 (워밍업과 같은 값) */
   var CALL_WARM_REVEAL = 2.6;   /* 정답 노출 후 다음 문장까지 */
   var ISSUE_REPO = 'paperbags1103-hash/daily-english-loop';
   var ISSUE_LABEL = 'call-mission';
@@ -2390,14 +2497,14 @@
     var set = callPrepSets()[C.setIdx], item = callPrepItem();
     if (!set || !item) return;
     var h = '<div class="cp-warm-head">';
-    h += '<span class="cp-warm-set">' + esc('⚡ 3초 반응 워밍업 · ' + set.title) + '</span>';
+    h += '<span class="cp-warm-set">' + esc('⚡ 10초 반응 워밍업 · ' + set.title) + '</span>';
     h += '<span class="cp-warm-count">' + (C.wi + 1) + '/' + set.items.length + ' · 누적 ' + (C.items || 0) + '문장</span>';
     h += '</div>';
     h += '<p class="cp-ko">이 상황이면, 영어로</p>';
     h += '<p class="cp-prompt">' + esc(item.ko) + '</p>';
     if (C.wphase === 'count') {
       h += '<div class="cp-mini-ring" id="cpMiniRing" style="--p:100"><b id="cpMini">' + Math.max(0, Math.ceil(C.wt)) + '</b></div>';
-      h += '<p class="cp-hintline">3초 안에 영어로 말해 보세요</p>';
+      h += '<p class="cp-hintline">10초 안에 영어로 말해 보세요</p>';
     } else {
       h += '<div class="cp-rev"><b>' + esc(item.en) + '</b>' + (item.pron ? '<small>🗣 ' + esc(item.pron) + '</small>' : '') + '</div>';
       h += '<p class="cp-hintline">다음 문장으로 넘어가요…</p>';
@@ -2822,7 +2929,7 @@
     h += '<div class="drill-grid">';
     var patTotal = PATTERNS.reduce(function (n, p) { return n + p.items.length; }, 0);
     var scnTurns = SCENARIOS.reduce(function (n, s) { return n + s.turns.filter(function (t) { return t.who === 'me'; }).length; }, 0);
-    h += drillCard('warmup', '⚡', '3초 워밍업', '통화 전 입풀기', 'warm', wu.runs ? (Math.min(wu.runs, WARMUP_SETS.length) + '/' + WARMUP_SETS.length + '세트') : WARMUP_SETS.length + '세트 · 5문장');
+    h += drillCard('warmup', '⚡', '10초 워밍업', '통화 전 입풀기', 'warm', wu.runs ? (Math.min(wu.runs, WARMUP_SETS.length) + '/' + WARMUP_SETS.length + '세트') : WARMUP_SETS.length + '세트 · 5문장');
     h += drillCard('pattern', '🔄', '패턴 드릴', '뼈대 ' + PATTERNS.length + '개 · ' + patTotal + '문장', 'pat', patternDoneCount() + '/' + PATTERNS.length + ' 패턴');
     h += drillCard('linking', '👂', '연음 듣기', '축약 ' + LINKING.length + '문장', 'lnk', linkingDoneCount() + '/' + LINKING.length + ' 완료');
     h += drillCard('scenario', '🎭', '시나리오 핑퐁', '실전 대화 ' + SCENARIOS.length + '종 · ' + scnTurns + '턴', 'scn', scenarioDoneCount() + '/' + SCENARIOS.length + ' 완료');
@@ -3166,9 +3273,9 @@
     $$('[data-lk-play]', $('#drillBody')).forEach(function (b) {
       b.addEventListener('click', function () {
         var mode = b.getAttribute('data-lk-play');
-        if (mode === 'slow') TTS.speak(item.sentence, 0.72);
-        else if (mode === 'fast') TTS.speak(item.spoken, 1);
-        else TTS.speak(item.spoken, 1.25);
+        if (mode === 'slow') TTS.speak(item.sentence, 0.72, null, { exact: true });
+        else if (mode === 'fast') TTS.speak(item.spoken, 1, null, { exact: true });
+        else TTS.speak(item.spoken, 1.25, null, { exact: true });
         Sound.click();
       });
     });
@@ -3661,6 +3768,6 @@
     toggleBookmark: toggleBookmark,
     registerSrs: registerSrs,
     startSrsSession: startSrsSession,
-    version: '2.1.3',
+    version: APP_VERSION,
   };
 })();

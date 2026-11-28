@@ -482,7 +482,7 @@ textarea.io:focus { outline: none; border-color: var(--sky); background: #fff; }
 .imported-row small { color: var(--muted); font-weight: 800; }
 .imported-row button { margin-left: auto; }
 
-/* ---------- 3초 반응 워밍업 ---------- */
+/* ---------- 10초 반응 워밍업 ---------- */
 .wu-banner { margin-bottom: 14px; border-color: #ccf0df; background: linear-gradient(180deg, #f2fff6, #fff 70%); }
 .wu-banner-top { display: flex; gap: 12px; align-items: flex-start; }
 .wu-banner-ico { font-size: 26px; line-height: 1; }
@@ -1237,7 +1237,7 @@ textarea.io:focus { outline: none; border-color: var(--sky); background: #fff; }
 }
 .pill.due-next { background: var(--bg-soft); color: var(--muted); }
 
-/* ---------- call prep · 전화 회화 시작 (5분 예열 + 3초 워밍업) ---------- */
+/* ---------- call prep · 전화 회화 시작 (5분 예열 + 10초 워밍업) ---------- */
 .call-banner { display: flex; align-items: center; gap: 12px; margin-top: 14px; border-color: #cfe9ff; background: linear-gradient(180deg, #f2faff, #fff 70%); }
 .call-banner .cb-ico { font-size: 26px; line-height: 1; flex: none; }
 .call-banner .cb-text { min-width: 0; }
