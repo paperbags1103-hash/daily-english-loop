@@ -3661,6 +3661,6 @@
     toggleBookmark: toggleBookmark,
     registerSrs: registerSrs,
     startSrsSession: startSrsSession,
-    version: '2.1.2',
+    version: '2.1.3',
   };
 })();

@@ -106,6 +106,17 @@ python3 -m http.server 8080
 
 GitHub Pages에 올린 경우 저장소 설정의 Pages에서 브랜치(`main` / root)를 지정하면 됩니다.
 
+## 아이폰 홈 화면 앱으로 쓰기
+
+Safari로 `https://paperbags1103-hash.github.io/daily-english-loop/`를 연 뒤 **공유 → 홈 화면에 추가**를 누르면,
+주소 바 없는 전체 화면 앱처럼 열립니다(`manifest.webmanifest` + `apple-mobile-web-app-*` 메타태그, 180px `apple-touch-icon`).
+상단 노치와 하단 홈 바는 `env(safe-area-inset-*)` 안쪽 여백으로 비켜 둡니다.
+앱 아이콘은 `icons/icon-{180,192,512,1024}.png`이고, 다시 만들려면 아래를 실행합니다.
+
+```bash
+python3 tools/make_icons.py   # Pillow 필요
+```
+
 ## 기술
 
 - 순수 HTML · CSS · JavaScript (프레임워크·빌드 없음)
