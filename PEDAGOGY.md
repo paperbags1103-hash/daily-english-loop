@@ -110,6 +110,29 @@ Nation(2007)은 언어 과정의 활동을 네 가닥으로 분류하고, 균형
 
 ---
 
+## 6-b. 문장 확장(빌드업)과 이미지 기반 체화 — 키위새 학습법
+
+유튜브 **영어 키위새(@eng_kiwi, 김윤진)** 는 “아는 영어와 말할 수 있는 영어 사이의 칸을 옮기는 연습”을 핵심으로 두고, ① 완전한 뼈대 문장에 덩어리를 하나씩 끼워 넣어 길게 말하기 ② 한국어 1:1 번역 대신 **상황 이미지**로 구동사·뉘앙스 이해하기 ③ 혼자 한국어 하듯 영어로 혼잣말하기를 반복합니다. 채널의 대표 예시가 그대로 훈련 설계가 됩니다.
+
+> *The cafe closed down. → The cafe I used to stop by closed down. → The cafe I used to stop by every Friday closed down. → The cafe I used to stop by every Friday, which was my day off, closed down.* (영상 「영어 긴문장 빌드업!」)
+>
+> *I wanna hang out. → with my friends → all night → like I used to back in college.* (영상 「아직도 놀자를 let's play로 해?」)
+
+이를 앱에서는 **문장 빌드업 13세트 × 4단계**로 옮겼습니다. 이 설계가 기대는 근거는 다음과 같습니다.
+
+- **통사 점화(syntactic priming)** — 같은 구조를 반복 산출하면 그 구조가 다음 발화에서 더 쉽게 나옵니다(Bock, 1986). 뼈대를 고정하고 슬롯만 늘리는 훈련은 이 효과를 의도적으로 씁니다.
+- **문장 결합(sentence combining)** — 두 문장을 관계절·분사구·접속사로 묶는 훈련은 통사적 복잡성과 작문·발화의 질을 함께 올린다는 연구가 꾸준히 보고되었습니다(Graham & Perin, 2007의 메타분석).
+- **이미지를 통한 의미 표상** — 어휘를 모국어 번역쌍으로 저장하면 인출 경로가 하나뿐이지만, 상황·장면과 함께 저장하면(dual coding, Paivio) 인출 단서가 늘어납니다. 그래서 모든 단계에 번역이 아닌 `image` 한 줄을 붙였습니다.
+- **청크 단위 확장** — 한 번에 문장 전체를 늘리지 않고 덩어리(청크) 하나만 붙입니다. 작업기억 부담을 4~5개 단위로 유지하려는 설계입니다(Cowan, 2001).
+
+구동사·뉘앙스 카드 12장은 같은 원리로 **두 표현의 그림 차이**를 나란히 놓았습니다(`stop by` vs `visit`, `come across` vs `run into`, `go off` vs `ring`). “정답 하나를 외우기”보다 “둘 중 어느 그림인지 고르기”가 실제 발화 순간의 판단과 가깝기 때문입니다.
+
+매일 쓰는 72문장(영상 원문 73문장)은 **인풋 → 인출 → 상호작용** 순서로 배치했습니다. 문장을 듣고(TTS) ★로 담고, 그 문장이 실제 대답이 되는 상대 발화와 짝지어 **핑퐁 대화**로 받아칩니다. 고립된 문장 암기가 아니라 ‘대화 속 자리’로 저장하려는 의도입니다.
+
+> 참고: 영어 키위새 유튜브 채널 https://www.youtube.com/@eng_kiwi — 「교과서엔 없는데 원어민은 매일 쓰는 영어 72문장」(2026-11-07), 「이 구조를 알고 나서 영어가 앞으로 술술 나왔습니다」, 「혼자 한국어 하듯 영어를 길게 말하는 방법!」, 「영어 긴문장 빌드업!」.
+
+---
+
 ## 7. 커리큘럼 구조와 문항 설계 규칙
 
 ### 7.1 전체 볼륨
@@ -121,7 +144,9 @@ Nation(2007)은 언어 과정의 활동을 네 가닥으로 분류하고, 균형
 | 연음 듣기 | 축약·연음 30개 | **30** |
 | 시나리오 핑퐁 | 12상황 × 내 대사 3~5턴 | **47턴** |
 | 10초 워밍업 | 6세트 × 5문장 | **30** |
-| **합계** | | **413** |
+| 문장 빌드업 (키위새) | 13세트 × 4단계 | **52** |
+| 매일 쓰는 72문장 (키위새) | 7주제 × 6~16문장 | **73** |
+| **합계** | | **538** |
 
 ### 7.2 레슨 1개의 6문항 루프
 
@@ -164,6 +189,15 @@ Nation(2007)은 언어 과정의 활동을 네 가닥으로 분류하고, 균형
 
 주 1회는 시나리오 핑퐁 2~3개를 골라 **연속 리허설**하고, 완료 화면에서 ★로 담은 표현을 복습 탭에서 확인합니다.
 
+**키위새 루틴(길게 말하기가 목표인 날)**
+
+| 시간 | 활동 | 가닥 |
+| --- | --- | --- |
+| 0~3분 | 문장 빌드업 1세트(4단계, 단계마다 10초 반응) | 산출·통사 확장 |
+| 3~6분 | 72문장 한 주제 듣고 ★담기 | 입력 |
+| 6~9분 | 같은 주제로 핑퐁 대화 | 상호작용·인출 |
+| 9~11분 | 1분 혼잣말(장면 5개) | 유창성 |
+
 ---
 
 ## 9. 측정과 개선
@@ -174,6 +208,7 @@ Nation(2007)은 언어 과정의 활동을 네 가닥으로 분류하고, 균형
 - **오답 노트·복습 예정 수**: 인출이 약한 표현의 양.
 - **취약 표현(weak)**: 레슨·통화 미션 프롬프트에 자동 포함.
 - **패턴·연음·시나리오 완료 수**: Step별 드릴 균형 확인.
+- **빌드업 세트 완료·뉘앙스 카드 열람·72문장 대화 완료·혼잣말 횟수**: “길게 말하기” 훈련의 진도.
 
 개선 원칙: 새 콘텐츠를 늘릴 때는 ① 기존 문항과 **문장이 겹치지 않는지** ② 각 레슨이 6문항 루프를 지키는지 ③ CEFR 단계에 맞는 기능(시제·화행)인지 ④ 4가닥 중 어느 가닥을 담당하는지 를 먼저 확인합니다.
 
@@ -191,3 +226,8 @@ Nation(2007)은 언어 과정의 활동을 네 가닥으로 분류하고, 균형
 8. Roediger, H. L., & Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. *Psychological Science, 17*(3), 249–255. https://doi.org/10.1111/j.1467-9280.2006.01693.x
 9. Krashen, S. (1982). *Principles and Practice in Second Language Acquisition*. Pergamon. (이해 가능한 입력)
 10. Swain, M. (1985). Communicative competence: Some roles of comprehensible input and comprehensible output in its development. In Gass & Madden (Eds.), *Input in Second Language Acquisition*. (출력 가설)
+11. Bock, J. K. (1986). Syntactic persistence in language production. *Cognitive Psychology, 18*(3), 355–387. (통사 점화)
+12. Graham, S., & Perin, D. (2007). A meta-analysis of writing instruction for adolescent students. *Journal of Educational Psychology, 99*(3), 445–476. (문장 결합 훈련)
+13. Paivio, A. (1986). *Mental Representations: A Dual Coding Approach*. Oxford University Press. (이중 부호화)
+14. Cowan, N. (2001). The magical number 4 in short-term memory. *Behavioral and Brain Sciences, 24*(1), 87–114. (작업기억 용량)
+15. 영어 키위새(@eng_kiwi) 유튜브 채널. https://www.youtube.com/@eng_kiwi — 문장 빌드업·이미지 기반 뉘앙스·혼잣말·72문장 영상 자료.

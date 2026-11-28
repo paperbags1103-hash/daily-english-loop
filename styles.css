@@ -1313,3 +1313,152 @@ a.btn { text-decoration: none; }
   body { overscroll-behavior-y: none; }
   .topbar { background: rgba(255, 255, 255, .96); }
 }
+
+/* =========================================================
+   키위새 학습법 (v2.2.0)
+   ① 문장 빌드업 ② 뉘앙스 이미지 ③ 1분 혼잣말 ④ 72문장 핑퐁
+   ======================================================= */
+
+/* ---------- 홈 드릴 카드 색 ---------- */
+.drill-card.bup { border-color: #d7f0c4; background: linear-gradient(180deg, #f6fff0, #fff 70%); }
+.drill-card.bup .drill-meta { background: var(--green-soft); color: var(--green-dark); }
+.drill-card.nua { border-color: #ffe9b8; background: linear-gradient(180deg, #fffdf2, #fff 70%); }
+.drill-card.nua .drill-meta { background: #fff3d1; color: #a97c00; }
+.drill-card.talk { border-color: #cfe9ff; background: linear-gradient(180deg, #f5fbff, #fff 70%); }
+.drill-card.talk .drill-meta { background: var(--sky-soft); color: var(--sky-dark); }
+.drill-card.k72 { border-color: #e8d6ff; background: linear-gradient(180deg, #fbf7ff, #fff 70%); }
+.drill-card.k72 .drill-meta { background: #f1e6ff; color: #8a4fc7; }
+
+/* ---------- ① 문장 빌드업 ---------- */
+.bup-card { border-color: #d7f0c4; }
+.bd-stage { display: block; }
+.bd-scene {
+  display: flex; flex-direction: column; gap: 3px;
+  padding: 12px 14px; margin-bottom: 10px;
+  border-radius: 14px; background: #f7fff0; border: 2px dashed #cbe9b6;
+}
+.bd-scene-k { font-size: 10.5px; font-weight: 900; letter-spacing: .4px; color: var(--green-dark); }
+.bd-scene b { font-size: 13.5px; line-height: 1.45; color: var(--ink); }
+.bd-card {
+  padding: 16px 16px 14px; border-radius: 18px; background: #fff;
+  border: 2px solid var(--line); box-shadow: var(--shadow);
+}
+.bd-frame { font-size: 24px; font-weight: 900; line-height: 1.42; letter-spacing: -.5px; word-break: break-word; }
+.bd-frame .bd-t { color: var(--ink); }
+.bd-frame .bd-new {
+  color: var(--green-dark);
+  background: linear-gradient(180deg, rgba(88, 204, 2, .16), rgba(88, 204, 2, .08));
+  border-bottom: 3px solid var(--green);
+  border-radius: 6px 6px 2px 2px;
+  padding: 0 3px;
+}
+.bd-ko { margin-top: 9px; font-size: 14px; font-weight: 800; color: var(--ink-2); line-height: 1.5; }
+.bd-addrow { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; margin: 12px 0 0; }
+.bd-plus { font-size: 18px; font-weight: 900; color: var(--green-dark); }
+.bd-chip {
+  padding: 7px 12px; border-radius: 12px; background: #eefbe0; border: 2px solid #c8eaae;
+  font-size: 14px; font-weight: 900; color: var(--green-dark);
+}
+.bd-hint { font-size: 11.5px; font-weight: 800; color: var(--muted); }
+.bd-note {
+  margin-top: 12px; padding: 12px 14px; border-radius: 14px;
+  background: var(--bg-soft); font-size: 12.5px; font-weight: 800;
+  color: var(--ink-2); line-height: 1.55;
+}
+.bd-timer { text-align: center; margin: 14px 0 2px; }
+.bd-timer .wu-ring { margin: 0 auto 6px; width: 84px; height: 84px; }
+.bd-timer .wu-ring b { font-size: 26px; }
+.bd-hintline { margin: 0; font-size: 12px; font-weight: 800; color: var(--muted); text-align: center; }
+.bd-final {
+  margin: 4px 0 16px; padding: 16px; border-radius: 18px;
+  background: linear-gradient(180deg, #f2ffe4, #fff);
+  border: 2px solid #cbe9b6;
+  font-size: 19px; font-weight: 900; line-height: 1.45; letter-spacing: -.3px;
+}
+.bd-final small { display: block; margin-top: 7px; font-size: 12.5px; font-weight: 800; color: var(--muted); }
+
+/* ---------- ② 뉘앙스 이미지 카드 ---------- */
+.nua-card { border-color: #ffe9b8; }
+.nu-stage { display: block; }
+.nu-title { margin: 0 0 12px; font-size: 20px; letter-spacing: -.5px; }
+.nu-block {
+  padding: 14px; margin-bottom: 10px; border-radius: 16px;
+  background: #fff; border: 2px solid var(--line); box-shadow: var(--shadow);
+}
+.nu-block.a { border-color: #efe2c4; background: linear-gradient(180deg, #fffdf6, #fff); }
+.nu-block.b { border-color: #cbe9ff; background: linear-gradient(180deg, #f6fcff, #fff); }
+.nu-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
+.nu-tag {
+  font-size: 11px; font-weight: 900; padding: 3px 9px; border-radius: 999px;
+  background: var(--bg-soft); color: var(--ink-2);
+}
+.nu-block.b .nu-tag { background: var(--sky-soft); color: var(--sky-dark); }
+.nu-en { font-size: 18px; font-weight: 900; line-height: 1.4; letter-spacing: -.3px; }
+.nu-ko { margin-top: 4px; font-size: 13px; font-weight: 800; color: var(--ink-2); }
+.nu-img {
+  margin-top: 9px; padding: 10px 12px; border-radius: 12px;
+  background: #fffdf3; border: 1.5px dashed #f0dfb4;
+  font-size: 12.5px; font-weight: 800; color: #8a6a1f; line-height: 1.5;
+}
+.nu-block.b .nu-img { background: #f4fbff; border-color: #cbe9ff; color: #21708f; }
+.nu-note { margin-top: 8px; font-size: 12.5px; font-weight: 800; color: var(--ink-2); line-height: 1.55; }
+.nu-tip {
+  margin-top: 4px; padding: 13px 14px; border-radius: 14px;
+  background: #eefbe0; border: 2px solid #c8eaae;
+  font-size: 13px; font-weight: 900; color: var(--green-dark); line-height: 1.5;
+}
+
+/* ---------- ③ 1분 혼잣말 ---------- */
+.st-rules {
+  padding: 13px 14px; border-radius: 16px; margin-bottom: 14px;
+  background: var(--bg-soft); display: grid; gap: 7px;
+}
+.st-rule { font-size: 12.5px; font-weight: 800; color: var(--ink-2); line-height: 1.5; }
+.st-steps { display: grid; gap: 10px; }
+.st-card {
+  padding: 13px 14px; border-radius: 16px; background: #fff;
+  border: 2px solid var(--line); box-shadow: var(--shadow);
+}
+.st-head { display: flex; align-items: center; gap: 9px; }
+.st-emoji { font-size: 22px; }
+.st-head b { display: block; font-size: 14px; }
+.st-head small { display: block; margin-top: 1px; font-size: 11.5px; font-weight: 900; color: var(--sky-dark); }
+.st-ex { margin-top: 9px; font-size: 16px; font-weight: 900; line-height: 1.4; letter-spacing: -.2px; }
+.st-ko { margin-top: 3px; font-size: 12.5px; font-weight: 800; color: var(--muted); }
+.st-tip { margin-top: 7px; font-size: 12px; font-weight: 800; color: var(--ink-2); line-height: 1.5; }
+.st-run { text-align: center; }
+.st-run .wu-ring { margin: 0 auto 8px; width: 104px; height: 104px; }
+.st-run .wu-ring b { font-size: 26px; }
+.st-run .st-card { text-align: left; margin-top: 12px; }
+
+/* ---------- ④ 72문장 · 핑퐁 ---------- */
+.k72-card { border-color: #e8d6ff; }
+.k72-list { display: block; }
+.k72-row {
+  display: flex; align-items: flex-start; gap: 9px;
+  padding: 11px 12px; margin-bottom: 8px;
+  border-radius: 14px; background: #fff;
+  border: 2px solid var(--line); box-shadow: var(--shadow);
+}
+.k72-num {
+  flex: none; width: 24px; height: 24px; border-radius: 8px;
+  display: grid; place-items: center;
+  background: #f1e6ff; color: #8a4fc7; font-size: 11.5px; font-weight: 900;
+}
+.k72-body { min-width: 0; flex: 1; }
+.k72-body b { display: block; font-size: 14.5px; line-height: 1.35; letter-spacing: -.2px; }
+.k72-body small { display: block; margin-top: 2px; font-size: 12px; font-weight: 800; color: var(--ink-2); }
+.k72-body em { display: block; margin-top: 5px; font-size: 11.5px; font-style: normal; font-weight: 800; color: var(--muted); line-height: 1.5; }
+.k72-row .bm-star { width: 32px; height: 32px; font-size: 15px; }
+.k72-row .dl-play { width: 34px; height: 34px; border-radius: 11px; font-size: 15px; }
+.kd-count { font-size: 11.5px; font-weight: 900; color: var(--muted); }
+
+@media (max-width: 480px) {
+  .bd-frame { font-size: 20px; }
+  .bd-final { font-size: 16.5px; }
+  .nu-en { font-size: 16px; }
+  .nu-title { font-size: 18px; }
+  .k72-body b { font-size: 13.5px; }
+  .bd-card { padding: 13px 13px 11px; }
+  .bd-scene b { font-size: 12.5px; }
+}

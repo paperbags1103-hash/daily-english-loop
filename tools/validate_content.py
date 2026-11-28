@@ -2,8 +2,8 @@
 """Daily Lingo 콘텐츠 자동 검증.
 
 검사 항목
- 1. 문항 수 (정규 216 + 패턴 90 + 연음 30 + 시나리오 45턴+ + 워밍업 30)
- 2. 모든 ID 유일성 (유닛·레슨·패턴·연음·시나리오·워밍업)
+ 1. 문항 수 (정규 216 + 패턴 90 + 연음 30 + 시나리오 45턴+ + 워밍업 30 + 빌드업 52 + 72문장 73)
+ 2. 모든 ID 유일성 (유닛·레슨·패턴·연음·시나리오·워밍업·빌드업·뉘앙스·72문장 주제)
  3. 빈 필드·형식 오류·정답 범위
  4. 중복 문장(정규화 후 완전 일치)
  5. 개인 식별 정보 문자열(해시 차단 목록 + 전화번호·이메일·핸들 형식 검사)
@@ -34,7 +34,14 @@ EXPECT = {
     'scenario_turns': 47,
     'warmups': 6,
     'warmup_items': 30,
-    'total': 413,
+    'buildup_sets': 13,
+    'buildup_steps': 52,
+    'nuance': 12,
+    'selftalk_steps': 5,
+    'k72_themes': 7,
+    'k72_items': 73,
+    'k72_dialogs': 73,
+    'total': 538,
 }
 
 # 개인 식별 정보 차단 목록.
@@ -142,8 +149,12 @@ def text_fields(obj, prefix=''):
 def main():
     cur = load(os.path.join(ROOT, 'curriculum.js'), ['CURRICULUM', 'STEPS', 'WARMUP_SETS'])
     drl = load(os.path.join(ROOT, 'drills.js'), ['PATTERNS', 'LINKING', 'REDUCTION_POOL', 'SCENARIOS'])
+    kw = load(os.path.join(ROOT, 'kiwi.js'), ['BUILDUP', 'NUANCE', 'SELFTALK', 'KIWI72_THEMES'])
     units, steps, warmups = cur['CURRICULUM'], cur['STEPS'], cur['WARMUP_SETS']
     patterns, linking, pool, scenarios = drl['PATTERNS'], drl['LINKING'], drl['REDUCTION_POOL'], drl['SCENARIOS']
+    buildup, nuance, selftalk, k72 = kw['BUILDUP'], kw['NUANCE'], kw['SELFTALK'], kw['KIWI72_THEMES']
+    k72_items = [it for t in k72 for it in t['items']]
+    n_build = sum(len(s['steps']) for s in buildup)
 
     # 1. counts
     n_q = sum(len(l['questions']) for u in units for l in u['lessons'])
@@ -151,12 +162,15 @@ def main():
     n_pi = sum(len(p['items']) for p in patterns)
     n_turn = sum(1 for s in scenarios for t in s['turns'] if t['who'] == 'me')
     n_wi = sum(len(w['items']) for w in warmups)
-    total = n_q + n_pi + len(linking) + n_turn + n_wi
+    total = n_q + n_pi + len(linking) + n_turn + n_wi + n_build + len(k72_items)
     counts = {
         'units': len(units), 'lessons': n_l, 'curriculum': n_q,
         'patterns': len(patterns), 'pattern_items': n_pi,
         'linking': len(linking), 'scenarios': len(scenarios),
         'scenario_turns': n_turn, 'warmups': len(warmups), 'warmup_items': n_wi,
+        'buildup_sets': len(buildup), 'buildup_steps': n_build,
+        'nuance': len(nuance), 'selftalk_steps': len(selftalk.get('steps') or []),
+        'k72_themes': len(k72), 'k72_items': len(k72_items), 'k72_dialogs': len(k72_items),
         'total': total,
     }
     at_least = {'total', 'scenario_turns'}
@@ -188,6 +202,12 @@ def main():
         add_id(s.get('id'), 'scenario')
     for w in warmups:
         add_id(w.get('id'), 'warmup')
+    for b in buildup:
+        add_id(b.get('id'), 'buildup')
+    for c in nuance:
+        add_id(c.get('id'), 'nuance')
+    for t in k72:
+        add_id(t.get('id'), 'k72 theme')
 
     # 3. structure / empty fields
     def non_empty(val, where, minlen=1):
@@ -322,6 +342,80 @@ def main():
             for k in ('ko', 'en', 'pron'):
                 non_empty(it.get(k), '%s.items[%d].%s' % (wid, i, k))
 
+    # --- 영어 키위새 학습법 데이터 ---
+    for b in buildup:
+        bid = 'buildup %s' % b.get('id')
+        for k in ('emoji', 'title', 'scene'):
+            non_empty(b.get(k), bid + '.' + k)
+        st = b.get('steps') or []
+        if len(st) != 4:
+            err('%s: 단계 %d개 (4단계 필요)' % (bid, len(st)))
+        seen_en = set()
+        for i, s in enumerate(st):
+            where = '%s.steps[%d]' % (bid, i)
+            for k in ('en', 'ko', 'image', 'note'):
+                non_empty(s.get(k), where + '.' + k)
+            add = s.get('add')
+            if not isinstance(add, str):
+                err('%s: add 필드가 문자열이 아님' % where)
+            elif i == 0 and add.strip():
+                err('%s: 첫 단계는 뼈대여서 add가 비어야 함' % where)
+            elif add.strip() and add not in str(s.get('en', '')):
+                err('%s: add(%r)가 en 안에 그대로 없음' % (where, add))
+            if i > 0 and not str(add or '').strip():
+                err('%s: 2단계부터는 새 덩어리(add)가 필요함' % where)
+            key_en = norm(s.get('en', ''))
+            if key_en in seen_en:
+                err('%s: 같은 세트 안 문장 중복' % where)
+            seen_en.add(key_en)
+
+    for c in nuance:
+        cid = 'nuance %s' % c.get('id')
+        for k in ('emoji', 'title', 'tip'):
+            non_empty(c.get(k), cid + '.' + k)
+        for side in ('a', 'b'):
+            d = c.get(side) or {}
+            for k in ('en', 'ko', 'image', 'note'):
+                non_empty(d.get(k), '%s.%s.%s' % (cid, side, k))
+        if (c.get('a') or {}).get('en') and (c.get('a') or {}).get('en') == (c.get('b') or {}).get('en'):
+            err('%s: A와 B 문장이 같음' % cid)
+
+    rules = selftalk.get('rules') or []
+    if len(rules) < 3:
+        err('SELFTALK: 규칙이 %d개 (3개 이상 필요)' % len(rules))
+    for i, r in enumerate(rules):
+        non_empty(r, 'SELFTALK.rules[%d]' % i)
+    for i, s in enumerate(selftalk.get('steps') or []):
+        where = 'SELFTALK.steps[%d]' % i
+        for k in ('id', 'emoji', 'when', 'frame', 'ex', 'ko', 'tip'):
+            non_empty(s.get(k), where + '.' + k)
+
+    seen_k72 = set()
+    expect_n = 1
+    for t in k72:
+        tid = 'k72 %s' % t.get('id')
+        for k in ('emoji', 'title', 'desc'):
+            non_empty(t.get(k), tid + '.' + k)
+        items = t.get('items') or []
+        if not items:
+            err('%s: 문장이 없음' % tid)
+        for i, it in enumerate(items):
+            where = '%s.items[%d]' % (tid, i)
+            for k in ('en', 'ko', 'tip'):
+                non_empty(it.get(k), where + '.' + k)
+            if it.get('n') != expect_n:
+                err('%s: 번호 %r (연속 1..N이어야 함, 기대 %d)' % (where, it.get('n'), expect_n))
+            expect_n += 1
+            if not re.match(r'^\d{1,2}:\d{2}$', str(it.get('time', ''))):
+                err('%s: time 형식 오류 %r' % (where, it.get('time')))
+            them = it.get('them') or {}
+            for k in ('en', 'ko'):
+                non_empty(them.get(k), where + '.them.' + k)
+            key_en = norm(it.get('en', ''))
+            if key_en in seen_k72:
+                err('%s: 72문장 안에서 문장 중복' % where)
+            seen_k72.add(key_en)
+
     # 4. duplicate sentences
     #  - 같은 모음(정규 커리큘럼·패턴·연음·워밍업·시나리오) 안에서의 완전 중복만 경고
     #  - 모음 사이의 재사용(레슨 표현 → 워밍업/시나리오/패턴)은 반복 학습 설계상 의도된 것이라 정보로만 집계
@@ -335,6 +429,8 @@ def main():
             store[n] = where
 
     cur_q, cur_ph, pat, lnk, warm, scn = {}, {}, {}, {}, {}, {}
+    bup = {}
+    k72s = {}
     for u in units:
         for l in u['lessons']:
             for i, q in enumerate(l['questions']):
@@ -359,10 +455,17 @@ def main():
                 for o in t['options']:
                     if o.get('ok'):
                         add(scn, o['en'], sc['id'])
+    for b in buildup:
+        for s in b['steps']:
+            add(bup, s['en'], b['id'])
+    for it in k72_items:
+        add(k72s, it['en'], 'k72')
 
     recycle = sum(1 for k in warm if k in cur_ph or k in cur_q)
     recycle += sum(1 for k in pat if k in cur_ph or k in cur_q)
     recycle += sum(1 for k in scn if k in cur_ph or k in cur_q)
+    recycle += sum(1 for k in bup if k in cur_ph or k in cur_q)
+    recycle += sum(1 for k in k72s if k in cur_ph or k in cur_q)
 
     # 5. PII
     corpus = []
@@ -377,6 +480,10 @@ def main():
     collect(linking, 'LINKING')
     collect(scenarios, 'SCENARIOS')
     collect(warmups, 'WARMUPS')
+    collect(buildup, 'BUILDUP')
+    collect(nuance, 'NUANCE')
+    collect(selftalk, 'SELFTALK')
+    collect(k72, 'KIWI72')
     for path, val in corpus:
         for token in PII_TOKEN_RE.findall(val):
             if pii_hash(token) in PII_HASHES:
@@ -417,8 +524,8 @@ def main():
     # report
     print('Daily Lingo 콘텐츠 검증')
     print(json.dumps(counts, ensure_ascii=False, indent=2))
-    print('정규 %d + 패턴 %d + 연음 %d + 시나리오 %d턴 + 워밍업 %d = %d문항'
-          % (n_q, n_pi, len(linking), n_turn, n_wi, total))
+    print('정규 %d + 패턴 %d + 연음 %d + 시나리오 %d턴 + 워밍업 %d + 빌드업 %d + 72문장 %d = %d문항'
+          % (n_q, n_pi, len(linking), n_turn, n_wi, n_build, len(k72_items), total))
     print('\n모음 간 재사용(의도된 반복): %d문장' % recycle)
     print('오류 %d건 / 경고 %d건' % (len(errors), len(warnings)))
     for e in errors:

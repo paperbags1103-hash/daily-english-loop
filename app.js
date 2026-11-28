@@ -8,7 +8,7 @@
   /* =========================================================
    * 0. utils
    * ======================================================= */
-  var APP_VERSION = '2.1.4';
+  var APP_VERSION = '2.2.0';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -109,6 +109,7 @@
       drill: { patterns: {}, linking: {}, scenarios: {} },
       srs: {},
       call: { preps: 0, lastAt: 0, lastLesson: null },
+      kiwi: { buildup: {}, nuance: {}, dlg: {}, talk: { runs: 0, lastAt: 0 } },
     };
   }
 
@@ -134,6 +135,11 @@
       if (!st.drill.scenarios || typeof st.drill.scenarios !== 'object') st.drill.scenarios = {};
       if (!st.srs || typeof st.srs !== 'object') st.srs = {};
       if (!st.call || typeof st.call !== 'object') st.call = { preps: 0, lastAt: 0, lastLesson: null };
+      if (!st.kiwi || typeof st.kiwi !== 'object') st.kiwi = {};
+      if (!st.kiwi.buildup || typeof st.kiwi.buildup !== 'object') st.kiwi.buildup = {};
+      if (!st.kiwi.nuance || typeof st.kiwi.nuance !== 'object') st.kiwi.nuance = {};
+      if (!st.kiwi.dlg || typeof st.kiwi.dlg !== 'object') st.kiwi.dlg = {};
+      if (!st.kiwi.talk || typeof st.kiwi.talk !== 'object') st.kiwi.talk = { runs: 0, lastAt: 0 };
       return st;
     } catch (e) {
       return defaultState();
@@ -2934,6 +2940,14 @@
     h += drillCard('linking', '👂', '연음 듣기', '축약 ' + LINKING.length + '문장', 'lnk', linkingDoneCount() + '/' + LINKING.length + ' 완료');
     h += drillCard('scenario', '🎭', '시나리오 핑퐁', '실전 대화 ' + SCENARIOS.length + '종 · ' + scnTurns + '턴', 'scn', scenarioDoneCount() + '/' + SCENARIOS.length + ' 완료');
     h += '</div>';
+
+    h += '<div class="section-title"><span>🥝 키위새 학습법</span><span class="muted" style="font-size:12px">이미지로 체화 · 뼈대 확장</span></div>';
+    h += '<div class="drill-grid">';
+    h += drillCard('buildup', '🥝', '문장 빌드업', '뼈대 → 긴 문장 ' + BUP.length + '세트', 'bup', bupDoneCount() + '/' + BUP.length + ' 세트');
+    h += drillCard('nuance', '💡', '뉘앙스 이미지', '구동사·뉘앙스 ' + NUA.length + '장', 'nua', nuaSeenCount() + '/' + NUA.length + ' 봄');
+    h += drillCard('selftalk', '🗣', '1분 혼잣말', '혼자 한국어 하듯 영어로', 'talk', (kiwiStats().talk.runs || 0) + '회');
+    h += drillCard('k72', '🎬', '72문장 & 핑퐁', '매일 쓰는 ' + k72All().length + '문장 · 대화', 'k72', k72DoneCount() + '/' + K72.length + ' 주제');
+    h += '</div>';
     return h;
   }
   function drillCard(kind, emoji, title, desc, cls, meta) {
@@ -2950,6 +2964,10 @@
     if (kind === 'pattern') Drill = { mode: 'pattern', view: 'list' };
     else if (kind === 'linking') Drill = { mode: 'linking', view: 'play', idx: 0, correct: 0, answered: false, selected: null };
     else if (kind === 'scenario') Drill = { mode: 'scenario', view: 'list' };
+    else if (kind === 'buildup') Drill = { mode: 'buildup', view: 'list', timers: [], interval: null };
+    else if (kind === 'nuance') Drill = { mode: 'nuance', view: 'list', idx: 0, timers: [], interval: null };
+    else if (kind === 'selftalk') Drill = { mode: 'selftalk', view: 'list', timers: [], interval: null };
+    else if (kind === 'k72') Drill = { mode: 'k72', view: 'list', timers: [], interval: null };
     else return;
     $('#drill').classList.remove('hidden');
     document.body.style.overflow = 'hidden';
@@ -2964,9 +2982,12 @@
     renderAll();
   }
   function clearDrillTimers() {
-    if (!Drill || !Drill.timers) return;
-    Drill.timers.forEach(function (t) { clearTimeout(t); });
-    Drill.timers = [];
+    if (!Drill) return;
+    if (Drill.timers) {
+      Drill.timers.forEach(function (t) { clearTimeout(t); });
+      Drill.timers = [];
+    }
+    if (Drill.interval) { clearInterval(Drill.interval); Drill.interval = null; }
   }
   function drillHeader(title, sub, dots) {
     $('#drillTitle').textContent = title;
@@ -2978,6 +2999,11 @@
     if (Drill.mode === 'pattern') return renderPatternDrill();
     if (Drill.mode === 'linking') return renderLinkingDrill();
     if (Drill.mode === 'scenario') return renderScenarioDrill();
+    if (Drill.mode === 'buildup') return renderBuildup();
+    if (Drill.mode === 'nuance') return renderNuanceDrill();
+    if (Drill.mode === 'selftalk') return renderSelftalk();
+    if (Drill.mode === 'k72') return renderK72();
+    if (Drill.mode === 'kdlg') return renderKdlg();
   }
 
   /* ---------- ① 패턴 드릴 ---------- */
@@ -3586,6 +3612,737 @@
   }
 
   /* =========================================================
+   * 14-b. 영어 키위새 학습법 (v2.2.0)
+   *   "아는 영어 → 말할 수 있는 영어"로 옮기는 세 가지 훈련
+   *   ① 문장 빌드업: 주어+동사 뼈대에 덩어리를 하나씩 붙여 긴 문장까지
+   *   ② 뉘앙스 이미지: 번역이 아니라 상황 그림으로 구동사·공손함을 이해
+   *   ③ 1분 혼잣말 + 72문장 핑퐁: 혼자 말하기와 주고받기
+   * ======================================================= */
+  var BUP = window.DL_KIWI_BUILDUP || [];
+  var NUA = window.DL_KIWI_NUANCE || [];
+  var SELF = window.DL_KIWI_SELFTALK || { rules: [], steps: [] };
+  var K72 = window.DL_KIWI72_THEMES || [];
+
+  var K72_ROLES = {
+    k1: { role: '처음 만난 사람', note: '서로를 알아 가는 자리에서 옆에 앉은 다정한 사람', opener: 'Hi! Nice to meet you. Tell me a little about yourself.' },
+    k2: { role: '약속을 잡는 친구', note: '주말 약속을 함께 정하려는 편한 친구', opener: 'Hey! Are you free this weekend?' },
+    k3: { role: '함께 식사한 친구', note: '계산대 앞에서 지갑을 꺼내는 친구', opener: 'That was a great dinner. Should we split the bill?' },
+    k4: { role: '쇼핑을 돕는 친구', note: '매장에서 물건을 같이 골라 주는 친구', opener: 'This one looks nice. What do you think?' },
+    k5: { role: '이야기를 나누는 친구', note: '오늘 있었던 일을 털어놓는 친구', opener: 'Can I tell you what happened today?' },
+    k6: { role: '카페 점원', note: '주문을 받고 옵션을 확인하는 친절한 점원', opener: 'Hi there! What can I get for you?' },
+    k7: { role: '하루를 나누는 친구', note: '응원과 위로를 주고받는 편한 친구', opener: 'Hey, how are you holding up these days?' },
+  };
+
+  function kiwiStats() {
+    if (!state.kiwi || typeof state.kiwi !== 'object') state.kiwi = {};
+    var k = state.kiwi;
+    if (!k.buildup || typeof k.buildup !== 'object') k.buildup = {};
+    if (!k.nuance || typeof k.nuance !== 'object') k.nuance = {};
+    if (!k.dlg || typeof k.dlg !== 'object') k.dlg = {};
+    if (!k.talk || typeof k.talk !== 'object') k.talk = { runs: 0, lastAt: 0 };
+    return k;
+  }
+  function bupSet(id) {
+    var hit = null;
+    BUP.forEach(function (s) { if (s.id === id) hit = s; });
+    return hit;
+  }
+  function bupDoneCount() {
+    var k = kiwiStats(), n = 0;
+    BUP.forEach(function (s) { if (k.buildup[s.id] && k.buildup[s.id].done) n++; });
+    return n;
+  }
+  function nuaSeenCount() {
+    var k = kiwiStats(), n = 0;
+    NUA.forEach(function (c) { if (k.nuance[c.id]) n++; });
+    return n;
+  }
+  function k72Theme(id) {
+    var hit = null;
+    K72.forEach(function (t) { if (t.id === id) hit = t; });
+    return hit;
+  }
+  function k72All() {
+    var out = [];
+    K72.forEach(function (t) { out = out.concat(t.items || []); });
+    return out;
+  }
+  function k72DoneCount() {
+    var k = kiwiStats(), n = 0;
+    K72.forEach(function (t) { if (k.dlg[t.id] && k.dlg[t.id].done) n++; });
+    return n;
+  }
+
+  /* ---------- ① 문장 빌드업 ---------- */
+  function renderBuildup() {
+    if (Drill.view === 'list') return renderBuildupList();
+    if (Drill.view === 'done') return renderBuildupDone();
+    return renderBuildupPlay();
+  }
+
+  function renderBuildupList() {
+    var k = kiwiStats();
+    var steps = BUP.reduce(function (n, s) { return n + s.steps.length; }, 0);
+    drillHeader('🥝 문장 빌드업', '세트 ' + BUP.length + '개 · ' + steps + '단계', '');
+    var h = '<div class="drill-choose">';
+    h += '<h2>주어 동사 하나에서 긴 문장까지</h2>';
+    h += '<p class="drill-lead">짧은 <b>뼈대</b>에 덩어리를 하나씩 붙여요. 번역이 아니라 <b>자리</b>로 익히니, 처음 보는 상황에서도 입에서 나옵니다.</p>';
+    BUP.forEach(function (s) {
+      var rec = k.buildup[s.id];
+      var done = rec && rec.done;
+      h += '<button class="pat-card bup-card" data-bup="' + esc(s.id) + '">';
+      h += '<span class="pat-emoji">' + s.emoji + '</span>';
+      h += '<span class="pat-body"><b class="pat-frame">' + esc(s.title) + '</b><small>' + esc(s.scene) + '</small></span>';
+      h += '<span class="pat-meta' + (done ? ' done' : '') + '">' + (done ? '완료' : '4단계') + '</span>';
+      h += '</button>';
+    });
+    h += '<p class="drill-note">💡 단계마다 10초 반응으로 소리 내어 말하고, 마지막 문장은 ★로 표현집에 담아 두세요.</p>';
+    h += '</div>';
+    $('#drillBody').innerHTML = h;
+    $('#drillFoot').innerHTML = '';
+    $$('[data-bup]', $('#drillBody')).forEach(function (b) {
+      b.addEventListener('click', function () { startBuildup(b.getAttribute('data-bup'), false); });
+    });
+  }
+
+  function startBuildup(setId, onlyFinal) {
+    clearDrillTimers();
+    var set = bupSet(setId);
+    if (!set) return;
+    var list = onlyFinal ? [set.steps[set.steps.length - 1]] : set.steps.slice();
+    Drill = {
+      mode: 'buildup', view: 'play', setId: setId, onlyFinal: !!onlyFinal, steps: list, idx: 0,
+      phase: 'count', remain: 10, elapsed: 0, paused: false, hint: 0, timers: [], interval: null,
+    };
+    renderDrill();
+    startBupTimer();
+  }
+
+  function bupStep() {
+    if (!Drill || !Drill.steps) return null;
+    return Drill.steps[Drill.idx] || null;
+  }
+
+  function bupBlockHtml(en, add) {
+    var t = String(en);
+    var i = add ? t.indexOf(add) : -1;
+    if (i < 0) return '<span class="bd-t">' + esc(t) + '</span>';
+    return '<span class="bd-t">' + esc(t.slice(0, i)) + '</span>' +
+      '<span class="bd-new">' + esc(add) + '</span>' +
+      '<span class="bd-t">' + esc(t.slice(i + add.length)) + '</span>';
+  }
+
+  function startBupTimer() {
+    stopBupTimer();
+    if (!Drill || Drill.mode !== 'buildup') return;
+    Drill.phase = 'count';
+    Drill.remain = 10;
+    Drill.elapsed = 0;
+    paintBupTimer();
+    Drill.interval = setInterval(function () {
+      if (!Drill || Drill.mode !== 'buildup' || Drill.paused) return;
+      if (Drill.phase === 'count') {
+        Drill.remain = Math.round((Drill.remain - 0.1) * 10) / 10;
+        if (Drill.remain <= 0) { Drill.phase = 'speak'; Drill.elapsed = 0; Sound.tap(); }
+      } else {
+        Drill.elapsed = Math.round((Drill.elapsed + 0.1) * 10) / 10;
+      }
+      paintBupTimer();
+    }, 100);
+  }
+
+  function stopBupTimer() {
+    if (Drill && Drill.interval) { clearInterval(Drill.interval); Drill.interval = null; }
+  }
+
+  function paintBupTimer() {
+    if (!Drill || Drill.mode !== 'buildup') return;
+    var ring = $('#bdRing'), num = $('#bdCount'), line = $('#bdHintline');
+    var pct = Drill.phase === 'count'
+      ? Math.max(0, Math.min(100, (Drill.remain / 10) * 100))
+      : Math.max(0, Math.min(100, (Drill.elapsed / 10) * 100));
+    if (ring) {
+      ring.style.setProperty('--p', String(pct));
+      ring.classList.toggle('over', Drill.phase === 'speak' && Drill.elapsed >= 10);
+    }
+    if (num) num.textContent = Drill.phase === 'count' ? String(Math.max(0, Math.ceil(Drill.remain))) : Drill.elapsed.toFixed(1);
+    if (line) line.textContent = Drill.phase === 'count'
+      ? '지금 바로 이 문장을 말해 보세요'
+      : (Drill.elapsed >= 10 ? '10초가 지났어요 · 그래도 끝까지 말해 보세요' : '말하는 중이에요');
+  }
+
+  function renderBuildupPlay() {
+    var set = bupSet(Drill.setId);
+    var st = bupStep();
+    if (!set || !st) { Drill.view = 'list'; return renderBuildupList(); }
+    var total = Drill.steps.length;
+    var stepNo = Drill.onlyFinal ? set.steps.length : Drill.idx + 1;
+    drillHeader('🥝 문장 빌드업', set.emoji + ' ' + set.title + ' · ' + stepNo + '/' + set.steps.length + '단계', patternDots(total, Drill.idx));
+
+    var h = '<div class="bd-stage">';
+    h += '<div class="bd-scene"><span class="bd-scene-k">📸 상황 그림</span><b>' + esc(st.image) + '</b></div>';
+    h += '<div class="bd-card">';
+    h += '<div class="pd-card-top"><span class="pd-kicker">' + (st.add ? '덩어리 하나 붙이기' : '① 기본 뼈대') + '</span>' +
+      starBtnHtml({ en: st.en, ko: st.ko, pron: '', src: '문장 빌드업' }) + '</div>';
+    h += '<div class="bd-frame">' + bupBlockHtml(st.en, st.add) + '</div>';
+    h += '<div class="bd-ko">' + esc(st.ko) + '</div>';
+    h += '</div>';
+    if (st.add) {
+      h += '<div class="bd-addrow"><span class="bd-plus">+</span><span class="bd-chip">' + esc(st.add) + '</span><span class="bd-hint">이 덩어리가 새로 붙었어요</span></div>';
+    }
+    h += '<div class="bd-note">💡 ' + esc(st.note) + '</div>';
+    h += '<div class="bd-timer"><div class="wu-ring" id="bdRing" style="--p:100"><div><b id="bdCount">10</b><small>초</small></div></div>' +
+      '<p class="bd-hintline" id="bdHintline">지금 바로 이 문장을 말해 보세요</p></div>';
+    h += '<div class="pd-listen">' + playBtnHtml(st.en, 1, '🔊 원어민 발음') + playBtnHtml(st.en, 0.72, '🐢 천천히') +
+      '<button class="btn btn-ghost btn-sm" id="bdMic">' + (SR ? '🎤 말해 보기' : '🎤 마이크 미지원') + '</button></div>';
+    h += '</div>';
+    $('#drillBody').innerHTML = h;
+
+    var last = Drill.idx >= total - 1;
+    var f = '<div class="drill-foot-inner"><div class="drill-btn-row">';
+    f += '<button class="btn btn-ghost btn-sm" id="bdAgain">🔄 10초 다시</button>';
+    if (st.add) f += '<button class="btn btn-ghost btn-sm" id="bdPrev">↩︎ 이전 단계</button>';
+    f += '</div><button class="btn btn-primary btn-block" id="drillPrimary">' + (last ? '✓ 완성! 세트 마치기' : '✓ 말했어요 · 다음 단계') + '</button></div>';
+    $('#drillFoot').innerHTML = f;
+
+    $('#bdMic').addEventListener('click', function () { bupMic(st); });
+    $('#bdAgain').addEventListener('click', startBupTimer);
+    var prev = $('#bdPrev');
+    if (prev) prev.addEventListener('click', function () { if (Drill.idx > 0) { Drill.idx--; renderDrill(); startBupTimer(); } });
+    $('#drillPrimary').addEventListener('click', function () {
+      if (last) { finishBuildup(); return; }
+      Drill.idx++;
+      renderDrill();
+      startBupTimer();
+    });
+    paintBupTimer();
+  }
+
+  function bupMic(st) {
+    if (!SR) { toast('이 브라우저는 마이크 인식을 지원하지 않아요. 소리 내어 읽어 보세요.'); return; }
+    TTS.stop();
+    toast('듣고 있어요... 영어로 말해 보세요.');
+    listenOnce(function (text) {
+      var score = similarity(text, st.en);
+      toast('🎤 ' + score + '% · ' + (score >= 70 ? '아주 좋아요!' : '조금 더 또박또박 말해 보세요.'));
+      if (score >= 70) Sound.correct();
+    }, function () { toast('잘 듣지 못했어요. 다시 시도해 주세요.'); }, function () { });
+  }
+
+  function finishBuildup() {
+    var k = kiwiStats();
+    var rec = k.buildup[Drill.setId] || { done: false, times: 0 };
+    rec.done = true;
+    rec.times = (rec.times || 0) + 1;
+    rec.lastAt = Date.now();
+    k.buildup[Drill.setId] = rec;
+    saveState();
+    stopBupTimer();
+    awardXp(20);
+    Sound.complete();
+    Drill.view = 'done';
+    renderDrill();
+  }
+
+  function renderBuildupDone() {
+    var set = bupSet(Drill.setId);
+    drillHeader('🥝 문장 빌드업', set.emoji + ' ' + set.title, '');
+    var last = set.steps[set.steps.length - 1];
+    var h = '<div class="drill-done">';
+    h += '<div class="drill-done-emoji">🥝</div>';
+    h += '<h2>4단계 완성!</h2>';
+    h += '<p class="drill-lead">뼈대 하나에서 ' + set.steps.length + '번 길어졌어요. 이제 이 문장은 외운 문장이 아니라 만든 문장이에요.</p>';
+    h += '<div class="bd-final">' + esc(last.en) + '<small>' + esc(last.ko) + '</small></div>';
+    h += '<div class="drill-lines">';
+    set.steps.forEach(function (st, i) {
+      h += '<div class="drill-line"><div class="dl-body"><b>' + (i + 1) + '. ' + esc(st.en) + '</b><small>' + esc(st.ko) + '</small></div>';
+      h += starBtnHtml({ en: st.en, ko: st.ko, pron: '', src: '문장 빌드업' });
+      h += '</div>';
+    });
+    h += '</div></div>';
+    $('#drillBody').innerHTML = h;
+    var f = '<div class="drill-foot-inner">';
+    f += '<button class="btn btn-primary btn-block" id="bdSaveAll">★ 네 문장 표현집에 담기</button>';
+    f += '<div class="drill-btn-row"><button class="btn btn-ghost btn-sm" id="bdFinal10">⏱ 완성 문장만 10초씩</button>';
+    f += '<button class="btn btn-ghost btn-sm" id="bdAgain2">🔁 처음부터 다시</button>';
+    f += '<button class="btn btn-ghost btn-sm" id="drillHome">홈으로</button></div></div>';
+    $('#drillFoot').innerHTML = f;
+    $('#bdSaveAll').addEventListener('click', function () {
+      var n = 0;
+      set.steps.forEach(function (st) {
+        if (!isBookmarked(st.en)) { toggleBookmark({ en: st.en, ko: st.ko, pron: '', src: '문장 빌드업' }); n++; }
+      });
+      Sound.correct();
+      toast(n ? '네 문장을 표현집에 담았어요 ★ 내일 첫 복습이 올라와요' : '이미 표현집에 담긴 문장이에요 ★');
+    });
+    $('#bdFinal10').addEventListener('click', function () { startBuildup(set.id, true); });
+    $('#bdAgain2').addEventListener('click', function () { startBuildup(set.id, false); });
+    $('#drillHome').addEventListener('click', closeDrill);
+  }
+
+  /* ---------- ② 뉘앙스 이미지 카드 ---------- */
+  function renderNuanceDrill() {
+    if (Drill.view === 'card') return renderNuanceCard();
+    return renderNuanceList();
+  }
+
+  function renderNuanceList() {
+    var k = kiwiStats();
+    drillHeader('💡 뉘앙스 이미지', NUA.length + '장 · 그림으로 이해', '');
+    var h = '<div class="drill-choose">';
+    h += '<h2>외우지 말고 그림으로</h2>';
+    h += '<p class="drill-lead">한국어 1:1 번역이 어긋나는 자리만 모았어요. 두 표현의 <b>그림 차이</b>를 보고 나면 어느 쪽을 쓸지 몸이 먼저 압니다.</p>';
+    NUA.forEach(function (c, i) {
+      var seen = !!k.nuance[c.id];
+      h += '<button class="pat-card nua-card" data-nua="' + esc(c.id) + '">';
+      h += '<span class="pat-emoji">' + c.emoji + '</span>';
+      h += '<span class="pat-body"><b class="pat-frame">' + esc(c.title) + '</b><small>' + esc(c.a.en) + ' ↔ ' + esc(c.b.en) + '</small></span>';
+      h += '<span class="pat-meta' + (seen ? ' done' : '') + '">' + (i + 1) + '/' + NUA.length + '</span>';
+      h += '</button>';
+    });
+    h += '<p class="drill-note">💡 말문이 막힐 때 떠올릴 그림을 하나씩만 정해 두세요.</p>';
+    h += '</div>';
+    $('#drillBody').innerHTML = h;
+    $('#drillFoot').innerHTML = '';
+    $$('[data-nua]', $('#drillBody')).forEach(function (b) {
+      b.addEventListener('click', function () {
+        Drill.view = 'card';
+        NUA.forEach(function (c, i) { if (c.id === b.getAttribute('data-nua')) Drill.idx = i; });
+        renderDrill();
+      });
+    });
+  }
+
+  function renderNuanceCard() {
+    var c = NUA[Drill.idx];
+    if (!c) { Drill.view = 'list'; return renderNuanceList(); }
+    var k = kiwiStats();
+    k.nuance[c.id] = true;
+    saveState();
+    drillHeader('💡 뉘앙스 이미지', (Drill.idx + 1) + '/' + NUA.length + ' · ' + c.title, patternDots(NUA.length, Drill.idx));
+    var h = '<div class="nu-stage">';
+    h += '<h2 class="nu-title">' + c.emoji + ' ' + esc(c.title) + '</h2>';
+    [['a', c.a, 'A'], ['b', c.b, 'B']].forEach(function (row) {
+      var d = row[1];
+      h += '<div class="nu-block ' + row[0] + '">';
+      h += '<div class="nu-top"><span class="nu-tag">' + row[2] + '</span>' + starBtnHtml({ en: d.en, ko: d.ko, pron: '', src: '뉘앙스 이미지' }) + '</div>';
+      h += '<div class="nu-en">' + esc(d.en) + '</div>';
+      h += '<div class="nu-ko">' + esc(d.ko) + '</div>';
+      h += '<div class="nu-img">📸 ' + esc(d.image) + '</div>';
+      h += '<div class="nu-note">' + esc(d.note) + '</div>';
+      h += '<div class="pd-listen">' + playBtnHtml(d.en, 1, '🔊 듣기') + playBtnHtml(d.en, 0.72, '🐢 천천히') + '</div>';
+      h += '</div>';
+    });
+    h += '<div class="nu-tip">🎯 ' + esc(c.tip) + '</div>';
+    h += '</div>';
+    $('#drillBody').innerHTML = h;
+    var f = '<div class="drill-foot-inner"><div class="drill-btn-row">';
+    f += '<button class="btn btn-ghost btn-sm" id="nuPrev"' + (Drill.idx === 0 ? ' disabled' : '') + '>← 이전 카드</button>';
+    f += '<button class="btn btn-ghost btn-sm" id="nuList">카드 목록</button>';
+    f += '</div><button class="btn btn-primary btn-block" id="drillPrimary">' + (Drill.idx >= NUA.length - 1 ? '✓ 마지막 카드예요' : '다음 카드 →') + '</button></div>';
+    $('#drillFoot').innerHTML = f;
+    $('#nuPrev').addEventListener('click', function () { if (Drill.idx > 0) { Drill.idx--; renderDrill(); } });
+    $('#nuList').addEventListener('click', function () { Drill.view = 'list'; renderDrill(); });
+    $('#drillPrimary').addEventListener('click', function () {
+      if (Drill.idx >= NUA.length - 1) { awardXp(5); Sound.complete(); toast('뉘앙스 카드를 모두 봤어요 💡'); Drill.view = 'list'; renderDrill(); return; }
+      Drill.idx++;
+      renderDrill();
+    });
+  }
+
+  /* ---------- ③ 1분 혼잣말 ---------- */
+  function renderSelftalk() {
+    if (Drill.view === 'run') return renderSelftalkRun();
+    var k = kiwiStats();
+    drillHeader('🗣 1분 혼잣말', '혼자 한국어 하듯 영어로', '');
+    var h = '<div class="drill-choose">';
+    h += '<h2>말할 상대가 없어도 됩니다</h2>';
+    h += '<p class="drill-lead">지금 하는 일, 곧 할 일, 지금 드는 느낌을 영어로 한 문장씩. 장면 다섯 개를 돌면 1분이 채워져요.</p>';
+    h += '<div class="st-rules">';
+    (SELF.rules || []).forEach(function (r) { h += '<div class="st-rule">✓ ' + esc(r) + '</div>'; });
+    h += '</div>';
+    h += '<div class="st-steps">';
+    (SELF.steps || []).forEach(function (s) {
+      h += '<div class="st-card"><div class="st-head"><span class="st-emoji">' + s.emoji + '</span><div><b>' + esc(s.when) + '</b><small>' + esc(s.frame) + '</small></div></div>';
+      h += '<div class="st-ex">' + esc(s.ex) + '</div><div class="st-ko">' + esc(s.ko) + '</div>';
+      h += '<div class="st-tip">' + esc(s.tip) + '</div>';
+      h += '<div class="pd-listen">' + playBtnHtml(s.ex, 1, '🔊 듣기') + starBtnHtml({ en: s.ex, ko: s.ko, pron: '', src: '1분 혼잣말' }) + '</div></div>';
+    });
+    h += '</div>';
+    h += '<p class="drill-note">지금까지 ' + (k.talk.runs || 0) + '번 돌았어요. 1분 타이머로 바로 해 보세요.</p>';
+    h += '</div>';
+    $('#drillBody').innerHTML = h;
+    var f = '<div class="drill-foot-inner"><button class="btn btn-primary btn-block" id="stStart">⏱ 1분 혼잣말 시작</button></div>';
+    $('#drillFoot').innerHTML = f;
+    $('#stStart').addEventListener('click', startSelftalkRun);
+  }
+
+  function startSelftalkRun() {
+    Drill.view = 'run';
+    Drill.left = 60;
+    Drill.tIdx = 0;
+    Drill.count = 0;
+    renderDrill();
+    startTalkTimer();
+  }
+
+  function startTalkTimer() {
+    stopTalkTimer();
+    if (!Drill || Drill.mode !== 'selftalk') return;
+    Drill.interval = setInterval(function () {
+      if (!Drill || Drill.mode !== 'selftalk' || Drill.view !== 'run') return;
+      Drill.left = Math.max(0, Drill.left - 1);
+      Drill.count = 60 - Drill.left;
+      var next = Math.min((SELF.steps || []).length - 1, Math.floor(Drill.count / 12));
+      var changed = next !== Drill.tIdx;
+      Drill.tIdx = next;
+      paintTalkTimer();
+      if (changed) paintTalkScene();
+      if (Drill.left <= 0) finishSelftalkRun();
+    }, 1000);
+  }
+
+  function stopTalkTimer() {
+    if (Drill && Drill.interval) { clearInterval(Drill.interval); Drill.interval = null; }
+  }
+
+  function paintTalkTimer() {
+    if (!Drill || Drill.mode !== 'selftalk') return;
+    var el = $('#stClock'), ring = $('#stRing');
+    if (el) el.textContent = fmtClock(Drill.left);
+    if (ring) ring.style.setProperty('--p', String(Math.max(0, Math.min(100, (Drill.left / 60) * 100))));
+  }
+
+  function paintTalkScene() {
+    var box = $('#stScene');
+    if (!box) return;
+    var s = (SELF.steps || [])[Drill.tIdx];
+    if (!s) return;
+    box.innerHTML = '<div class="st-head"><span class="st-emoji">' + s.emoji + '</span><div><b>' + esc(s.when) + '</b><small>' + esc(s.frame) + '</small></div></div>' +
+      '<div class="st-ex">' + esc(s.ex) + '</div><div class="st-tip">' + esc(s.tip) + '</div>' +
+      '<div class="pd-listen">' + playBtnHtml(s.ex, 1, '🔊 듣기') + '</div>';
+  }
+
+  function renderSelftalkRun() {
+    var s = (SELF.steps || [])[Drill.tIdx] || { when: '', frame: '', ex: '', tip: '', emoji: '🗣' };
+    drillHeader('🗣 1분 혼잣말', '멈추지 말고 계속', '');
+    var h = '<div class="st-run">';
+    h += '<div class="wu-ring" id="stRing" style="--p:100"><div><b id="stClock">01:00</b><small>남은 시간</small></div></div>';
+    h += '<p class="bd-hintline">지금 하는 일을 그대로 영어로. 막히면 쉬운 단어로 바꿔서 이어 가세요.</p>';
+    h += '<div class="st-card" id="stScene"><div class="st-head"><span class="st-emoji">' + s.emoji + '</span><div><b>' + esc(s.when) + '</b><small>' + esc(s.frame) + '</small></div></div>' +
+      '<div class="st-ex">' + esc(s.ex) + '</div><div class="st-tip">' + esc(s.tip) + '</div>' +
+      '<div class="pd-listen">' + playBtnHtml(s.ex, 1, '🔊 듣기') + '</div></div>';
+    h += '<p class="drill-note">12초마다 장면이 바뀝니다. 끝나면 30초만 녹음해 들어 보세요.</p>';
+    h += '</div>';
+    $('#drillBody').innerHTML = h;
+    var f = '<div class="drill-foot-inner"><div class="drill-btn-row">';
+    f += '<button class="btn btn-ghost btn-sm" id="stStop">⏹ 그만하기</button>';
+    f += '<button class="btn btn-ghost btn-sm" id="stNext">다음 장면 →</button></div>';
+    f += '<button class="btn btn-primary btn-block" id="drillPrimary">✓ 1분 끝냈어요</button></div>';
+    $('#drillFoot').innerHTML = f;
+    $('#stStop').addEventListener('click', function () { stopTalkTimer(); Drill.view = 'list'; renderDrill(); });
+    $('#stNext').addEventListener('click', function () {
+      Drill.tIdx = Math.min((SELF.steps || []).length - 1, Drill.tIdx + 1);
+      paintTalkScene();
+    });
+    $('#drillPrimary').addEventListener('click', finishSelftalkRun);
+    paintTalkTimer();
+  }
+
+  function finishSelftalkRun() {
+    stopTalkTimer();
+    var k = kiwiStats();
+    k.talk.runs = (k.talk.runs || 0) + 1;
+    k.talk.lastAt = Date.now();
+    saveState();
+    awardXp(10);
+    Sound.complete();
+    Drill.view = 'list';
+    renderDrill();
+    toast('1분 혼잣말 완료 🗣 말한 문장이 오늘의 표현이 됩니다');
+  }
+
+  /* ---------- ④ 72문장 · 핑퐁 대화 ---------- */
+  function renderK72() {
+    if (Drill.view === 'theme') return renderK72Theme();
+    var k = kiwiStats();
+    var all = k72All();
+    drillHeader('🎬 72문장 & 핑퐁', all.length + '문장 · ' + K72.length + '주제', '');
+    var h = '<div class="drill-choose">';
+    h += '<h2>매일 쓰는 ' + all.length + '문장</h2>';
+    h += '<p class="drill-lead">영어 키위새의 <b>원어민이 매일 쓰는 72문장</b>을 주제별로 담았어요. 문장을 듣고 ★로 담은 뒤, 그 주제로 <b>핑퐁 대화</b>를 해 보세요.</p>';
+    K72.forEach(function (t) {
+      var rec = k.dlg[t.id];
+      h += '<button class="pat-card k72-card" data-k72="' + esc(t.id) + '">';
+      h += '<span class="pat-emoji">' + t.emoji + '</span>';
+      h += '<span class="pat-body"><b class="pat-frame">' + esc(t.title) + '</b><small>' + esc(t.desc) + '</small></span>';
+      h += '<span class="pat-meta' + (rec && rec.done ? ' done' : '') + '">' + (rec && rec.done ? '대화 완료' : t.items.length + '문장') + '</span>';
+      h += '</button>';
+    });
+    h += '<p class="drill-note">💡 문장을 눌러도 소리가 나요. 외우지 말고 한 문장씩 입에 붙여 보세요.</p>';
+    h += '</div>';
+    $('#drillBody').innerHTML = h;
+    $('#drillFoot').innerHTML = '';
+    $$('[data-k72]', $('#drillBody')).forEach(function (b) {
+      b.addEventListener('click', function () {
+        Drill.themeId = b.getAttribute('data-k72');
+        Drill.view = 'theme';
+        renderDrill();
+      });
+    });
+  }
+
+  function renderK72Theme() {
+    var t = k72Theme(Drill.themeId);
+    if (!t) { Drill.view = 'list'; return renderK72(); }
+    drillHeader('🎬 ' + t.emoji + ' ' + t.title, t.items.length + '문장', '');
+    var h = '<div class="k72-list">';
+    h += '<p class="drill-lead">' + esc(t.desc) + '</p>';
+    t.items.forEach(function (it) {
+      h += '<div class="k72-row">';
+      h += '<span class="k72-num">' + it.n + '</span>';
+      h += '<div class="k72-body"><b>' + esc(it.en) + '</b><small>' + esc(it.ko) + '</small><em>' + esc(it.tip) + '</em></div>';
+      h += starBtnHtml({ en: it.en, ko: it.ko, pron: '', src: '72문장' });
+      h += '<button class="icon-btn dl-play" data-say="' + esc(encodeURIComponent(it.en)) + '" data-rate="1" aria-label="듣기">🔊</button>';
+      h += '</div>';
+    });
+    h += '<p class="drill-note">영상 위치: ' + esc(t.items[0].time) + ' ~ ' + esc(t.items[t.items.length - 1].time) + ' · 원문은 유튜브 영어 키위새 영상에서 확인할 수 있어요.</p>';
+    h += '</div>';
+    $('#drillBody').innerHTML = h;
+    var f = '<div class="drill-foot-inner"><button class="btn btn-primary btn-block" id="kdStart">🎬 이 주제로 핑퐁 대화</button>';
+    f += '<div class="drill-btn-row"><button class="btn btn-ghost btn-sm" id="k72Mission">📋 전화 미션 복사</button>' +
+      issueLinkHtml(kiwiMission(t), 'btn-ghost btn-sm', '📌 이슈로 보내기') + '</div>';
+    f += '<div class="drill-btn-row"><button class="btn btn-ghost btn-sm" id="k72Back">← 주제 목록</button>' +
+      '<button class="btn btn-ghost btn-sm" id="drillHome">홈으로</button></div></div>';
+    $('#drillFoot').innerHTML = f;
+    $('#kdStart').addEventListener('click', function () { startKdlg(t.id); });
+    $('#k72Mission').addEventListener('click', function () {
+      var m = kiwiMission(t);
+      copyText(m.text).then(function (ok) {
+        toast(ok ? '통화 미션을 복사했어요. AI 비서에게 붙여넣고 지금 전화 걸어 달라고 해 보세요!' : '복사에 실패했어요.');
+      });
+    });
+    $('#k72Back').addEventListener('click', function () { Drill.view = 'list'; renderDrill(); });
+    $('#drillHome').addEventListener('click', closeDrill);
+  }
+
+  function kiwiMission(theme) {
+    var role = K72_ROLES[theme.id] || { role: '친구', note: '편하게 영어로 수다 떠는 친구', opener: theme.items[0].them.en };
+    var phrases = theme.items.slice(0, 8).map(function (it) { return { en: it.en, ko: it.ko }; });
+    var label = '키위새 72문장 · ' + theme.title;
+    var L = [];
+    L.push('📞 오늘의 통화 미션 · Daily Lingo');
+    L.push('');
+    L.push('■ 주제');
+    L.push(label + ' (' + theme.items.length + '문장 중 ' + phrases.length + '개)');
+    L.push('');
+    L.push('■ 네 역할');
+    L.push(role.role + ' — ' + role.note);
+    L.push('첫마디 예시: "' + role.opener + '"');
+    L.push('');
+    L.push('■ 진행 규칙 (영어 초급 맞춤)');
+    L.push('- 말하는 속도는 아주 천천히, 또박또박 (평소의 70% 정도). 한 문장은 8단어 이내로.');
+    L.push('- 한 번에 질문은 하나만. 내가 대답할 틈을 10초 이상 주세요.');
+    L.push('- 내가 못 알아들으면 같은 말을 더 천천히 한 번만 다시 해 주세요.');
+    L.push('- 한국어 설명 대신 더 쉬운 영어 단어로 바꿔서 다시 말해 주세요.');
+    L.push('- 내가 대답하면 짧게 반응해 주고, 자연스럽게 다음 질문으로 이어 주세요. 통화는 3분 정도.');
+    L.push('');
+    L.push('■ 이번 통화에서 내가 꼭 써 볼 표현');
+    phrases.forEach(function (p, i) { L.push((i + 1) + '. "' + p.en + '" — ' + p.ko); });
+    L.push('');
+    L.push('■ 요청');
+    L.push('네가 먼저 나한테 전화를 걸어 위 역할과 첫마디로 시작해 주세요.');
+    L.push('지금 나한테 전화 걸어서 이 주제로 3분 회화 연습하자! 통화 끝나면 내가 막힌 표현 3개로 Daily Lingo 맞춤 레슨 JSON도 만들어 줘.');
+    return {
+      text: L.join('\n'), label: label, role: role.role, roleNote: role.note, opener: role.opener,
+      phrases: phrases, weak: [], phraseCount: phrases.length, weakCount: 0,
+    };
+  }
+
+  function kdlgOptions(t, item) {
+    var others = t.items.filter(function (x) { return x !== item; }).map(function (x) { return x.en; });
+    return shuffle(shuffle(others).slice(0, 2).concat([item.en]));
+  }
+
+  function startKdlg(themeId) {
+    clearDrillTimers();
+    var t = k72Theme(themeId);
+    if (!t) return;
+    Drill = { mode: 'kdlg', view: 'play', themeId: themeId, idx: 0, log: [], score: 0, tries: 0, hint: '', options: null, optIdx: -1, timers: [], interval: null };
+    renderDrill();
+    Drill.timers.push(setTimeout(function () {
+      if (Drill && Drill.mode === 'kdlg' && t.items[0] && TTS.ready) TTS.speak(t.items[0].them.en, 0.95);
+    }, 260));
+  }
+
+  function kdlgLater(fn, ms) {
+    if (!Drill || !Drill.timers) return;
+    Drill.timers.push(setTimeout(fn, ms || 600));
+  }
+
+  function renderKdlg() {
+    if (Drill.view === 'done') return renderKdlgDone();
+    return renderKdlgPlay();
+  }
+
+  function renderKdlgPlay() {
+    var t = k72Theme(Drill.themeId);
+    if (!t) { Drill.view = 'list'; return renderK72(); }
+    var item = t.items[Drill.idx];
+    if (!item) { finishKdlg(); return; }
+    if (!Drill.options || Drill.optIdx !== Drill.idx) {
+      Drill.options = kdlgOptions(t, item);
+      Drill.optIdx = Drill.idx;
+    }
+    drillHeader('🎬 ' + t.emoji + ' ' + t.title, '내 차례 ' + (Drill.idx + 1) + '/' + t.items.length, patternDots(t.items.length, Drill.idx));
+
+    var h = '<div class="sc-bar"><span class="sc-place">📍 ' + t.emoji + ' ' + esc(t.title) + '</span>' +
+      '<button class="sc-auto on" id="kdReplay">🔈 다시 듣기</button></div>';
+    h += '<div class="sc-chat" id="scChat">';
+    Drill.log.forEach(function (p) {
+      h += '<div class="bubble-row them"><div class="bubble-av">🙂</div><div class="bubble-col"><div class="bubble them">' + esc(p.them) + '</div>' +
+        '<div class="bubble-ko">' + esc(p.themKo) + '</div></div></div>';
+      h += '<div class="bubble-row me"><div class="bubble-col"><div class="bubble me">' + esc(p.en) + '</div>' +
+        '<div class="bubble-tools"><button class="mini" data-say="' + esc(encodeURIComponent(p.en)) + '" data-rate="1" aria-label="다시 듣기">🔊</button>' +
+        starBtnHtml({ en: p.en, ko: p.ko, pron: '', src: '72문장' }) + '</div></div></div>';
+    });
+    h += '<div class="bubble-row them"><div class="bubble-av">🙂</div><div class="bubble-col"><div class="bubble them">' + esc(item.them.en) + '</div>' +
+      '<div class="bubble-ko">' + esc(item.them.ko) + '</div><div class="bubble-tools">' +
+      '<button class="mini" data-say="' + esc(encodeURIComponent(item.them.en)) + '" data-rate="0.95" aria-label="다시 듣기">🔊</button></div></div></div>';
+    h += '<div class="sc-typing"><span class="dot"></span><span class="dot"></span><span class="dot"></span> 내 차례예요</div>';
+    h += '</div>';
+    $('#drillBody').innerHTML = h;
+    var chat = $('#scChat');
+    if (chat) chat.scrollTop = chat.scrollHeight;
+
+    var f = '<div class="drill-foot-inner sc-foot">';
+    f += '<div class="sc-cue">🗣 ' + esc(item.ko) + ' — 이 뜻이 되도록 받아치세요.</div>';
+    if (Drill.hint) f += '<div class="sc-hint">' + esc(Drill.hint) + '</div>';
+    f += '<div class="sc-opts">';
+    Drill.options.forEach(function (o, i) { f += '<button class="sc-opt" data-kd-opt="' + i + '">' + esc(o) + '</button>'; });
+    f += '</div>';
+    f += '<div class="drill-btn-row"><button class="btn btn-ghost btn-sm" id="kdMic">' + (SR ? '🎤 직접 말하기' : '🎤 마이크 미지원') + '</button>' +
+      '<button class="btn btn-ghost btn-sm" id="kdSkip">건너뛰기</button></div></div>';
+    $('#drillFoot').innerHTML = f;
+
+    $('#kdReplay').addEventListener('click', function () { TTS.speak(item.them.en, 0.95); });
+    $$('[data-kd-opt]', $('#drillFoot')).forEach(function (b) {
+      b.addEventListener('click', function () {
+        var en = Drill.options[parseInt(b.getAttribute('data-kd-opt'), 10)];
+        kdlgAnswer(en);
+      });
+    });
+    $('#kdMic').addEventListener('click', function () { kdlgMic(item); });
+    $('#kdSkip').addEventListener('click', function () { kdlgAdvance(false); });
+  }
+
+  function kdlgAnswer(en) {
+    var t = k72Theme(Drill.themeId);
+    var item = t.items[Drill.idx];
+    Drill.tries++;
+    if (en !== item.en) {
+      Drill.hint = '😅 이 상황의 대답이 아니에요. 뜻을 보고 다시 골라 보세요.';
+      Sound.wrong();
+      renderDrill();
+      return;
+    }
+    Drill.log.push({ en: item.en, ko: item.ko, them: item.them.en, themKo: item.them.ko });
+    Drill.score++;
+    Drill.hint = '';
+    Sound.correct();
+    TTS.speak(item.en, 1);
+    kdlgAdvance(true);
+  }
+
+  function kdlgAdvance(correct) {
+    if (!Drill || Drill.mode !== 'kdlg') return;
+    Drill.idx++;
+    Drill.options = null;
+    Drill.optIdx = -1;
+    var t = k72Theme(Drill.themeId);
+    if (!t || Drill.idx >= t.items.length) { finishKdlg(); return; }
+    renderDrill();
+    var next = t.items[Drill.idx];
+    kdlgLater(function () { if (next && TTS.ready) TTS.speak(next.them.en, 0.95); }, 420);
+  }
+
+  function kdlgMic(item) {
+    if (!SR) { toast('이 브라우저는 마이크 인식을 지원하지 않아요. 보기를 골라 주세요.'); return; }
+    TTS.stop();
+    toast('듣고 있어요... 영어로 말해 보세요.');
+    listenOnce(function (text) {
+      var score = similarity(text, item.en);
+      if (score >= 60) {
+        Drill.log.push({ en: item.en, ko: item.ko, them: item.them.en, themKo: item.them.ko });
+        Drill.score++;
+        Drill.hint = '';
+        Sound.correct();
+        kdlgAdvance(true);
+      } else {
+        Drill.hint = '🎤 인식: ' + text + ' (' + score + '%) · 이렇게 말해 보세요: ' + item.en;
+        renderDrill();
+      }
+    }, function () {
+      Drill.hint = '잘 듣지 못했어요. 다시 시도하거나 보기를 골라 주세요.';
+      renderDrill();
+    }, function () { });
+  }
+
+  function finishKdlg() {
+    if (!Drill || Drill.mode !== 'kdlg' || Drill.view !== 'play') return;
+    var k = kiwiStats();
+    var rec = k.dlg[Drill.themeId] || { done: false, times: 0 };
+    rec.done = true;
+    rec.times = (rec.times || 0) + 1;
+    rec.lastAt = Date.now();
+    rec.score = Drill.score;
+    k.dlg[Drill.themeId] = rec;
+    saveState();
+    awardXp(20);
+    Sound.complete();
+    Drill.view = 'done';
+    renderDrill();
+  }
+
+  function renderKdlgDone() {
+    var t = k72Theme(Drill.themeId);
+    var total = t.items.length;
+    drillHeader('🎬 핑퐁 대화', t.emoji + ' ' + t.title, '');
+    var h = '<div class="drill-done">';
+    h += '<div class="drill-done-emoji">🎉</div>';
+    h += '<h2>' + total + '문장 주고받기 완료!</h2>';
+    h += '<p class="drill-lead">' + esc(t.title) + ' · ' + Drill.score + '문장을 내 말로 받아쳤어요. 같은 장면을 통화에서 만나도 이제 입이 먼저 움직여요.</p>';
+    h += '<div class="drill-lines">';
+    t.items.forEach(function (it) {
+      h += '<div class="drill-line"><div class="dl-body"><b>' + esc(it.en) + '</b><small>' + esc(it.ko) + '</small></div>';
+      h += starBtnHtml({ en: it.en, ko: it.ko, pron: '', src: '72문장' });
+      h += '<button class="icon-btn dl-play" data-say="' + esc(encodeURIComponent(it.en)) + '" data-rate="1" aria-label="듣기">🔊</button>';
+      h += '</div>';
+    });
+    h += '</div></div>';
+    $('#drillBody').innerHTML = h;
+    var f = '<div class="drill-foot-inner">';
+    f += '<button class="btn btn-primary btn-block" id="kdSaveAll">★ 이 주제 문장 모두 담기</button>';
+    f += '<div class="drill-btn-row"><button class="btn btn-ghost btn-sm" id="kdAgain">🔁 다시 하기</button>' +
+      '<button class="btn btn-ghost btn-sm" id="kdMission">📋 전화 미션</button>' +
+      '<button class="btn btn-ghost btn-sm" id="kdBack">다른 주제</button></div></div>';
+    $('#drillFoot').innerHTML = f;
+    $('#kdSaveAll').addEventListener('click', function () {
+      var n = 0;
+      t.items.forEach(function (it) {
+        if (!isBookmarked(it.en)) { toggleBookmark({ en: it.en, ko: it.ko, pron: '', src: '72문장' }); n++; }
+      });
+      Sound.correct();
+      toast(n ? n + '문장을 표현집에 담았어요 ★' : '이미 표현집에 담긴 문장이에요 ★');
+    });
+    $('#kdAgain').addEventListener('click', function () { startKdlg(t.id); });
+    $('#kdMission').addEventListener('click', function () {
+      copyText(kiwiMission(t).text).then(function (ok) { toast(ok ? '통화 미션을 복사했어요' : '복사에 실패했어요'); });
+    });
+    $('#kdBack').addEventListener('click', function () { Drill = { mode: 'k72', view: 'list', timers: [], interval: null }; renderDrill(); });
+  }
+
+  /* =========================================================
    * 15. global wiring
    * ======================================================= */
   function renderAll() {
@@ -3696,6 +4453,11 @@
       openDrill(dv.getAttribute('data-drill'));
       return;
     }
+    var iss = e.target.closest('#drill [data-call-issue]');
+    if (iss) {
+      toast('GitHub 이슈 화면이 열렸어요. [Create]를 누르면 시중이가 확인합니다.');
+      return;
+    }
   });
 
   document.addEventListener('keydown', function (e) {
@@ -3761,6 +4523,11 @@
     patterns: PATTERNS,
     linking: LINKING,
     scenarios: SCENARIOS,
+    buildup: BUP,
+    nuance: NUA,
+    selftalk: SELF,
+    kiwi72: K72,
+    kiwiMission: kiwiMission,
     dueList: dueList,
     dueCount: dueCount,
     bookmarkList: bookmarkList,
