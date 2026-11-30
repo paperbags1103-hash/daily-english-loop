@@ -8,7 +8,7 @@
   /* =========================================================
    * 0. utils
    * ======================================================= */
-  var APP_VERSION = '2.3.6';
+  var APP_VERSION = '2.3.7';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -2144,14 +2144,15 @@
   }
 
   function bindAiTopicBar() {
-    var sel = $('#aiTopicSelect');
-    if (sel) sel.addEventListener('change', function () { setMissionTopic(sel.value); paintCallMissionCard(); });
     var roll = $('#aiRollTopic');
-    if (roll) roll.addEventListener('click', function () {
-      var t = rollMissionTopic();
-      paintCallMissionCard();
-      if (t) toast('주제를 「' + t.short + '」로 바꿨어요');
-    });
+    if (roll && !roll.getAttribute('data-bound')) {
+      roll.setAttribute('data-bound', '1');
+      roll.addEventListener('click', function () {
+        var t = rollMissionTopic();
+        paintCallMissionCard();
+        if (t) toast('주제를 「' + t.short + '」로 바꿨어요');
+      });
+    }
   }
 
   function importedListHtml() {
@@ -2932,8 +2933,6 @@
       var next = markMissionUsed(C.mission && C.mission.topicId);
       toast('GitHub 이슈 화면이 열렸어요. [Create]를 누르면 시중이가 확인합니다.' + (next ? ' 다음엔 「' + next.short + '」 주제로 준비해 둘게요.' : ''));
     });
-    b = $('#cpTopicSelect');
-    if (b) b.addEventListener('change', function () { changeCallPrepTopic(b.value); });
     b = $('#cpRollTopic');
     if (b) b.addEventListener('click', function () {
       var t = rollMissionTopic();
@@ -4931,6 +4930,20 @@
     toast(state.muted ? '효과음을 껐어요' : '효과음을 켰어요');
   });
   $('#settingsBtn').addEventListener('click', openSettings);
+
+  /* 주제 선택 목록: 화면이 다시 그려져도 살아 있도록 문서 단위로 받습니다. */
+  document.addEventListener('change', function (e) {
+    var el = e.target;
+    if (!el || !el.id) return;
+    if (el.id === 'cpTopicSelect') {
+      if (CallPrep) changeCallPrepTopic(el.value);
+      return;
+    }
+    if (el.id === 'aiTopicSelect') {
+      setMissionTopic(el.value);
+      paintCallMissionCard();
+    }
+  });
 
   $('#screen-home').addEventListener('click', function (e) {
     var node = e.target.closest('[data-lesson]');
