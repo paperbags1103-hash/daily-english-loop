@@ -8,7 +8,7 @@
   /* =========================================================
    * 0. utils
    * ======================================================= */
-  var APP_VERSION = '2.6.0';
+  var APP_VERSION = '2.7.0';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -1781,6 +1781,24 @@
    * 본편 레슨 · 키위새 72문장 주제 · 불러온 맞춤 레슨을 한 줄로 세워
    * 최근에 쓴 주제는 건너뛰고 아직 안 한 주제부터 차례로 고릅니다.
    * 모두 한 번씩 쓰면 처음부터 다시 돌아가요. */
+  /* 통화 주제 카테고리 — 예열 모달·AI 탭의 필터 칩.
+   * 아이가 넣어 달라고 한 트랙(키위새·Button-Up·팝송)과 복습(맞춤 레슨)을 모두 여기서 고를 수 있어요. */
+  var TOPIC_CATS = [
+    { id: 'all', emoji: '🗂', label: '전체' },
+    { id: 'custom', emoji: '✨', label: '복습·맞춤' },
+    { id: 'kiwi', emoji: '🥝', label: '키위새' },
+    { id: 'bue', emoji: '📘', label: 'Button-Up' },
+    { id: 'pop', emoji: '🎵', label: '팝송' },
+    { id: 'main', emoji: '📖', label: '본편' },
+  ];
+  /* 화면별로 마지막에 고른 필터를 기억합니다 (ai = AI 비서 탭, cp = 전화 예열 모달) */
+  var TopicFilter = { ai: 'all', cp: 'all' };
+  function topicCatById(id) {
+    var hit = TOPIC_CATS[0];
+    TOPIC_CATS.forEach(function (c) { if (c.id === id) hit = c; });
+    return hit;
+  }
+
   function missionTopicList() {
     var out = [];
     allUnits().forEach(function (u) {
@@ -1788,12 +1806,51 @@
         out.push({
           id: 'L:' + u.id + '/' + l.id,
           kind: 'lesson',
-          group: u.custom ? '내 맞춤 레슨' : '본편 레슨',
+          cat: u.custom ? 'custom' : 'main',
+          group: u.custom ? '✨ 복습·맞춤 레슨' : '📖 본편 레슨',
           label: u.title + ' — ' + l.title,
           short: l.title,
           unit: u,
           lesson: l,
         });
+      });
+    });
+    /* ✨ 복습 — 오늘 다시 만날 표현·자주 틀린 문장도 통화 주제로 */
+    var rev = reviewTopicPhrases();
+    if (rev.length) {
+      out.push({
+        id: 'REV:daily',
+        kind: 'rev',
+        cat: 'custom',
+        group: '✨ 복습·맞춤 레슨',
+        label: '복습 · 오늘 다시 만날 표현 ' + rev.length + '개',
+        short: '복습 · 오늘 표현',
+        phrases: rev,
+      });
+    }
+    /* 🥝 키위새 — 문장 빌드업·뉘앙스 이미지·72문장까지 모두 통화 주제로 */
+    ((typeof BUP !== 'undefined' && BUP) || []).forEach(function (s) {
+      if (!s || !s.id || !(s.steps || []).length) return;
+      out.push({
+        id: 'BUP:' + s.id,
+        kind: 'bup',
+        cat: 'kiwi',
+        group: '🥝 키위새 · 문장 빌드업',
+        label: '키위새 빌드업 · ' + (s.emoji ? s.emoji + ' ' : '') + s.title,
+        short: '빌드업 · ' + s.title,
+        set: s,
+      });
+    });
+    ((typeof NUA !== 'undefined' && NUA) || []).forEach(function (c) {
+      if (!c || !c.id || !c.a || !c.b) return;
+      out.push({
+        id: 'NUA:' + c.id,
+        kind: 'nua',
+        cat: 'kiwi',
+        group: '🥝 키위새 · 뉘앙스 이미지',
+        label: '키위새 뉘앙스 · ' + (c.emoji ? c.emoji + ' ' : '') + c.title,
+        short: '뉘앙스 · ' + c.title,
+        card: c,
       });
     });
     var k72 = (typeof K72 !== 'undefined' && K72) || window.DL_K72 || [];
@@ -1802,7 +1859,8 @@
       out.push({
         id: 'K72:' + t.id,
         kind: 'k72',
-        group: '키위새 72문장',
+        cat: 'kiwi',
+        group: '🥝 키위새 · 72문장',
         label: '키위새 72문장 · ' + (t.emoji ? t.emoji + ' ' : '') + t.title,
         short: '키위새 · ' + t.title,
         theme: t,
@@ -1813,7 +1871,8 @@
       out.push({
         id: 'BUE:' + l.id,
         kind: 'bue',
-        group: 'Button-Up English 패턴',
+        cat: 'bue',
+        group: '📘 Button-Up English 패턴',
         label: 'Button-Up English · ' + l.title + ' — ' + l.meaning,
         short: 'Button-Up · ' + l.title,
         lesson: l,
@@ -1825,13 +1884,73 @@
       out.push({
         id: 'POP:' + l.id,
         kind: 'pop',
-        group: '팝송으로 배우는 영어',
+        cat: 'pop',
+        group: '🎵 팝송으로 배우는 영어',
         label: '팝송 · ' + l.title + ' (' + l.artist + ') — ' + l.focus,
         short: '팝송 · ' + l.title,
         lesson: l,
       });
     });
     return out;
+  }
+
+  /* 복습 탭의 오늘 표현·자주 틀린 문장을 통화 미션 표현으로 뽑습니다. */
+  function reviewTopicPhrases() {
+    var out = [], seen = {};
+    function push(en, ko) {
+      if (out.length >= 6) return;
+      if (!nonEmpty(en) || !/[a-zA-Z]/.test(String(en))) return;
+      var k = normalize(String(en));
+      if (!k || seen[k]) return;
+      seen[k] = 1;
+      out.push({ en: String(en), ko: String(ko || '') });
+    }
+    dueList().forEach(function (e) { push(e.en, e.ko); });
+    pendingList().forEach(function (e) { push(e.en, e.ko); });
+    Object.keys(state.wrong || {}).forEach(function (k) {
+      var w = state.wrong[k];
+      if (w && w.q) push(qText(w.q), qKo(w.q));
+    });
+    bookmarkList().forEach(function (e) { push(e.en, e.ko); });
+    return out;
+  }
+
+  /* 필터(카테고리)별 주제 목록 */
+  function topicListByCat(cat) {
+    var list = missionTopicList();
+    if (!cat || cat === 'all') return list;
+    return list.filter(function (t) { return t.cat === cat; });
+  }
+
+  /* 필터 안에서 아직 안 쓴 주제를 차례로 — 랜덤 뽑기·필터 전환에 함께 씁니다. */
+  function pickTopicInCat(cat, afterId, random) {
+    var list = topicListByCat(cat);
+    if (!list.length) return null;
+    var c = callStats();
+    var ids = list.map(function (t) { return t.id; });
+    var used = (c.used || []).filter(function (id) { return ids.indexOf(id) >= 0; });
+    var fresh = list.filter(function (t) { return used.indexOf(t.id) === -1 && t.id !== afterId; });
+    if (!fresh.length) fresh = list.filter(function (t) { return t.id !== afterId; });
+    if (!fresh.length) fresh = list;
+    if (random) return fresh[Math.floor(Math.random() * fresh.length)];
+    var idx = -1;
+    list.forEach(function (t, i) { if (t.id === afterId) idx = i; });
+    for (var step = 1; step <= list.length; step++) {
+      var t = list[(idx + step + list.length) % list.length];
+      if (fresh.indexOf(t) >= 0) return t;
+    }
+    return fresh[0];
+  }
+
+  /* 직접 고르지 않고 화면에 바로 반영만 할 때 (필터 전환·뽑기) — 자동 순환을 막지 않도록 pinned은 건드리지 않아요. */
+  function forceMissionTopic(id) {
+    var t = missionTopicById(id);
+    if (!t) return null;
+    var c = callStats();
+    c.topicId = t.id;
+    c.pinned = false;
+    saveState();
+    return t;
   }
 
   function missionTopicById(id) {
@@ -1889,11 +2008,108 @@
 
   function callMissionForTopic(topic) {
     if (!topic) return buildCallMission();
+    if (topic.kind === 'rev') return reviewMission(topic);
     if (topic.kind === 'k72' && topic.theme) return kiwiMission(topic.theme);
+    if (topic.kind === 'bup' && topic.set) return bupMission(topic.set);
+    if (topic.kind === 'nua' && topic.card) return nuaMission(topic.card);
     if (topic.kind === 'bue' && topic.lesson) return buMission(topic.lesson);
     if (topic.kind === 'pop' && topic.lesson) return popMission(topic.lesson);
     if (topic.lesson) return buildCallMission({ lesson: topic.lesson });
     return buildCallMission();
+  }
+
+  /* 문장 빌드업·뉘앙스·패턴·팝송처럼 ‘표현 목록 + 상황 설명’이 있는 트랙의 공통 미션 뼈대 */
+  function trackMission(opts) {
+    var phrases = opts.phrases || [];
+    var L = [];
+    L.push('📞 오늘의 통화 미션 · Daily Lingo');
+    L.push('');
+    L.push('■ 주제');
+    L.push(opts.label + (opts.note ? ' — ' + opts.note : ''));
+    L.push('');
+    L.push('■ 네 역할');
+    L.push(opts.role + ' — ' + opts.roleNote);
+    if (opts.opener) L.push('첫마디 예시: "' + opts.opener + '"');
+    L.push('');
+    L.push('■ 진행 규칙 (영어 초급 맞춤)');
+    L.push('- 말하는 속도는 아주 천천히, 또박또박 (평소의 70% 정도). 한 문장은 8단어 이내로.');
+    L.push('- 한 번에 질문은 하나만. 내가 대답할 틈을 10초 이상 주세요.');
+    L.push('- 내가 못 알아들으면 같은 말을 더 천천히 한 번만 다시 해 주세요.');
+    L.push('- 한국어 설명 대신 더 쉬운 영어 단어로 바꿔서 다시 말해 주세요.');
+    L.push('- 내가 대답하면 짧게 반응해 주고, 자연스럽게 다음 장면으로 이어 주세요. 통화는 3분 정도.');
+    L.push('');
+    L.push(opts.phraseTitle || '■ 이번 통화에서 내가 꼭 써 볼 표현');
+    phrases.forEach(function (p, i) { L.push((i + 1) + '. "' + p.en + '"' + (p.ko ? ' — ' + p.ko : '')); });
+    if (opts.afterPhrases) {
+      L.push('');
+      L.push(opts.afterPhrases);
+    }
+    L.push('');
+    L.push('■ 요청');
+    L.push('네가 먼저 나한테 전화를 걸어 위 역할과 첫마디로 시작해 주세요.');
+    L.push('지금 나한테 전화 걸어서 이 표현으로 3분 회화 연습하자! 통화 끝나면 내가 막힌 표현 3개로 Daily Lingo 맞춤 레슨 JSON도 만들어 줘.');
+    return {
+      text: L.join('\n'),
+      label: opts.label,
+      role: opts.role,
+      roleNote: opts.roleNote,
+      opener: opts.opener || '',
+      phrases: phrases,
+      weak: [],
+      phraseCount: phrases.length,
+      weakCount: 0,
+      topicId: opts.topicId,
+    };
+  }
+
+  /* ✨ 복습 미션 — 오늘 다시 만날 표현을 통화에서 꺼내 말하기 */
+  function reviewMission(topic) {
+    var phrases = (topic && topic.phrases) || reviewTopicPhrases();
+    return trackMission({
+      label: '복습 · 오늘 다시 만날 표현',
+      note: '전에 배웠거나 틀렸던 문장',
+      role: '친한 친구',
+      roleNote: '내가 배운 표현을 오늘 다시 꺼내 말할 수 있게 대화를 이끌어 주는 사람',
+      opener: 'Hey! How was your day?',
+      phrases: phrases,
+      phraseTitle: '■ 이번 통화에서 내가 다시 꺼내 볼 표현',
+      afterPhrases: '• 내가 한 표현을 들으면, 너도 같은 표현으로 한 문장 말해 주고 다시 물어봐 줘요.',
+      topicId: 'REV:daily',
+    });
+  }
+
+  /* 🥝 키위새 문장 빌드업 — 짧은 뼈대에서 긴 문장까지, 단계별로 말해 보기 */
+  function bupMission(set) {
+    var steps = (set.steps || []).slice();
+    var phrases = steps.map(function (s) { return { en: s.en, ko: s.ko }; });
+    return trackMission({
+      label: '키위새 문장 빌드업 · ' + (set.emoji ? set.emoji + ' ' : '') + set.title,
+      note: set.scene,
+      role: '같이 이야기 나누는 친구',
+      roleNote: '내가 짧은 문장에서 시작해 긴 문장까지 늘려 말할 수 있게 기다려 주는 사람',
+      opener: 'Hey! Tell me what happened.',
+      phrases: phrases,
+      phraseTitle: '■ 이번 통화에서 내가 꼭 써 볼 문장 (1번은 짧게, 마지막은 길게)',
+      afterPhrases: '• 1번부터 차례대로, 앞 문장에 덩어리를 하나씩 붙여 마지막 긴 문장까지 말해 봐요. 같은 이야기를 세 번 반복하면 입에 붙어요.',
+      topicId: 'BUP:' + set.id,
+    });
+  }
+
+  /* 🥝 키위새 뉘앙스 이미지 — 비슷해 보이는 두 표현의 차이를 통화로 확인 */
+  function nuaMission(card) {
+    var a = card.a, b = card.b;
+    var phrases = [{ en: a.en, ko: a.ko }, { en: b.en, ko: b.ko }];
+    return trackMission({
+      label: '키위새 뉘앙스 · ' + (card.emoji ? card.emoji + ' ' : '') + card.title + ' (' + a.key + ' / ' + b.key + ')',
+      note: '번역이 아니라 상황 그림으로 고르는 표현',
+      role: '친한 친구',
+      roleNote: '내가 두 표현을 상황에 맞게 골라 쓸 수 있게 장면을 만들어 주는 사람',
+      opener: 'Hey! What did you do today?',
+      phrases: phrases,
+      phraseTitle: '■ 이번 통화에서 내가 꼭 써 볼 표현 (두 개의 차이를 느껴 보세요)',
+      afterPhrases: '• ' + (card.tip || '') + '\n' + '• 내가 한 표현을 말하면, 네가 상황을 하나 던져 주고 내가 맞는 표현을 다시 말해요.',
+      topicId: 'NUA:' + card.id,
+    });
   }
 
   function currentCallMission() { return callMissionForTopic(currentMissionTopic()); }
@@ -2139,29 +2355,98 @@
       '<span class="call-chip role">역할 · ' + esc(mission.role) + '</span>';
   }
 
-  /* 주제 선택기 · 다른 주제 뽑기 (AI 탭 = 'ai', 예열 모달 = 'cp') */
+  /* 주제 선택기 · 다른 주제 뽑기 (AI 탭 = 'ai', 예열 모달 = 'cp')
+   * 주제가 100개가 넘어가서, 트랙별 필터 칩으로 좁혀 고릅니다. */
   function callTopicBarHtml(topic, prefix) {
-    var list = missionTopicList();
-    if (!list.length) return '';
+    var all = missionTopicList();
+    if (!all.length) return '';
+    var cat = TopicFilter[prefix] || 'all';
+    var list = topicListByCat(cat);
+    var used = (callStats().used || []).filter(function (id) { return !!missionTopicById(id); });
+    var usedInCat = list.filter(function (t) { return used.indexOf(t.id) >= 0; }).length;
     var groups = [];
     list.forEach(function (t) { if (groups.indexOf(t.group) === -1) groups.push(t.group); });
-    var used = (callStats().used || []).filter(function (id) { return !!missionTopicById(id); });
+    var at = topic && list.some(function (t) { return t.id === topic.id; });
     var h = '<div class="call-topic">';
     h += '<span class="call-topic-label">주제</span>';
-    h += '<select class="call-topic-select" id="' + prefix + 'TopicSelect" aria-label="통화 미션 주제">';
-    groups.forEach(function (g) {
-      h += '<optgroup label="' + esc(g) + '">';
-      list.forEach(function (t) {
-        if (t.group !== g) return;
-        h += '<option value="' + esc(t.id) + '"' + (topic && t.id === topic.id ? ' selected' : '') + '>' + esc(t.label) + '</option>';
-      });
-      h += '</optgroup>';
+    h += '<div class="topic-cats" role="tablist" aria-label="통화 주제 트랙">';
+    TOPIC_CATS.forEach(function (c) {
+      var n = c.id === 'all' ? all.length : all.filter(function (t) { return t.cat === c.id; }).length;
+      h += '<button class="tc-chip' + (c.id === cat ? ' active' : '') + '" role="tab" aria-selected="' + (c.id === cat ? 'true' : 'false') + '"' +
+        ' data-topic-filter="' + c.id + '" data-topic-prefix="' + prefix + '">' +
+        '<span class="tc-emoji">' + c.emoji + '</span>' + esc(c.label) + '<i class="tc-n">' + n + '</i></button>';
     });
-    h += '</select>';
-    h += '<button class="btn btn-ghost btn-sm" id="' + prefix + 'RollTopic">🎲 다른 주제 뽑기</button>';
-    h += '<span class="call-topic-note">' + used.length + '/' + list.length + ' 주제 사용 · 안 해본 주제부터 차례로 나와요</span>';
+    h += '</div>';
+    if (!list.length) {
+      h += '<p class="call-topic-empty">' + (cat === 'custom'
+        ? '아직 불러온 맞춤·복습 레슨이 없어요. AI 비서 탭에서 맞춤 레슨 JSON을 불러오면 여기에 쌓여요.'
+        : '이 트랙에는 아직 주제가 없어요.') + '</p>';
+    } else {
+      h += '<div class="topic-pick">';
+      h += '<select class="call-topic-select" id="' + prefix + 'TopicSelect" aria-label="통화 미션 주제">';
+      groups.forEach(function (g) {
+        h += '<optgroup label="' + esc(g) + '">';
+        list.forEach(function (t) {
+          if (t.group !== g) return;
+          h += '<option value="' + esc(t.id) + '"' + (at && topic && t.id === topic.id ? ' selected' : '') + '>' + esc(t.label) + '</option>';
+        });
+        h += '</optgroup>';
+      });
+      h += '</select>';
+      h += '<button class="btn btn-ghost btn-sm" data-topic-roll="' + prefix + '">🎲 ' +
+        (cat === 'all' ? '다른 주제 뽑기' : esc(topicCatById(cat).label) + '에서 뽑기') + '</button>';
+      h += '</div>';
+    }
+    h += '<span class="call-topic-note">' + (cat === 'all' ? '전체 ' : esc(topicCatById(cat).label) + ' ') + list.length +
+      '개 주제 · ' + usedInCat + '/' + list.length + ' 사용 · 안 해본 주제부터 차례로 나와요</span>';
     h += '</div>';
     return h;
+  }
+
+  /* 필터·뽑기를 하고 나서 화면(예열 모달 또는 AI 탭 카드)만 다시 칠합니다. */
+  function repaintTopicBar(prefix) {
+    if (prefix === 'cp') {
+      if (!CallPrep) return;
+      var t = missionTopicById(callStats().topicId) || currentMissionTopic();
+      CallPrep.topicId = t ? t.id : '';
+      CallPrep.lessonRef = null;
+      CallPrep.mission = t ? callMissionForTopic(t) : buildCallMission();
+      if (CallPrep.stage === 'prep') {
+        /* 예열 문제도 새 주제 표현으로 다시 섞습니다 */
+        CallPrep.queue = callPrepQueue(t);
+        CallPrep.qi = 0;
+        CallPrep.wt = CALL_WARM_COUNT;
+        CallPrep.wphase = 'count';
+        CallPrep.reveal = 0;
+      }
+      renderCallPrep();
+    } else {
+      paintCallMissionCard();
+    }
+  }
+
+  /* 트랙 필터를 바꾸면, 보고 있던 주제가 그 트랙에 없을 때 그 트랙의 안 해본 주제로 넘겨 줍니다. */
+  function setTopicFilter(prefix, cat) {
+    if (TopicFilter[prefix] === cat) return;
+    TopicFilter[prefix] = cat;
+    var cur = missionTopicById(callStats().topicId);
+    if (!cur || (cat !== 'all' && cur.cat !== cat)) {
+      var pick = pickTopicInCat(cat, cur ? cur.id : '');
+      if (pick) forceMissionTopic(pick.id);
+    }
+    repaintTopicBar(prefix);
+  }
+
+  /* 고른 필터 안에서 랜덤 뽑기 (전체면 전체 순환) */
+  function rollTopicInFilter(prefix) {
+    var cat = TopicFilter[prefix] || 'all';
+    var cur = missionTopicById(callStats().topicId);
+    var pick = pickTopicInCat(cat, cur ? cur.id : '', true);
+    if (!pick) { toast('이 트랙에는 고를 주제가 아직 없어요. 다른 트랙을 골라 보세요.'); return null; }
+    forceMissionTopic(pick.id);
+    repaintTopicBar(prefix);
+    toast('주제를 「' + pick.short + '」로 바꿨어요');
+    return pick;
   }
 
   /* AI 탭 카드의 미션 미리보기·이슈 링크를 현재 주제로 다시 칠합니다. */
@@ -2180,15 +2465,7 @@
   }
 
   function bindAiTopicBar() {
-    var roll = $('#aiRollTopic');
-    if (roll && !roll.getAttribute('data-bound')) {
-      roll.setAttribute('data-bound', '1');
-      roll.addEventListener('click', function () {
-        var t = rollMissionTopic();
-        paintCallMissionCard();
-        if (t) toast('주제를 「' + t.short + '」로 바꿨어요');
-      });
-    }
+    /* 주제 필터·뽑기는 문서 단위 위임으로 처리합니다 (아래 DOM 배선 참고) */
   }
 
   function importedListHtml() {
@@ -2906,9 +3183,14 @@
     return CallPrep.queue[CallPrep.qi] || null;
   }
 
+  /* 「이 주제로 바로 전화 통화 준비하기」 — 방금 푼 레슨/트랙 주제를 고정하고 5분 예열로 들어갑니다. */
+  function openCallPrepTopic(topicId) {
+    if (topicId) setMissionTopic(topicId);
+    openCallPrep(null);
+  }
+
   function openCallPrep(lessonRef) {
-    if (!WARMUP_SETS.length) { toast('예열 문장을 불러오지 못했어요.'); return; }
-    var topic = null;
+    if (!WARMUP_SETS.length) { toast('예열 문장을 불러오지 못했어요.'); return; }    var topic = null;
     if (lessonRef && lessonRef.id) {
       missionTopicList().forEach(function (t) {
         if (!topic && t.kind === 'lesson' && t.lesson && t.lesson.id === lessonRef.id) topic = t;
@@ -3168,12 +3450,6 @@
     if (b) b.addEventListener('click', function () {
       var next = markMissionUsed(C.mission && C.mission.topicId);
       toast('GitHub 이슈 화면이 열렸어요. [Create]를 누르면 시중이가 확인합니다.' + (next ? ' 다음엔 「' + next.short + '」 주제로 준비해 둘게요.' : ''));
-    });
-    b = $('#cpRollTopic');
-    if (b) b.addEventListener('click', function () {
-      var t = rollMissionTopic();
-      changeCallPrepTopic(t ? t.id : '');
-      if (t) toast('주제를 「' + t.short + '」로 바꿨어요');
     });
     b = $('#cpRestart');
     if (b) b.addEventListener('click', function () { openCallPrep(C.lessonRef); });
@@ -3492,33 +3768,15 @@
   }
 
   function drillCardsHtml() {
-    var wu = state.warmup || { runs: 0 };
-    var h = '<div class="section-title"><span>실전 드릴</span><span class="muted" style="font-size:12px">오늘의 입풀기</span></div>';
-    h += '<div class="drill-grid">';
-    var patTotal = PATTERNS.reduce(function (n, p) { return n + p.items.length; }, 0);
-    var scnTurns = SCENARIOS.reduce(function (n, s) { return n + s.turns.filter(function (t) { return t.who === 'me'; }).length; }, 0);
-    h += drillCard('warmup', '⚡', '8초 워밍업', '통화 전 입풀기 · 매번 새 문제', 'warm', wu.runs ? ('누적 ' + wu.runs + '세트') : '30문장 중 5문장씩');
-    h += drillCard('pattern', '🔄', '패턴 드릴', '뼈대 ' + PATTERNS.length + '개 · ' + patTotal + '문장', 'pat', patternDoneCount() + '/' + PATTERNS.length + ' 패턴');
-    h += drillCard('linking', '👂', '연음 듣기', '축약 ' + LINKING.length + '문장', 'lnk', linkingDoneCount() + '/' + LINKING.length + ' 완료');
-    h += drillCard('scenario', '🎭', '시나리오 핑퐁', '실전 대화 ' + SCENARIOS.length + '종 · ' + scnTurns + '턴', 'scn', scenarioDoneCount() + '/' + SCENARIOS.length + ' 완료');
-    h += '</div>';
-
-    h += '<div class="section-title"><span>🎵 팝송으로 배우는 영어</span><span class="muted" style="font-size:12px">노래로 익히는 회화 표현</span></div>';
-    if (POP_LESSONS.length) {
-      h += '<button class="kiwi-cta" data-drill="poptrack" style="border-color:#d9d0ff;background:linear-gradient(180deg,#fbf9ff,#f3eeff)">' +
-        '<span class="kc-emoji">🎵</span>' +
-        '<span class="kc-text"><b>팝송 레슨 ' + POP_LESSONS.length + '곡</b>' +
-        '<small>오아시스·비틀즈·빌리 아일리시·올드팝·최신곡 · 듣기·조립·빈칸·따라 말하기 · ' + popDoneCount() + '/' + POP_LESSONS.length + ' 완료</small></span>' +
-        '<span class="kc-go">' + (popDoneCount() ? '이어서 ▶' : '시작 ▶') + '</span></button>';
-    }
-    h += '<div class="section-title"><span>📘 Button-Up English</span><span class="muted" style="font-size:12px">원어민이 자주 쓰는 패턴</span></div>';
-    if (BU_LESSONS.length) {
-      h += '<button class="kiwi-cta" data-drill="butrack" style="border-color:#ffe0b2;background:linear-gradient(180deg,#fffdf6,#fff7e6)">' +
-        '<span class="kc-emoji">📘</span>' +
-        '<span class="kc-text"><b>Button-Up English 패턴 ' + BU_LESSONS.length + '개</b>' +
-        '<small>' + BU_UNITS.length + '유닛 · 듀오링고처럼 한 문제씩 · ' + buDoneCount() + '/' + BU_LESSONS.length + ' 완료</small></span>' +
-        '<span class="kc-go">' + (buDoneCount() ? '이어서 ▶' : '시작 ▶') + '</span></button>';
-    }
+    /* ⚡ 실전 드릴은 카드 하나로 모았습니다.
+     * 드릴 4종·Button-Up·팝송은 드릴 화면(renderDrillHub) 안에서 고릅니다. */
+    var h = '<button class="drill-launch" data-drill="hub" aria-label="실전 드릴 열기">';
+    h += '<span class="dl-ico">⚡</span>';
+    h += '<span class="dl-body"><b>실전 드릴</b>';
+    h += '<small>패턴 ' + PATTERNS.length + ' · 연음 ' + LINKING.length + ' · 시나리오 ' + SCENARIOS.length +
+      ' · Button-Up ' + BU_LESSONS.length + ' · 팝송 ' + POP_LESSONS.length + '</small>';
+    h += '<span class="dl-tags"><i>⚡ 워밍업</i><i>📘 Button-Up</i><i>🎵 팝송</i></span></span>';
+    h += '<span class="dl-go">입장 ▶</span></button>';
     h += '<div class="section-title"><span>🥝 키위새 학습법</span><span class="muted" style="font-size:12px">이미지로 체화 · 뼈대 확장</span></div>';
     if (KLESSONS.length) {
       h += '<button class="kiwi-cta" data-drill="ktrack">' +
@@ -3535,6 +3793,61 @@
     h += '</div>';
     return h;
   }
+
+  /* ⚡ 실전 드릴 허브 — 입풀기 4종 + Button-Up 패턴 32 + 팝송 20곡을 한 화면에서 고릅니다. */
+  function renderDrillHub() {
+    var wu = state.warmup || { runs: 0 };
+    var patTotal = PATTERNS.reduce(function (n, p) { return n + p.items.length; }, 0);
+    var scnTurns = SCENARIOS.reduce(function (n, s) { return n + s.turns.filter(function (t) { return t.who === 'me'; }).length; }, 0);
+    drillHeader('⚡ 실전 드릴', '입풀기 4종 · Button-Up ' + BU_LESSONS.length + ' · 팝송 ' + POP_LESSONS.length, '');
+
+    var h = '<div class="dh-wrap">';
+    h += '<div class="dh-head"><h2>⚡ 실전 드릴</h2>';
+    h += '<p class="drill-lead">짧게 풀고 바로 말해 보는 드릴이에요. 아래 입풀기와 <b>Button-Up 패턴 · 팝송</b>을 한 문제씩 풀고, 끝나면 완료 화면에서 전화 통화로 바로 이어져요.</p></div>';
+
+    h += '<div class="section-title"><span>오늘의 입풀기</span><span class="muted" style="font-size:12px">5분이면 충분해요</span></div>';
+    h += '<div class="drill-grid">';
+    h += drillCard('warmup', '⚡', '8초 워밍업', '통화 전 입풀기 · 매번 새 문제', 'warm', wu.runs ? ('누적 ' + wu.runs + '세트') : '30문장 중 5문장씩');
+    h += drillCard('pattern', '🔄', '패턴 드릴', '뼈대 ' + PATTERNS.length + '개 · ' + patTotal + '문장', 'pat', patternDoneCount() + '/' + PATTERNS.length + ' 패턴');
+    h += drillCard('linking', '👂', '연음 듣기', '축약 ' + LINKING.length + '문장', 'lnk', linkingDoneCount() + '/' + LINKING.length + ' 완료');
+    h += drillCard('scenario', '🎭', '시나리오 핑퐁', '실전 대화 ' + SCENARIOS.length + '종 · ' + scnTurns + '턴', 'scn', scenarioDoneCount() + '/' + SCENARIOS.length + ' 완료');
+    h += '</div>';
+
+    /* 📘 Button-Up English 패턴 32개 — 칩을 누르면 바로 그 레슨 */
+    h += '<div class="dh-track" data-color="bue">';
+    h += '<div class="dh-track-head"><span class="dh-ico">📘</span><div><b>Button-Up English 패턴</b>' +
+      '<small>' + BU_UNITS.length + '유닛 · ' + BU_LESSONS.length + '개 · ' + buDoneCount() + '/' + BU_LESSONS.length + ' 완료</small></div>' +
+      '<button class="dh-all" data-drill="butrack">전체 트랙 ▶</button></div>';
+    h += '<div class="lbar"><i style="width:' + Math.round((buDoneCount() / (BU_LESSONS.length || 1)) * 100) + '%"></i></div>';
+    h += '<div class="dh-chips">';
+    BU_LESSONS.forEach(function (l) {
+      var on = kiwiLessonDone(l.id);
+      h += '<button class="dh-chip' + (on ? ' done' : '') + '" data-kq="' + esc(l.id) + '" aria-label="' + esc(l.title) + ' 레슨">' +
+        '<span class="dhc-e">' + (on ? '⭐' : esc(l.emoji || '📘')) + '</span><span class="dhc-t">' + esc(l.title) + '</span></button>';
+    });
+    h += '</div></div>';
+
+    /* 🎵 팝송으로 배우는 영어 20곡 */
+    h += '<div class="dh-track" data-color="pop">';
+    h += '<div class="dh-track-head"><span class="dh-ico">🎵</span><div><b>팝송으로 배우는 영어</b>' +
+      '<small>' + POP_UNITS.length + '유닛 · ' + POP_LESSONS.length + '곡 · ' + popDoneCount() + '/' + POP_LESSONS.length + ' 완료</small></div>' +
+      '<button class="dh-all" data-drill="poptrack">전체 트랙 ▶</button></div>';
+    h += '<div class="lbar"><i style="width:' + Math.round((popDoneCount() / (POP_LESSONS.length || 1)) * 100) + '%"></i></div>';
+    h += '<div class="dh-chips">';
+    POP_LESSONS.forEach(function (l) {
+      var on = kiwiLessonDone(l.id);
+      h += '<button class="dh-chip' + (on ? ' done' : '') + '" data-kq="' + esc(l.id) + '" aria-label="' + esc(l.title + ' 레슨') + '">' +
+        '<span class="dhc-e">' + (on ? '⭐' : esc(l.emoji || '🎵')) + '</span><span class="dhc-t">' + esc(l.title) +
+        '<small>' + esc(l.artist) + '</small></span></button>';
+    });
+    h += '</div></div>';
+
+    h += '<p class="drill-note">💡 레슨을 마치면 완료 화면에서 <b>📞 이 주제로 바로 전화 통화 준비하기</b>를 눌러 5분 예열 → 통화 미션까지 한 번에 이어갈 수 있어요.</p>';
+    h += '</div>';
+
+    $('#drillBody').innerHTML = h;
+    $('#drillFoot').innerHTML = '';
+  }
   function drillCard(kind, emoji, title, desc, cls, meta) {
     return '<button class="drill-card ' + cls + '" data-drill="' + kind + '">' +
       '<span class="drill-ico">' + emoji + '</span>' +
@@ -3546,7 +3859,8 @@
 
   function openDrill(kind) {
     if (kind === 'warmup') { openWarmup(); return; }
-    if (kind === 'pattern') Drill = { mode: 'pattern', view: 'list' };
+    if (kind === 'hub') Drill = { mode: 'hub', view: 'hub' };
+    else if (kind === 'pattern') Drill = { mode: 'pattern', view: 'list' };
     else if (kind === 'linking') Drill = { mode: 'linking', view: 'play', idx: 0, correct: 0, answered: false, selected: null };
     else if (kind === 'scenario') Drill = { mode: 'scenario', view: 'list' };
     else if (kind === 'buildup') Drill = { mode: 'buildup', view: 'list', timers: [], interval: null };
@@ -3584,6 +3898,7 @@
   }
   function renderDrill() {
     if (!Drill) return;
+    if (Drill.mode === 'hub') return renderDrillHub();
     if (Drill.mode === 'pattern') return renderPatternDrill();
     if (Drill.mode === 'linking') return renderLinkingDrill();
     if (Drill.mode === 'scenario') return renderScenarioDrill();
@@ -4613,9 +4928,11 @@
       h += '<button class="btn btn-ghost btn-block" id="kwMission">📋 통화 미션 복사</button>';
     }
     if (isBu) {
+      h += '<button class="btn btn-primary btn-block" id="kwCallTopic">📞 이 주제로 바로 전화 통화 준비하기</button>';
       h += '<button class="btn btn-sky btn-block" id="kwMission">📋 이 패턴으로 통화 미션 복사</button>';
     }
     if (isPop) {
+      h += '<button class="btn btn-primary btn-block" id="kwCallTopic">📞 이 주제로 바로 전화 통화 준비하기</button>';
       h += '<button class="btn btn-sky btn-block" id="kwMission">📋 이 가사로 통화 미션 복사</button>';
       if (l.video) h += '<a class="btn btn-ghost btn-block" href="' + esc(l.video) + '" target="_blank" rel="noopener noreferrer">🎧 유튜브에서 원곡 듣기</a>';
     }
@@ -4659,6 +4976,12 @@
       closeBox();
       openDrill('k72');
       startKdlg(l.ref);
+    });
+    /* 문제 풀이 → 바로 전화 통화: 이 레슨 주제를 그대로 고정해 5분 예열로 들어갑니다. */
+    var kc = $('#kwCallTopic');
+    if (kc) kc.addEventListener('click', function () {
+      closeBox();
+      openCallPrepTopic((isBu ? 'BUE:' : 'POP:') + l.id);
     });
     var ms = $('#kwMission');
     if (ms) ms.addEventListener('click', function () {
@@ -5394,6 +5717,21 @@
     if (el.id === 'aiTopicSelect') {
       setMissionTopic(el.value);
       paintCallMissionCard();
+    }
+  });
+
+  /* 주제 필터 칩·뽑기 버튼: 목록이 다시 그려져도 살아 있도록 문서 단위로 받습니다. */
+  document.addEventListener('click', function (e) {
+    var chip = e.target.closest('[data-topic-filter]');
+    if (chip) {
+      e.preventDefault();
+      setTopicFilter(chip.getAttribute('data-topic-prefix') || 'ai', chip.getAttribute('data-topic-filter') || 'all');
+      return;
+    }
+    var roll = e.target.closest('[data-topic-roll]');
+    if (roll) {
+      e.preventDefault();
+      rollTopicInFilter(roll.getAttribute('data-topic-roll') || 'ai');
     }
   });
 
