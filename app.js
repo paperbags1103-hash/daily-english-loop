@@ -8,7 +8,7 @@
   /* =========================================================
    * 0. utils
    * ======================================================= */
-  var APP_VERSION = '2.4.1';
+  var APP_VERSION = '2.4.2';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -578,7 +578,7 @@
     units.forEach(function (u, ui) { if (u.custom) customItems.push({ unit: u, ui: ui }); });
     if (customItems.length) {
       customItems = customItems.slice().reverse();
-      groups.push({ step: { num: '+', title: '내 맞춤 레슨', cefr: 'AI', emoji: '✨', desc: 'AI 비서로 불러온 나만의 유닛 · 최근 것부터' }, items: customItems });
+      groups.push({ step: { num: '+', title: '내 맞춤 레슨', cefr: 'AI', emoji: '✨', desc: 'AI 비서로 불러온 나만의 유닛' }, items: customItems });
     }
     if (stepDefs.length) {
       stepDefs.forEach(function (st) {
