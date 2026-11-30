@@ -8,7 +8,7 @@
   /* =========================================================
    * 0. utils
    * ======================================================= */
-  var APP_VERSION = '2.3.5';
+  var APP_VERSION = '2.3.6';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -1840,6 +1840,11 @@
   function currentMissionTopic() {
     var c = callStats();
     var t = missionTopicById(c.topicId);
+    /* 방금 쓴 주제를 그대로 보고 있으면, 다음에 열 때는 아직 안 한 주제로 넘겨 줌 */
+    if (t && !c.pinned && c.used.indexOf(t.id) !== -1) {
+      var nextId = pickNextMissionTopicId(t.id);
+      if (nextId && nextId !== t.id) { c.topicId = nextId; t = missionTopicById(nextId); }
+    }
     if (!t) {
       c.topicId = seedMissionTopicId();
       t = missionTopicById(c.topicId);
@@ -1860,24 +1865,26 @@
   function setMissionTopic(id) {
     var t = missionTopicById(id);
     if (!t) return null;
-    callStats().topicId = t.id;
+    var c = callStats();
+    c.topicId = t.id;
+    c.pinned = true;   /* 직접 고른 주제는 자동 순환에서 건너뜁니다 */
     saveState();
     return t;
   }
 
-  /* 주제를 다 썼다고 기록하고, 화면에 보던 그 주제면 다음 미사용 주제로 넘겨 둡니다. */
+  /* 주제를 쓴 것으로 기록. 화면에 보던 주제를 썼다면, 다음에 열 때 안 한 주제가 나오도록 넘겨 둡니다. */
   function markMissionUsed(topicId) {
     if (!topicId) return null;
     var c = callStats();
     if (c.used.indexOf(topicId) === -1) c.used.push(topicId);
     if (c.used.length > 200) c.used = c.used.slice(-200);
-    var next = null;
-    if (!c.topicId || c.topicId === topicId) {
-      var nextId = pickNextMissionTopicId(topicId);
-      if (nextId && nextId !== topicId) { c.topicId = nextId; next = missionTopicById(nextId); }
-    }
+    if (c.topicId === topicId) c.pinned = false;
     saveState();
-    return next;
+    if (c.topicId === topicId) {
+      var t = currentMissionTopic();
+      if (t && t.id !== topicId) return t;
+    }
+    return null;
   }
 
   function rollMissionTopic() {
@@ -2032,6 +2039,8 @@
   }
 
   var lastCopied = '';
+  /* AI 탭 카드에 지금 보이는 통화 미션 — 복사·이슈 버튼은 보이는 그 미션을 그대로 씁니다. */
+  var ShownCallMission = null;
   function copyCallMission(lessonRef, mission) {
     var m = mission || buildCallMission({ lesson: lessonRef || null });
     lastCopied = m.text;
@@ -2049,6 +2058,7 @@
     var rep = buildReport();
     var topic = currentMissionTopic();
     var mission = callMissionForTopic(topic);
+    ShownCallMission = mission;
     var html = '<div class="page-head"><h1>🤖 AI 비서와 연결</h1><p>통화 미션으로 3분 회화 연습을 하고, 학습 기록으로 맞춤 레슨을 받아 보세요.</p></div>';
 
     html += '<div class="card ai-card call-card"><div class="ai-head"><div class="ai-num call">📞</div><div>';
@@ -2122,6 +2132,7 @@
   function paintCallMissionCard() {
     var topic = currentMissionTopic();
     var m = callMissionForTopic(topic);
+    ShownCallMission = m;
     var bar = $('#aiTopicBar');
     if (bar) { bar.innerHTML = callTopicBarHtml(topic, 'ai'); bindAiTopicBar(); }
     var chips = $('#callChips');
@@ -2181,13 +2192,14 @@
     });
 
     var callBtn = $('#copyCallMission');
-    if (callBtn) callBtn.addEventListener('click', function () { copyCallMission(null, mission); });
+    if (callBtn) callBtn.addEventListener('click', function () { copyCallMission(null, ShownCallMission || mission); });
     bindAiTopicBar();
     var callStart = $('#startCallPrep');
     if (callStart) callStart.addEventListener('click', function () { openCallPrep(null); });
     var callIssueLink = $('[data-call-issue]', screen);
     if (callIssueLink) callIssueLink.addEventListener('click', function () {
-      var next = markMissionUsed(mission.topicId);
+      var mm = ShownCallMission || mission;
+      var next = markMissionUsed(mm.topicId);
       toast('GitHub 이슈 화면이 열렸어요. [Create]를 누르면 시중이가 확인합니다.' + (next ? ' 다음엔 「' + next.short + '」 주제로 준비해 둘게요.' : ''));
     });
     var aiWarm = $('#aiWarmupBtn');
@@ -2643,6 +2655,7 @@
     var c = state.call;
     if (!Array.isArray(c.used)) c.used = [];
     if (typeof c.topicId !== 'string') c.topicId = '';
+    if (typeof c.pinned !== 'boolean') c.pinned = false;
     return c;
   }
 
