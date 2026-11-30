@@ -41,7 +41,12 @@ EXPECT = {
     'k72_themes': 7,
     'k72_items': 73,
     'k72_dialogs': 73,
-    'total': 538,
+    'kiwi_lessons': 32,
+    'kiwi_bup_lessons': 13,
+    'kiwi_nua_lessons': 12,
+    'kiwi_k72_lessons': 7,
+    'kiwi_questions': 179,
+    'total': 717,
 }
 
 # 개인 식별 정보 차단 목록.
@@ -162,7 +167,13 @@ def main():
     n_pi = sum(len(p['items']) for p in patterns)
     n_turn = sum(1 for s in scenarios for t in s['turns'] if t['who'] == 'me')
     n_wi = sum(len(w['items']) for w in warmups)
-    total = n_q + n_pi + len(linking) + n_turn + n_wi + n_build + len(k72_items)
+    kw_store = load(os.path.join(ROOT, 'kiwi-lessons.js'), ['KIWI_LESSONS'])
+    kiwi_lessons = kw_store['KIWI_LESSONS']
+    n_kq = sum(len(l['questions']) for l in kiwi_lessons)
+    n_kb = sum(1 for l in kiwi_lessons if l['track'] == 'bup')
+    n_kn = sum(1 for l in kiwi_lessons if l['track'] == 'nua')
+    n_kk = sum(1 for l in kiwi_lessons if l['track'] == 'k72')
+    total = n_q + n_pi + len(linking) + n_turn + n_wi + n_build + len(k72_items) + n_kq
     counts = {
         'units': len(units), 'lessons': n_l, 'curriculum': n_q,
         'patterns': len(patterns), 'pattern_items': n_pi,
@@ -171,6 +182,8 @@ def main():
         'buildup_sets': len(buildup), 'buildup_steps': n_build,
         'nuance': len(nuance), 'selftalk_steps': len(selftalk.get('steps') or []),
         'k72_themes': len(k72), 'k72_items': len(k72_items), 'k72_dialogs': len(k72_items),
+        'kiwi_lessons': len(kiwi_lessons), 'kiwi_bup_lessons': n_kb,
+        'kiwi_nua_lessons': n_kn, 'kiwi_k72_lessons': n_kk, 'kiwi_questions': n_kq,
         'total': total,
     }
     at_least = {'total', 'scenario_turns'}
@@ -208,6 +221,8 @@ def main():
         add_id(c.get('id'), 'nuance')
     for t in k72:
         add_id(t.get('id'), 'k72 theme')
+    for l in kiwi_lessons:
+        add_id(l.get('id'), 'kiwi lesson')
 
     # 3. structure / empty fields
     def non_empty(val, where, minlen=1):
@@ -375,8 +390,10 @@ def main():
             non_empty(c.get(k), cid + '.' + k)
         for side in ('a', 'b'):
             d = c.get(side) or {}
-            for k in ('en', 'ko', 'image', 'note'):
+            for k in ('en', 'ko', 'image', 'note', 'key'):
                 non_empty(d.get(k), '%s.%s.%s' % (cid, side, k))
+            if d.get('key') and str(d['key']) not in str(d.get('en', '')):
+                err('%s.%s: key(%r)가 문장 안에 없음' % (cid, side, d.get('key')))
         if (c.get('a') or {}).get('en') and (c.get('a') or {}).get('en') == (c.get('b') or {}).get('en'):
             err('%s: A와 B 문장이 같음' % cid)
 
@@ -411,10 +428,67 @@ def main():
             them = it.get('them') or {}
             for k in ('en', 'ko'):
                 non_empty(them.get(k), where + '.them.' + k)
+            if it.get('key') and str(it['key']) not in str(it.get('en', '')):
+                err('%s: key(%r)가 문장 안에 없음' % (where, it.get('key')))
             key_en = norm(it.get('en', ''))
             if key_en in seen_k72:
                 err('%s: 72문장 안에서 문장 중복' % where)
             seen_k72.add(key_en)
+
+    # --- 키위새 듀오링고 레슨 (kiwi-lessons.js) ---
+    TRACKS = {'bup', 'nua', 'k72'}
+    for l in kiwi_lessons:
+        lid = 'kiwi lesson %s' % l.get('id')
+        if l.get('track') not in TRACKS:
+            err('%s: track 값 오류 %r' % (lid, l.get('track')))
+        for k in ('ref', 'emoji', 'title', 'sub', 'desc'):
+            non_empty(l.get(k), lid + '.' + k)
+        if not (l.get('phrases') or []):
+            err('%s: phrases 없음' % lid)
+        for i, p in enumerate(l.get('phrases') or []):
+            non_empty(p.get('en'), '%s.phrases[%d].en' % (lid, i))
+            non_empty(p.get('ko'), '%s.phrases[%d].ko' % (lid, i))
+        qs = l.get('questions') or []
+        if len(qs) < 4:
+            err('%s: 문항 %d개 (4개 이상 필요)' % (lid, len(qs)))
+        for i, q in enumerate(qs):
+            where = '%s.questions[%d]' % (lid, i)
+            t = q.get('type')
+            if t not in TYPES:
+                err('%s: 알 수 없는 type %r' % (where, t))
+                continue
+            if t == 'assemble':
+                for k in ('ko', 'en'):
+                    non_empty(q.get(k), where + '.' + k)
+            elif t == 'shadow':
+                for k in ('en', 'ko'):
+                    non_empty(q.get(k), where + '.' + k)
+            elif t in ('choice', 'blank', 'listen'):
+                opts = q.get('options') or []
+                if len(opts) != 4:
+                    err('%s: 보기 %d개 (4개 필요)' % (where, len(opts)))
+                if len({str(o).lower().strip() for o in opts}) != len(opts):
+                    err('%s: 보기가 중복됨' % where)
+                a = q.get('answer')
+                if not isinstance(a, int) or not 0 <= a < len(opts):
+                    err('%s: answer 범위 오류 %r' % (where, a))
+                if t == 'choice':
+                    non_empty(q.get('prompt'), where + '.prompt')
+                    non_empty(q.get('explain'), where + '.explain')
+                elif t == 'blank':
+                    non_empty(q.get('sentence'), where + '.sentence')
+                    non_empty(q.get('ko'), where + '.ko')
+                    if '___' not in str(q.get('sentence', '')):
+                        err('%s: 빈칸(___ ) 없음' % where)
+                    elif isinstance(a, int) and 0 <= a < len(opts):
+                        filled = str(q['sentence']).replace('___', str(opts[a]), 1)
+                        if '  ' in filled:
+                            err('%s: 빈칸에 정답을 넣으면 이중 공백' % where)
+                else:
+                    non_empty(q.get('en'), where + '.en')
+                    non_empty(q.get('ko'), where + '.ko')
+                    if isinstance(a, int) and 0 <= a < len(opts) and opts[a] != q.get('en'):
+                        err('%s: listen 정답 보기와 en이 다름' % where)
 
     # 4. duplicate sentences
     #  - 같은 모음(정규 커리큘럼·패턴·연음·워밍업·시나리오) 안에서의 완전 중복만 경고
@@ -431,6 +505,24 @@ def main():
     cur_q, cur_ph, pat, lnk, warm, scn = {}, {}, {}, {}, {}, {}
     bup = {}
     k72s = {}
+    kq = {}
+
+    def add_kiwi(q, where, lid=''):
+        t = q.get('type')
+        opts = q.get('options') or []
+        a = q.get('answer')
+        if q.get('sentence') and isinstance(a, int) and 0 <= a < len(opts):
+            text = str(q['sentence']).replace('___', str(opts[a]), 1)
+        else:
+            text = str(q.get('en') or '')
+        n = norm(text)
+        if len(n) < 6:
+            return
+        k = '%s|%s|%s' % (lid, t, n)
+        if k in kq:
+            warn('레슨 안에서 같은 유형 문장 중복: "%s" (%s ↔ %s)' % (text, kq[k], where))
+        else:
+            kq[k] = where
     for u in units:
         for l in u['lessons']:
             for i, q in enumerate(l['questions']):
@@ -460,6 +552,9 @@ def main():
             add(bup, s['en'], b['id'])
     for it in k72_items:
         add(k72s, it['en'], 'k72')
+    for l in kiwi_lessons:
+        for i, q in enumerate(l['questions']):
+            add_kiwi(q, '%s[%d]' % (l['id'], i), l['id'])
 
     recycle = sum(1 for k in warm if k in cur_ph or k in cur_q)
     recycle += sum(1 for k in pat if k in cur_ph or k in cur_q)
@@ -484,6 +579,7 @@ def main():
     collect(nuance, 'NUANCE')
     collect(selftalk, 'SELFTALK')
     collect(k72, 'KIWI72')
+    collect(kiwi_lessons, 'KIWI_LESSONS')
     for path, val in corpus:
         for token in PII_TOKEN_RE.findall(val):
             if pii_hash(token) in PII_HASHES:
@@ -524,8 +620,8 @@ def main():
     # report
     print('Daily Lingo 콘텐츠 검증')
     print(json.dumps(counts, ensure_ascii=False, indent=2))
-    print('정규 %d + 패턴 %d + 연음 %d + 시나리오 %d턴 + 워밍업 %d + 빌드업 %d + 72문장 %d = %d문항'
-          % (n_q, n_pi, len(linking), n_turn, n_wi, n_build, len(k72_items), total))
+    print('정규 %d + 패턴 %d + 연음 %d + 시나리오 %d턴 + 워밍업 %d + 빌드업 %d + 72문장 %d + 키위레슨 %d = %d문항'
+          % (n_q, n_pi, len(linking), n_turn, n_wi, n_build, len(k72_items), n_kq, total))
     print('\n모음 간 재사용(의도된 반복): %d문장' % recycle)
     print('오류 %d건 / 경고 %d건' % (len(errors), len(warnings)))
     for e in errors:

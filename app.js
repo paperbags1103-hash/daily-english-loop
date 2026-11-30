@@ -8,7 +8,7 @@
   /* =========================================================
    * 0. utils
    * ======================================================= */
-  var APP_VERSION = '2.2.0';
+  var APP_VERSION = '2.3.0';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -101,6 +101,7 @@
       lastStudyDate: null,
       dailyGoal: 30,
       muted: false,
+      ttsRate: 0.92,
       lessons: {},
       wrong: {},
       days: {},
@@ -109,7 +110,7 @@
       drill: { patterns: {}, linking: {}, scenarios: {} },
       srs: {},
       call: { preps: 0, lastAt: 0, lastLesson: null },
-      kiwi: { buildup: {}, nuance: {}, dlg: {}, talk: { runs: 0, lastAt: 0 } },
+      kiwi: { buildup: {}, nuance: {}, dlg: {}, talk: { runs: 0, lastAt: 0 }, lessons: {} },
     };
   }
 
@@ -140,6 +141,8 @@
       if (!st.kiwi.nuance || typeof st.kiwi.nuance !== 'object') st.kiwi.nuance = {};
       if (!st.kiwi.dlg || typeof st.kiwi.dlg !== 'object') st.kiwi.dlg = {};
       if (!st.kiwi.talk || typeof st.kiwi.talk !== 'object') st.kiwi.talk = { runs: 0, lastAt: 0 };
+      if (!st.kiwi.lessons || typeof st.kiwi.lessons !== 'object') st.kiwi.lessons = {};
+      if (typeof st.ttsRate !== 'number' || !(st.ttsRate >= 0.8 && st.ttsRate <= 1.05)) st.ttsRate = 0.92;
       return st;
     } catch (e) {
       return defaultState();
@@ -281,11 +284,14 @@
     voice: null,
     loads: 0,
     _tok: 0,
-    DEFAULT_RATE: 0.95,   /* 기본 속도: 1.0은 기계적으로 들려 살짝 늦춰 또렷하게 */
-    FAST_RATE: 1.2,       /* 연음 '빠르게' 비교용 상한 */
-    /* 자연스러운 미국식 원어민 음성 이름 (iOS·macOS·Chrome·Windows) */
-    GOOD_NAMES: ['ava', 'samantha', 'allison', 'nicky', 'aaron', 'evan', 'nathan', 'joelle', 'zoe', 'susan',
-      'serena', 'google us english', 'google us', 'microsoft aria', 'microsoft jenny', 'microsoft guy',
+    DEFAULT_RATE: 0.92,   /* 기본 속도: 대화체. 1.0은 또박또박 읽는 느낌, 0.85 아래는 낭독처럼 늘어진다 */
+    SLOW_RATE: 0.78,      /* '천천히' 버튼: 낭독이 아니라 또렷한 대화 */
+    FAST_RATE: 1.12,      /* 연음 '빠르게' 비교용 상한 */
+    /* 자연스러운 미국식 원어민 음성 이름 (iOS·macOS·Chrome·Windows)
+     * Siri·Enhanced·Premium·Natural 음성이 있으면 그것을 먼저 쓴다. */
+    GOOD_NAMES: ['siri', 'ava', 'samantha', 'allison', 'nicky', 'aaron', 'evan', 'nathan', 'joelle', 'zoe',
+      'susan', 'serena', 'kate', 'stephanie', 'martha', 'tessa', 'paulina', 'veena',
+      'google us english', 'google us', 'microsoft aria', 'microsoft jenny', 'microsoft guy',
       'microsoft michelle', 'microsoft andrew', 'microsoft emma', 'microsoft brandon', 'microsoft ashley'],
     /* iOS에 기본 내장된 장난감·효과음 음성 — 낭독에 고르면 어색하다 */
     BAD_NAMES: ['albert', 'bad news', 'bahh', 'bells', 'boing', 'bubbles', 'cellos', 'wobble', 'zarvox',
@@ -302,6 +308,7 @@
       if (lang.indexOf('en') !== 0) return -1;
       var s = lang.indexOf('en-us') === 0 ? 100 : (lang.indexOf('en-gb') === 0 ? 30 : 10);
       if (/(premium|enhanced|neural|natural)/.test(lower + ' ' + uri)) s += 80;
+      if (/siri/.test(lower + ' ' + uri)) s += 60;   /* iOS의 Siri 음성은 회화 억양이 가장 자연스럽다 */
       for (var i = 0; i < this.GOOD_NAMES.length; i++) {
         if (lower.indexOf(this.GOOD_NAMES[i]) !== -1) { s += 35; break; }
       }
@@ -334,29 +341,46 @@
       return String(v.name || '기본 음성') + ' · ' + String(v.lang || 'en-US').replace(/_/g, '-');
     },
 
-    /* 소리 내어 읽기 좋은 문장으로 다듬기: 빈칸·기호·따옴표 */
+    /* 소리 내어 읽기 좋은 문장으로 다듬기: 빈칸·기호·따옴표
+     * 낭독처럼 끊기지 않게 — 말줄임·쌍점·세미콜론은 짧은 쉼표로 바꾸고,
+     * 붙임표는 띄어 발음하며, 물음표·느낌표가 겹치면 하나만 남긴다. */
     speakable: function (text) {
       var s = String(text == null ? '' : text);
       s = s.replace(/<[^>]*>/g, ' ');
       s = s.replace(/[\u2018\u2019\u02BC]/g, "'").replace(/[\u201C\u201D]/g, '"');
-      s = s.replace(/[\u2013\u2014]/g, ', ');
+      s = s.replace(/\.\.\.|[\u2026]/g, ', ');
+      s = s.replace(/[\u2013\u2014]|\s-\s/g, ', ');
+      s = s.replace(/(\w)-(\w)/g, '$1 $2');
+      s = s.replace(/[;:]/g, ', ');
       s = s.replace(/_{2,}/g, ' ');
-      s = s.replace(/[→←↑↓⇒•·※☆★✓✔…]/g, ' ');
+      s = s.replace(/[→←↑↓⇒•·※☆★✓✔]/g, ' ');
       s = s.replace(/\s+\/\s+/g, ' or ');
       s = s.replace(/&/g, ' and ');
       s = s.replace(/%/g, ' percent');
+      s = s.replace(/([?!])\1+/g, '$1');
+      s = s.replace(/\?!/g, '?');
+      s = s.replace(/\s+([,?!.])/g, '$1');
+      s = s.replace(/([,?!.])(?=[^\s,.?!])/g, '$1 ');
+      s = s.replace(/,\s*,/g, ',');
       s = s.replace(/\s+/g, ' ').trim();
       return s;
     },
 
-    /* 속도: 기본 0.95, '천천히' 0.72~0.75, '빠르게' 1.2 */
+    /* 요청한 속도를 '회화체' 기준으로 옮긴다.
+     *   1.0 이상 요청 → 설정한 대화 속도(기본 0.92)
+     *   느리게 요청(0.72 등) → 0.78: 낭독처럼 늘어지지 않는 선
+     *   1.15 이상 → 연음 비교용 1.12 */
+    baseRate: function () {
+      var r = state && typeof state.ttsRate === 'number' ? state.ttsRate : this.DEFAULT_RATE;
+      return r >= 0.8 && r <= 1.05 ? r : this.DEFAULT_RATE;
+    },
     tuneRate: function (rate) {
       var r = (typeof rate === 'number' && isFinite(rate) && rate > 0) ? rate : 1;
-      if (r >= 1.15) return this.FAST_RATE;
-      if (r >= 1) return this.DEFAULT_RATE;
-      if (r >= 0.82) return Math.max(0.9, Math.min(0.95, r));
-      if (r >= 0.68) return Math.max(0.72, Math.min(0.75, r));
-      return Math.max(0.6, r);
+      var base = this.baseRate();
+      if (r >= 1.1) return this.FAST_RATE;
+      if (r >= 0.99) return base;
+      if (r >= 0.85) return Math.min(base, Math.max(0.86, r));
+      return Math.max(0.7, Math.min(this.SLOW_RATE, base - 0.12));
     },
 
     speak: function (text, rate, onEnd, opts) {
@@ -687,11 +711,16 @@
     }).join('') + '</div></div>';
     html += '<div class="setting-row"><div><b>낭독 음성</b><small>' + esc(TTS.voiceLabel()) + '</small></div>';
     html += '<button class="btn btn-soft btn-sm" id="btnVoiceTest">미리 듣기</button></div>';
+    html += '<div class="setting-row"><div><b>말하기 속도</b><small>기본은 대화체 · 듣기 버튼 속도도 함께 바뀝니다</small></div>';
+    html += '<div class="seg" style="margin:0">' + [[0.86, '느리게'], [0.92, '대화체'], [1, '빠르게']].map(function (p) {
+      var on = Math.abs((state.ttsRate || 0.92) - p[0]) < 0.001;
+      return '<button data-tts-rate="' + p[0] + '" class="' + (on ? 'active' : '') + '">' + p[1] + '</button>';
+    }).join('') + '</div></div>';
     html += '<div class="setting-row"><div><b>학습 데이터</b><small>이 기기의 브라우저에만 저장돼요</small></div>';
     html += '<button class="btn btn-soft btn-sm" id="btnBackup">백업</button></div>';
     html += '<div class="setting-row"><div><b>진도 초기화</b><small>XP·연속일·레슨 기록이 모두 지워져요</small></div>';
     html += '<button class="btn btn-danger btn-sm" id="btnReset">초기화</button></div>';
-    html += '<p class="m-sub" style="margin:14px 0 0;font-size:11.5px">아이폰에서 목소리가 어색하면 설정 › 손쉬운 사용 › 콘텐츠 말하기 › 음성 › 영어(미국)에서 ‘향상된 품질’ 음성을 내려받아 주세요. 이 앱이 가장 자연스러운 en-US 음성을 골라 씁니다.</p>';
+    html += '<p class="m-sub" style="margin:14px 0 0;font-size:11.5px">아이폰에서 목소리가 어색하면 설정 › 손쉬운 사용 › 콘텐츠 말하기 › 음성 › 영어(미국)에서 ‘향상된 품질’이나 Siri 음성을 내려받아 주세요. 이 앱은 가장 자연스러운 en-US 음성을 골라 쓰고, 문장을 대화하듯 읽도록 속도와 쉼을 맞춥니다.</p>';
     html += '<p class="m-sub" style="margin:16px 0 0;font-size:12px">Daily Lingo v' + APP_VERSION + ' · 음성은 브라우저 내장 음성합성(TTS)을 사용하며, 학습 기록은 서버로 전송되지 않아요.</p>';
     openModal(html);
     $('#swSound').addEventListener('click', function () {
@@ -713,7 +742,18 @@
     $('#btnBackup').addEventListener('click', function () { closeModal(); switchTab('ai'); });
     $('#btnVoiceTest').addEventListener('click', function () {
       TTS.pick();
-      TTS.speak('Hi! Nice to meet you. How can I help you today?', 0.95);
+      TTS.speak('Hey! What are you up to this weekend?', 1);
+    });
+    $$('[data-tts-rate]', $('#modal')).forEach(function (b) {
+      b.addEventListener('click', function () {
+        state.ttsRate = parseFloat(b.getAttribute('data-tts-rate')) || 0.92;
+        saveState();
+        $$('[data-tts-rate]', $('#modal')).forEach(function (x) { x.classList.remove('active'); });
+        b.classList.add('active');
+        TTS.pick();
+        TTS.speak('Hey! What are you up to this weekend?', 1);
+        toast('말하기 속도를 ' + b.textContent + '로 맞췄어요');
+      });
     });
     $('#btnReset').addEventListener('click', function () {
       if (!window.confirm('학습 기록을 모두 지울까요? 되돌릴 수 없어요.')) return;
@@ -774,6 +814,7 @@
       unitTitle: opts.unitTitle,
       lesson: opts.lesson || null,
       unit: opts.unit || null,
+      kiwi: opts.kiwi || null,
       startedAt: Date.now(),
       answered: false,
     };
@@ -1188,6 +1229,19 @@
       });
     }
 
+    if (snap.mode === 'kiwi' && snap.kiwi && snap.kiwi.lesson) {
+      day.lessons.push({
+        unitId: 'kiwi',
+        lessonId: snap.kiwi.lesson.id,
+        unitTitle: '키위새 학습법',
+        title: snap.kiwi.lesson.emoji + ' ' + snap.kiwi.lesson.title,
+        correct: snap.correct,
+        total: total,
+        acc: Math.round(acc * 100),
+      });
+      recordKiwiLesson(snap.kiwi.lesson, acc);
+    }
+
     state.xp = (state.xp || 0) + xpEarned;
 
     if (snap.mode === 'srs') {
@@ -1219,9 +1273,11 @@
       }
     });
 
-    showResult(snap, {
+    var summary = {
       total: total, acc: acc, perfect: perfect, xpEarned: xpEarned, duration: duration, misses: misses,
-    });
+    };
+    if (snap.mode === 'kiwi' && snap.kiwi) showKiwiResult(snap, summary);
+    else showResult(snap, summary);
 
     Session = null;
     renderAll();
@@ -2942,11 +2998,18 @@
     h += '</div>';
 
     h += '<div class="section-title"><span>🥝 키위새 학습법</span><span class="muted" style="font-size:12px">이미지로 체화 · 뼈대 확장</span></div>';
+    if (KLESSONS.length) {
+      h += '<button class="kiwi-cta" data-drill="ktrack">' +
+        '<span class="kc-emoji">🎮</span>' +
+        '<span class="kc-text"><b>듀오링고식 키위새 레슨 ' + KLESSONS.length + '개</b>' +
+        '<small>한 문제씩 · 콤보·하트·XP · 오답 복습 · ' + kiwiDoneCount() + '/' + KLESSONS.length + ' 완료</small></span>' +
+        '<span class="kc-go">' + (kiwiDoneCount() ? '이어서 ▶' : '시작 ▶') + '</span></button>';
+    }
     h += '<div class="drill-grid">';
-    h += drillCard('buildup', '🥝', '문장 빌드업', '뼈대 → 긴 문장 ' + BUP.length + '세트', 'bup', bupDoneCount() + '/' + BUP.length + ' 세트');
-    h += drillCard('nuance', '💡', '뉘앙스 이미지', '구동사·뉘앙스 ' + NUA.length + '장', 'nua', nuaSeenCount() + '/' + NUA.length + ' 봄');
+    h += drillCard('buildup', '🥝', '문장 빌드업', '뼈대 → 긴 문장 ' + BUP.length + '세트', 'bup', kiwiDoneCount('bup') + '/' + BUP.length + ' 레슨');
+    h += drillCard('nuance', '💡', '뉘앙스 이미지', '구동사·뉘앙스 ' + NUA.length + '장', 'nua', kiwiDoneCount('nua') + '/' + NUA.length + ' 레슨');
     h += drillCard('selftalk', '🗣', '1분 혼잣말', '혼자 한국어 하듯 영어로', 'talk', (kiwiStats().talk.runs || 0) + '회');
-    h += drillCard('k72', '🎬', '72문장 & 핑퐁', '매일 쓰는 ' + k72All().length + '문장 · 대화', 'k72', k72DoneCount() + '/' + K72.length + ' 주제');
+    h += drillCard('k72', '🎬', '72문장 & 핑퐁', '매일 쓰는 ' + k72All().length + '문장 · 대화', 'k72', kiwiDoneCount('k72') + '/' + K72.length + ' 레슨');
     h += '</div>';
     return h;
   }
@@ -2968,6 +3031,7 @@
     else if (kind === 'nuance') Drill = { mode: 'nuance', view: 'list', idx: 0, timers: [], interval: null };
     else if (kind === 'selftalk') Drill = { mode: 'selftalk', view: 'list', timers: [], interval: null };
     else if (kind === 'k72') Drill = { mode: 'k72', view: 'list', timers: [], interval: null };
+    else if (kind === 'ktrack') Drill = { mode: 'ktrack', view: 'list', timers: [], interval: null };
     else return;
     $('#drill').classList.remove('hidden');
     document.body.style.overflow = 'hidden';
@@ -3004,6 +3068,7 @@
     if (Drill.mode === 'selftalk') return renderSelftalk();
     if (Drill.mode === 'k72') return renderK72();
     if (Drill.mode === 'kdlg') return renderKdlg();
+    if (Drill.mode === 'ktrack') return renderKiwiTrack();
   }
 
   /* ---------- ① 패턴 드릴 ---------- */
@@ -3673,6 +3738,220 @@
     return n;
   }
 
+  /* =========================================================
+   * 14-c. 🎮 듀오링고형 키위새 레슨 (v2.3.0)
+   *   kiwi-lessons.js(KLESSONS)를 본편과 같은 퀴즈 엔진으로 한 문제씩 풀어요.
+   *   상단 진행 바 · 콤보 · 하트 · 즉시 피드백 · 오답 복습 · XP · 표현집 · 통화 미션
+   * ======================================================= */
+  var KLESSONS = window.DL_KIWI_LESSONS || [];
+  var KIWI_TRACKS = [
+    { id: 'bup', emoji: '🥝', title: '① 문장 빌드업', desc: '뼈대에 덩어리를 하나씩 붙여 긴 문장까지' },
+    { id: 'nua', emoji: '💡', title: '② 뉘앙스 이미지', desc: '그림으로 고르는 구동사·뉘앙스' },
+    { id: 'k72', emoji: '🎬', title: '③ 매일 쓰는 72문장', desc: '주제별로 받아치는 한 문장' },
+  ];
+
+  function kiwiLessonById(id) {
+    var hit = null;
+    KLESSONS.forEach(function (l) { if (l.id === id) hit = l; });
+    return hit;
+  }
+  function kiwiLessonsOf(track) {
+    return KLESSONS.filter(function (l) { return l.track === track; });
+  }
+  function kiwiLessonRec(id) {
+    var k = kiwiStats();
+    return k.lessons[id] || null;
+  }
+  function kiwiLessonDone(id) {
+    var rec = kiwiLessonRec(id);
+    return !!(rec && rec.done);
+  }
+  function kiwiDoneCount(track) {
+    var list = track ? kiwiLessonsOf(track) : KLESSONS;
+    var n = 0;
+    list.forEach(function (l) { if (kiwiLessonDone(l.id)) n++; });
+    return n;
+  }
+  function kiwiNextIn(track) {
+    var list = kiwiLessonsOf(track);
+    for (var i = 0; i < list.length; i++) if (!kiwiLessonDone(list[i].id)) return list[i];
+    return list[0] || null;
+  }
+  function kiwiNextAfter(id) {
+    var i = -1;
+    KLESSONS.forEach(function (l, k) { if (l.id === id) i = k; });
+    if (i < 0) return null;
+    for (var j = i + 1; j < KLESSONS.length; j++) if (!kiwiLessonDone(KLESSONS[j].id)) return KLESSONS[j];
+    for (var m = 0; m < KLESSONS.length; m++) if (!kiwiLessonDone(KLESSONS[m].id)) return KLESSONS[m];
+    return null;
+  }
+
+  function startKiwiLesson(id) {
+    var l = kiwiLessonById(id);
+    if (!l) { toast('레슨을 찾지 못했어요'); return; }
+    var items = l.questions.map(function (q, i) {
+      return {
+        q: q,
+        qid: 'kw/' + l.id + '/' + i,
+        unitId: 'kiwi',
+        lessonId: l.id,
+        source: { unitTitle: '키위새 학습법', lessonTitle: l.title },
+      };
+    });
+    closeDrill();
+    TTS.stop();
+    startSession({
+      items: items,
+      mode: 'kiwi',
+      title: l.title,
+      unitTitle: '키위새 학습법',
+      kiwi: { lesson: l },
+    });
+  }
+
+  function recordKiwiLesson(lesson, acc) {
+    var k = kiwiStats();
+    var rec = k.lessons[lesson.id] || { done: false, best: 0, times: 0, lastAt: 0 };
+    rec.times = (rec.times || 0) + 1;
+    rec.lastAt = Date.now();
+    rec.best = Math.max(rec.best || 0, acc);
+    rec.done = true;   /* 끝까지 풀면 완료 — 정답률은 best로 따로 남긴다 */
+    k.lessons[lesson.id] = rec;
+    /* 기존 읽기 화면의 완료 표시와도 맞춰 둔다 */
+    if (lesson.track === 'bup') {
+      var b = k.buildup[lesson.ref] || { done: false, times: 0 };
+      b.done = rec.done; b.lastAt = Date.now();
+      k.buildup[lesson.ref] = b;
+    } else if (lesson.track === 'nua') {
+      k.nuance[lesson.ref] = true;
+    }
+    saveState();
+  }
+
+  /* ---------- 레슨 트랙 목록 ---------- */
+  function renderKiwiTrack() {
+    var doneN = kiwiDoneCount(), total = KLESSONS.length || 1;
+    drillHeader('🎮 키위새 레슨', doneN + '/' + total + ' 레슨 완료', '');
+    var h = '<div class="drill-choose kt">';
+    h += '<h2>듀오링고처럼 한 문제씩</h2>';
+    h += '<p class="drill-lead">키위새 학습법 32레슨을 본편과 같은 방식(진행 바·콤보·하트·즉시 교정·오답 복습·XP)으로 풀어요. 틀린 문장은 자동으로 복습 목록에 담깁니다.</p>';
+    h += '<div class="kt-total"><div class="lbar"><i style="width:' + Math.round((doneN / total) * 100) + '%"></i></div>' +
+      '<b>' + doneN + ' / ' + total + '</b></div>';
+    KIWI_TRACKS.forEach(function (t) {
+      var list = kiwiLessonsOf(t.id);
+      if (!list.length) return;
+      var d = kiwiDoneCount(t.id);
+      h += '<div class="kt-track" data-color="' + t.id + '">';
+      h += '<div class="kt-head"><span class="kt-emoji">' + t.emoji + '</span><div><b>' + esc(t.title) + '</b><small>' + esc(t.desc) + '</small></div>' +
+        '<i class="kt-count' + (d === list.length ? ' done' : '') + '">' + d + '/' + list.length + '</i></div>';
+      h += '<div class="lbar"><i style="width:' + Math.round((d / list.length) * 100) + '%"></i></div>';
+      h += '<div class="kt-list">';
+      list.forEach(function (l, i) {
+        var on = kiwiLessonDone(l.id);
+        h += '<button class="kt-row' + (on ? ' done' : '') + '" data-kq="' + esc(l.id) + '">' +
+          '<span class="kt-ico">' + (on ? '⭐' : l.emoji) + '</span>' +
+          '<span class="kt-body"><b>' + (i + 1) + '. ' + esc(l.title) + '</b><small>' + esc(l.sub) + '</small></span>' +
+          '<span class="kt-go">' + (on ? '다시' : '▶') + '</span></button>';
+      });
+      h += '</div></div>';
+    });
+    h += '<p class="drill-note">💡 레슨을 마치면 같은 주제의 핑퐁 대화·전화 미션으로 바로 이어집니다.</p>';
+    h += '</div>';
+    $('#drillBody').innerHTML = h;
+    $('#drillFoot').innerHTML = '';
+  }
+
+  /* ---------- 레슨 완료 화면 ---------- */
+  function showKiwiResult(snap, r) {
+    var l = snap.kiwi.lesson;
+    var doneN = kiwiDoneCount(), total = KLESSONS.length;
+    var title = r.perfect ? '완벽해요!' : r.acc >= 0.8 ? '레슨 완료!' : '끝까지 해냈어요!';
+    var emoji = r.perfect ? '🏆' : r.acc >= 0.8 ? '🎉' : '💪';
+    var next = kiwiNextAfter(l.id);
+
+    var h = '<div class="result-inner">';
+    h += '<div class="result-emoji">' + emoji + '</div>';
+    h += '<h1>' + esc(title) + '</h1>';
+    h += '<p class="sub">' + esc(l.emoji + ' ' + l.title) + ' · ' + Math.floor(r.duration / 60) + '분 ' + (r.duration % 60) + '초</p>';
+    h += '<div class="result-stats">';
+    h += '<div class="rs xp"><small>획득 XP</small><b>+' + r.xpEarned + '</b></div>';
+    h += '<div class="rs acc"><small>정답률</small><b>' + Math.round(r.acc * 100) + '%</b></div>';
+    h += '<div class="rs"><small>최고 콤보</small><b>' + (snap.bestCombo || 0) + '</b></div>';
+    h += '</div>';
+    h += '<p class="muted" style="font-size:12.5px;margin:-4px 0 16px">키위새 레슨 ' + doneN + '/' + total + ' 완료 · 이번 하트 ' + snap.hearts + '/5</p>';
+
+    if (l.phrases && l.phrases.length) {
+      h += '<div class="result-list"><h4>이 레슨에서 만든 문장</h4>';
+      l.phrases.forEach(function (p) {
+        h += '<div class="ri"><b style="color:#3c3c3c;font-size:13.5px;flex:1">' + esc(p.en) + ' <span class="muted" style="font-weight:700">' + esc(p.ko) + '</span></b>' +
+          starBtnHtml({ en: p.en, ko: p.ko, pron: '', src: '키위새 레슨' }) + '</div>';
+      });
+      h += '</div>';
+    }
+    if (r.misses.length) {
+      h += '<div class="result-list"><h4>틀린 문장 ' + r.misses.length + '개 · 복습 목록에 담았어요</h4>';
+      r.misses.slice(0, 4).forEach(function (m) {
+        h += '<div class="ri"><b>✕</b><span>' + esc(m.text) + '</span></div>';
+      });
+      h += '</div>';
+    }
+
+    h += '<div style="display:grid;gap:10px">';
+    if (l.track === 'k72') {
+      h += '<button class="btn btn-sky btn-block" id="kwPingpong">🎬 이 주제로 핑퐁 대화</button>';
+      h += '<button class="btn btn-ghost btn-block" id="kwMission">📋 통화 미션 복사</button>';
+    }
+    h += '<button class="btn btn-soft btn-block" id="kwSave">★ 이 레슨 표현 담기</button>';
+    if (next) h += '<button class="btn btn-primary btn-block" id="kwNext">▶ 다음 레슨 · ' + esc(next.title) + '</button>';
+    h += '<div class="drill-btn-row"><button class="btn btn-ghost btn-sm" id="kwAgain" style="flex:1">🔁 다시 풀기</button>' +
+      '<button class="btn btn-ghost btn-sm" id="kwTrack" style="flex:1">🎮 레슨 목록</button></div>';
+    h += '<button class="btn btn-ghost btn-block" id="resultHome">홈으로</button>';
+    h += '</div></div>';
+
+    var box = $('#result');
+    box.innerHTML = h;
+    box.classList.remove('hidden');
+    $('#lesson').classList.add('hidden');
+    document.body.style.overflow = 'hidden';
+
+    var closeBox = function () {
+      box.classList.add('hidden');
+      document.body.style.overflow = '';
+    };
+    $('#resultHome').addEventListener('click', function () {
+      closeBox();
+      switchTab('home');
+      refreshHud();
+    });
+    var nn = $('#kwNext');
+    if (nn) nn.addEventListener('click', function () { closeBox(); startKiwiLesson(next.id); });
+    $('#kwAgain').addEventListener('click', function () { closeBox(); startKiwiLesson(l.id); });
+    $('#kwTrack').addEventListener('click', function () { closeBox(); openDrill('ktrack'); });
+    $('#kwSave').addEventListener('click', function () {
+      var n = 0;
+      (l.phrases || []).forEach(function (p) {
+        if (!isBookmarked(p.en)) { toggleBookmark({ en: p.en, ko: p.ko, pron: '', src: '키위새 레슨' }); n++; }
+        syncStars(p.en, isBookmarked(p.en));
+      });
+      Sound.correct();
+      toast(n ? n + '문장을 표현집에 담았어요 ★ 내일 첫 복습이 올라와요' : '이미 표현집에 담긴 문장이에요 ★');
+    });
+    var pp = $('#kwPingpong');
+    if (pp) pp.addEventListener('click', function () {
+      closeBox();
+      openDrill('k72');
+      startKdlg(l.ref);
+    });
+    var ms = $('#kwMission');
+    if (ms) ms.addEventListener('click', function () {
+      var theme = k72Theme(l.ref);
+      if (!theme) return;
+      copyText(kiwiMission(theme).text).then(function (ok) {
+        toast(ok ? '통화 미션을 복사했어요. AI 비서에게 붙여넣고 지금 전화 걸어 달라고 해 보세요!' : '복사에 실패했어요.');
+      });
+    });
+  }
+
   /* ---------- ① 문장 빌드업 ---------- */
   function renderBuildup() {
     if (Drill.view === 'list') return renderBuildupList();
@@ -3686,17 +3965,21 @@
     drillHeader('🥝 문장 빌드업', '세트 ' + BUP.length + '개 · ' + steps + '단계', '');
     var h = '<div class="drill-choose">';
     h += '<h2>주어 동사 하나에서 긴 문장까지</h2>';
-    h += '<p class="drill-lead">짧은 <b>뼈대</b>에 덩어리를 하나씩 붙여요. 번역이 아니라 <b>자리</b>로 익히니, 처음 보는 상황에서도 입에서 나옵니다.</p>';
-    BUP.forEach(function (s) {
-      var rec = k.buildup[s.id];
-      var done = rec && rec.done;
-      h += '<button class="pat-card bup-card" data-bup="' + esc(s.id) + '">';
+    h += '<p class="drill-lead">짧은 <b>뼈대</b>에 덩어리를 하나씩 붙여요. 레슨은 듣기 → 조립 → 빈칸 → 완성 문장 조립 → 따라 말하기 → 상황 선택으로 한 문제씩 진행돼요.</p>';
+    h += '<button class="btn btn-primary btn-block" data-kq-next="bup" style="margin:0 0 12px">🎮 레슨으로 풀기 · ' + kiwiDoneCount('bup') + '/' + BUP.length + '</button>';
+    BUP.forEach(function (s, i) {
+      var lid = 'kwb-' + s.id;
+      var on = kiwiLessonDone(lid);
+      h += '<div class="kq-item">';
+      h += '<button class="pat-card bup-card" data-kq="' + esc(lid) + '">';
       h += '<span class="pat-emoji">' + s.emoji + '</span>';
-      h += '<span class="pat-body"><b class="pat-frame">' + esc(s.title) + '</b><small>' + esc(s.scene) + '</small></span>';
-      h += '<span class="pat-meta' + (done ? ' done' : '') + '">' + (done ? '완료' : '4단계') + '</span>';
+      h += '<span class="pat-body"><b class="pat-frame">' + (i + 1) + '. ' + esc(s.title) + '</b><small>' + esc(s.scene) + '</small></span>';
+      h += '<span class="pat-meta' + (on ? ' done' : '') + '">' + (on ? '⭐ 완료' : '레슨') + '</span>';
       h += '</button>';
+      h += '<button class="kq-view" data-bup="' + esc(s.id) + '" aria-label="이 세트를 단계별로 읽기">📖</button>';
+      h += '</div>';
     });
-    h += '<p class="drill-note">💡 단계마다 10초 반응으로 소리 내어 말하고, 마지막 문장은 ★로 표현집에 담아 두세요.</p>';
+    h += '<p class="drill-note">💡 카드를 누르면 듀오링고식 레슨, 📖을 누르면 예전처럼 단계별로 읽고 10초 말하기를 할 수 있어요.</p>';
     h += '</div>';
     $('#drillBody').innerHTML = h;
     $('#drillFoot').innerHTML = '';
@@ -3892,16 +4175,21 @@
     drillHeader('💡 뉘앙스 이미지', NUA.length + '장 · 그림으로 이해', '');
     var h = '<div class="drill-choose">';
     h += '<h2>외우지 말고 그림으로</h2>';
-    h += '<p class="drill-lead">한국어 1:1 번역이 어긋나는 자리만 모았어요. 두 표현의 <b>그림 차이</b>를 보고 나면 어느 쪽을 쓸지 몸이 먼저 압니다.</p>';
+    h += '<p class="drill-lead">한국어 1:1 번역이 어긋나는 자리만 모았어요. 카드를 누르면 <b>그림 고르기 → 빈칸 → 조립 → 따라 말하기</b> 4문항 레슨이 열립니다.</p>';
+    h += '<button class="btn btn-primary btn-block" data-kq-next="nua" style="margin:0 0 12px">🎮 레슨으로 풀기 · ' + kiwiDoneCount('nua') + '/' + NUA.length + '</button>';
     NUA.forEach(function (c, i) {
-      var seen = !!k.nuance[c.id];
-      h += '<button class="pat-card nua-card" data-nua="' + esc(c.id) + '">';
+      var lid = 'kwn-' + c.id;
+      var on = kiwiLessonDone(lid);
+      h += '<div class="kq-item">';
+      h += '<button class="pat-card nua-card" data-kq="' + esc(lid) + '">';
       h += '<span class="pat-emoji">' + c.emoji + '</span>';
-      h += '<span class="pat-body"><b class="pat-frame">' + esc(c.title) + '</b><small>' + esc(c.a.en) + ' ↔ ' + esc(c.b.en) + '</small></span>';
-      h += '<span class="pat-meta' + (seen ? ' done' : '') + '">' + (i + 1) + '/' + NUA.length + '</span>';
+      h += '<span class="pat-body"><b class="pat-frame">' + (i + 1) + '. ' + esc(c.title) + '</b><small>' + esc(c.a.en) + ' ↔ ' + esc(c.b.en) + '</small></span>';
+      h += '<span class="pat-meta' + (on ? ' done' : '') + '">' + (on ? '⭐ 완료' : '레슨') + '</span>';
       h += '</button>';
+      h += '<button class="kq-view" data-nua="' + esc(c.id) + '" aria-label="이 카드를 크게 보며 읽기">📖</button>';
+      h += '</div>';
     });
-    h += '<p class="drill-note">💡 말문이 막힐 때 떠올릴 그림을 하나씩만 정해 두세요.</p>';
+    h += '<p class="drill-note">💡 말문이 막힐 때 떠올릴 그림을 하나씩만 정해 두세요. 📖은 두 표현을 크게 보며 읽는 화면이에요.</p>';
     h += '</div>';
     $('#drillBody').innerHTML = h;
     $('#drillFoot').innerHTML = '';
@@ -4077,7 +4365,8 @@
       h += '<button class="pat-card k72-card" data-k72="' + esc(t.id) + '">';
       h += '<span class="pat-emoji">' + t.emoji + '</span>';
       h += '<span class="pat-body"><b class="pat-frame">' + esc(t.title) + '</b><small>' + esc(t.desc) + '</small></span>';
-      h += '<span class="pat-meta' + (rec && rec.done ? ' done' : '') + '">' + (rec && rec.done ? '대화 완료' : t.items.length + '문장') + '</span>';
+      h += '<span class="pat-meta' + (rec && rec.done ? ' done' : '') + '">' +
+        (rec && rec.done ? '대화 완료' : kiwiLessonDone('kwk-' + t.id) ? '⭐ 레슨 완료' : '레슨 + ' + t.items.length + '문장') + '</span>';
       h += '</button>';
     });
     h += '<p class="drill-note">💡 문장을 눌러도 소리가 나요. 외우지 말고 한 문장씩 입에 붙여 보세요.</p>';
@@ -4110,12 +4399,14 @@
     h += '<p class="drill-note">영상 위치: ' + esc(t.items[0].time) + ' ~ ' + esc(t.items[t.items.length - 1].time) + ' · 원문은 유튜브 영어 키위새 영상에서 확인할 수 있어요.</p>';
     h += '</div>';
     $('#drillBody').innerHTML = h;
-    var f = '<div class="drill-foot-inner"><button class="btn btn-primary btn-block" id="kdStart">🎬 이 주제로 핑퐁 대화</button>';
+    var f = '<div class="drill-foot-inner"><button class="btn btn-primary btn-block" id="kqLesson">🎮 이 주제 레슨 ' + (kiwiLessonDone('kwk-' + t.id) ? '다시 풀기' : '시작') + '</button>';
+    f += '<button class="btn btn-sky btn-block" id="kdStart">🎬 이 주제로 핑퐁 대화</button>';
     f += '<div class="drill-btn-row"><button class="btn btn-ghost btn-sm" id="k72Mission">📋 전화 미션 복사</button>' +
       issueLinkHtml(kiwiMission(t), 'btn-ghost btn-sm', '📌 이슈로 보내기') + '</div>';
     f += '<div class="drill-btn-row"><button class="btn btn-ghost btn-sm" id="k72Back">← 주제 목록</button>' +
       '<button class="btn btn-ghost btn-sm" id="drillHome">홈으로</button></div></div>';
     $('#drillFoot').innerHTML = f;
+    $('#kqLesson').addEventListener('click', function () { startKiwiLesson('kwk-' + t.id); });
     $('#kdStart').addEventListener('click', function () { startKdlg(t.id); });
     $('#k72Mission').addEventListener('click', function () {
       var m = kiwiMission(t);
@@ -4455,6 +4746,19 @@
       openDrill(dv.getAttribute('data-drill'));
       return;
     }
+    var kq = e.target.closest('[data-kq]');
+    if (kq) {
+      e.preventDefault();
+      startKiwiLesson(kq.getAttribute('data-kq'));
+      return;
+    }
+    var kqn = e.target.closest('[data-kq-next]');
+    if (kqn) {
+      e.preventDefault();
+      var nx = kiwiNextIn(kqn.getAttribute('data-kq-next'));
+      if (nx) startKiwiLesson(nx.id);
+      return;
+    }
     var iss = e.target.closest('#drill [data-call-issue]');
     if (iss) {
       toast('GitHub 이슈 화면이 열렸어요. [Create]를 누르면 시중이가 확인합니다.');
@@ -4530,6 +4834,9 @@
     selftalk: SELF,
     kiwi72: K72,
     kiwiMission: kiwiMission,
+    kiwiLessons: function () { return KLESSONS; },
+    startKiwiLesson: startKiwiLesson,
+    kiwiDone: kiwiDoneCount,
     dueList: dueList,
     dueCount: dueCount,
     bookmarkList: bookmarkList,

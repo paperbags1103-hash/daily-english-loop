@@ -1462,3 +1462,79 @@ a.btn { text-decoration: none; }
   .bd-card { padding: 13px 13px 11px; }
   .bd-scene b { font-size: 12.5px; }
 }
+
+/* =========================================================
+   키위새 듀오링고 레슨 (v2.3.0)
+   홈 CTA · 레슨 목록 행 · 레슨 트랙
+   ======================================================= */
+
+.kiwi-cta {
+  display: flex; align-items: center; gap: 12px;
+  width: 100%; text-align: left;
+  padding: 14px 16px; margin: 0 0 10px;
+  border: 2px solid #c8eaae; border-radius: 16px;
+  background: linear-gradient(180deg, #f4ffec, #fff 78%);
+  box-shadow: 0 3px 0 #cfeab8;
+  transition: transform .07s ease;
+}
+.kiwi-cta:active { transform: translateY(2px); }
+.kiwi-cta .kc-emoji { font-size: 27px; flex: none; }
+.kiwi-cta .kc-text { flex: 1; min-width: 0; }
+.kiwi-cta .kc-text b { display: block; font-size: 15px; letter-spacing: -.2px; }
+.kiwi-cta .kc-text small { display: block; margin-top: 2px; font-size: 11.5px; font-weight: 800; color: var(--muted); }
+.kiwi-cta .kc-go {
+  flex: none; font-size: 12px; font-weight: 900; color: #fff;
+  background: var(--green); padding: 7px 11px; border-radius: 999px;
+  box-shadow: 0 3px 0 var(--green-dark);
+}
+
+/* 레슨 목록: 카드를 누르면 레슨, 📖을 누르면 예전 읽기 화면 */
+.kq-item { display: flex; align-items: stretch; gap: 8px; margin-bottom: 10px; }
+.kq-item .pat-card { margin-bottom: 0; flex: 1; min-width: 0; }
+.kq-view {
+  flex: none; width: 46px;
+  border: 2px solid var(--line); border-radius: 16px; background: #fff;
+  font-size: 17px; box-shadow: var(--shadow);
+}
+.kq-view:active { transform: translateY(2px); }
+
+/* 레슨 트랙 */
+.kt-total { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; }
+.kt-total .lbar { flex: 1; }
+.kt-total b { font-size: 13px; color: var(--ink-2); }
+.kt-track {
+  border: 2px solid var(--line); border-radius: 18px; padding: 14px;
+  margin-bottom: 14px; background: #fff; box-shadow: var(--shadow);
+}
+.kt-track .lbar { margin: 10px 0 12px; }
+.kt-head { display: flex; align-items: center; gap: 10px; }
+.kt-head .kt-emoji { font-size: 24px; flex: none; }
+.kt-head div { flex: 1; min-width: 0; }
+.kt-head b { display: block; font-size: 15px; }
+.kt-head small { display: block; font-size: 11.5px; font-weight: 800; color: var(--muted); }
+.kt-count {
+  flex: none; font-style: normal; font-size: 11.5px; font-weight: 900;
+  padding: 4px 9px; border-radius: 999px; background: var(--bg-soft); color: var(--ink-2);
+}
+.kt-count.done { background: var(--green-soft); color: var(--green-dark); }
+.kt-list { display: grid; gap: 8px; }
+.kt-row {
+  display: flex; align-items: center; gap: 10px; width: 100%; text-align: left;
+  padding: 11px 12px; border: 2px solid var(--line-2); border-radius: 14px; background: #fff;
+  transition: transform .07s ease;
+}
+.kt-row:active { transform: translateY(1px); }
+.kt-row.done { border-color: #d7f0c4; background: #fbfff6; }
+.kt-ico { flex: none; width: 30px; text-align: center; font-size: 19px; }
+.kt-body { flex: 1; min-width: 0; }
+.kt-body b { display: block; font-size: 13.5px; line-height: 1.35; }
+.kt-body small { display: block; margin-top: 2px; font-size: 11.5px; font-weight: 800; color: var(--muted); }
+.kt-go { flex: none; font-size: 11.5px; font-weight: 900; color: var(--green-dark); }
+.kt-track[data-color="nua"] .kt-go { color: #a97c00; }
+.kt-track[data-color="k72"] .kt-go { color: #8a4fc7; }
+
+@media (max-width: 420px) {
+  .kq-view { width: 42px; }
+  .kiwi-cta { padding: 12px 13px; gap: 10px; }
+  .kiwi-cta .kc-text b { font-size: 14px; }
+}
