@@ -1573,6 +1573,18 @@ a.btn { text-decoration: none; }
 .kt-go { flex: none; font-size: 11.5px; font-weight: 900; color: var(--green-dark); }
 .kt-track[data-color="nua"] .kt-go { color: #a97c00; }
 .kt-track[data-color="k72"] .kt-go { color: #8a4fc7; }
+.kt-track[data-color="pop"] .kt-go { color: #7a5af8; }
+
+/* 🎵 팝송 레슨 — 레슨 버튼과 유튜브 듣기 링크를 나란히 */
+.kt-row-wrap { display: flex; align-items: stretch; gap: 8px; }
+.kt-row-wrap .kt-row { flex: 1; min-width: 0; }
+.kt-yt {
+  flex: none; width: 44px; display: flex; align-items: center; justify-content: center;
+  border: 2px solid var(--line-2); border-radius: 14px; background: #fff;
+  font-size: 18px; text-decoration: none; box-shadow: var(--shadow);
+}
+.kt-yt:active { transform: translateY(1px); }
+.kt-track[data-color="pop"] { border-color: #e4dcff; }
 
 @media (max-width: 420px) {
   .kq-view { width: 42px; }

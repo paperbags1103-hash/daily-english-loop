@@ -2,8 +2,8 @@
 """Daily Lingo 콘텐츠 자동 검증.
 
 검사 항목
- 1. 문항 수 (정규 216 + 패턴 90 + 연음 30 + 시나리오 45턴+ + 워밍업 30 + 빌드업 52 + 72문장 73)
- 2. 모든 ID 유일성 (유닛·레슨·패턴·연음·시나리오·워밍업·빌드업·뉘앙스·72문장 주제)
+ 1. 문항 수 (정규 216 + 패턴 90 + 연음 30 + 시나리오 45턴+ + 워밍업 30 + 빌드업 52 + 72문장 73 + 키위레슨 179 + 버튼업레슨 192 + 팝송레슨 120)
+ 2. 모든 ID 유일성 (유닛·레슨·패턴·연음·시나리오·워밍업·빌드업·뉘앙스·72문장 주제·키위·버튼업·팝송 레슨)
  3. 빈 필드·형식 오류·정답 범위
  4. 중복 문장(정규화 후 완전 일치)
  5. 개인 식별 정보 문자열(해시 차단 목록 + 전화번호·이메일·핸들 형식 검사)
@@ -49,7 +49,10 @@ EXPECT = {
     'buttonup_units': 6,
     'buttonup_lessons': 32,
     'buttonup_questions': 192,
-    'total': 909,
+    'pop_units': 5,
+    'pop_lessons': 20,
+    'pop_questions': 120,
+    'total': 1029,
 }
 
 # 개인 식별 정보 차단 목록.
@@ -174,12 +177,15 @@ def main():
     kiwi_lessons = kw_store['KIWI_LESSONS']
     bu_store = load(os.path.join(ROOT, 'buttonup-lessons.js'), ['BUTTONUP_UNITS', 'BUTTONUP_LESSONS'])
     bu_units, bu_lessons = bu_store['BUTTONUP_UNITS'], bu_store['BUTTONUP_LESSONS']
+    pop_store = load(os.path.join(ROOT, 'pop-lessons.js'), ['POP_UNITS', 'POP_LESSONS'])
+    pop_units, pop_lessons = pop_store['POP_UNITS'], pop_store['POP_LESSONS']
+    n_pq = sum(len(l['questions']) for l in pop_lessons)
     n_bq = sum(len(l['questions']) for l in bu_lessons)
     n_kq = sum(len(l['questions']) for l in kiwi_lessons)
     n_kb = sum(1 for l in kiwi_lessons if l['track'] == 'bup')
     n_kn = sum(1 for l in kiwi_lessons if l['track'] == 'nua')
     n_kk = sum(1 for l in kiwi_lessons if l['track'] == 'k72')
-    total = n_q + n_pi + len(linking) + n_turn + n_wi + n_build + len(k72_items) + n_kq + n_bq
+    total = n_q + n_pi + len(linking) + n_turn + n_wi + n_build + len(k72_items) + n_kq + n_bq + n_pq
     counts = {
         'units': len(units), 'lessons': n_l, 'curriculum': n_q,
         'patterns': len(patterns), 'pattern_items': n_pi,
@@ -192,6 +198,8 @@ def main():
         'kiwi_nua_lessons': n_kn, 'kiwi_k72_lessons': n_kk, 'kiwi_questions': n_kq,
         'buttonup_units': len(bu_units), 'buttonup_lessons': len(bu_lessons),
         'buttonup_questions': n_bq,
+        'pop_units': len(pop_units), 'pop_lessons': len(pop_lessons),
+        'pop_questions': n_pq,
         'total': total,
     }
     at_least = {'total', 'scenario_turns'}
@@ -235,6 +243,10 @@ def main():
         add_id(u.get('id'), 'buttonup unit')
     for l in bu_lessons:
         add_id(l.get('id'), 'buttonup lesson')
+    for u in pop_units:
+        add_id(u.get('id'), 'pop unit')
+    for l in pop_lessons:
+        add_id(l.get('id'), 'pop lesson')
 
     # 3. structure / empty fields
     def non_empty(val, where, minlen=1):
@@ -568,6 +580,85 @@ def main():
         if u.get('id') not in used_units:
             err('buttonup unit %s: 레슨이 하나도 없음' % u.get('id'))
 
+    # --- 🎵 팝송으로 배우는 영어 레슨 (pop-lessons.js) ---
+    pop_unit_ids = {u.get('id') for u in pop_units}
+    for u in pop_units:
+        uid = 'pop unit %s' % u.get('id')
+        for k in ('emoji', 'title', 'desc'):
+            non_empty(u.get(k), uid + '.' + k)
+    pop_used_units = set()
+    for l in pop_lessons:
+        lid = 'pop lesson %s' % l.get('id')
+        if l.get('track') != 'pop':
+            err('%s: track 값이 pop이 아님 (%r)' % (lid, l.get('track')))
+        if l.get('unit') not in pop_unit_ids:
+            err('%s: 알 수 없는 unit %r' % (lid, l.get('unit')))
+        pop_used_units.add(l.get('unit'))
+        for k in ('ref', 'emoji', 'title', 'artist', 'focus', 'meaning', 'sub', 'desc', 'tip', 'pron', 'video'):
+            non_empty(l.get(k), lid + '.' + k)
+        year = l.get('year')
+        if not isinstance(year, int) or not 1950 <= year <= 2030:
+            err('%s: year 값이 이상함 (%r)' % (lid, year))
+        video = str(l.get('video') or '')
+        if not video.startswith('https://www.youtube.com/results?search_query='):
+            err('%s: 유튜브 검색 링크 형식이 아님 (%r)' % (lid, video))
+        if ' ' in video:
+            err('%s: 유튜브 링크에 공백이 있음' % lid)
+        phrases = l.get('phrases') or []
+        if len(phrases) != 3:
+            err('%s: 핵심 가사 %d줄 (3줄이어야 함)' % (lid, len(phrases)))
+        for i, p in enumerate(phrases):
+            non_empty(p.get('en'), '%s.phrases[%d].en' % (lid, i))
+            non_empty(p.get('ko'), '%s.phrases[%d].ko' % (lid, i))
+        qs = l.get('questions') or []
+        if len(qs) != 6:
+            err('%s: 문항 %d개 (6개여야 함)' % (lid, len(qs)))
+        got_types = [q.get('type') for q in qs]
+        for need in ('listen', 'assemble', 'blank', 'shadow', 'choice'):
+            if need not in got_types:
+                err('%s: %s 유형 문항이 없음' % (lid, need))
+        for i, q in enumerate(qs):
+            where = '%s.questions[%d]' % (lid, i)
+            t = q.get('type')
+            if t not in TYPES:
+                err('%s: 알 수 없는 type %r' % (where, t))
+                continue
+            if t == 'assemble':
+                for k in ('ko', 'en'):
+                    non_empty(q.get(k), where + '.' + k)
+            elif t == 'shadow':
+                for k in ('en', 'ko'):
+                    non_empty(q.get(k), where + '.' + k)
+            elif t in ('choice', 'blank', 'listen'):
+                opts = q.get('options') or []
+                if len(opts) != 4:
+                    err('%s: 보기 %d개 (4개 필요)' % (where, len(opts)))
+                if len({str(o).lower().strip() for o in opts}) != len(opts):
+                    err('%s: 보기가 중복됨' % where)
+                a = q.get('answer')
+                if not isinstance(a, int) or not 0 <= a < len(opts):
+                    err('%s: answer 범위 오류 %r' % (where, a))
+                if t == 'choice':
+                    non_empty(q.get('prompt'), where + '.prompt')
+                    non_empty(q.get('explain'), where + '.explain')
+                elif t == 'blank':
+                    non_empty(q.get('sentence'), where + '.sentence')
+                    non_empty(q.get('ko'), where + '.ko')
+                    if '___' not in str(q.get('sentence', '')):
+                        err('%s: 빈칸(___ ) 없음' % where)
+                    elif isinstance(a, int) and 0 <= a < len(opts):
+                        filled = str(q['sentence']).replace('___', str(opts[a]), 1)
+                        if '  ' in filled:
+                            err('%s: 빈칸에 정답을 넣으면 이중 공백' % where)
+                else:
+                    non_empty(q.get('en'), where + '.en')
+                    non_empty(q.get('ko'), where + '.ko')
+                    if isinstance(a, int) and 0 <= a < len(opts) and opts[a] != q.get('en'):
+                        err('%s: listen 정답 보기와 en이 다름' % where)
+    for u in pop_units:
+        if u.get('id') not in pop_used_units:
+            err('pop unit %s: 레슨이 하나도 없음' % u.get('id'))
+
     # 4. duplicate sentences
     #  - 같은 모음(정규 커리큘럼·패턴·연음·워밍업·시나리오) 안에서의 완전 중복만 경고
     #  - 모음 사이의 재사용(레슨 표현 → 워밍업/시나리오/패턴)은 반복 학습 설계상 의도된 것이라 정보로만 집계
@@ -636,6 +727,9 @@ def main():
     for l in bu_lessons:
         for i, q in enumerate(l['questions']):
             add_kiwi(q, '%s[%d]' % (l['id'], i), l['id'])
+    for l in pop_lessons:
+        for i, q in enumerate(l['questions']):
+            add_kiwi(q, '%s[%d]' % (l['id'], i), l['id'])
 
     recycle = sum(1 for k in warm if k in cur_ph or k in cur_q)
     recycle += sum(1 for k in pat if k in cur_ph or k in cur_q)
@@ -663,6 +757,8 @@ def main():
     collect(kiwi_lessons, 'KIWI_LESSONS')
     collect(bu_units, 'BUTTONUP_UNITS')
     collect(bu_lessons, 'BUTTONUP_LESSONS')
+    collect(pop_units, 'POP_UNITS')
+    collect(pop_lessons, 'POP_LESSONS')
     for path, val in corpus:
         for token in PII_TOKEN_RE.findall(val):
             if pii_hash(token) in PII_HASHES:
@@ -703,8 +799,8 @@ def main():
     # report
     print('Daily Lingo 콘텐츠 검증')
     print(json.dumps(counts, ensure_ascii=False, indent=2))
-    print('정규 %d + 패턴 %d + 연음 %d + 시나리오 %d턴 + 워밍업 %d + 빌드업 %d + 72문장 %d + 키위레슨 %d + 버튼업레슨 %d = %d문항'
-          % (n_q, n_pi, len(linking), n_turn, n_wi, n_build, len(k72_items), n_kq, n_bq, total))
+    print('정규 %d + 패턴 %d + 연음 %d + 시나리오 %d턴 + 워밍업 %d + 빌드업 %d + 72문장 %d + 키위레슨 %d + 버튼업레슨 %d + 팝송레슨 %d = %d문항'
+          % (n_q, n_pi, len(linking), n_turn, n_wi, n_build, len(k72_items), n_kq, n_bq, n_pq, total))
     print('\n모음 간 재사용(의도된 반복): %d문장' % recycle)
     print('오류 %d건 / 경고 %d건' % (len(errors), len(warnings)))
     for e in errors:
