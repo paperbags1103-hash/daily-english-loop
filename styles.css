@@ -475,12 +475,30 @@ textarea.io:focus { outline: none; border-color: var(--sky); background: #fff; }
 .io-msg.err { color: var(--red-dark); }
 .btn-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
 .imported-row {
-  display: flex; align-items: center; gap: 10px;
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
   padding: 10px 12px; border: 2px solid var(--line-2); border-radius: 12px;
   margin-top: 8px; font-size: 13px; font-weight: 900;
 }
 .imported-row small { color: var(--muted); font-weight: 800; }
-.imported-row button { margin-left: auto; }
+.imported-row .ir-emoji { flex: 0 0 auto; }
+.imported-row .ir-title { flex: 1 1 140px; min-width: 0; }
+.imported-row .ir-actions { margin-left: auto; display: flex; align-items: center; gap: 6px; flex: 0 0 auto; }
+.imported-row .ir-actions .btn { margin-left: 0; white-space: nowrap; }
+
+/* 적용 직후 [지금 바로 풀기] 안내 */
+.import-cta { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 0 0 4px; }
+.import-cta:empty { display: none; }
+.import-cta .btn { flex: 0 0 auto; }
+.import-cta-hint { flex: 1 1 180px; font-size: 11.5px; font-weight: 800; color: var(--muted); line-height: 1.45; }
+
+@media (max-width: 480px) {
+  .imported-row { align-items: flex-start; row-gap: 8px; }
+  .imported-row .ir-title { flex: 1 1 auto; padding-top: 2px; line-height: 1.35; }
+  .imported-row .ir-actions { flex: 1 1 100%; margin-left: 0; justify-content: flex-end; }
+  .imported-row .ir-actions .btn { flex: 0 0 auto; }
+  .import-cta .btn { flex: 1 1 100%; }
+  .import-cta-hint { flex: 1 1 100%; }
+}
 
 /* ---------- 10초 반응 워밍업 ---------- */
 .wu-banner { margin-bottom: 14px; border-color: #ccf0df; background: linear-gradient(180deg, #f2fff6, #fff 70%); }

@@ -8,7 +8,7 @@
   /* =========================================================
    * 0. utils
    * ======================================================= */
-  var APP_VERSION = '2.3.3';
+  var APP_VERSION = '2.3.4';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -1940,9 +1940,10 @@
     html += '<button class="btn btn-ghost btn-sm" id="copyJson">JSON 복사</button></div></div>';
 
     html += '<div class="card ai-card"><div class="ai-head"><div class="ai-num">3</div><div>';
-    html += '<h3>맞춤 레슨 JSON 불러오기</h3><p class="ai-sub">AI가 만들어 준 레슨 JSON을 붙여넣고 적용하면, 재배포 없이 새 유닛이 학습 트리에 추가돼요.</p></div></div>';
+    html += '<h3>맞춤 레슨 JSON 불러오기</h3><p class="ai-sub">AI가 만들어 준 레슨 JSON을 붙여넣고 적용하면, 재배포 없이 새 유닛이 학습 트리에 추가돼요. 목록에서 <b>[바로 풀기]</b>를 누르면 이 화면에서 바로 레슨이 시작돼요.</p></div></div>';
     html += '<textarea class="io" id="importArea" placeholder=\'{"unit":{"title":"Unit 13 · 나만의 레슨","lessons":[{"title":"레슨 이름","questions":[{"type":"assemble","ko":"한국어 문장","en":"English sentence"}]}]}}\'></textarea>';
     html += '<p class="io-msg" id="importMsg"></p>';
+    html += '<div class="import-cta" id="importCta"></div>';
     html += '<div class="btn-row"><button class="btn btn-primary btn-sm" id="applyImport">적용하기</button>';
     html += '<button class="btn btn-ghost btn-sm" id="copyTemplate">예시 템플릿 복사</button></div>';
     html += '<div id="importedList">' + importedListHtml() + '</div></div>';
@@ -1966,8 +1967,11 @@
     state.customUnits.forEach(function (u) {
       var qCount = 0;
       (u.lessons || []).forEach(function (l) { qCount += (l.questions || []).length; });
-      html += '<div class="imported-row"><span>' + esc(u.emoji || '✨') + '</span><span>' + esc(u.title) + ' <small>· ' + (u.lessons || []).length + '레슨 ' + qCount + '문항</small></span>';
-      html += '<button class="btn btn-danger btn-sm" data-del-unit="' + esc(u.id) + '">삭제</button></div>';
+      html += '<div class="imported-row"><span class="ir-emoji">' + esc(u.emoji || '✨') + '</span>';
+      html += '<span class="ir-title">' + esc(u.title) + ' <small>· ' + (u.lessons || []).length + '레슨 ' + qCount + '문항</small></span>';
+      html += '<span class="ir-actions">';
+      html += '<button class="btn btn-primary btn-sm" data-play-unit="' + esc(u.id) + '">▶ 바로 풀기</button>';
+      html += '<button class="btn btn-danger btn-sm" data-del-unit="' + esc(u.id) + '">삭제</button></span></div>';
     });
     html += '</div>';
     return html;
@@ -2012,11 +2016,13 @@
     $('#applyImport').addEventListener('click', function () {
       var raw = $('#importArea').value;
       var msg = $('#importMsg');
-      if (!raw.trim()) { msg.className = 'io-msg err'; msg.textContent = 'JSON을 붙여넣어 주세요.'; return; }
+      var cta = $('#importCta');
+      if (!raw.trim()) { msg.className = 'io-msg err'; msg.textContent = 'JSON을 붙여넣어 주세요.'; if (cta) cta.innerHTML = ''; return; }
       var res = validateUnitInput(raw);
       if (!res.ok) {
         msg.className = 'io-msg err';
         msg.textContent = '적용하지 못했어요. ' + res.errors.slice(0, 3).join(' ');
+        if (cta) cta.innerHTML = '';
         return;
       }
       state.customUnits = state.customUnits.filter(function (u) { return u.id !== res.unit.id; });
@@ -2025,12 +2031,16 @@
       msg.className = 'io-msg ok';
       msg.textContent = '적용 완료! ' + res.lessons + '개 레슨, ' + res.qCount + '문항이 학습 트리에 추가되었어요.' +
         (res.warnings.length ? ' (건너뛴 문항: ' + res.warnings.slice(0, 2).join(' ') + ')' : '');
+      if (cta) {
+        cta.innerHTML = '<button class="btn btn-primary btn-sm" data-play-unit="' + esc(res.unit.id) + '">▶ 지금 바로 풀기</button>' +
+          '<span class="import-cta-hint">첫 레슨부터 차례로 열려요. 홈 › ✨ 내 맞춤 레슨에서도 찾을 수 있어요.</span>';
+      }
       $('#importedList').innerHTML = importedListHtml();
-      bindDeleteUnit();
+      bindImportedActions();
       toast('맞춤 레슨을 추가했어요 ✨');
       refreshHud();
     });
-    bindDeleteUnit();
+    bindImportedActions();
 
     $('#exportBtn').addEventListener('click', function () {
       downloadText('daily-lingo-backup-' + dateKey() + '.json', JSON.stringify(state, null, 2));
@@ -2060,7 +2070,8 @@
     });
   }
 
-  function bindDeleteUnit() {
+  function bindImportedActions() {
+    bindPlayUnit();
     $$('[data-del-unit]').forEach(function (b) {
       b.addEventListener('click', function () {
         var id = b.getAttribute('data-del-unit');
@@ -2068,10 +2079,27 @@
         state.customUnits = state.customUnits.filter(function (u) { return u.id !== id; });
         saveState();
         $('#importedList').innerHTML = importedListHtml();
-        bindDeleteUnit();
+        bindImportedActions();
         toast('삭제했어요');
       });
     });
+  }
+
+  function bindPlayUnit() {
+    $$('[data-play-unit]').forEach(function (b) {
+      b.addEventListener('click', function () { playUnitNow(b.getAttribute('data-play-unit')); });
+    });
+  }
+
+  /* 맞춤 유닛의 첫 번째 미완료 레슨(모두 완료했으면 첫 레슨)을 바로 시작 */
+  function playUnitNow(unitId) {
+    var unit = null;
+    allUnits().forEach(function (u) { if (u.id === unitId) unit = u; });
+    if (!unit || !unit.lessons || !unit.lessons.length) { toast('이 맞춤 유닛에는 레슨이 없어요'); return; }
+    var lesson = null;
+    unit.lessons.forEach(function (l) { if (!lesson && !isDone(unit.id, l.id)) lesson = l; });
+    if (!lesson) lesson = unit.lessons[0];
+    startLesson(unit, lesson);
   }
 
   /* ---------- JSON validation ---------- */
