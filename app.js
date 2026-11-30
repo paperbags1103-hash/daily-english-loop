@@ -8,7 +8,7 @@
   /* =========================================================
    * 0. utils
    * ======================================================= */
-  var APP_VERSION = '2.3.1';
+  var APP_VERSION = '2.3.2';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -854,8 +854,11 @@
       }).join('');
     } else if (q.type === 'blank') {
       var parts = String(q.sentence).split('___');
+      /* 빈칸 뒤가 마침표뿐이면(문장 끝 빈칸) 간격을 붙여 'Sauce ____.'처럼 읽히게 */
+      var tail = String(parts[1] || '');
+      var tight = /^[.,!?;:~ ]*$/.test(tail);
       body += '<div class="blank-sentence" id="blankSentence">' + esc(parts[0]) +
-        '<span class="blank-slot" id="blankSlot">?</span>' + esc(parts[1] || '') + '</div>';
+        '<span class="blank-slot' + (tight ? ' tight' : '') + '" id="blankSlot">?</span>' + esc(tail) + '</div>';
       if (q.ko) body += '<p class="q-ko">' + esc(q.ko) + '</p>';
       body += '<div style="margin-top:18px">' + q.options.map(function (o, i) {
         return '<button class="opt" data-opt="' + i + '">' + esc(o) + '</button>';
@@ -3739,7 +3742,7 @@
   }
 
   /* =========================================================
-   * 14-c. 🎮 듀오링고형 키위새 레슨 (v2.3.1)
+   * 14-c. 🎮 듀오링고형 키위새 레슨 (v2.3.2)
    *   kiwi-lessons.js(KLESSONS)를 본편과 같은 퀴즈 엔진으로 한 문제씩 풀어요.
    *   상단 진행 바 · 콤보 · 하트 · 즉시 피드백 · 오답 복습 · XP · 표현집 · 통화 미션
    * ======================================================= */

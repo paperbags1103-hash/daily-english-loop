@@ -668,6 +668,7 @@ textarea.io:focus { outline: none; border-color: var(--sky); background: #fff; }
   padding: 0 6px;
   margin: 0 4px;
 }
+.blank-slot.tight { margin-right: 0; }
 .blank-slot.filled { color: var(--ink); }
 .blank-slot.ok { border-color: var(--green); color: var(--green-dark); }
 .blank-slot.no { border-color: var(--red); color: var(--red-dark); }
