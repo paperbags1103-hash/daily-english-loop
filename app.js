@@ -4523,7 +4523,7 @@
     $('#kwSave').addEventListener('click', function () {
       var n = 0;
       (l.phrases || []).forEach(function (p) {
-        if (!isBookmarked(p.en)) { toggleBookmark({ en: p.en, ko: p.ko, pron: '', src: '키위새 레슨' }); n++; }
+        if (!isBookmarked(p.en)) { toggleBookmark({ en: p.en, ko: p.ko, pron: '', src: trackName }); n++; }
         syncStars(p.en, isBookmarked(p.en));
       });
       Sound.correct();
