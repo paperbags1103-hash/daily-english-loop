@@ -16,11 +16,9 @@
   (function () {
     var y = parseInt(new URLSearchParams(location.search).get('y') || '0', 10) || 0;
     var f = document.getElementById('frame');
-    if (y > 0) {
-      f.addEventListener('load', function () {
-        try { f.contentWindow.scrollTo(0, y); } catch (e) {}
-      });
-    }
+    function go() { try { f.contentWindow.scrollTo(0, y); } catch (e) {} }
+    f.addEventListener('load', go);
+    [200, 600, 1200, 2000].forEach(function (ms) { setTimeout(go, ms); });
   })();
 </script>
 </body>
