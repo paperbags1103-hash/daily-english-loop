@@ -8,7 +8,7 @@
   /* =========================================================
    * 0. utils
    * ======================================================= */
-  var APP_VERSION = '2.3.7';
+  var APP_VERSION = '2.4.0';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -106,7 +106,7 @@
       wrong: {},
       days: {},
       customUnits: [],
-      warmup: { runs: 0, fast: 0, lastSet: null },
+      warmup: { runs: 0, fast: 0, lastSet: null, seen: [] },
       drill: { patterns: {}, linking: {}, scenarios: {} },
       srs: {},
       call: { preps: 0, lastAt: 0, lastLesson: null, topicId: '', used: [] },
@@ -646,7 +646,7 @@
     var runs = c.preps ? '지금까지 ' + c.preps + '번 예열했어요. ' : '';
     return '<div class="card call-banner">' +
       '<div class="cb-ico">📞</div>' +
-      '<div class="cb-text"><b>전화 회화 시작</b><p>' + runs + '5분 입 풀기 + 10초 반응 워밍업 뒤에 「' + esc(m.label) + '」 미션으로 시중이가 전화를 걸어요.</p></div>' +
+      '<div class="cb-text"><b>전화 회화 시작</b><p>' + runs + '5분 입 풀기 + 8초 반응 워밍업 뒤에 「' + esc(m.label) + '」 미션으로 시중이가 전화를 걸어요.</p></div>' +
       '<button class="btn btn-sky btn-sm" data-call-start>시작</button></div>';
   }
 
@@ -1578,9 +1578,9 @@
 
     var html = '<div class="page-head"><h1>🎤 실전 섀도잉</h1><p>원어민 음성을 듣고 그대로 따라 말해 보세요. 마이크로 유사도까지 확인할 수 있어요.</p></div>';
     html += '<div class="card wu-banner"><div class="wu-banner-top"><span class="wu-banner-ico">⚡</span><div>';
-    html += '<b>통화 전 10초 반응 워밍업</b><p>한국어 상황을 보고 10초 안에 영어로 반응하는 5문장 세트예요. 입을 푼 뒤 통화 미션으로 바로 이어가세요.</p></div></div>';
+    html += '<b>통화 전 8초 반응 워밍업</b><p>한국어 상황을 보고 8초 안에 영어로 반응하는 5문장 세트예요. 열 때마다 아직 안 나온 문장과 오늘 통화 주제 표현을 새로 섞어 드려요.</p></div></div>';
     var wuStats = state.warmup || { runs: 0, fast: 0 };
-    html += '<div class="wu-banner-foot"><span class="wu-banner-stat">지금까지 ' + (wuStats.runs || 0) + '세트 · 10초 안에 반응 ' + (wuStats.fast || 0) + '문장</span>';
+    html += '<div class="wu-banner-foot"><span class="wu-banner-stat">지금까지 ' + (wuStats.runs || 0) + '세트 · 8초 안에 반응 ' + (wuStats.fast || 0) + '문장</span>';
     html += '<button class="btn btn-primary btn-sm" data-warmup="1">워밍업 시작</button></div></div>';
     html += '<div class="filter-row">';
     html += '<button class="chip-filter ' + (shadowFilter === 'all' ? 'active' : '') + '" data-filter="all">전체 ' + all.length + '</button>';
@@ -2069,7 +2069,7 @@
     html += '<div class="btn-row"><button class="btn btn-sky btn-sm" id="startCallPrep">📞 전화 회화 시작</button>';
     html += '<button class="btn btn-ghost btn-sm" id="copyCallMission">📋 미션 복사</button>';
     html += issueLinkHtml(mission, 'btn-ghost btn-sm', '📌 이슈로 보내기', 'callIssueLink');
-    html += '<button class="btn btn-ghost btn-sm" id="aiWarmupBtn">⚡ 10초 워밍업</button></div></div>';
+    html += '<button class="btn btn-ghost btn-sm" id="aiWarmupBtn">⚡ 8초 워밍업</button></div></div>';
 
     html += '<div class="card ai-card"><div class="ai-head"><div class="ai-num">2</div><div>';
     html += '<h3>오늘 학습·오답 리포트</h3><p class="ai-sub">복사해서 AI 비서에게 붙여넣으면 취약한 표현을 분석해 줘요.</p></div></div>';
@@ -2379,24 +2379,188 @@
   }
 
   /* =========================================================
-   * 12. 10초 반응 워밍업 (통화 전 입풀기)
+   * 12. 8초 반응 워밍업 (통화 전 입풀기)
    * ======================================================= */
-  var WARM_COUNTDOWN_SEC = 10;   /* 문장당 반응 시간(초) — 워밍업·전화 예열 공통 */
+  var WARM_COUNTDOWN_SEC = 8;    /* 문장당 반응 시간(초) — 워밍업·전화 예열 공통 */
+  var WARM_SET_SIZE = 5;         /* 워밍업 한 세트 문장 수 */
+  var WARM_TOPIC_SIZE = 2;       /* 오늘 통화 주제에서 함께 섞는 표현 수 */
   var Warmup = null;
 
   function warmupStats() {
     if (!state.warmup || typeof state.warmup !== 'object') state.warmup = { runs: 0, fast: 0, lastSet: null };
-    return state.warmup;
+    var st = state.warmup;
+    if (!Array.isArray(st.seen)) st.seen = [];
+    return st;
   }
 
-  function openWarmup() {
+  /* ---------- 워밍업 출제 엔진 ----------
+   * · 30문장 풀에서 '아직 안 나온 문장'을 먼저, 무작위로 섞어 뽑습니다.
+   * · 30문장을 한 바퀴 다 돌면 기록을 비우고 전체를 다시 섞어 순환해요.
+   * · 오늘 통화 주제(state.call.topicId)의 핵심 표현 2개를 함께 섞어
+   *   통화 직전 예열 효과를 냅니다. */
+  function shuffleInPlace(a) {
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+
+  function warmupItemOf(it, key, tag) {
+    return {
+      key: key,
+      ko: String(it.ko || ''),
+      en: String(it.en || ''),
+      pron: String(it.pron || ''),
+      tag: tag || '',
+      emoji: '⚡',
+      lead: '',
+    };
+  }
+
+  function warmupPool() {
+    var out = [];
+    WARMUP_SETS.forEach(function (s, si) {
+      (s.items || []).forEach(function (it, ii) {
+        if (!it || !nonEmpty(it.en)) return;
+        var item = warmupItemOf(it, (s.id || 'w' + si) + '#' + ii, s.title || '');
+        item.emoji = s.emoji || '⚡';
+        out.push(item);
+      });
+    });
+    return out;
+  }
+
+  function warmupThemePool(theme) {
+    if (!theme) return [];
+    return (theme.items || []).map(function (it, i) {
+      var item = warmupItemOf(it, (theme.id || 'w') + '#' + i, theme.title || '');
+      item.emoji = theme.emoji || '⚡';
+      return item;
+    }).filter(function (it) { return nonEmpty(it.en); });
+  }
+
+  /* 오늘 통화 주제의 핵심 표현을 워밍업 문항 형식으로 바꿉니다. */
+  function warmupTopicItems(topic, limit) {
+    if (!topic || !limit) return [];
+    var out = [], seen = {};
+    function add(p) {
+      if (!p || !nonEmpty(p.en)) return;
+      var k = normalize(p.en);
+      if (seen[k]) return;
+      seen[k] = 1;
+      out.push({
+        key: 'topic:' + k,
+        ko: String(p.ko || ''),
+        en: String(p.en),
+        pron: String(p.pron || ''),
+        tag: '오늘 주제',
+        emoji: '🎯',
+        lead: '🎯 오늘 통화 주제 표현이에요. 영어로 말해 보세요',
+      });
+    }
+    if (topic.kind === 'k72' && topic.theme) (topic.theme.items || []).forEach(add);
+    else if (topic.lesson) missionPhrases(topic.lesson).forEach(add);
+    return out.slice(0, limit);
+  }
+
+  /* 통화 주제를 소비하지 않고 엿봅니다(주제 순환에 영향 없음). */
+  function peekMissionTopic() {
+    var c = callStats();
+    var t = missionTopicById(c.topicId);
+    if (t) return t;
+    t = missionTopicById(seedMissionTopicId());
+    if (t) return t;
+    var list = missionTopicList();
+    return list.length ? list[0] : null;
+  }
+
+  /* 아직 안 나온 문장 먼저 + 이미 나온 문장 뒤, 각각 무작위 순서로. */
+  function warmupOrderedPool(exclude, poolArg) {
+    var st = warmupStats();
+    var pool = (poolArg && poolArg.length ? poolArg : warmupPool()).filter(function (it) {
+      return !(exclude && exclude[it.key]);
+    });
+    var seenMap = {};
+    st.seen.forEach(function (k) { seenMap[k] = 1; });
+    var fresh = pool.filter(function (it) { return !seenMap[it.key]; });
+    if (!fresh.length) {
+      /* 이 풀을 한 바퀴 다 돌았어요 — 이 풀의 기록을 비우고 전체를 다시 섞습니다. */
+      var drop = {};
+      pool.forEach(function (it) { drop[it.key] = 1; });
+      st.seen = st.seen.filter(function (k) { return !drop[k]; });
+      seenMap = {};
+      st.seen.forEach(function (k) { seenMap[k] = 1; });
+      fresh = pool.slice();
+    }
+    var old = pool.filter(function (it) { return !!seenMap[it.key]; });
+    shuffleInPlace(fresh);
+    shuffleInPlace(old);
+    return fresh.concat(old);
+  }
+
+  /* 한 세트를 뽑습니다. theme를 주면 그 테마 안에서, 없으면 오늘 주제 믹스로. */
+  function buildWarmupSet(opts) {
+    opts = opts || {};
+    var size = opts.size || WARM_SET_SIZE;
+    var theme = opts.theme || null;
+    var topic = (opts.topic === undefined) ? peekMissionTopic() : opts.topic;
+    var pool = theme ? warmupThemePool(theme) : warmupPool();
+    var picked = [], used = {};
+    var topicItems = theme ? [] : warmupTopicItems(topic, WARM_TOPIC_SIZE);
+    topicItems.forEach(function (it) {
+      if (picked.length >= WARM_TOPIC_SIZE || used[it.key]) return;
+      used[it.key] = 1;
+      picked.push(it);
+    });
+    var ordered = warmupOrderedPool(used, pool);
+    for (var i = 0; i < ordered.length && picked.length < size; i++) {
+      if (used[ordered[i].key]) continue;
+      used[ordered[i].key] = 1;
+      picked.push(ordered[i]);
+    }
+    shuffleInPlace(picked);
+    var title, emoji, intro;
+    if (theme) {
+      title = theme.title || '테마 워밍업';
+      emoji = theme.emoji || '⚡';
+      intro = theme.intro || '';
+    } else if (topicItems.length) {
+      emoji = '🎲';
+      title = '오늘 주제 믹스';
+      intro = '「' + (topic ? topic.short : '오늘 주제') + '」 표현 ' + topicItems.length + '개 + 새 상황 ' + Math.max(0, picked.length - topicItems.length) + '개';
+    } else {
+      emoji = '🎲';
+      title = '새 상황 랜덤';
+      intro = '아직 안 나온 새 상황 ' + picked.length + '개';
+    }
+    return {
+      id: theme ? ('theme:' + (theme.id || '')) : 'mix',
+      title: title,
+      emoji: emoji,
+      intro: intro,
+      topicId: topic ? topic.id : '',
+      items: picked,
+    };
+  }
+
+  /* 화면에 실제로 나온 문장을 '나온 문장'으로 기록합니다. */
+  function markWarmupSeen(item) {
+    if (!item || !item.key || item.key.indexOf('topic:') === 0) return;
+    var st = warmupStats();
+    if (st.seen.indexOf(item.key) !== -1) return;
+    st.seen.push(item.key);
+    if (st.seen.length > 120) st.seen = st.seen.slice(-120);
+    saveState();
+  }
+
+  /* themeIdx를 주지 않으면 오늘 주제 표현이 섞인 랜덤 세트로 바로 시작합니다. */
+  function openWarmup(themeIdx) {
     if (!WARMUP_SETS.length) { toast('워밍업 문장을 불러오지 못했어요.'); return; }
-    var idx = 0, st = warmupStats();
-    for (var i = 0; i < WARMUP_SETS.length; i++) if (WARMUP_SETS[i].id === st.lastSet) idx = i;
-    Warmup = { setIdx: idx, idx: 0, phase: 'choose', paused: false, remain: 10, elapsed: 0, fast: 0, hint: 0, timer: null, startedAt: 0, totalSec: 0 };
+    Warmup = { set: null, idx: 0, phase: 'count', paused: false, remain: WARM_COUNTDOWN_SEC, elapsed: 0, fast: 0, hint: 0, timer: null, startedAt: 0, totalSec: 0 };
     $('#warmup').classList.remove('hidden');
     document.body.style.overflow = 'hidden';
-    renderWarmup();
+    beginWarmupSet(typeof themeIdx === 'number' ? themeIdx : -1);
   }
 
   function closeWarmup() {
@@ -2413,17 +2577,20 @@
   }
 
   function warmupItem() {
-    if (!Warmup) return null;
-    var set = WARMUP_SETS[Warmup.setIdx];
-    return set ? (set.items[Warmup.idx] || null) : null;
+    if (!Warmup || !Warmup.set) return null;
+    return Warmup.set.items[Warmup.idx] || null;
   }
 
-  function beginWarmupSet(setIdx) {
+  function beginWarmupSet(themeIdx) {
     if (!Warmup) return;
-    Warmup.setIdx = setIdx;
+    var theme = (themeIdx >= 0 && WARMUP_SETS[themeIdx]) ? WARMUP_SETS[themeIdx] : null;
+    Warmup.set = buildWarmupSet({ theme: theme });
     Warmup.idx = 0;
     Warmup.fast = 0;
+    Warmup.hint = 0;
+    Warmup.phase = 'count';
     Warmup.startedAt = Date.now();
+    if (!Warmup.set.items.length) { Warmup.set = null; Warmup.phase = 'choose'; renderWarmup(); return; }
     startWarmupItem();
   }
 
@@ -2433,9 +2600,10 @@
     stopWarmupClock();
     W.phase = 'count';
     W.paused = false;
-    W.remain = 10;
+    W.remain = WARM_COUNTDOWN_SEC;
     W.elapsed = 0;
     W.hint = 0;
+    markWarmupSeen(warmupItem());
     renderWarmup();
     paintWarmupTimer();
     W.timer = setInterval(function () {
@@ -2522,29 +2690,30 @@
     if (b) b.addEventListener('click', function () { var it = warmupItem(); if (it) TTS.speak(it.en, 0.92); });
     b = $('#wuNext');
     if (b) b.addEventListener('click', function () { nextWarmupItem(); });
+    b = $('#wuReroll');
+    if (b) b.addEventListener('click', function () { beginWarmupSet(-1); });
   }
 
   function nextWarmupItem() {
     var W = Warmup;
-    if (!W) return;
+    if (!W || !W.set) return;
     if (W.phase === 'count') W.fast = (W.fast || 0) + 1;
     W.hint = 0;
     W.idx += 1;
-    var set = WARMUP_SETS[W.setIdx];
-    if (!set || W.idx >= set.items.length) { finishWarmup(); return; }
+    if (W.idx >= W.set.items.length) { finishWarmup(); return; }
     startWarmupItem();
   }
 
   function finishWarmup() {
     var W = Warmup;
-    if (!W) return;
+    if (!W || !W.set) return;
     stopWarmupClock();
     W.phase = 'done';
     W.totalSec = Math.max(1, Math.round((Date.now() - (W.startedAt || Date.now())) / 1000));
     var st = warmupStats();
     st.runs = (st.runs || 0) + 1;
     st.fast = (st.fast || 0) + (W.fast || 0);
-    st.lastSet = WARMUP_SETS[W.setIdx].id;
+    st.lastSet = W.set.id;
     saveState();
     Sound.complete();
     renderWarmup();
@@ -2556,13 +2725,15 @@
     var body = $('#warmupBody'), foot = $('#warmupFoot'), dots = $('#warmupDots'), sub = $('#warmupSub');
 
     if (W.phase === 'choose') {
-      sub.textContent = '통화 직전 5문장';
+      sub.textContent = '통화 직전 ' + WARM_SET_SIZE + '문장';
       dots.innerHTML = '';
       var ch = '<div class="wu-choose">';
-      ch += '<h2>⚡ 10초 반응 워밍업</h2>';
-      ch += '<p class="wu-lead">한국어 상황을 읽고 <b>10초 안에</b> 영어로 반응해 보세요. 5문장이면 입이 풀리고, 바로 통화 미션으로 이어갈 수 있어요.</p>';
+      ch += '<h2>⚡ ' + WARM_COUNTDOWN_SEC + '초 반응 워밍업</h2>';
+      ch += '<p class="wu-lead">한국어 상황을 읽고 <b>' + WARM_COUNTDOWN_SEC + '초 안에</b> 영어로 반응해 보세요. ' + WARM_SET_SIZE + '문장이면 입이 풀리고, 바로 통화 미션으로 이어갈 수 있어요.</p>';
+      ch += '<button class="btn btn-sky btn-block" id="wuRandomSet">🎲 오늘의 랜덤 세트로 시작</button>';
+      ch += '<p class="wu-note" style="margin:10px 0 12px">테마를 직접 고르려면 아래에서 골라 주세요. 고른 테마 안에서도 아직 안 나온 문장이 먼저 나와요.</p>';
       WARMUP_SETS.forEach(function (s, i) {
-        var last = (state.warmup && state.warmup.lastSet === s.id) ? '<span class="s-last">최근</span>' : '';
+        var last = (state.warmup && state.warmup.lastSet === ('theme:' + s.id)) ? '<span class="s-last">최근</span>' : '';
         ch += '<button class="wu-set" data-wu-set="' + i + '">';
         ch += '<span class="s-emoji">' + esc(s.emoji || '⚡') + '</span>';
         ch += '<span class="s-body"><b>' + esc(s.title) + last + '</b><small>' + esc(s.intro || '') + '</small></span>';
@@ -2570,14 +2741,18 @@
       });
       ch += '<p class="wu-note">틀려도 괜찮아요. 힌트와 원어민 발음은 언제든 볼 수 있어요.</p></div>';
       body.innerHTML = ch;
-      foot.innerHTML = '';
+      foot.innerHTML = '<div class="warmup-foot-inner"><button class="btn btn-ghost btn-sm" id="wuHome2">홈으로</button></div>';
+      var rb = $('#wuRandomSet');
+      if (rb) rb.addEventListener('click', function () { beginWarmupSet(-1); });
+      var hb2 = $('#wuHome2');
+      if (hb2) hb2.addEventListener('click', function () { closeWarmup(); switchTab('home'); });
       $$('[data-wu-set]', body).forEach(function (btn) {
         btn.addEventListener('click', function () { beginWarmupSet(parseInt(btn.getAttribute('data-wu-set'), 10)); });
       });
       return;
     }
 
-    var set = WARMUP_SETS[W.setIdx];
+    var set = W.set;
     if (!set) { closeWarmup(); return; }
     var item = set.items[W.idx] || null;
     sub.textContent = (set.emoji || '') + ' ' + set.title + ' · ' + Math.min(W.idx + 1, set.items.length) + '/' + set.items.length;
@@ -2591,32 +2766,35 @@
       dh += '<div class="wu-emoji">🎉</div>';
       dh += '<h2>' + total + '문장 완료!</h2>';
       dh += '<p class="wu-lead">' + esc(set.title) + ' 세트 · ' + W.totalSec + '초 만에 입을 풀었어요.</p>';
-      dh += '<div class="wu-score"><div><b>' + (W.fast || 0) + '/' + total + '</b><small>10초 안에 반응</small></div>';
+      dh += '<div class="wu-score"><div><b>' + (W.fast || 0) + '/' + total + '</b><small>' + WARM_COUNTDOWN_SEC + '초 안에 반응</small></div>';
       dh += '<div><b>' + (warmupStats().runs || 0) + '</b><small>누적 세트</small></div></div>';
       dh += '<p class="wu-note">이제 통화 미션을 시중이에게 넘길 차례예요. 전화 회화를 시작하면 5분 예열이 이어집니다.</p></div>';
       body.innerHTML = dh;
       foot.innerHTML = '<div class="warmup-foot-inner">' +
         '<button class="btn btn-sky btn-block" id="wuCallStart">📞 전화 회화 시작 · 5분 예열</button>' +
-        '<div class="wu-btn-row"><button class="btn btn-ghost btn-sm" id="wuCallMission">📋 미션만 복사</button>' +
-        '<button class="btn btn-ghost btn-sm" id="wuAgain">🔁 한 세트 더</button>' +
+        '<div class="wu-btn-row"><button class="btn btn-ghost btn-sm" id="wuAgain">🎲 다른 워밍업 뽑기</button>' +
+        '<button class="btn btn-ghost btn-sm" id="wuCallMission">📋 미션만 복사</button>' +
+        '<button class="btn btn-ghost btn-sm" id="wuThemePick">🎨 테마 골라서</button>' +
         '<button class="btn btn-ghost btn-sm" id="wuHome">홈으로</button></div></div>';
       $('#wuCallStart').addEventListener('click', function () { closeWarmup(); openCallPrep(null); });
       $('#wuCallMission').addEventListener('click', function () { copyCallMission(null); });
-      $('#wuAgain').addEventListener('click', function () { W.idx = 0; W.fast = 0; W.startedAt = Date.now(); startWarmupItem(); });
+      $('#wuAgain').addEventListener('click', function () { beginWarmupSet(-1); });
+      $('#wuThemePick').addEventListener('click', function () { W.phase = 'choose'; renderWarmup(); });
       $('#wuHome').addEventListener('click', function () { closeWarmup(); switchTab('home'); });
       return;
     }
 
+    var lead = (item && item.lead) ? item.lead : '이 상황이면, 영어로';
     var h = '<div class="wu-stage">';
-    h += '<div class="wu-top"><div class="wu-ko">이 상황이면, 영어로</div>' +
-      (item ? starBtnHtml({ en: item.en, ko: item.ko, pron: item.pron || '', src: '10초 워밍업' }) : '') + '</div>';
+    h += '<div class="wu-top"><div class="wu-ko">' + esc(lead) + '</div>' +
+      (item ? starBtnHtml({ en: item.en, ko: item.ko, pron: item.pron || '', src: '8초 워밍업' }) : '') + '</div>';
     h += '<p class="wu-prompt">' + esc(item ? item.ko : '') + '</p>';
     if (W.phase === 'count') {
-      h += '<div class="wu-ring" id="wuRing" style="--p:100"><div><b id="wuCount">10</b><small>초</small></div></div>';
+      h += '<div class="wu-ring" id="wuRing" style="--p:100"><div><b id="wuCount">' + WARM_COUNTDOWN_SEC + '</b><small>초</small></div></div>';
       h += '<p class="wu-hintline">' + (W.paused ? '잠깐 멈췄어요. 준비되면 계속하세요.' : '지금 바로 말해 보세요!') + '</p>';
     } else {
       h += '<div class="wu-ring" id="wuRing" style="--p:0"><div><b id="wuElapsed">0.0</b><small>초</small></div></div>';
-      h += '<p class="wu-hintline wu-late" id="wuLate" hidden>10초가 지났어요 · 그래도 끝까지 말해 보세요</p>';
+      h += '<p class="wu-hintline wu-late" id="wuLate" hidden>' + WARM_COUNTDOWN_SEC + '초가 지났어요 · 그래도 끝까지 말해 보세요</p>';
     }
     h += '<div class="wu-reveal" id="wuReveal">' + warmupRevealHtml(item) + '</div>';
     h += '</div>';
@@ -2630,6 +2808,7 @@
       f += '<button class="btn btn-sky btn-sm" id="wuSpeak">🔊 원어민 발음</button>';
     }
     f += '<button class="btn btn-ghost btn-sm" id="wuRestart">🔄 다시하기</button>';
+    f += '<button class="btn btn-ghost btn-sm" id="wuReroll">🎲 다른 워밍업</button>';
     f += '</div><button class="btn btn-primary btn-block" id="wuNext">✓ 말했어요! 다음 문장</button></div>';
     foot.innerHTML = f;
     bindWarmupActions();
@@ -2639,14 +2818,15 @@
   }
 
   /* =========================================================
-   * 12-b. 전화 회화 시작 · 5분 입 풀기 예열 + 10초 반응 워밍업
-   *   버튼 한 번 → 5분 카운트다운이 도는 동안 10초 반응 워밍업이 자동 진행
+   * 12-b. 전화 회화 시작 · 5분 입 풀기 예열 + 8초 반응 워밍업
+   *   버튼 한 번 → 5분 카운트다운이 도는 동안 8초 반응 워밍업이 자동 진행
    *   → 끝나면 통화 미션을 ①채팅 복사 또는 ②GitHub 이슈로 AI 비서에게 전달
    *   이슈에는 레슨명·표현·역할만 담고 이름·전화번호 같은 개인정보는 넣지 않는다.
    * ======================================================= */
   var CALL_PREP_SEC = 300;      /* 5분 */
-  var CALL_WARM_COUNT = WARM_COUNTDOWN_SEC;  /* 문장당 10초 반응 (워밍업과 같은 값) */
+  var CALL_WARM_COUNT = WARM_COUNTDOWN_SEC;  /* 문장당 8초 반응 (워밍업과 같은 값) */
   var CALL_WARM_REVEAL = 2.6;   /* 정답 노출 후 다음 문장까지 */
+  var CALL_PREP_QUEUE = 24;     /* 5분 동안 돌릴 문장 수(미리 섞어 둠) */
   var ISSUE_REPO = 'paperbags1103-hash/daily-english-loop';
   var ISSUE_LABEL = 'call-mission';
   var CallPrep = null;
@@ -2665,19 +2845,33 @@
     return pad2(Math.floor(s / 60)) + ':' + pad2(s % 60);
   }
 
-  function callPrepSets() { return WARMUP_SETS.slice(); }
+  /* 5분 예열용 문제 줄: 오늘 주제 표현 + 아직 안 나온 문장부터 5분치를 이어 붙입니다.
+   * 예열을 열 때마다 새로 섞기 때문에 매번 다른 문장이 나옵니다. */
+  function callPrepQueue(topic) {
+    var q = [];
+    var first = buildWarmupSet({ topic: topic || null, size: 6 });
+    first.items.forEach(function (it) { q.push(it); });
+    var used = {};
+    q.forEach(function (it) { used[it.key] = 1; });
+    var guard = 0;
+    while (q.length < CALL_PREP_QUEUE && guard < 8) {
+      var ordered = warmupOrderedPool(used);
+      for (var i = 0; i < ordered.length && q.length < CALL_PREP_QUEUE; i++) {
+        used[ordered[i].key] = 1;
+        q.push(ordered[i]);
+      }
+      guard++;
+    }
+    return q;
+  }
 
   function callPrepItem() {
-    if (!CallPrep) return null;
-    var set = callPrepSets()[CallPrep.setIdx];
-    return set ? (set.items[CallPrep.wi] || null) : null;
+    if (!CallPrep || !CallPrep.queue) return null;
+    return CallPrep.queue[CallPrep.qi] || null;
   }
 
   function openCallPrep(lessonRef) {
-    var sets = callPrepSets();
-    if (!sets.length) { toast('예열 문장을 불러오지 못했어요.'); return; }
-    var st = warmupStats(), si = 0;
-    for (var i = 0; i < sets.length; i++) if (sets[i].id === st.lastSet) si = i;
+    if (!WARMUP_SETS.length) { toast('예열 문장을 불러오지 못했어요.'); return; }
     var topic = null;
     if (lessonRef && lessonRef.id) {
       missionTopicList().forEach(function (t) {
@@ -2693,8 +2887,8 @@
       mission: mission,
       remain: CALL_PREP_SEC,
       paused: false,
-      setIdx: si,
-      wi: 0,
+      queue: callPrepQueue(topic),
+      qi: 0,
       wt: CALL_WARM_COUNT,
       wphase: 'count',
       reveal: 0,
@@ -2754,13 +2948,18 @@
   function callPrepNextItem() {
     var C = CallPrep;
     if (!C) return;
-    var sets = callPrepSets(), set = sets[C.setIdx];
     C.items = (C.items || 0) + 1;
     C.wt = CALL_WARM_COUNT;
     C.wphase = 'count';
     C.reveal = 0;
-    C.wi += 1;
-    if (!set || C.wi >= set.items.length) { C.setIdx = (C.setIdx + 1) % sets.length; C.wi = 0; }
+    C.qi = (C.qi || 0) + 1;
+    if (!C.queue || C.qi >= C.queue.length) {
+      var used = {};
+      (C.queue || []).forEach(function (it) { used[it.key] = 1; });
+      var more = warmupOrderedPool(used).slice(0, 8);
+      C.queue = (C.queue || []).concat(more);
+      if (C.qi >= C.queue.length) C.qi = 0;   /* 방어: 새 문장도 없으면 처음부터 */
+    }
     renderCallPrepWarm();
   }
 
@@ -2801,17 +3000,18 @@
     if (!C) return;
     var box = $('#cpWarm');
     if (!box) return;
-    var set = callPrepSets()[C.setIdx], item = callPrepItem();
-    if (!set || !item) return;
+    var item = callPrepItem();
+    if (!item) return;
+    markWarmupSeen(item);
     var h = '<div class="cp-warm-head">';
-    h += '<span class="cp-warm-set">' + esc('⚡ 10초 반응 워밍업 · ' + set.title) + '</span>';
-    h += '<span class="cp-warm-count">' + (C.wi + 1) + '/' + set.items.length + ' · 누적 ' + (C.items || 0) + '문장</span>';
+    h += '<span class="cp-warm-set">' + esc('⚡ ' + CALL_WARM_COUNT + '초 반응 워밍업 · ' + (item.tag || '새 상황')) + '</span>';
+    h += '<span class="cp-warm-count">누적 ' + (C.items || 0) + '문장</span>';
     h += '</div>';
-    h += '<p class="cp-ko">이 상황이면, 영어로</p>';
+    h += '<p class="cp-ko">' + esc(item.lead || '이 상황이면, 영어로') + '</p>';
     h += '<p class="cp-prompt">' + esc(item.ko) + '</p>';
     if (C.wphase === 'count') {
       h += '<div class="cp-mini-ring" id="cpMiniRing" style="--p:100"><b id="cpMini">' + Math.max(0, Math.ceil(C.wt)) + '</b></div>';
-      h += '<p class="cp-hintline">10초 안에 영어로 말해 보세요</p>';
+      h += '<p class="cp-hintline">' + CALL_WARM_COUNT + '초 안에 영어로 말해 보세요</p>';
     } else {
       h += '<div class="cp-rev"><b>' + esc(item.en) + '</b>' + (item.pron ? '<small>🗣 ' + esc(item.pron) + '</small>' : '') + '</div>';
       h += '<p class="cp-hintline">다음 문장으로 넘어가요…</p>';
@@ -3261,7 +3461,7 @@
     h += '<div class="drill-grid">';
     var patTotal = PATTERNS.reduce(function (n, p) { return n + p.items.length; }, 0);
     var scnTurns = SCENARIOS.reduce(function (n, s) { return n + s.turns.filter(function (t) { return t.who === 'me'; }).length; }, 0);
-    h += drillCard('warmup', '⚡', '10초 워밍업', '통화 전 입풀기', 'warm', wu.runs ? (Math.min(wu.runs, WARMUP_SETS.length) + '/' + WARMUP_SETS.length + '세트') : WARMUP_SETS.length + '세트 · 5문장');
+    h += drillCard('warmup', '⚡', '8초 워밍업', '통화 전 입풀기 · 매번 새 문제', 'warm', wu.runs ? ('누적 ' + wu.runs + '세트') : '30문장 중 5문장씩');
     h += drillCard('pattern', '🔄', '패턴 드릴', '뼈대 ' + PATTERNS.length + '개 · ' + patTotal + '문장', 'pat', patternDoneCount() + '/' + PATTERNS.length + ' 패턴');
     h += drillCard('linking', '👂', '연음 듣기', '축약 ' + LINKING.length + '문장', 'lnk', linkingDoneCount() + '/' + LINKING.length + ' 완료');
     h += drillCard('scenario', '🎭', '시나리오 핑퐁', '실전 대화 ' + SCENARIOS.length + '종 · ' + scnTurns + '턴', 'scn', scenarioDoneCount() + '/' + SCENARIOS.length + ' 완료');
