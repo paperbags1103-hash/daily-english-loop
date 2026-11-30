@@ -8,7 +8,7 @@
   /* =========================================================
    * 0. utils
    * ======================================================= */
-  var APP_VERSION = '2.3.0';
+  var APP_VERSION = '2.3.1';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -3739,7 +3739,7 @@
   }
 
   /* =========================================================
-   * 14-c. 🎮 듀오링고형 키위새 레슨 (v2.3.0)
+   * 14-c. 🎮 듀오링고형 키위새 레슨 (v2.3.1)
    *   kiwi-lessons.js(KLESSONS)를 본편과 같은 퀴즈 엔진으로 한 문제씩 풀어요.
    *   상단 진행 바 · 콤보 · 하트 · 즉시 피드백 · 오답 복습 · XP · 표현집 · 통화 미션
    * ======================================================= */

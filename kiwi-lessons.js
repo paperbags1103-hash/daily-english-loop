@@ -1,4 +1,4 @@
-/* Daily Lingo — kiwi-lessons.js (v2.3.0)
+/* Daily Lingo — kiwi-lessons.js (v2.3.1)
  * 영어 키위새 학습 데이터(kiwi.js)를 듀오링고형 레슨 문항으로 옮긴 정적 파일.
  *
  *   tools/gen_kiwi_lessons.py 가 자동 생성합니다. 직접 고치지 말고 kiwi.js를 고친 뒤
