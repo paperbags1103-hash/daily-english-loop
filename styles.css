@@ -428,6 +428,20 @@ b { font-weight: 900; }
 .call-meta { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
 .call-chip { font-size: 11.5px; font-weight: 900; padding: 5px 10px; border-radius: 999px; background: var(--sky-soft); color: var(--sky-dark); }
 .call-chip.role { background: #f5ecff; color: #8d4fc8; }
+.call-topic { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 0 0 10px; }
+.call-topic-label { font-size: 11.5px; font-weight: 900; color: var(--muted); }
+.call-topic-select {
+  flex: 1 1 220px; min-width: 0; max-width: 100%;
+  padding: 9px 10px; border: 2px solid var(--line); border-radius: 12px;
+  background: #fff; color: var(--ink); font: 800 13px/1.2 var(--font);
+}
+.call-topic-select:focus { outline: none; border-color: var(--sky); }
+.call-topic .btn { flex: 0 0 auto; }
+.call-topic-note { flex: 1 1 100%; font-size: 11px; font-weight: 800; color: var(--muted); }
+@media (max-width: 480px) {
+  .call-topic-select { flex: 1 1 100%; }
+  .call-topic .btn { flex: 1 1 100%; }
+}
 .ai-card .ai-head { display: flex; gap: 12px; align-items: flex-start; margin-bottom: 12px; }
 .ai-num {
   width: 34px; height: 34px; flex: none;

@@ -8,7 +8,7 @@
   /* =========================================================
    * 0. utils
    * ======================================================= */
-  var APP_VERSION = '2.3.4';
+  var APP_VERSION = '2.3.5';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -109,7 +109,7 @@
       warmup: { runs: 0, fast: 0, lastSet: null },
       drill: { patterns: {}, linking: {}, scenarios: {} },
       srs: {},
-      call: { preps: 0, lastAt: 0, lastLesson: null },
+      call: { preps: 0, lastAt: 0, lastLesson: null, topicId: '', used: [] },
       kiwi: { buildup: {}, nuance: {}, dlg: {}, talk: { runs: 0, lastAt: 0 }, lessons: {} },
     };
   }
@@ -641,7 +641,7 @@
   }
 
   function callBannerHtml() {
-    var m = buildCallMission();
+    var m = currentCallMission();
     var c = callStats();
     var runs = c.preps ? '지금까지 ' + c.preps + '번 예열했어요. ' : '';
     return '<div class="card call-banner">' +
@@ -1765,6 +1765,131 @@
     return found;
   }
 
+  /* ---------- 통화 미션 주제 목록과 순환 ----------
+   * 같은 주제(예: Unit 1 첫 만남)만 반복되지 않도록,
+   * 본편 레슨 · 키위새 72문장 주제 · 불러온 맞춤 레슨을 한 줄로 세워
+   * 최근에 쓴 주제는 건너뛰고 아직 안 한 주제부터 차례로 고릅니다.
+   * 모두 한 번씩 쓰면 처음부터 다시 돌아가요. */
+  function missionTopicList() {
+    var out = [];
+    allUnits().forEach(function (u) {
+      (u.lessons || []).forEach(function (l) {
+        out.push({
+          id: 'L:' + u.id + '/' + l.id,
+          kind: 'lesson',
+          group: u.custom ? '내 맞춤 레슨' : '본편 레슨',
+          label: u.title + ' — ' + l.title,
+          short: l.title,
+          unit: u,
+          lesson: l,
+        });
+      });
+    });
+    var k72 = (typeof K72 !== 'undefined' && K72) || window.DL_K72 || [];
+    k72.forEach(function (t) {
+      if (!t || !t.id || !(t.items || []).length) return;
+      out.push({
+        id: 'K72:' + t.id,
+        kind: 'k72',
+        group: '키위새 72문장',
+        label: '키위새 72문장 · ' + (t.emoji ? t.emoji + ' ' : '') + t.title,
+        short: '키위새 · ' + t.title,
+        theme: t,
+      });
+    });
+    return out;
+  }
+
+  function missionTopicById(id) {
+    if (!id) return null;
+    var hit = null;
+    missionTopicList().forEach(function (t) { if (t.id === id) hit = t; });
+    return hit;
+  }
+
+  function seedMissionTopicId() {
+    var last = lastStudiedLesson();
+    if (last && last.unit && last.lesson) {
+      var id = 'L:' + last.unit.id + '/' + last.lesson.id;
+      if (missionTopicById(id)) return id;
+    }
+    var first = currentLesson();
+    if (first && first.unit && first.lesson) {
+      var fid = 'L:' + first.unit.id + '/' + first.lesson.id;
+      if (missionTopicById(fid)) return fid;
+    }
+    var list = missionTopicList();
+    return list.length ? list[0].id : '';
+  }
+
+  function pickNextMissionTopicId(afterId) {
+    var list = missionTopicList();
+    if (!list.length) return '';
+    var c = callStats();
+    var used = (c.used || []).filter(function (id) { return !!missionTopicById(id); });
+    if (used.length >= list.length) { c.used = []; used = []; }  /* 한 바퀴 다 돌면 처음부터 */
+    var idx = -1;
+    list.forEach(function (t, i) { if (t.id === afterId) idx = i; });
+    for (var step = 1; step <= list.length; step++) {
+      var t = list[(idx + step + list.length) % list.length];
+      if (used.indexOf(t.id) === -1) return t.id;
+    }
+    return list[(idx + 1 + list.length) % list.length].id;
+  }
+
+  function currentMissionTopic() {
+    var c = callStats();
+    var t = missionTopicById(c.topicId);
+    if (!t) {
+      c.topicId = seedMissionTopicId();
+      t = missionTopicById(c.topicId);
+    }
+    if (!t) { var list = missionTopicList(); t = list.length ? list[0] : null; }
+    return t;
+  }
+
+  function callMissionForTopic(topic) {
+    if (!topic) return buildCallMission();
+    if (topic.kind === 'k72' && topic.theme) return kiwiMission(topic.theme);
+    if (topic.lesson) return buildCallMission({ lesson: topic.lesson });
+    return buildCallMission();
+  }
+
+  function currentCallMission() { return callMissionForTopic(currentMissionTopic()); }
+
+  function setMissionTopic(id) {
+    var t = missionTopicById(id);
+    if (!t) return null;
+    callStats().topicId = t.id;
+    saveState();
+    return t;
+  }
+
+  /* 주제를 다 썼다고 기록하고, 화면에 보던 그 주제면 다음 미사용 주제로 넘겨 둡니다. */
+  function markMissionUsed(topicId) {
+    if (!topicId) return null;
+    var c = callStats();
+    if (c.used.indexOf(topicId) === -1) c.used.push(topicId);
+    if (c.used.length > 200) c.used = c.used.slice(-200);
+    var next = null;
+    if (!c.topicId || c.topicId === topicId) {
+      var nextId = pickNextMissionTopicId(topicId);
+      if (nextId && nextId !== topicId) { c.topicId = nextId; next = missionTopicById(nextId); }
+    }
+    saveState();
+    return next;
+  }
+
+  function rollMissionTopic() {
+    var cur = currentMissionTopic();
+    var nextId = pickNextMissionTopicId(cur ? cur.id : '');
+    if (cur && (!nextId || nextId === cur.id)) {
+      var others = missionTopicList().filter(function (t) { return t.id !== cur.id; });
+      nextId = others.length ? others[Math.floor(Math.random() * others.length)].id : nextId;
+    }
+    return setMissionTopic(nextId) || cur;
+  }
+
   function lastStudiedLesson() {
     var bestKey = null, bestAt = -1;
     Object.keys(state.lessons || {}).forEach(function (k) {
@@ -1902,16 +2027,19 @@
       weak: weak,
       phraseCount: phrases.length,
       weakCount: weak.length,
+      topicId: unit && lesson && unit.id ? 'L:' + unit.id + '/' + lesson.id : '',
     };
   }
 
   var lastCopied = '';
-  function copyCallMission(lessonRef) {
-    var m = buildCallMission({ lesson: lessonRef });
+  function copyCallMission(lessonRef, mission) {
+    var m = mission || buildCallMission({ lesson: lessonRef || null });
     lastCopied = m.text;
     return copyText(m.text).then(function (ok) {
+      var next = ok ? markMissionUsed(m.topicId) : null;
       toast(ok
-        ? '통화 미션을 복사했어요. AI 비서에게 붙여넣고 "지금 전화 걸어 줘"라고 해 보세요!'
+        ? '통화 미션을 복사했어요. AI 비서에게 붙여넣고 "지금 전화 걸어 줘"라고 해 보세요!' +
+          (next ? ' 다음엔 「' + next.short + '」 주제로 준비해 둘게요.' : '')
         : '복사에 실패했어요. 미리보기를 길게 눌러 복사해 주세요.');
       return ok;
     });
@@ -1919,17 +2047,18 @@
 
   function renderAI() {
     var rep = buildReport();
-    var mission = buildCallMission();
+    var topic = currentMissionTopic();
+    var mission = callMissionForTopic(topic);
     var html = '<div class="page-head"><h1>🤖 AI 비서와 연결</h1><p>통화 미션으로 3분 회화 연습을 하고, 학습 기록으로 맞춤 레슨을 받아 보세요.</p></div>';
 
     html += '<div class="card ai-card call-card"><div class="ai-head"><div class="ai-num call">📞</div><div>';
     html += '<h3>오늘의 통화 미션</h3><p class="ai-sub">최근 레슨의 핵심 표현과 취약 표현을 묶어 전화 연습 미션을 만들었어요. <b>전화 회화 시작</b>으로 5분 예열을 하고, 미션을 복사해 붙여넣거나 GitHub 이슈로 보내면 시중이가 먼저 전화를 걸어요.</p></div></div>';
-    html += '<div class="call-meta"><span class="call-chip">' + esc(mission.label) + '</span>';
-    html += '<span class="call-chip role">역할 · ' + esc(mission.role) + '</span></div>';
+    html += '<div id="aiTopicBar">' + callTopicBarHtml(topic, 'ai') + '</div>';
+    html += '<div class="call-meta" id="callChips">' + callChipsHtml(mission) + '</div>';
     html += '<pre class="report" id="callPre">' + esc(mission.text) + '</pre>';
     html += '<div class="btn-row"><button class="btn btn-sky btn-sm" id="startCallPrep">📞 전화 회화 시작</button>';
     html += '<button class="btn btn-ghost btn-sm" id="copyCallMission">📋 미션 복사</button>';
-    html += issueLinkHtml(buildCallMission(), 'btn-ghost btn-sm', '📌 이슈로 보내기');
+    html += issueLinkHtml(mission, 'btn-ghost btn-sm', '📌 이슈로 보내기', 'callIssueLink');
     html += '<button class="btn btn-ghost btn-sm" id="aiWarmupBtn">⚡ 10초 워밍업</button></div></div>';
 
     html += '<div class="card ai-card"><div class="ai-head"><div class="ai-num">2</div><div>';
@@ -1957,8 +2086,63 @@
     html += '<div class="btn-row"><button class="btn btn-ghost btn-sm" id="restoreBtn">복원하기</button></div></div>';
 
     $('#screen-ai').innerHTML = html;
-    bindAI(rep);
+    bindAI(rep, mission);
   }
+  function callChipsHtml(mission) {
+    return '<span class="call-chip">' + esc(mission.label) + '</span>' +
+      '<span class="call-chip role">역할 · ' + esc(mission.role) + '</span>';
+  }
+
+  /* 주제 선택기 · 다른 주제 뽑기 (AI 탭 = 'ai', 예열 모달 = 'cp') */
+  function callTopicBarHtml(topic, prefix) {
+    var list = missionTopicList();
+    if (!list.length) return '';
+    var groups = [];
+    list.forEach(function (t) { if (groups.indexOf(t.group) === -1) groups.push(t.group); });
+    var used = (callStats().used || []).filter(function (id) { return !!missionTopicById(id); });
+    var h = '<div class="call-topic">';
+    h += '<span class="call-topic-label">주제</span>';
+    h += '<select class="call-topic-select" id="' + prefix + 'TopicSelect" aria-label="통화 미션 주제">';
+    groups.forEach(function (g) {
+      h += '<optgroup label="' + esc(g) + '">';
+      list.forEach(function (t) {
+        if (t.group !== g) return;
+        h += '<option value="' + esc(t.id) + '"' + (topic && t.id === topic.id ? ' selected' : '') + '>' + esc(t.label) + '</option>';
+      });
+      h += '</optgroup>';
+    });
+    h += '</select>';
+    h += '<button class="btn btn-ghost btn-sm" id="' + prefix + 'RollTopic">🎲 다른 주제 뽑기</button>';
+    h += '<span class="call-topic-note">' + used.length + '/' + list.length + ' 주제 사용 · 안 해본 주제부터 차례로 나와요</span>';
+    h += '</div>';
+    return h;
+  }
+
+  /* AI 탭 카드의 미션 미리보기·이슈 링크를 현재 주제로 다시 칠합니다. */
+  function paintCallMissionCard() {
+    var topic = currentMissionTopic();
+    var m = callMissionForTopic(topic);
+    var bar = $('#aiTopicBar');
+    if (bar) { bar.innerHTML = callTopicBarHtml(topic, 'ai'); bindAiTopicBar(); }
+    var chips = $('#callChips');
+    if (chips) chips.innerHTML = callChipsHtml(m);
+    var pre = $('#callPre');
+    if (pre) pre.textContent = m.text;
+    var link = $('#callIssueLink');
+    if (link) link.setAttribute('href', issueUrl(m));
+  }
+
+  function bindAiTopicBar() {
+    var sel = $('#aiTopicSelect');
+    if (sel) sel.addEventListener('change', function () { setMissionTopic(sel.value); paintCallMissionCard(); });
+    var roll = $('#aiRollTopic');
+    if (roll) roll.addEventListener('click', function () {
+      var t = rollMissionTopic();
+      paintCallMissionCard();
+      if (t) toast('주제를 「' + t.short + '」로 바꿨어요');
+    });
+  }
+
   function importedListHtml() {
     if (!state.customUnits.length) {
       return '<p class="muted" style="font-size:12px;margin:12px 0 0">아직 불러온 맞춤 레슨이 없어요.</p>';
@@ -1977,7 +2161,7 @@
     return html;
   }
 
-  function bindAI(rep) {
+  function bindAI(rep, mission) {
     var screen = $('#screen-ai');
 
     $$('[data-fmt]', screen).forEach(function (b) {
@@ -1997,11 +2181,15 @@
     });
 
     var callBtn = $('#copyCallMission');
-    if (callBtn) callBtn.addEventListener('click', function () { copyCallMission(null); });
+    if (callBtn) callBtn.addEventListener('click', function () { copyCallMission(null, mission); });
+    bindAiTopicBar();
     var callStart = $('#startCallPrep');
     if (callStart) callStart.addEventListener('click', function () { openCallPrep(null); });
     var callIssueLink = $('[data-call-issue]', screen);
-    if (callIssueLink) callIssueLink.addEventListener('click', function () { toast('GitHub 이슈 화면이 열렸어요. [Create]를 누르면 시중이가 확인합니다.'); });
+    if (callIssueLink) callIssueLink.addEventListener('click', function () {
+      var next = markMissionUsed(mission.topicId);
+      toast('GitHub 이슈 화면이 열렸어요. [Create]를 누르면 시중이가 확인합니다.' + (next ? ' 다음엔 「' + next.short + '」 주제로 준비해 둘게요.' : ''));
+    });
     var aiWarm = $('#aiWarmupBtn');
     if (aiWarm) aiWarm.addEventListener('click', function () { openWarmup(); });
 
@@ -2452,7 +2640,10 @@
 
   function callStats() {
     if (!state.call || typeof state.call !== 'object') state.call = { preps: 0, lastAt: 0, lastLesson: null };
-    return state.call;
+    var c = state.call;
+    if (!Array.isArray(c.used)) c.used = [];
+    if (typeof c.topicId !== 'string') c.topicId = '';
+    return c;
   }
 
   function fmtClock(sec) {
@@ -2473,10 +2664,19 @@
     if (!sets.length) { toast('예열 문장을 불러오지 못했어요.'); return; }
     var st = warmupStats(), si = 0;
     for (var i = 0; i < sets.length; i++) if (sets[i].id === st.lastSet) si = i;
+    var topic = null;
+    if (lessonRef && lessonRef.id) {
+      missionTopicList().forEach(function (t) {
+        if (!topic && t.kind === 'lesson' && t.lesson && t.lesson.id === lessonRef.id) topic = t;
+      });
+    }
+    if (!topic) topic = currentMissionTopic();
+    var mission = topic ? callMissionForTopic(topic) : buildCallMission({ lesson: lessonRef || null });
     CallPrep = {
+      topicId: topic ? topic.id : '',
       lessonRef: lessonRef || null,
       stage: 'prep',
-      mission: buildCallMission({ lesson: lessonRef || null }),
+      mission: mission,
       remain: CALL_PREP_SEC,
       paused: false,
       setIdx: si,
@@ -2641,8 +2841,9 @@
       '&labels=' + encodeURIComponent(ISSUE_LABEL);
   }
 
-  function issueLinkHtml(mission, cls, label) {
-    return '<a class="btn ' + (cls || 'btn-ghost btn-sm') + '" href="' + esc(issueUrl(mission)) + '" target="_blank" rel="noopener" data-call-issue>' +
+  function issueLinkHtml(mission, cls, label, id) {
+    return '<a class="btn ' + (cls || 'btn-ghost btn-sm') + '"' + (id ? ' id="' + id + '"' : '') +
+      ' href="' + esc(issueUrl(mission)) + '" target="_blank" rel="noopener" data-call-issue>' +
       (label || '📌 이슈로 보내기') + '</a>';
   }
 
@@ -2650,13 +2851,16 @@
     var C = CallPrep;
     if (!C) return;
     var sub = $('#callPrepSub'), chip = $('#callPrepChip'), body = $('#callPrepBody'), foot = $('#callPrepFoot');
-    var m = C.mission || (C.mission = buildCallMission({ lesson: C.lessonRef }));
+    var topic = missionTopicById(C.topicId);
+    var m = C.mission || (C.mission = topic ? callMissionForTopic(topic) : buildCallMission({ lesson: C.lessonRef || null }));
+    var topicBar = '<div id="cpTopicBar">' + callTopicBarHtml(topic, 'cp') + '</div>';
 
     if (C.stage === 'prep') {
       sub.textContent = '5분 입 풀기 예열 · ' + m.label;
       chip.textContent = '5분 예열';
       var h = '<div class="cp-stage">';
       h += '<p class="cp-eyebrow">통화 전 5분 입 풀기 예열</p>';
+      h += topicBar;
       h += '<div class="cp-ring" id="cpRing" style="--p:100"><div><b id="cpClock">' + fmtClock(C.remain) + '</b><small>남은 시간</small></div></div>';
       h += '<div class="cp-warm" id="cpWarm"></div>';
       h += '<p class="cp-note">5분이 지나면 통화 미션 전달 화면이 저절로 열려요. 급하면 아래 버튼으로 바로 넘어가도 돼요.</p>';
@@ -2678,6 +2882,7 @@
     hh += '<div class="cp-done-emoji">🎉</div>';
     hh += '<h2>5분 예열 완료! 이제 통화만 남았어요</h2>';
     hh += '<p class="cp-lead">아래 두 방법 중 편한 것으로 미션을 시중이에게 넘겨 주세요. 둘 다 이름·전화번호는 보내지 않아요.</p>';
+    hh += topicBar;
     hh += '<div class="call-meta"><span class="call-chip">' + esc(m.label) + '</span>';
     hh += '<span class="call-chip role">역할 · ' + esc(m.role) + '</span></div>';
     hh += '<div class="cp-method"><div class="cp-method-head"><span class="cp-method-no">1</span><b>채팅에 붙여넣기</b></div>';
@@ -2708,13 +2913,35 @@
     b = $('#cpHome0');
     if (b) b.addEventListener('click', function () { closeCallPrep(); switchTab('home'); });
     b = $('#cpCopy');
-    if (b) b.addEventListener('click', function () { copyCallMission(C.lessonRef); });
+    if (b) b.addEventListener('click', function () { copyCallMission(C.lessonRef, C.mission); });
     b = $('#cpIssue');
-    if (b) b.addEventListener('click', function () { toast('GitHub 이슈 화면이 열렸어요. [Create]를 누르면 시중이가 확인합니다.'); });
+    if (b) b.addEventListener('click', function () {
+      var next = markMissionUsed(C.mission && C.mission.topicId);
+      toast('GitHub 이슈 화면이 열렸어요. [Create]를 누르면 시중이가 확인합니다.' + (next ? ' 다음엔 「' + next.short + '」 주제로 준비해 둘게요.' : ''));
+    });
+    b = $('#cpTopicSelect');
+    if (b) b.addEventListener('change', function () { changeCallPrepTopic(b.value); });
+    b = $('#cpRollTopic');
+    if (b) b.addEventListener('click', function () {
+      var t = rollMissionTopic();
+      changeCallPrepTopic(t ? t.id : '');
+      if (t) toast('주제를 「' + t.short + '」로 바꿨어요');
+    });
     b = $('#cpRestart');
     if (b) b.addEventListener('click', function () { openCallPrep(C.lessonRef); });
     b = $('#cpHome');
     if (b) b.addEventListener('click', function () { closeCallPrep(); switchTab('home'); });
+  }
+
+  /* 예열 모달에서 주제를 바꾸면 미션·미리보기·이슈 링크가 바로 새 주제로 바뀝니다. */
+  function changeCallPrepTopic(id) {
+    var t = missionTopicById(id);
+    if (!t || !CallPrep) return;
+    setMissionTopic(t.id);
+    CallPrep.topicId = t.id;
+    CallPrep.lessonRef = null;
+    CallPrep.mission = callMissionForTopic(t);
+    renderCallPrep();
   }
 
   /* =========================================================
@@ -4479,6 +4706,7 @@
     return {
       text: L.join('\n'), label: label, role: role.role, roleNote: role.note, opener: role.opener,
       phrases: phrases, weak: [], phraseCount: phrases.length, weakCount: 0,
+      topicId: 'K72:' + theme.id,
     };
   }
 
@@ -4876,5 +5104,12 @@
     registerSrs: registerSrs,
     startSrsSession: startSrsSession,
     version: APP_VERSION,
+    missionTopics: missionTopicList,
+    missionTopicById: missionTopicById,
+    currentMissionTopic: currentMissionTopic,
+    currentCallMission: currentCallMission,
+    rollMissionTopic: rollMissionTopic,
+    markMissionUsed: markMissionUsed,
+    setMissionTopic: setMissionTopic,
   };
 })();
