@@ -12,5 +12,16 @@
 <body>
 <iframe id="frame" src="./index.html?w=8" title="Daily Lingo 390x844"></iframe>
 <div id="label">Daily Lingo · 390 × 844 검증용 임시 래퍼 (배포 후 삭제)</div>
+<script>
+  (function () {
+    var y = parseInt(new URLSearchParams(location.search).get('y') || '0', 10) || 0;
+    var f = document.getElementById('frame');
+    if (y > 0) {
+      f.addEventListener('load', function () {
+        try { f.contentWindow.scrollTo(0, y); } catch (e) {}
+      });
+    }
+  })();
+</script>
 </body>
 </html>
