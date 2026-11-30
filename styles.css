@@ -1695,3 +1695,11 @@ a.btn { text-decoration: none; }
   .drill-launch { padding: 12px; gap: 10px; }
   .drill-launch .dl-body b { font-size: 15px; }
 }
+
+/* 전화 예열: 8초가 끝난 뒤 정답을 보여 주는 5초 — 남은 시간과 「다음 문장」 버튼 */
+.cp-rev .cp-rev-ko { color: var(--ink-2); }
+.cp-rev-foot {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  margin: 0 0 4px; padding: 0 2px;
+}
+.cp-rev-left { font-size: 11.5px; font-weight: 900; color: var(--green-dark); }

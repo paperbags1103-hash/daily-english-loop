@@ -8,7 +8,7 @@
   /* =========================================================
    * 0. utils
    * ======================================================= */
-  var APP_VERSION = '2.7.0';
+  var APP_VERSION = '2.7.1';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -3138,7 +3138,7 @@
    * ======================================================= */
   var CALL_PREP_SEC = 300;      /* 5분 */
   var CALL_WARM_COUNT = WARM_COUNTDOWN_SEC;  /* 문장당 8초 반응 (워밍업과 같은 값) */
-  var CALL_WARM_REVEAL = 2.6;   /* 정답 노출 후 다음 문장까지 */
+  var CALL_WARM_REVEAL = 5;     /* 정답 노출 후 다음 문장까지 — 사용자 요청으로 정확히 5초 */
   var CALL_PREP_QUEUE = 24;     /* 5분 동안 돌릴 문장 수(미리 섞어 둠) */
   var ISSUE_REPO = 'paperbags1103-hash/daily-english-loop';
   var ISSUE_LABEL = 'call-mission';
@@ -3259,6 +3259,7 @@
       }
     } else {
       C.reveal = Math.round((C.reveal + 0.1) * 10) / 10;
+      paintCallPrepRevealLeft();
       if (C.reveal >= CALL_WARM_REVEAL) callPrepNextItem();
     }
   }
@@ -3331,11 +3332,26 @@
       h += '<div class="cp-mini-ring" id="cpMiniRing" style="--p:100"><b id="cpMini">' + Math.max(0, Math.ceil(C.wt)) + '</b></div>';
       h += '<p class="cp-hintline">' + CALL_WARM_COUNT + '초 안에 영어로 말해 보세요</p>';
     } else {
-      h += '<div class="cp-rev"><b>' + esc(item.en) + '</b>' + (item.pron ? '<small>🗣 ' + esc(item.pron) + '</small>' : '') + '</div>';
-      h += '<p class="cp-hintline">다음 문장으로 넘어가요…</p>';
+      h += '<div class="cp-rev"><b>' + esc(item.en) + '</b>' + (item.pron ? '<small>🗣 ' + esc(item.pron) + '</small>' : '') +
+        (item.ko ? '<small class="cp-rev-ko">' + esc(item.ko) + '</small>' : '') + '</div>';
+      h += '<div class="cp-rev-foot"><span class="cp-rev-left" id="cpRevLeft">' + revealLeftText(C) + '</span>' +
+        '<button class="btn btn-ghost btn-sm" id="cpNextItem">다음 문장 ▶</button></div>';
     }
     box.innerHTML = h;
     paintCallPrepWarm();
+    var nb = $('#cpNextItem');
+    if (nb) nb.addEventListener('click', function () { callPrepNextItem(); });
+  }
+
+  /* 정답을 보여 주는 동안 남은 시간을 "N초 뒤 다음 문장"으로 보여 줍니다. */
+  function revealLeftText(C) {
+    var left = Math.max(1, Math.ceil(CALL_WARM_REVEAL - ((C && C.reveal) || 0)));
+    return left + '초 뒤 다음 문장';
+  }
+  function paintCallPrepRevealLeft() {
+    var el = $('#cpRevLeft');
+    if (!el || !CallPrep) return;
+    el.textContent = revealLeftText(CallPrep);
   }
 
   function buildIssueMission(mission) {
