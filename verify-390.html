@@ -10,12 +10,13 @@
 </style>
 </head>
 <body>
-<iframe id="frame" src="./index.html" title="Daily Lingo 390x844"></iframe>
+<iframe id="frame" title="Daily Lingo 390x844"></iframe>
 <div id="label">Daily Lingo · 390 × 844 검증용 임시 래퍼 (검증 후 삭제)</div>
 <script>
   (function () {
     var y = parseInt(new URLSearchParams(location.search).get('y') || '0', 10) || 0;
     var f = document.getElementById('frame');
+    f.src = './index.html?cb=' + Date.now();
     function go() { try { f.contentWindow.scrollTo(0, y); } catch (e) {} }
     f.addEventListener('load', go);
     [200, 600, 1200, 2000].forEach(function (ms) { setTimeout(go, ms); });
