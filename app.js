@@ -8,7 +8,7 @@
   /* =========================================================
    * 0. utils
    * ======================================================= */
-  var APP_VERSION = '2.4.0';
+  var APP_VERSION = '2.4.1';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -570,20 +570,31 @@
 
     var stepDefs = window.DL_STEPS || [];
     var groups = [];
+    /* 맞춤 유닛(✨ 내 맞춤 레슨)은 학습 트리 맨 위에 둔다.
+     * 여러 개면 가장 최근에 불러온 것(state.customUnits 배열 뒤쪽)부터 보여 준다.
+     * allUnits()의 순서는 건드리지 않고 홈 렌더링에서만 앞으로 옮기므로,
+     * 유닛 인덱스(ui)로 계산하는 진도·잠금(isUnlocked)에는 영향이 없다. */
+    var customItems = [];
+    units.forEach(function (u, ui) { if (u.custom) customItems.push({ unit: u, ui: ui }); });
+    if (customItems.length) {
+      customItems = customItems.slice().reverse();
+      groups.push({ step: { num: '+', title: '내 맞춤 레슨', cefr: 'AI', emoji: '✨', desc: 'AI 비서로 불러온 나만의 유닛 · 최근 것부터' }, items: customItems });
+    }
     if (stepDefs.length) {
       stepDefs.forEach(function (st) {
         var picked = [];
-        units.forEach(function (u, ui) { if (st.units && st.units.indexOf(u.id) >= 0) picked.push({ unit: u, ui: ui }); });
+        units.forEach(function (u, ui) { if (u.custom) return; if (st.units && st.units.indexOf(u.id) >= 0) picked.push({ unit: u, ui: ui }); });
         if (picked.length) groups.push({ step: st, items: picked });
       });
       var rest = [];
       units.forEach(function (u, ui) {
+        if (u.custom) return;
         var inStep = stepDefs.some(function (st) { return st.units && st.units.indexOf(u.id) >= 0; });
         if (!inStep) rest.push({ unit: u, ui: ui });
       });
-      if (rest.length) groups.push({ step: { num: '+', title: '내 맞춤 레슨', cefr: 'AI', emoji: '✨', desc: 'AI 비서로 불러온 나만의 유닛' }, items: rest });
+      if (rest.length) groups.push({ step: { num: '·', title: '그 밖의 레슨', cefr: 'AI', emoji: '📚', desc: '학습 단계 밖의 유닛' }, items: rest });
     } else {
-      groups.push({ step: null, items: units.map(function (u, ui) { return { unit: u, ui: ui }; }) });
+      groups.push({ step: null, items: units.map(function (u, ui) { return { unit: u, ui: ui }; }).filter(function (it) { return !it.unit.custom; }) });
     }
 
     groups.forEach(function (group) {
@@ -595,7 +606,7 @@
       });
       if (st) {
         html += '<div class="step-block" data-step="' + esc(String(st.num)) + '">';
-        var stepLabel = st.num === '+' ? esc(st.title) : 'Step ' + esc(String(st.num)) + ' · ' + esc(st.title);
+        var stepLabel = (typeof st.num === 'number') ? 'Step ' + esc(String(st.num)) + ' · ' + esc(st.title) : esc(st.title);
         html += '<div class="step-head"><span class="step-emoji">' + esc(st.emoji || '📘') + '</span>';
         html += '<div class="step-text"><b>' + stepLabel + '</b><small>' + esc(st.desc || '') + '</small></div>';
         html += '<div class="step-meta"><span class="step-cefr">' + esc(st.cefr || '') + '</span><span class="step-count">' + groupDone + '/' + groupTotal + ' 레슨</span></div></div>';
