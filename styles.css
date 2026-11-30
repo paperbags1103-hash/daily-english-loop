@@ -1463,6 +1463,14 @@ a.btn { text-decoration: none; }
   .bd-scene b { font-size: 12.5px; }
 }
 
+/* 설정: 제목 아래로 꽉 차는 세그먼트(말하기 속도) */
+.setting-row.stack { display: block; }
+.setting-row.stack .seg { display: flex; width: 100%; margin-top: 10px; }
+.setting-row.stack .seg button { flex: 1; white-space: nowrap; padding: 8px 0; }
+@media (max-width: 420px) {
+  .setting-row.stack { display: block; }
+}
+
 /* =========================================================
    키위새 듀오링고 레슨 (v2.3.0)
    홈 CTA · 레슨 목록 행 · 레슨 트랙

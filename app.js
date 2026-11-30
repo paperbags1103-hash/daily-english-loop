@@ -711,7 +711,7 @@
     }).join('') + '</div></div>';
     html += '<div class="setting-row"><div><b>낭독 음성</b><small>' + esc(TTS.voiceLabel()) + '</small></div>';
     html += '<button class="btn btn-soft btn-sm" id="btnVoiceTest">미리 듣기</button></div>';
-    html += '<div class="setting-row"><div><b>말하기 속도</b><small>기본은 대화체 · 듣기 버튼 속도도 함께 바뀝니다</small></div>';
+    html += '<div class="setting-row stack"><div><b>말하기 속도</b><small>기본은 대화체 · 듣기 버튼 속도도 함께 바뀝니다</small></div>';
     html += '<div class="seg" style="margin:0">' + [[0.86, '느리게'], [0.92, '대화체'], [1, '빠르게']].map(function (p) {
       var on = Math.abs((state.ttsRate || 0.92) - p[0]) < 0.001;
       return '<button data-tts-rate="' + p[0] + '" class="' + (on ? 'active' : '') + '">' + p[1] + '</button>';
