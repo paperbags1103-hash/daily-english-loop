@@ -8,7 +8,7 @@
   /* =========================================================
    * 0. utils
    * ======================================================= */
-  var APP_VERSION = '2.4.2';
+  var APP_VERSION = '2.5.0';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -1247,7 +1247,7 @@
       day.lessons.push({
         unitId: 'kiwi',
         lessonId: snap.kiwi.lesson.id,
-        unitTitle: '키위새 학습법',
+        unitTitle: snap.kiwi.lesson.track === 'bue' ? 'Button-Up English 패턴' : '키위새 학습법',
         title: snap.kiwi.lesson.emoji + ' ' + snap.kiwi.lesson.title,
         correct: snap.correct,
         total: total,
@@ -1808,6 +1808,17 @@
         theme: t,
       });
     });
+    (typeof BU_LESSONS !== 'undefined' ? BU_LESSONS : []).forEach(function (l) {
+      if (!l || !l.id) return;
+      out.push({
+        id: 'BUE:' + l.id,
+        kind: 'bue',
+        group: 'Button-Up English 패턴',
+        label: 'Button-Up English · ' + l.title + ' — ' + l.meaning,
+        short: 'Button-Up · ' + l.title,
+        lesson: l,
+      });
+    });
     return out;
   }
 
@@ -1867,6 +1878,7 @@
   function callMissionForTopic(topic) {
     if (!topic) return buildCallMission();
     if (topic.kind === 'k72' && topic.theme) return kiwiMission(topic.theme);
+    if (topic.kind === 'bue' && topic.lesson) return buMission(topic.lesson);
     if (topic.lesson) return buildCallMission({ lesson: topic.lesson });
     return buildCallMission();
   }
@@ -3478,6 +3490,14 @@
     h += drillCard('scenario', '🎭', '시나리오 핑퐁', '실전 대화 ' + SCENARIOS.length + '종 · ' + scnTurns + '턴', 'scn', scenarioDoneCount() + '/' + SCENARIOS.length + ' 완료');
     h += '</div>';
 
+    h += '<div class="section-title"><span>📘 Button-Up English</span><span class="muted" style="font-size:12px">원어민이 자주 쓰는 패턴</span></div>';
+    if (BU_LESSONS.length) {
+      h += '<button class="kiwi-cta" data-drill="butrack" style="border-color:#ffe0b2;background:linear-gradient(180deg,#fffdf6,#fff7e6)">' +
+        '<span class="kc-emoji">📘</span>' +
+        '<span class="kc-text"><b>Button-Up English 패턴 ' + BU_LESSONS.length + '개</b>' +
+        '<small>' + BU_UNITS.length + '유닛 · 듀오링고처럼 한 문제씩 · ' + buDoneCount() + '/' + BU_LESSONS.length + ' 완료</small></span>' +
+        '<span class="kc-go">' + (buDoneCount() ? '이어서 ▶' : '시작 ▶') + '</span></button>';
+    }
     h += '<div class="section-title"><span>🥝 키위새 학습법</span><span class="muted" style="font-size:12px">이미지로 체화 · 뼈대 확장</span></div>';
     if (KLESSONS.length) {
       h += '<button class="kiwi-cta" data-drill="ktrack">' +
@@ -3513,6 +3533,7 @@
     else if (kind === 'selftalk') Drill = { mode: 'selftalk', view: 'list', timers: [], interval: null };
     else if (kind === 'k72') Drill = { mode: 'k72', view: 'list', timers: [], interval: null };
     else if (kind === 'ktrack') Drill = { mode: 'ktrack', view: 'list', timers: [], interval: null };
+    else if (kind === 'butrack') Drill = { mode: 'butrack', view: 'list', timers: [], interval: null };
     else return;
     $('#drill').classList.remove('hidden');
     document.body.style.overflow = 'hidden';
@@ -3550,6 +3571,7 @@
     if (Drill.mode === 'k72') return renderK72();
     if (Drill.mode === 'kdlg') return renderKdlg();
     if (Drill.mode === 'ktrack') return renderKiwiTrack();
+    if (Drill.mode === 'butrack') return renderBuTrack();
   }
 
   /* ---------- ① 패턴 드릴 ---------- */
@@ -4225,6 +4247,10 @@
    *   상단 진행 바 · 콤보 · 하트 · 즉시 피드백 · 오답 복습 · XP · 표현집 · 통화 미션
    * ======================================================= */
   var KLESSONS = window.DL_KIWI_LESSONS || [];
+  /* 📘 Button-Up English 패턴 트랙 (buttonup-lessons.js) — 같은 퀴즈 엔진을 그대로 씁니다 */
+  var BU_UNITS = window.DL_BUTTONUP_UNITS || [];
+  var BU_LESSONS = window.DL_BUTTONUP_LESSONS || [];
+  var ALL_LESSONS = KLESSONS.concat(BU_LESSONS);
   var KIWI_TRACKS = [
     { id: 'bup', emoji: '🥝', title: '① 문장 빌드업', desc: '뼈대에 덩어리를 하나씩 붙여 긴 문장까지' },
     { id: 'nua', emoji: '💡', title: '② 뉘앙스 이미지', desc: '그림으로 고르는 구동사·뉘앙스' },
@@ -4233,11 +4259,19 @@
 
   function kiwiLessonById(id) {
     var hit = null;
-    KLESSONS.forEach(function (l) { if (l.id === id) hit = l; });
+    ALL_LESSONS.forEach(function (l) { if (l.id === id) hit = l; });
     return hit;
   }
   function kiwiLessonsOf(track) {
-    return KLESSONS.filter(function (l) { return l.track === track; });
+    return ALL_LESSONS.filter(function (l) { return l.track === track; });
+  }
+  function buLessonsOf(unitId) {
+    return BU_LESSONS.filter(function (l) { return !unitId || l.unit === unitId; });
+  }
+  function buDoneCount() {
+    var n = 0;
+    BU_LESSONS.forEach(function (l) { if (kiwiLessonDone(l.id)) n++; });
+    return n;
   }
   function kiwiLessonRec(id) {
     var k = kiwiStats();
@@ -4259,24 +4293,28 @@
     return list[0] || null;
   }
   function kiwiNextAfter(id) {
+    var cur = kiwiLessonById(id);
+    /* 같은 트랙 안에서 다음 레슨을 찾습니다 (Button-Up English는 이 트랙 안에서만 이동) */
+    var list = (cur && cur.track === 'bue') ? BU_LESSONS : KLESSONS;
     var i = -1;
-    KLESSONS.forEach(function (l, k) { if (l.id === id) i = k; });
+    list.forEach(function (l, k) { if (l.id === id) i = k; });
     if (i < 0) return null;
-    for (var j = i + 1; j < KLESSONS.length; j++) if (!kiwiLessonDone(KLESSONS[j].id)) return KLESSONS[j];
-    for (var m = 0; m < KLESSONS.length; m++) if (!kiwiLessonDone(KLESSONS[m].id)) return KLESSONS[m];
+    for (var j = i + 1; j < list.length; j++) if (!kiwiLessonDone(list[j].id)) return list[j];
+    for (var m = 0; m < i; m++) if (!kiwiLessonDone(list[m].id)) return list[m];
     return null;
   }
 
   function startKiwiLesson(id) {
     var l = kiwiLessonById(id);
     if (!l) { toast('레슨을 찾지 못했어요'); return; }
+    var trackTitle = l.track === 'bue' ? 'Button-Up English 패턴' : '키위새 학습법';
     var items = l.questions.map(function (q, i) {
       return {
         q: q,
         qid: 'kw/' + l.id + '/' + i,
-        unitId: 'kiwi',
+        unitId: l.track === 'bue' ? 'buttonup' : 'kiwi',
         lessonId: l.id,
-        source: { unitTitle: '키위새 학습법', lessonTitle: l.title },
+        source: { unitTitle: trackTitle, lessonTitle: l.title },
       };
     });
     closeDrill();
@@ -4285,7 +4323,7 @@
       items: items,
       mode: 'kiwi',
       title: l.title,
-      unitTitle: '키위새 학습법',
+      unitTitle: trackTitle,
       kiwi: { lesson: l },
     });
   }
@@ -4342,10 +4380,81 @@
     $('#drillFoot').innerHTML = '';
   }
 
+  /* ---------- 📘 Button-Up English 패턴 트랙 ---------- */
+  function renderBuTrack() {
+    var doneN = buDoneCount(), total = BU_LESSONS.length || 1;
+    drillHeader('📘 Button-Up English', doneN + '/' + total + ' 레슨 완료', '');
+    var h = '<div class="drill-choose kt">';
+    h += '<h2>원어민이 자주 쓰는 패턴 32개</h2>';
+    h += '<p class="drill-lead">유튜브 <b>Buttonup English</b> 채널의 “원어민이 자주 쓰는 영어회화 패턴”을 한 문제씩 풀어요. 진행 바·콤보·하트·즉시 교정·오답 복습·XP는 본편과 같습니다.</p>';
+    h += '<div class="kt-total"><div class="lbar"><i style="width:' + Math.round((doneN / total) * 100) + '%"></i></div>' +
+      '<b>' + doneN + ' / ' + total + '</b></div>';
+    BU_UNITS.forEach(function (u) {
+      var list = buLessonsOf(u.id);
+      if (!list.length) return;
+      var d = 0;
+      list.forEach(function (l) { if (kiwiLessonDone(l.id)) d++; });
+      h += '<div class="kt-track" data-color="bue">';
+      h += '<div class="kt-head"><span class="kt-emoji">' + esc(u.emoji) + '</span><div><b>' + esc(u.title) + '</b><small>' + esc(u.desc) + '</small></div>' +
+        '<i class="kt-count' + (d === list.length ? ' done' : '') + '">' + d + '/' + list.length + '</i></div>';
+      h += '<div class="lbar"><i style="width:' + Math.round((d / list.length) * 100) + '%"></i></div>';
+      h += '<div class="kt-list">';
+      list.forEach(function (l) {
+        var on = kiwiLessonDone(l.id);
+        h += '<button class="kt-row' + (on ? ' done' : '') + '" data-kq="' + esc(l.id) + '">' +
+          '<span class="kt-ico">' + (on ? '⭐' : l.emoji) + '</span>' +
+          '<span class="kt-body"><b>' + esc(l.title) + '</b><small>' + esc(l.meaning) + '</small></span>' +
+          '<span class="kt-go">' + (on ? '다시' : '▶') + '</span></button>';
+      });
+      h += '</div></div>';
+    });
+    h += '<p class="drill-note">💡 레슨을 마치면 같은 패턴으로 전화 회화 미션을 복사해 바로 연습할 수 있어요.</p>';
+    h += '</div>';
+    $('#drillBody').innerHTML = h;
+    $('#drillFoot').innerHTML = '';
+  }
+
+  function buMission(lesson) {
+    var phrases = (lesson.phrases || []).slice(0, 6).map(function (p) { return { en: p.en, ko: p.ko }; });
+    var label = 'Button-Up English · ' + lesson.title;
+    var opener = (lesson.phrases && lesson.phrases[0]) ? lesson.phrases[0].en : 'Hi! Can I ask you something?';
+    var L = [];
+    L.push('📞 오늘의 통화 미션 · Daily Lingo');
+    L.push('');
+    L.push('■ 주제');
+    L.push(label + ' (' + lesson.meaning + ')');
+    L.push('');
+    L.push('■ 네 역할');
+    L.push('가게·호텔 직원이나 친한 친구 — 내가 이 패턴을 써서 말을 걸 수 있게 기다려 주는 사람');
+    L.push('첫마디 예시: "' + opener + '"');
+    L.push('');
+    L.push('■ 진행 규칙 (영어 초급 맞춤)');
+    L.push('- 말하는 속도는 아주 천천히, 또박또박 (평소의 70% 정도). 한 문장은 8단어 이내로.');
+    L.push('- 한 번에 질문은 하나만. 내가 대답할 틈을 10초 이상 주세요.');
+    L.push('- 내가 못 알아들으면 같은 말을 더 천천히 한 번만 다시 해 주세요.');
+    L.push('- 한국어 설명 대신 더 쉬운 영어 단어로 바꿔서 다시 말해 주세요.');
+    L.push('- 내가 대답하면 짧게 반응해 주고, 자연스럽게 다음 장면으로 이어 주세요. 통화는 3분 정도.');
+    L.push('');
+    L.push('■ 이번 통화에서 내가 꼭 써 볼 표현');
+    phrases.forEach(function (p, i) { L.push((i + 1) + '. "' + p.en + '" — ' + p.ko); });
+    L.push('');
+    L.push('■ 요청');
+    L.push('네가 먼저 나한테 전화를 걸어 위 역할과 첫마디로 시작해 주세요.');
+    L.push('지금 나한테 전화 걸어서 이 패턴으로 3분 회화 연습하자! 통화 끝나면 내가 막힌 표현 3개로 Daily Lingo 맞춤 레슨 JSON도 만들어 줘.');
+    return {
+      text: L.join('\n'), label: label, role: '대화 상대', roleNote: '내가 패턴을 써 볼 수 있게 기다려 주는 사람',
+      opener: opener, phrases: phrases, weak: [], phraseCount: phrases.length, weakCount: 0,
+      topicId: 'BUE:' + lesson.id,
+    };
+  }
+
   /* ---------- 레슨 완료 화면 ---------- */
   function showKiwiResult(snap, r) {
     var l = snap.kiwi.lesson;
-    var doneN = kiwiDoneCount(), total = KLESSONS.length;
+    var isBu = l.track === 'bue';
+    var doneN = isBu ? buDoneCount() : kiwiDoneCount();
+    var total = isBu ? BU_LESSONS.length : KLESSONS.length;
+    var trackName = isBu ? 'Button-Up English' : '키위새 레슨';
     var title = r.perfect ? '완벽해요!' : r.acc >= 0.8 ? '레슨 완료!' : '끝까지 해냈어요!';
     var emoji = r.perfect ? '🏆' : r.acc >= 0.8 ? '🎉' : '💪';
     var next = kiwiNextAfter(l.id);
@@ -4359,13 +4468,13 @@
     h += '<div class="rs acc"><small>정답률</small><b>' + Math.round(r.acc * 100) + '%</b></div>';
     h += '<div class="rs"><small>최고 콤보</small><b>' + (snap.bestCombo || 0) + '</b></div>';
     h += '</div>';
-    h += '<p class="muted" style="font-size:12.5px;margin:-4px 0 16px">키위새 레슨 ' + doneN + '/' + total + ' 완료 · 이번 하트 ' + snap.hearts + '/5</p>';
+    h += '<p class="muted" style="font-size:12.5px;margin:-4px 0 16px">' + trackName + ' ' + doneN + '/' + total + ' 완료 · 이번 하트 ' + snap.hearts + '/5</p>';
 
     if (l.phrases && l.phrases.length) {
       h += '<div class="result-list"><h4>이 레슨에서 만든 문장</h4>';
       l.phrases.forEach(function (p) {
         h += '<div class="ri"><b style="color:#3c3c3c;font-size:13.5px;flex:1">' + esc(p.en) + ' <span class="muted" style="font-weight:700">' + esc(p.ko) + '</span></b>' +
-          starBtnHtml({ en: p.en, ko: p.ko, pron: '', src: '키위새 레슨' }) + '</div>';
+          starBtnHtml({ en: p.en, ko: p.ko, pron: '', src: trackName }) + '</div>';
       });
       h += '</div>';
     }
@@ -4381,6 +4490,9 @@
     if (l.track === 'k72') {
       h += '<button class="btn btn-sky btn-block" id="kwPingpong">🎬 이 주제로 핑퐁 대화</button>';
       h += '<button class="btn btn-ghost btn-block" id="kwMission">📋 통화 미션 복사</button>';
+    }
+    if (isBu) {
+      h += '<button class="btn btn-sky btn-block" id="kwMission">📋 이 패턴으로 통화 미션 복사</button>';
     }
     h += '<button class="btn btn-soft btn-block" id="kwSave">★ 이 레슨 표현 담기</button>';
     if (next) h += '<button class="btn btn-primary btn-block" id="kwNext">▶ 다음 레슨 · ' + esc(next.title) + '</button>';
@@ -4407,7 +4519,7 @@
     var nn = $('#kwNext');
     if (nn) nn.addEventListener('click', function () { closeBox(); startKiwiLesson(next.id); });
     $('#kwAgain').addEventListener('click', function () { closeBox(); startKiwiLesson(l.id); });
-    $('#kwTrack').addEventListener('click', function () { closeBox(); openDrill('ktrack'); });
+    $('#kwTrack').addEventListener('click', function () { closeBox(); openDrill(isBu ? 'butrack' : 'ktrack'); });
     $('#kwSave').addEventListener('click', function () {
       var n = 0;
       (l.phrases || []).forEach(function (p) {
@@ -4425,9 +4537,13 @@
     });
     var ms = $('#kwMission');
     if (ms) ms.addEventListener('click', function () {
-      var theme = k72Theme(l.ref);
-      if (!theme) return;
-      copyText(kiwiMission(theme).text).then(function (ok) {
+      var mission = isBu ? buMission(l) : null;
+      if (!isBu) {
+        var theme = k72Theme(l.ref);
+        if (!theme) return;
+        mission = kiwiMission(theme);
+      }
+      copyText(mission.text).then(function (ok) {
         toast(ok ? '통화 미션을 복사했어요. AI 비서에게 붙여넣고 지금 전화 걸어 달라고 해 보세요!' : '복사에 실패했어요.');
       });
     });
@@ -5331,6 +5447,9 @@
     kiwi72: K72,
     kiwiMission: kiwiMission,
     kiwiLessons: function () { return KLESSONS; },
+    buttonupLessons: function () { return BU_LESSONS; },
+    buttonupUnits: function () { return BU_UNITS; },
+    buttonupMission: buMission,
     startKiwiLesson: startKiwiLesson,
     kiwiDone: kiwiDoneCount,
     dueList: dueList,
