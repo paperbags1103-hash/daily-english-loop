@@ -106,6 +106,7 @@
       wrong: {},
       days: {},
       customUnits: [],
+      seededUnits: {},
       warmup: { runs: 0, fast: 0, lastSet: null, seen: [] },
       drill: { patterns: {}, linking: {}, scenarios: {} },
       srs: {},
@@ -115,6 +116,7 @@
   }
 
   var state = loadState();
+  seedLessonsFromApp();   /* 앱에 미리 담아 둔 오늘의 회화 유닛을 처음 한 번만 넣어요 */
 
   function loadState() {
     try {
@@ -150,6 +152,27 @@
   }
   function saveState() {
     try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) { /* quota / private mode */ }
+  }
+
+  /* 앱에 미리 담아 둔 맞춤 유닛(daily-lessons.js)을 학습 트리에 넣어요.
+   * 복사·붙여넣기 없이 바로 [✨ 내 맞춤 레슨]에 나타나고,
+   * 사용자가 지운 유닛은 seededUnits 기록 덕분에 다시 되살아나지 않아요. */
+  function seedLessonsFromApp() {
+    var seeds = window.DL_APP_UNITS || [];
+    if (!Array.isArray(seeds) || !seeds.length) return;
+    if (!state.seededUnits || typeof state.seededUnits !== 'object') state.seededUnits = {};
+    var added = 0;
+    seeds.forEach(function (u) {
+      if (!u || !u.id) return;
+      if (state.seededUnits[u.id]) return;
+      state.seededUnits[u.id] = true;
+      var exists = state.customUnits.some(function (x) { return x && x.id === u.id; });
+      if (!exists) {
+        state.customUnits.push(JSON.parse(JSON.stringify(u)));
+        added += 1;
+      }
+    });
+    if (added) saveState();
   }
   function ensureDay(key) {
     var k = key || dateKey();
