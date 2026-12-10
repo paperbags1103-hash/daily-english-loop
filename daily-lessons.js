@@ -74,5 +74,54 @@
         },
       ],
     },
+    {
+      id: 'ai-1210',
+      title: 'Unit · 통화 복습 회화 (12월 10일)',
+      subtitle: '막혔던 표현 3가지 다시 익히기',
+      emoji: '✨',
+      color: 'teal',
+      custom: true,
+      lessons: [
+        {
+          id: 'ai-1210-l1',
+          title: '부담스럽고 압박감 느낄 때',
+          emoji: '😮‍💨',
+          intro: '통화에서 막혔던 세 표현을 차근차근 다시 말해요.',
+          phrases: [
+            { en: "I didn't do anything today.", ko: '오늘 아무것도 안 했어요.', pron: "anything today는 '애니띵 투데이'." },
+            { en: "That's a bit much.", ko: '좀 부담스러워요.', pron: "a bit은 '어 빗'." },
+            { en: 'I feel pressured.', ko: '압박감이 느껴져요.', pron: "pressured는 '프레셔드'." },
+          ],
+          questions: [
+            { type: 'assemble', ko: '오늘 아무것도 안 했어요.', en: "I didn't do anything today.", tip: 'today를 맨 끝에 꼭 붙여 주세요.', pron: "anything today는 '애니띵 투데이'." },
+            {
+              type: 'blank',
+              sentence: "That's ___ much.",
+              ko: '좀 부담스러워요.',
+              options: ['a bit', 'been', 'very', 'too'],
+              answer: 0,
+              explain: "'조금'은 been이 아니라 a bit이에요.",
+            },
+            {
+              type: 'listen',
+              en: 'I feel pressured.',
+              ko: '압박감이 느껴져요.',
+              options: ['I feel pressured.', 'I feel happy.', 'I feel tired.', "That's a bit much."],
+              answer: 0,
+              explain: "pressured는 '프레셔드(압박감을 느끼는)'로 들려요.",
+            },
+            {
+              type: 'choice',
+              prompt: '친구가 무리한 부탁을 할 때 하는 말은?',
+              options: ["That's a bit much.", "I've been very busy.", 'I can do ten things.', 'How have you been?'],
+              answer: 0,
+              explain: "무리하거나 과할 때는 'That's a bit much.'라고 해요.",
+            },
+            { type: 'shadow', en: "That's a bit much.", ko: '좀 부담스러워요.', pron: "That's a bit은 '댓츠 어 빗'." },
+            { type: 'shadow', en: 'I feel pressured.', ko: '압박감이 느껴져요.', pron: "pressured는 '프레셔드'." },
+          ],
+        },
+      ],
+    },
   ];
 })(window);
