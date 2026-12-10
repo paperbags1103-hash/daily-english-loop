@@ -124,15 +124,15 @@
       ],
     },
     {
-      id: 'ai-1210-free',
+      id: 'ai-1210-free-v2',
       title: 'Unit · 오늘 통화 문장 복습 (12월 10일)',
-      subtitle: '내가 직접 말한 문장 10개',
+      subtitle: '내가 직접 말한 문장 11개',
       emoji: '🗣️',
       color: 'teal',
       custom: true,
       lessons: [
         {
-          id: 'ai-1210-free-l1',
+          id: 'ai-1210-free-v2-l1',
           title: '오늘 내가 한 말 그대로',
           emoji: '💬',
           intro: '통화에서 직접 막 만들어서 말한 문장들이에요. 한 번씩 다시 소리 내어 말해 봐요.',
@@ -147,6 +147,7 @@
             { en: 'I failed once.', ko: '한 번 실패했어요.', pron: "failed는 '페이얼드'." },
             { en: 'My favorite food is tteokbokki.', ko: '제일 좋아하는 음식은 떡볶이예요.', pron: "favorite는 '페이버릿'." },
             { en: 'My husband usually cooks.', ko: '주로 남편이 요리해요.', pron: "usually는 '유주얼리'." },
+            { en: "I'm suspicious.", ko: '의심스러워요.', pron: "suspicious는 '서스피셔스'." },
           ],
           questions: [
             { type: 'assemble', ko: '나한테 질문해 줘.', en: 'Ask me a question.', tip: 'ask 다음에 me를 바로 붙여요.', pron: "Ask me는 '애스크 미'." },
@@ -183,7 +184,16 @@
               explain: "favorite food는 '페이버릿 푸드'로 들려요.",
             },
             { type: 'shadow', en: 'I had a Korean set meal.', ko: '한정식을 먹었어요.', pron: "had a는 '해더'처럼 이어서." },
+            {
+              type: 'blank',
+              sentence: "I'm ___.",
+              ko: '의심스러워요.',
+              options: ['suspicious', 'suspect', 'doubt', 'sure'],
+              answer: 0,
+              explain: "'의심스러운'은 형용사 suspicious, I'm 뒤에 와요.",
+            },
             { type: 'shadow', en: 'There is a field.', ko: '밭이 있어요.', pron: "There is는 '데어리즈'." },
+            { type: 'shadow', en: "I'm suspicious.", ko: '의심스러워요.', pron: "suspicious는 '서스피셔스'." },
           ],
         },
       ],
