@@ -45,7 +45,7 @@
         { type: "blank", sentence: "Can I get a ___ for this?", ko: "이거 담아갈 용기 좀 주세요.", options: ["box", "chair", "stamp", "towel"], answer: 0 },
         { type: "assemble", ko: "환불 받을 수 있을까요?", en: "Can I get a refund?", tip: "~ 주세요 / ~ 받을 수 있을까요?", pron: "Can I는 '캐나이'처럼 붙여 읽어요." },
         { type: "shadow", en: "Can I get the check, please?", ko: "여기 계산서 좀 주시겠어요?", pron: "Can I는 '캐나이'처럼 붙여 읽어요." },
-        { type: "choice", prompt: "📸 카페 계산대에서 계산서를 달라고 할 때 · 이 장면에서 뭐라고 말할까요?", options: ["Do you have this in blue?", "Do you mind waiting here?", "Can I get a box for this?", "I was about to eat lunch."], answer: 2, explain: "Can I get ~?은 원어민이 가장 자주 쓰는 요청 틀. get 대신 have를 써도 같은 뜻이에요." },
+        { type: "choice", prompt: "📸 카페 계산대에서 계산서를 달라고 할 때 · 이 장면에서 뭐라고 말할까요?", options: ["I could use a cup of coffee.", "I take it you're not coming.", "Can I get the check, please?", "I'll have an iced americano."], answer: 2, explain: "Can I get ~?은 원어민이 가장 자주 쓰는 요청 틀. get 대신 have를 써도 같은 뜻이에요." },
       ],
     },
     {
@@ -71,7 +71,7 @@
         { type: "blank", sentence: "Do you have ___ coffee?", ko: "디카페인 커피 있나요?", options: ["decaf", "darker", "double", "sweeter"], answer: 0 },
         { type: "assemble", ko: "디카페인 커피 있나요?", en: "Do you have decaf coffee?", tip: "~ 있나요?", pron: "Do you는 '두유'가 아니라 '듀'에 가깝게 붙여 읽어요." },
         { type: "shadow", en: "Do you have this in blue?", ko: "이거 파란색 있나요?", pron: "Do you는 '두유'가 아니라 '듀'에 가깝게 붙여 읽어요." },
-        { type: "choice", prompt: "📸 옷 가게에서 다른 색을 물어볼 때 · 이 장면에서 뭐라고 말할까요?", options: ["You can't just give up now.", "As far as I know, it's free.", "Can I call you back later?", "Do you have a smaller size?"], answer: 3, explain: "물건이나 음식이 있는지 물을 때는 Do you have ~? 하나면 충분해요. 대답은 Yes, we do. / Sorry, we don't." },
+        { type: "choice", prompt: "📸 옷 가게에서 다른 색을 물어볼 때 · 이 장면에서 뭐라고 말할까요?", options: ["Do you mind waiting here?", "I was about to eat lunch.", "It looks like we're lost.", "Do you have this in blue?"], answer: 3, explain: "물건이나 음식이 있는지 물을 때는 Do you have ~? 하나면 충분해요. 대답은 Yes, we do. / Sorry, we don't." },
       ],
     },
     {
@@ -97,7 +97,7 @@
         { type: "blank", sentence: "I'll have an ___ americano.", ko: "아이스 아메리카노로 할게요.", options: ["iced", "ice", "icing", "icy"], answer: 0 },
         { type: "assemble", ko: "추천하시는 걸로 할게요.", en: "I'll have whatever you recommend.", tip: "~로 할게요", pron: "I'll은 '아일'로 짧게, have는 힘을 빼고 '해브'." },
         { type: "shadow", en: "I'll have the chicken combo.", ko: "치킨 콤보로 할게요.", pron: "I'll은 '아일'로 짧게, have는 힘을 빼고 '해브'." },
-        { type: "choice", prompt: "📸 식당에서 메뉴를 정하고 주문할 때 · 이 장면에서 뭐라고 말할까요?", options: ["I'll have an iced americano.", "I take it you're not coming.", "I'll have the chicken combo.", "I'm having trouble sleeping."], answer: 0, explain: "주문을 정했을 때 I'll have ~는 I want보다 부드럽고 자연스러워요." },
+        { type: "choice", prompt: "📸 식당에서 메뉴를 정하고 주문할 때 · 이 장면에서 뭐라고 말할까요?", options: ["I'll have the chicken combo.", "I take it you're not coming.", "I'll have an iced americano.", "I'm having trouble sleeping."], answer: 0, explain: "주문을 정했을 때 I'll have ~는 I want보다 부드럽고 자연스러워요." },
       ],
     },
     {
@@ -123,7 +123,7 @@
         { type: "blank", sentence: "I'm here to ___ in.", ko: "체크인하러 왔어요.", options: ["check", "take", "look", "sit"], answer: 0 },
         { type: "assemble", ko: "스미스 선생님 뵈러 왔어요.", en: "I'm here to see Mr. Smith.", tip: "~하러 왔어요", pron: "here to는 '히어투'보다 '히어러'처럼 붙여요." },
         { type: "shadow", en: "I'm here to check in.", ko: "체크인하러 왔어요.", pron: "here to는 '히어투'보다 '히어러'처럼 붙여요." },
-        { type: "choice", prompt: "📸 호텔 프런트에서 체크인하러 왔다고 말할 때 · 이 장면에서 뭐라고 말할까요?", options: ["I was wondering if you could help me.", "I'm here to pick up my prescription.", "I've been studying English every day.", "You might want to check that again."], answer: 1, explain: "창구나 접수처에서 용건을 먼저 말할 때 I'm here to ~ 하나로 끝나요." },
+        { type: "choice", prompt: "📸 호텔 프런트에서 체크인하러 왔다고 말할 때 · 이 장면에서 뭐라고 말할까요?", options: ["I could use some help.", "I'm here to check in.", "I'm down if you are.", "We might as well walk."], answer: 1, explain: "창구나 접수처에서 용건을 먼저 말할 때 I'm here to ~ 하나로 끝나요." },
       ],
     },
     {
@@ -149,7 +149,7 @@
         { type: "blank", sentence: "Can I try this ___?", ko: "이거 입어 봐도 될까요?", options: ["on", "in", "up", "out"], answer: 0 },
         { type: "assemble", ko: "나중에 다시 전화해도 될까요?", en: "Can I call you back later?", tip: "~해도 될까요?", pron: "try this on은 '트라이 디스 온'보다 '트라이디슨'처럼 붙여요." },
         { type: "shadow", en: "Can I try this on?", ko: "이거 입어 봐도 될까요?", pron: "try this on은 '트라이 디스 온'보다 '트라이디슨'처럼 붙여요." },
-        { type: "choice", prompt: "📸 옷 가게에서 옷을 입어 봐도 되는지 물을 때 · 이 장면에서 뭐라고 말할까요?", options: ["Actually, make that two.", "I could use a break.", "Can I ask you a favor?", "I was about to call you."], answer: 2, explain: "내가 뭔가 해도 되는지 물을 때 Can I ~?. 가벼운 부탁에도 그대로 써요." },
+        { type: "choice", prompt: "📸 옷 가게에서 옷을 입어 봐도 되는지 물을 때 · 이 장면에서 뭐라고 말할까요?", options: ["I guess I'll go home.", "I was about to leave.", "Can I try this on?", "I'm here to check in."], answer: 2, explain: "내가 뭔가 해도 되는지 물을 때 Can I ~?. 가벼운 부탁에도 그대로 써요." },
       ],
     },
     {
@@ -175,7 +175,7 @@
         { type: "blank", sentence: "Would you mind ___ the window?", ko: "창문 좀 열어 주시겠어요?", options: ["opening", "open", "opened", "opens"], answer: 0 },
         { type: "assemble", ko: "잠시만 기다려 주시겠어요?", en: "Would you mind waiting a minute?", tip: "~해 주시겠어요?", pron: "mind opening은 '마인도프닝'처럼 붙여 읽어요." },
         { type: "shadow", en: "Would you mind opening the window?", ko: "창문 좀 열어 주시겠어요?", pron: "mind opening은 '마인도프닝'처럼 붙여 읽어요." },
-        { type: "choice", prompt: "📸 창문이 더워서 옆 사람에게 창문을 열어 달라고 할 때 · 이 장면에서 뭐라고 말할까요?", options: ["As far as I know, the store opens at nine.", "I was wondering if we could meet tomorrow.", "For all I know, they've already left.", "Would you mind speaking a little slower?"], answer: 3, explain: "Would you mind ~ing?는 상대에게 정중히 부탁하는 틀. 대답은 Sure. / No problem.처럼 해요." },
+        { type: "choice", prompt: "📸 창문이 더워서 옆 사람에게 창문을 열어 달라고 할 때 · 이 장면에서 뭐라고 말할까요?", options: ["It looks like it's going to rain.", "It's a good thing you came early.", "You might want to check that again.", "Would you mind opening the window?"], answer: 3, explain: "Would you mind ~ing?는 상대에게 정중히 부탁하는 틀. 대답은 Sure. / No problem.처럼 해요." },
       ],
     },
     {
@@ -201,7 +201,7 @@
         { type: "blank", sentence: "Do you mind ___ the door?", ko: "문 좀 닫아 주시겠어요?", options: ["closing", "close", "closed", "closes"], answer: 0 },
         { type: "assemble", ko: "여기서 기다려 주시겠어요?", en: "Do you mind waiting here?", tip: "~해 주시겠어요?", pron: "closing the door는 '클로징더도어'처럼 이어서." },
         { type: "shadow", en: "Do you mind closing the door?", ko: "문 좀 닫아 주시겠어요?", pron: "closing the door는 '클로징더도어'처럼 이어서." },
-        { type: "choice", prompt: "📸 문이 열려 있어서 문을 닫아 달라고 할 때 · 이 장면에서 뭐라고 말할까요?", options: ["Do you mind helping me for a second?", "I guess I'll wait a little longer.", "I take it this is your first time.", "It turns out the store was closed."], answer: 0, explain: "Do you mind ~ing?는 Would you mind ~ing?보다 조금 더 가볍고 일상적이에요." },
+        { type: "choice", prompt: "📸 문이 열려 있어서 문을 닫아 달라고 할 때 · 이 장면에서 뭐라고 말할까요?", options: ["Do you mind closing the door?", "As far as I know, it's free.", "Can I get the check, please?", "I can't seem to focus today."], answer: 0, explain: "Do you mind ~ing?는 Would you mind ~ing?보다 조금 더 가볍고 일상적이에요." },
       ],
     },
     {
@@ -227,7 +227,7 @@
         { type: "blank", sentence: "Would it be possible to check in ___?", ko: "혹시 일찍 체크인할 수 있을까요?", options: ["early", "soon", "fast", "quick"], answer: 0 },
         { type: "assemble", ko: "혹시 주문을 바꿀 수 있을까요?", en: "Would it be possible to change my order?", tip: "혹시 ~할 수 있을까요?", pron: "possible to는 '파서블투'로 또박또박." },
         { type: "shadow", en: "Would it be possible to move to another table?", ko: "혹시 다른 테이블로 옮길 수 있을까요?", pron: "possible to는 '파서블투'로 또박또박." },
-        { type: "choice", prompt: "📸 식당에서 자리가 불편해 다른 테이블로 옮기고 싶을 때 · 이 장면에서 뭐라고 말할까요?", options: ["You can't just cancel at the last minute.", "Would it be possible to check in early?", "As far as I know, the store opens at nine.", "Do you mind helping me for a second?"], answer: 1, explain: "호텔, 병원, 관공서처럼 격식이 필요한 자리에서 가장 공손한 부탁 틀." },
+        { type: "choice", prompt: "📸 식당에서 자리가 불편해 다른 테이블로 옮기고 싶을 때 · 이 장면에서 뭐라고 말할까요?", options: ["Would you mind speaking a little slower?", "Would it be possible to move to another table?", "As far as I know, she's still in Seoul.", "I'm having trouble finding the address."], answer: 1, explain: "호텔, 병원, 관공서처럼 격식이 필요한 자리에서 가장 공손한 부탁 틀." },
       ],
     },
     {
@@ -253,7 +253,7 @@
         { type: "blank", sentence: "I was wondering if you could ___ me.", ko: "혹시 도와주실 수 있을까 해서요.", options: ["help", "helped", "helping", "helps"], answer: 0 },
         { type: "assemble", ko: "혹시 내일 만날 수 있을까 해서요.", en: "I was wondering if we could meet tomorrow.", tip: "혹시 ~인가 해서요", pron: "wondering if는 '원더링이프'보다 '원더링이'처럼 붙여요." },
         { type: "shadow", en: "I was wondering if you could help me.", ko: "혹시 도와주실 수 있을까 해서요.", pron: "wondering if는 '원더링이프'보다 '원더링이'처럼 붙여요." },
-        { type: "choice", prompt: "📸 부탁을 조심스럽게 꺼낼 때 · 이 장면에서 뭐라고 말할까요?", options: ["As far as I know, she's still in Seoul.", "I'm having trouble finding the address.", "I was wondering if the room is still available.", "Would it be possible to check in early?"], answer: 2, explain: "부탁을 바로 던지지 않고 혹시 ~인가 해서요로 천천히 꺼내는 말. 거절당해도 어색하지 않아요." },
+        { type: "choice", prompt: "📸 부탁을 조심스럽게 꺼낼 때 · 이 장면에서 뭐라고 말할까요?", options: ["You might want to check that again.", "For all I know, he might be on vacation.", "I was wondering if you could help me.", "I guess I'll wait a little longer."], answer: 2, explain: "부탁을 바로 던지지 않고 혹시 ~인가 해서요로 천천히 꺼내는 말. 거절당해도 어색하지 않아요." },
       ],
     },
     {
@@ -279,7 +279,7 @@
         { type: "blank", sentence: "Do you happen to have a ___?", ko: "혹시 충전기 있으세요?", options: ["charger", "change", "chance", "check"], answer: 0 },
         { type: "assemble", ko: "혹시 그분 어디 계신지 아세요?", en: "Do you happen to know where she is?", tip: "혹시 ~?", pron: "happen to have는 '해프투해브'처럼 붙여 읽어요." },
         { type: "shadow", en: "Do you happen to have a charger?", ko: "혹시 충전기 있으세요?", pron: "happen to have는 '해프투해브'처럼 붙여 읽어요." },
-        { type: "choice", prompt: "📸 휴대폰 배터리가 없어 충전기를 빌릴 수 있는지 물을 때 · 이 장면에서 뭐라고 말할까요?", options: ["I'm having trouble finding the address.", "Would it be possible to check in early?", "For all I know, they've already left.", "Do you happen to know the way to the station?"], answer: 3, explain: "happen to를 넣으면 혹시가 살아나요. 모르면 모른다고 하기 편한 질문이 돼요." },
+        { type: "choice", prompt: "📸 휴대폰 배터리가 없어 충전기를 빌릴 수 있는지 물을 때 · 이 장면에서 뭐라고 말할까요?", options: ["You might want to take a break.", "I can't seem to wake up early.", "I could've sworn it was today.", "Do you happen to have a charger?"], answer: 3, explain: "happen to를 넣으면 혹시가 살아나요. 모르면 모른다고 하기 편한 질문이 돼요." },
       ],
     },
     {
@@ -305,7 +305,7 @@
         { type: "blank", sentence: "I'm on a ___.", ko: "잠깐 쉬는 중이야.", options: ["break", "chair", "book", "car"], answer: 0 },
         { type: "assemble", ko: "다이어트 중이야.", en: "I'm on a diet.", tip: "~ 중이야", pron: "I'm on a는 '아이먼어'처럼 붙여요." },
         { type: "shadow", en: "I'm on a break.", ko: "잠깐 쉬는 중이야.", pron: "I'm on a는 '아이먼어'처럼 붙여요." },
-        { type: "choice", prompt: "📸 전화를 받았는데 지금 잠깐 쉬는 시간이라고 말할 때 · 이 장면에서 뭐라고 말할까요?", options: ["I'm on vacation.", "Can I ask you a favor?", "I could use some help.", "We might as well walk."], answer: 0, explain: "I'm on ~은 ~하는 중이라는 상태 표시. break, vacation, diet처럼 정해진 말과 잘 붙어요." },
+        { type: "choice", prompt: "📸 전화를 받았는데 지금 잠깐 쉬는 시간이라고 말할 때 · 이 장면에서 뭐라고 말할까요?", options: ["I'm on a break.", "Can I ask you a favor?", "I could use some help.", "We might as well walk."], answer: 0, explain: "I'm on ~은 ~하는 중이라는 상태 표시. break, vacation, diet처럼 정해진 말과 잘 붙어요." },
       ],
     },
     {
@@ -331,7 +331,7 @@
         { type: "blank", sentence: "I've been ___ for an hour.", ko: "한 시간째 기다리고 있어.", options: ["waiting", "wait", "waited", "waits"], answer: 0 },
         { type: "assemble", ko: "요즘 계속 피곤해.", en: "I've been feeling tired lately.", tip: "계속 ~하고 있어", pron: "I've been은 '아이브빈'처럼 붙여 읽어요." },
         { type: "shadow", en: "I've been waiting for an hour.", ko: "한 시간째 기다리고 있어.", pron: "I've been은 '아이브빈'처럼 붙여 읽어요." },
-        { type: "choice", prompt: "📸 약속 장소에서 한 시간째 기다리고 있다고 말할 때 · 이 장면에서 뭐라고 말할까요?", options: ["I take it this is your first time.", "I've been studying English every day.", "It turns out the store was closed.", "It's a good thing I brought an umbrella."], answer: 1, explain: "I've been ~ing는 지금까지 쭉 이어 온 일. for, since와 자주 붙어요." },
+        { type: "choice", prompt: "📸 약속 장소에서 한 시간째 기다리고 있다고 말할 때 · 이 장면에서 뭐라고 말할까요?", options: ["I've been feeling tired lately.", "I've been waiting for an hour.", "It's a good thing we checked.", "You might want to take a break."], answer: 1, explain: "I've been ~ing는 지금까지 쭉 이어 온 일. for, since와 자주 붙어요." },
       ],
     },
     {
@@ -357,7 +357,7 @@
         { type: "blank", sentence: "I'm in the middle of ___.", ko: "지금 요리하는 중이야.", options: ["cooking", "cook", "cooked", "cooks"], answer: 0 },
         { type: "assemble", ko: "이사하는 중이야.", en: "I'm in the middle of moving.", tip: "지금 ~하는 중이야", pron: "middle of는 '미들러브'처럼 붙여 읽어요." },
         { type: "shadow", en: "I'm in the middle of cooking.", ko: "지금 요리하는 중이야.", pron: "middle of는 '미들러브'처럼 붙여 읽어요." },
-        { type: "choice", prompt: "📸 전화를 받았지만 지금 요리 중이라 짧게 말할 때 · 이 장면에서 뭐라고 말할까요?", options: ["Don't tell me you're leaving.", "For all I know, it could be true.", "I'm in the middle of a meeting.", "I can't seem to find my keys."], answer: 2, explain: "전화를 끊어야 할 때 지금 ~하는 중이라고 알리는 가장 자연스러운 말." },
+        { type: "choice", prompt: "📸 전화를 받았지만 지금 요리 중이라 짧게 말할 때 · 이 장면에서 뭐라고 말할까요?", options: ["I take it you're not coming.", "I'll have an iced americano.", "I'm in the middle of cooking.", "I'll have the chicken combo."], answer: 2, explain: "전화를 끊어야 할 때 지금 ~하는 중이라고 알리는 가장 자연스러운 말." },
       ],
     },
     {
@@ -383,7 +383,7 @@
         { type: "blank", sentence: "I was about to ___ you.", ko: "막 전화하려던 참이었어.", options: ["call", "called", "calling", "calls"], answer: 0 },
         { type: "assemble", ko: "막 점심 먹으려던 참이었어.", en: "I was about to eat lunch.", tip: "막 ~하려던 참이었어", pron: "about to는 '어바우투'보다 '어바우러'처럼 붙여요." },
         { type: "shadow", en: "I was about to call you.", ko: "막 전화하려던 참이었어.", pron: "about to는 '어바우투'보다 '어바우러'처럼 붙여요." },
-        { type: "choice", prompt: "📸 친구가 전화했는데 마침 전화하려던 참이었을 때 · 이 장면에서 뭐라고 말할까요?", options: ["Can I get a box for this?", "Do you have decaf coffee?", "Do you have this in blue?", "I was about to leave."], answer: 3, explain: "about to는 막 ~하려던 순간. 방금 전에 하려던 일을 말할 때 써요." },
+        { type: "choice", prompt: "📸 친구가 전화했는데 마침 전화하려던 참이었을 때 · 이 장면에서 뭐라고 말할까요?", options: ["Do you have a smaller size?", "Don't tell me it's raining.", "I guess I'll go home.", "I was about to call you."], answer: 3, explain: "about to는 막 ~하려던 순간. 방금 전에 하려던 일을 말할 때 써요." },
       ],
     },
     {
@@ -409,7 +409,7 @@
         { type: "blank", sentence: "I'm having trouble ___.", ko: "잠을 잘 못 자고 있어.", options: ["sleeping", "sleep", "slept", "sleeps"], answer: 0 },
         { type: "assemble", ko: "로그인이 잘 안 돼.", en: "I'm having trouble logging in.", tip: "~이 잘 안 돼요", pron: "trouble sleeping은 '트러블슬리핑'처럼 붙여요." },
         { type: "shadow", en: "I'm having trouble sleeping.", ko: "잠을 잘 못 자고 있어.", pron: "trouble sleeping은 '트러블슬리핑'처럼 붙여요." },
-        { type: "choice", prompt: "📸 요즘 잠을 잘 못 자고 있다고 말할 때 · 이 장면에서 뭐라고 말할까요?", options: ["I'm having trouble finding the address.", "I could've sworn I locked the door.", "You might want to check that again.", "I guess I'll wait a little longer."], answer: 0, explain: "can't보다 부드럽게 잘 안 된다를 전하는 말. 도움을 청할 때 자연스러워요." },
+        { type: "choice", prompt: "📸 요즘 잠을 잘 못 자고 있다고 말할 때 · 이 장면에서 뭐라고 말할까요?", options: ["I'm having trouble sleeping.", "I should've studied harder.", "I take it you liked the food.", "I'm in the middle of cooking."], answer: 0, explain: "can't보다 부드럽게 잘 안 된다를 전하는 말. 도움을 청할 때 자연스러워요." },
       ],
     },
     {
@@ -435,7 +435,7 @@
         { type: "blank", sentence: "It looks like it's going to ___.", ko: "비 올 것 같아.", options: ["rain", "rains", "rained", "raining"], answer: 0 },
         { type: "assemble", ko: "우리 길 잃은 것 같아.", en: "It looks like we're lost.", tip: "~인 것 같아", pron: "looks like it's는 '룩스라이키츠'처럼 붙여 읽어요." },
         { type: "shadow", en: "It looks like it's going to rain.", ko: "비 올 것 같아.", pron: "looks like it's는 '룩스라이키츠'처럼 붙여 읽어요." },
-        { type: "choice", prompt: "📸 하늘이 어두워져 비가 올 것 같다고 말할 때 · 이 장면에서 뭐라고 말할까요?", options: ["Can I get the check, please?", "It looks like you're busy.", "I can't seem to focus today.", "I could use a cup of coffee."], answer: 1, explain: "눈에 보이는 걸로 짐작할 때 It looks like ~. 확신이 없을수록 잘 어울려요." },
+        { type: "choice", prompt: "📸 하늘이 어두워져 비가 올 것 같다고 말할 때 · 이 장면에서 뭐라고 말할까요?", options: ["You might want to check that again.", "It looks like it's going to rain.", "You might want to take a break.", "Do you mind helping me for a second?"], answer: 1, explain: "눈에 보이는 걸로 짐작할 때 It looks like ~. 확신이 없을수록 잘 어울려요." },
       ],
     },
     {
@@ -461,7 +461,7 @@
         { type: "blank", sentence: "I take it you're not ___.", ko: "안 오는 거지?", options: ["coming", "come", "came", "comes"], answer: 0 },
         { type: "assemble", ko: "이번이 처음인 거지?", en: "I take it this is your first time.", tip: "~인 거지?", pron: "take it은 '테이킷'처럼 붙여요." },
         { type: "shadow", en: "I take it you're not coming.", ko: "안 오는 거지?", pron: "take it은 '테이킷'처럼 붙여요." },
-        { type: "choice", prompt: "📸 친구가 안 온다고 해서 확인하듯 물을 때 · 이 장면에서 뭐라고 말할까요?", options: ["I'm having trouble sleeping.", "I'm in the middle of moving.", "I take it you liked the food.", "I've been waiting for an hour."], answer: 2, explain: "상황으로 미뤄 ~인 거지?라고 확인할 때. 대답은 Yes로 받으면 돼요." },
+        { type: "choice", prompt: "📸 친구가 안 온다고 해서 확인하듯 물을 때 · 이 장면에서 뭐라고 말할까요?", options: ["I'm in the middle of cooking.", "It turns out she was right.", "I take it you're not coming.", "It's a good thing we checked."], answer: 2, explain: "상황으로 미뤄 ~인 거지?라고 확인할 때. 대답은 Yes로 받으면 돼요." },
       ],
     },
     {
@@ -487,7 +487,7 @@
         { type: "blank", sentence: "It turns out the store was ___.", ko: "알고 보니 가게가 문을 닫았더라고.", options: ["closed", "close", "closing", "closes"], answer: 0 },
         { type: "assemble", ko: "알고 보니 우리 아는 사이더라.", en: "It turns out we know each other.", tip: "알고 보니 ~더라", pron: "turns out은 '턴스아웃'을 '턴사웃'처럼 붙여요." },
         { type: "shadow", en: "It turns out the store was closed.", ko: "알고 보니 가게가 문을 닫았더라고.", pron: "turns out은 '턴스아웃'을 '턴사웃'처럼 붙여요." },
-        { type: "choice", prompt: "📸 가게에 갔는데 문이 닫혀 있었다고 말할 때 · 이 장면에서 뭐라고 말할까요?", options: ["Can I get a box for this?", "Do you have decaf coffee?", "Do you have this in blue?", "It turns out she was right."], answer: 3, explain: "나중에 알게 된 사실을 말할 때 It turns out (that) ~. 뒤는 보통 과거로 이어져요." },
+        { type: "choice", prompt: "📸 가게에 갔는데 문이 닫혀 있었다고 말할 때 · 이 장면에서 뭐라고 말할까요?", options: ["For all I know, they've already left.", "I was wondering if you could help me.", "I'm in the middle of a meeting.", "It turns out the store was closed."], answer: 3, explain: "나중에 알게 된 사실을 말할 때 It turns out (that) ~. 뒤는 보통 과거로 이어져요." },
       ],
     },
     {
@@ -513,7 +513,7 @@
         { type: "blank", sentence: "As far as I know, the store ___ at nine.", ko: "내가 알기론 그 가게 9시에 열어.", options: ["opens", "open", "opened", "opening"], answer: 0 },
         { type: "assemble", ko: "내가 알기론 무료야.", en: "As far as I know, it's free.", tip: "내가 알기론", pron: "as far as I know는 '애즈파러자이노'처럼 이어 읽어요." },
         { type: "shadow", en: "As far as I know, the store opens at nine.", ko: "내가 알기론 그 가게 9시에 열어.", pron: "as far as I know는 '애즈파러자이노'처럼 이어 읽어요." },
-        { type: "choice", prompt: "📸 가게 영업시간을 물어볼 때 아는 만큼만 답할 때 · 이 장면에서 뭐라고 말할까요?", options: ["As far as I know, she's still in Seoul.", "It turns out the store was closed.", "Would you mind opening the window?", "Do you happen to know the way to the station?"], answer: 0, explain: "내 지식의 한계를 밝히는 말. 확실하지 않다는 여지를 남겨 줘요." },
+        { type: "choice", prompt: "📸 가게 영업시간을 물어볼 때 아는 만큼만 답할 때 · 이 장면에서 뭐라고 말할까요?", options: ["As far as I know, the store opens at nine.", "I could've sworn I locked the door.", "You might want to check that again.", "I guess I'll wait a little longer."], answer: 0, explain: "내 지식의 한계를 밝히는 말. 확실하지 않다는 여지를 남겨 줘요." },
       ],
     },
     {
@@ -539,7 +539,7 @@
         { type: "blank", sentence: "For all I know, he might be on ___.", ko: "내가 아는 한 어쩌면 휴가 중일지도 몰라.", options: ["vacation", "vacant", "vocation", "vacuum"], answer: 0 },
         { type: "assemble", ko: "어쩌면 사실일 수도 있어.", en: "For all I know, it could be true.", tip: "어쩌면 ~일지도 몰라", pron: "for all I know는 '퍼롤아이노'처럼 붙여 읽어요." },
         { type: "shadow", en: "For all I know, he might be on vacation.", ko: "내가 아는 한 어쩌면 휴가 중일지도 몰라.", pron: "for all I know는 '퍼롤아이노'처럼 붙여 읽어요." },
-        { type: "choice", prompt: "📸 연락이 없는 친구가 휴가 중일지도 모른다고 말할 때 · 이 장면에서 뭐라고 말할까요?", options: ["It looks like it's going to rain.", "For all I know, they've already left.", "It's a good thing you came early.", "You can't just cancel at the last minute."], answer: 1, explain: "For all I know는 내가 아는 것만으로는 ~일 수도. 확신 없는 추측에 써요." },
+        { type: "choice", prompt: "📸 연락이 없는 친구가 휴가 중일지도 모른다고 말할 때 · 이 장면에서 뭐라고 말할까요?", options: ["I take it this is your first time.", "For all I know, he might be on vacation.", "It turns out the store was closed.", "Would it be possible to move to another table?"], answer: 1, explain: "For all I know는 내가 아는 것만으로는 ~일 수도. 확신 없는 추측에 써요." },
       ],
     },
     {
@@ -565,7 +565,7 @@
         { type: "blank", sentence: "You might want to bring an ___.", ko: "우산 챙기는 게 좋을 것 같아.", options: ["umbrella", "uniform", "uncle", "engine"], answer: 0 },
         { type: "assemble", ko: "잠깐 쉬는 게 좋겠어.", en: "You might want to take a break.", tip: "~하는 게 좋을 것 같아", pron: "might want to는 '마잇워너'처럼 붙여 읽어요." },
         { type: "shadow", en: "You might want to bring an umbrella.", ko: "우산 챙기는 게 좋을 것 같아.", pron: "might want to는 '마잇워너'처럼 붙여 읽어요." },
-        { type: "choice", prompt: "📸 비가 온다며 우산을 챙기라고 권할 때 · 이 장면에서 뭐라고 말할까요?", options: ["Don't tell me you forgot again.", "I'm having trouble finding the address.", "You might want to check that again.", "I'm in the middle of a meeting."], answer: 2, explain: "should보다 부드럽게 권하는 말. 강요 없이 ~하는 게 좋을 것 같아." },
+        { type: "choice", prompt: "📸 비가 온다며 우산을 챙기라고 권할 때 · 이 장면에서 뭐라고 말할까요?", options: ["I should've brought my umbrella.", "It turns out we know each other.", "You might want to bring an umbrella.", "It's a good thing I brought an umbrella."], answer: 2, explain: "should보다 부드럽게 권하는 말. 강요 없이 ~하는 게 좋을 것 같아." },
       ],
     },
     {
@@ -591,7 +591,7 @@
         { type: "blank", sentence: "You can't just ___ without saying anything.", ko: "아무 말 없이 그냥 가면 안 되지.", options: ["leave", "left", "leaving", "leaves"], answer: 0 },
         { type: "assemble", ko: "지금 그냥 포기하면 안 되지.", en: "You can't just give up now.", tip: "그냥 ~하면 안 되지", pron: "can't just는 '캔저스트'처럼 붙여요." },
         { type: "shadow", en: "You can't just leave without saying anything.", ko: "아무 말 없이 그냥 가면 안 되지.", pron: "can't just는 '캔저스트'처럼 붙여요." },
-        { type: "choice", prompt: "📸 아무 말 없이 가려는 친구를 붙잡을 때 · 이 장면에서 뭐라고 말할까요?", options: ["I take it this is your first time.", "It turns out the store was closed.", "Would you mind opening the window?", "You can't just cancel at the last minute."], answer: 3, explain: "당연한 걸 안 했을 때 그냥 ~하면 안 되지. 핀잔이지만 관계는 남겨요." },
+        { type: "choice", prompt: "📸 아무 말 없이 가려는 친구를 붙잡을 때 · 이 장면에서 뭐라고 말할까요?", options: ["I take it this is your first time.", "It turns out the store was closed.", "Would you mind opening the window?", "You can't just leave without saying anything."], answer: 3, explain: "당연한 걸 안 했을 때 그냥 ~하면 안 되지. 핀잔이지만 관계는 남겨요." },
       ],
     },
     {
@@ -617,7 +617,7 @@
         { type: "blank", sentence: "I should've ___ harder.", ko: "더 열심히 공부했어야 했는데.", options: ["studied", "study", "studying", "studies"], answer: 0 },
         { type: "assemble", ko: "시간을 확인했어야 했는데.", en: "I should've checked the time.", tip: "~했어야 했는데", pron: "should've는 '슈더브'로 짧게." },
         { type: "shadow", en: "I should've studied harder.", ko: "더 열심히 공부했어야 했는데.", pron: "should've는 '슈더브'로 짧게." },
-        { type: "choice", prompt: "📸 시험을 망치고 더 공부했어야 했다고 후회할 때 · 이 장면에서 뭐라고 말할까요?", options: ["I should've brought my umbrella.", "I can't seem to find my keys.", "I could've sworn I locked the door.", "I guess I'll order some food."], answer: 0, explain: "should've는 should have의 줄임. 지난 일을 아쉬워할 때 뒤에 과거분사를 붙여요." },
+        { type: "choice", prompt: "📸 시험을 망치고 더 공부했어야 했다고 후회할 때 · 이 장면에서 뭐라고 말할까요?", options: ["I should've studied harder.", "Don't tell me you're leaving.", "I can't seem to find my keys.", "I guess I'll order some food."], answer: 0, explain: "should've는 should have의 줄임. 지난 일을 아쉬워할 때 뒤에 과거분사를 붙여요." },
       ],
     },
     {
@@ -643,7 +643,7 @@
         { type: "blank", sentence: "I could've sworn I ___ the door.", ko: "분명 문 잠갔는데.", options: ["locked", "lock", "locking", "locks"], answer: 0 },
         { type: "assemble", ko: "분명 여기서 봤는데.", en: "I could've sworn I saw him here.", tip: "분명 ~한 줄 알았는데", pron: "could've sworn은 '쿠더브스원'처럼 붙여요." },
         { type: "shadow", en: "I could've sworn I locked the door.", ko: "분명 문 잠갔는데.", pron: "could've sworn은 '쿠더브스원'처럼 붙여요." },
-        { type: "choice", prompt: "📸 분명 문을 잠갔는데 다시 열려 있을 때 · 이 장면에서 뭐라고 말할까요?", options: ["I'll have the chicken combo.", "I could've sworn it was today.", "I'm having trouble sleeping.", "I'm in the middle of moving."], answer: 1, explain: "분명 ~한 줄 알았는데 아니었을 때. could've sworn 뒤에 과거 문장이 와요." },
+        { type: "choice", prompt: "📸 분명 문을 잠갔는데 다시 열려 있을 때 · 이 장면에서 뭐라고 말할까요?", options: ["I've been feeling tired lately.", "I could've sworn I locked the door.", "Would it be possible to check in early?", "You might want to take a break."], answer: 1, explain: "분명 ~한 줄 알았는데 아니었을 때. could've sworn 뒤에 과거 문장이 와요." },
       ],
     },
     {
@@ -669,7 +669,7 @@
         { type: "blank", sentence: "I can't seem to ___ my keys.", ko: "열쇠를 못 찾겠어.", options: ["find", "found", "finding", "finds"], answer: 0 },
         { type: "assemble", ko: "아침에 잘 못 일어나겠어.", en: "I can't seem to wake up early.", tip: "~하려는데 잘 안 돼", pron: "can't seem to는 '캔심투'처럼 붙여 읽어요." },
         { type: "shadow", en: "I can't seem to find my keys.", ko: "열쇠를 못 찾겠어.", pron: "can't seem to는 '캔심투'처럼 붙여 읽어요." },
-        { type: "choice", prompt: "📸 아무리 찾아도 열쇠가 안 보여서 말할 때 · 이 장면에서 뭐라고 말할까요?", options: ["I'm having trouble logging in.", "I'm here to see Mr. Smith.", "I can't seem to focus today.", "I've been waiting for an hour."], answer: 2, explain: "can't보다 부드럽게 아무리 해도 안 된다를 전할 때." },
+        { type: "choice", prompt: "📸 아무리 찾아도 열쇠가 안 보여서 말할 때 · 이 장면에서 뭐라고 말할까요?", options: ["I've been feeling tired lately.", "It turns out she was right.", "I can't seem to find my keys.", "You can't just give up now."], answer: 2, explain: "can't보다 부드럽게 아무리 해도 안 된다를 전할 때." },
       ],
     },
     {
@@ -695,7 +695,7 @@
         { type: "blank", sentence: "I'm down ___ pizza.", ko: "피자 좋아.", options: ["for", "to", "at", "with"], answer: 0 },
         { type: "assemble", ko: "해 볼래, 좋아.", en: "I'm down to try it.", tip: "난 좋아 / 콜", pron: "I'm down은 '아임다운'으로 힘 있게." },
         { type: "shadow", en: "I'm down for pizza.", ko: "피자 좋아.", pron: "I'm down은 '아임다운'으로 힘 있게." },
-        { type: "choice", prompt: "📸 친구가 피자 먹자고 할 때 흔쾌히 응할 때 · 이 장면에서 뭐라고 말할까요?", options: ["It looks like you're busy.", "Do you have a smaller size?", "Don't tell me it's raining.", "I'm down if you are."], answer: 3, explain: "I'm down은 난 좋아, 콜. 제안에 흔쾌히 응할 때 짧게." },
+        { type: "choice", prompt: "📸 친구가 피자 먹자고 할 때 흔쾌히 응할 때 · 이 장면에서 뭐라고 말할까요?", options: ["It looks like you're busy.", "Do you have a smaller size?", "Don't tell me it's raining.", "I'm down for pizza."], answer: 3, explain: "I'm down은 난 좋아, 콜. 제안에 흔쾌히 응할 때 짧게." },
       ],
     },
     {
@@ -721,7 +721,7 @@
         { type: "blank", sentence: "I could use some ___.", ko: "좀 도와주면 좋겠어.", options: ["help", "hope", "heap", "held"], answer: 0 },
         { type: "assemble", ko: "좀 쉬면 좋겠다.", en: "I could use a break.", tip: "~하면 좋겠다", pron: "could use a는 '쿠드유저'처럼 붙여요." },
         { type: "shadow", en: "I could use a cup of coffee.", ko: "커피 한 잔 마시면 좋겠다.", pron: "could use a는 '쿠드유저'처럼 붙여요." },
-        { type: "choice", prompt: "📸 아침에 피곤해서 커피 한 잔이 필요하다고 말할 때 · 이 장면에서 뭐라고 말할까요?", options: ["I could use some help.", "It turns out she was right.", "You can't just give up now.", "As far as I know, it's free."], answer: 0, explain: "I could use ~는 있으면 좋겠다는 가벼운 바람. 부탁보다 부드러워요." },
+        { type: "choice", prompt: "📸 아침에 피곤해서 커피 한 잔이 필요하다고 말할 때 · 이 장면에서 뭐라고 말할까요?", options: ["I could use a cup of coffee.", "I've been waiting for an hour.", "It looks like you're busy.", "Actually, make that iced."], answer: 0, explain: "I could use ~는 있으면 좋겠다는 가벼운 바람. 부탁보다 부드러워요." },
       ],
     },
     {
@@ -747,7 +747,7 @@
         { type: "blank", sentence: "We might as well ___.", ko: "이왕이면 걸어가자.", options: ["walk", "walked", "walking", "walks"], answer: 0 },
         { type: "assemble", ko: "그냥 집에 있는 게 낫겠다.", en: "I might as well stay home.", tip: "이왕 이렇게 된 거 ~하는 게 낫겠다", pron: "might as well은 '마이러스웰'처럼 붙여 읽어요." },
         { type: "shadow", en: "We might as well walk.", ko: "이왕이면 걸어가자.", pron: "might as well은 '마이러스웰'처럼 붙여 읽어요." },
-        { type: "choice", prompt: "📸 버스를 놓쳐서 이왕이면 걸어가자고 할 때 · 이 장면에서 뭐라고 말할까요?", options: ["I'm on a break.", "We might as well try.", "It turns out she was right.", "You can't just give up now."], answer: 1, explain: "might as well은 이왕 이렇게 된 거 ~하는 게 낫겠다." },
+        { type: "choice", prompt: "📸 버스를 놓쳐서 이왕이면 걸어가자고 할 때 · 이 장면에서 뭐라고 말할까요?", options: ["You can't just give up now.", "We might as well walk.", "As far as I know, it's free.", "Can I get the check, please?"], answer: 1, explain: "might as well은 이왕 이렇게 된 거 ~하는 게 낫겠다." },
       ],
     },
     {
@@ -773,7 +773,7 @@
         { type: "blank", sentence: "I guess I'll ___ home.", ko: "그냥 집에 갈래.", options: ["go", "went", "going", "goes"], answer: 0 },
         { type: "assemble", ko: "조금 더 기다려 볼래.", en: "I guess I'll wait a little longer.", tip: "그냥 ~할래", pron: "I guess I'll은 '아이게쓸'처럼 붙여요." },
         { type: "shadow", en: "I guess I'll go home.", ko: "그냥 집에 갈래.", pron: "I guess I'll은 '아이게쓸'처럼 붙여요." },
-        { type: "choice", prompt: "📸 약속이 취소돼서 그냥 집에 가겠다고 말할 때 · 이 장면에서 뭐라고 말할까요?", options: ["Can I call you back later?", "Do you happen to have a charger?", "I guess I'll order some food.", "I could've sworn I saw him here."], answer: 2, explain: "딱히 정한 건 아니지만 그냥 ~할래라고 할 때. 가볍게 정할 때 자주 써요." },
+        { type: "choice", prompt: "📸 약속이 취소돼서 그냥 집에 가겠다고 말할 때 · 이 장면에서 뭐라고 말할까요?", options: ["It turns out she was right.", "You can't just give up now.", "I guess I'll go home.", "As far as I know, it's free."], answer: 2, explain: "딱히 정한 건 아니지만 그냥 ~할래라고 할 때. 가볍게 정할 때 자주 써요." },
       ],
     },
     {
@@ -799,7 +799,7 @@
         { type: "blank", sentence: "Actually, make that ___.", ko: "아, 두 개로 할게요.", options: ["two", "to", "too", "twice"], answer: 0 },
         { type: "assemble", ko: "아, 내일로 할게요.", en: "Actually, make that tomorrow.", tip: "아, ~로 할게요", pron: "make that은 '메익댓'처럼 붙여요." },
         { type: "shadow", en: "Actually, make that two.", ko: "아, 두 개로 할게요.", pron: "make that은 '메익댓'처럼 붙여요." },
-        { type: "choice", prompt: "📸 주문한 뒤에 두 개로 바꿔 달라고 할 때 · 이 장면에서 뭐라고 말할까요?", options: ["Don't tell me you're leaving.", "I can't seem to find my keys.", "I guess I'll go home.", "Actually, make that iced."], answer: 3, explain: "주문이나 약속을 말하다가 바로 정정할 때. make that 뒤에 바뀐 것만 넣어요." },
+        { type: "choice", prompt: "📸 주문한 뒤에 두 개로 바꿔 달라고 할 때 · 이 장면에서 뭐라고 말할까요?", options: ["I'll have the chicken combo.", "I'm down if you are.", "I'm having trouble sleeping.", "Actually, make that two."], answer: 3, explain: "주문이나 약속을 말하다가 바로 정정할 때. make that 뒤에 바뀐 것만 넣어요." },
       ],
     },
     {
@@ -825,7 +825,7 @@
         { type: "blank", sentence: "It's a good thing you came ___.", ko: "일찍 와서 다행이야.", options: ["early", "late", "soon", "again"], answer: 0 },
         { type: "assemble", ko: "확인해 봐서 다행이야.", en: "It's a good thing we checked.", tip: "~해서 다행이야", pron: "It's a good thing은 '이츠어굿띵'으로 붙여 읽어요." },
         { type: "shadow", en: "It's a good thing you came early.", ko: "일찍 와서 다행이야.", pron: "It's a good thing은 '이츠어굿띵'으로 붙여 읽어요." },
-        { type: "choice", prompt: "📸 친구가 일찍 와서 줄을 안 서도 됐을 때 · 이 장면에서 뭐라고 말할까요?", options: ["It's a good thing I brought an umbrella.", "I should've brought my umbrella.", "It turns out we know each other.", "Would you mind waiting a minute?"], answer: 0, explain: "안 좋은 일을 피했을 때 ~해서 다행이야. 뒤는 보통 과거 문장." },
+        { type: "choice", prompt: "📸 친구가 일찍 와서 줄을 안 서도 됐을 때 · 이 장면에서 뭐라고 말할까요?", options: ["It's a good thing you came early.", "I should've checked the time.", "I take it you liked the food.", "I was wondering if you could help me."], answer: 0, explain: "안 좋은 일을 피했을 때 ~해서 다행이야. 뒤는 보통 과거 문장." },
       ],
     },
     {
@@ -851,7 +851,7 @@
         { type: "blank", sentence: "Don't tell me you ___ again.", ko: "설마 또 잊은 건 아니지?", options: ["forgot", "forget", "forgetting", "forgets"], answer: 0 },
         { type: "assemble", ko: "설마 떠나는 건 아니지?", en: "Don't tell me you're leaving.", tip: "설마 ~인 건 아니지?", pron: "Don't tell me는 '돈텔미'로 붙여 읽어요." },
         { type: "shadow", en: "Don't tell me you forgot again.", ko: "설마 또 잊은 건 아니지?", pron: "Don't tell me는 '돈텔미'로 붙여 읽어요." },
-        { type: "choice", prompt: "📸 친구가 또 뭔가를 잊은 것 같아 확인할 때 · 이 장면에서 뭐라고 말할까요?", options: ["Actually, make that two.", "Don't tell me it's raining.", "I can't seem to wake up early.", "I could've sworn it was today."], answer: 1, explain: "Don't tell me ~는 설마 ~인 건 아니지?. 놀람 섞인 확인이에요." },
+        { type: "choice", prompt: "📸 친구가 또 뭔가를 잊은 것 같아 확인할 때 · 이 장면에서 뭐라고 말할까요?", options: ["I'll have the chicken combo.", "Don't tell me you forgot again.", "I'm having trouble sleeping.", "I'm in the middle of moving."], answer: 1, explain: "Don't tell me ~는 설마 ~인 건 아니지?. 놀람 섞인 확인이에요." },
       ],
     },
   ];

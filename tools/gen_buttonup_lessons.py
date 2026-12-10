@@ -550,9 +550,9 @@ def build():
             {'type': 'shadow', 'en': s0[0], 'ko': s0[1], 'pron': spec['pron']},
         ]
 
-        # ⑥ 장면에 맞는 문장 고르기 — 정답은 둘째 문장
-        distract = pick_neighbours(s1[0], extra_pool, 3, i + 2)
-        copts = [s1[0]] + distract
+        # ⑥ 장면에 맞는 문장 고르기 — 정답은 첫째 문장(spec['scene']과 짝)
+        distract = pick_neighbours(s0[0], extra_pool, 3, i + 2)
+        copts = [s0[0]] + distract
         seen2, uniq2 = set(), []
         for o in copts:
             if norm(o) in seen2:
@@ -563,9 +563,9 @@ def build():
             raise SystemExit('선택 보기가 모자랍니다: %s' % spec['pattern'])
         uniq2 = uniq2[:4]
         cpos = (i + 2) % 4
-        cidx = uniq2.index(s1[0])
+        cidx = uniq2.index(s0[0])
         uniq2.pop(cidx)
-        uniq2.insert(cpos, s1[0])
+        uniq2.insert(cpos, s0[0])
         questions.append({
             'type': 'choice',
             'prompt': '📸 ' + spec['scene'] + ' · 이 장면에서 뭐라고 말할까요?',
