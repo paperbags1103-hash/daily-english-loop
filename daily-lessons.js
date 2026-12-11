@@ -253,6 +253,13 @@
             { type: 'shadow', en: 'Fly, or be invisible?', ko: '날래요, 아니면 안 보이게 될래요?', pron: "invisible은 '인비저블'." },
             {
               type: 'choice',
+              prompt: "친구가 'Fly, or be invisible?' 하고 물었어요. '안 보이게 될래요'라고 답하려면?",
+              options: ['Invisible.', 'Fly.', 'I can fly.', 'No, thank you.'],
+              answer: 0,
+              explain: "'Invisible.' 한 단어로 짧게 답해도 돼요.",
+            },
+            {
+              type: 'choice',
               prompt: "'invisible'의 뜻은?",
               options: ['눈에 보이지 않는', '아주 빠른', '아주 밝은', '아주 조용한'],
               answer: 0,
@@ -317,6 +324,7 @@
             { en: "It's my routine. Every morning and every night.", ko: '이건 제 일상이에요. 매일 아침, 매일 밤이요.', pron: "routine은 '루틴'." },
             { en: 'Last night I slept at 9 PM.', ko: '어젯밤 9시에 잤어요.', pron: "slept는 '슬렙트'." },
             { en: 'Today I woke up at 6 AM.', ko: '오늘 6시에 일어났어요.', pron: "woke up은 '워크 업'." },
+            { en: "I'm so tired.", ko: '너무 피곤해요.', pron: "tired는 '타이어드'." },
             { en: 'I take a nap. Two hours.', ko: '낮잠을 자요. 두 시간이나요.', pron: "nap은 '냅'." },
             { en: "I'm going home.", ko: '집에 가요.', pron: "going home은 '고잉 홈'." },
             { en: 'At home, I rest, sleep, and eat.', ko: '집에서는 쉬고, 자고, 먹어요.', pron: "rest는 '레스트'." },
@@ -342,6 +350,15 @@
               options: ['up', 'on', 'off', 'in'],
               answer: 0,
               explain: '일어나다는 wake up이에요.',
+            },
+            { type: 'assemble', ko: '너무 피곤해요.', en: "I'm so tired.", tip: "'아주 피곤해'는 I'm so tired라고 해요.", pron: "tired는 '타이어드'." },
+            {
+              type: 'blank',
+              sentence: "I'm so ___.",
+              ko: '너무 피곤해요.',
+              options: ['tired', 'tiring', 'tire', 'tires'],
+              answer: 0,
+              explain: "내가 피곤한 건 tired, 남을 피곤하게 하는 건 tiring이에요.",
             },
             {
               type: 'choice',
