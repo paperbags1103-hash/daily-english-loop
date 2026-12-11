@@ -161,18 +161,33 @@
     var seeds = window.DL_APP_UNITS || [];
     if (!Array.isArray(seeds) || !seeds.length) return;
     if (!state.seededUnits || typeof state.seededUnits !== 'object') state.seededUnits = {};
-    var added = 0;
+    var changed = 0;
     seeds.forEach(function (u) {
       if (!u || !u.id) return;
+      var mine = null;
+      state.customUnits.forEach(function (x) { if (!mine && x && x.id === u.id) mine = x; });
+      var fresh = JSON.parse(JSON.stringify(u));
+      if (mine) {
+        /* 같은 id의 유닛을 앱에서 고쳐 올리면, 지우지 않고 남아 있는 유닛은 최신 내용으로 바꿔요.
+         * 레슨 id가 그대로라 그동안 푼 기록은 유지됩니다. 사용자가 지운 유닛은 아래에서
+         * seededUnits 기록 때문에 다시 생기지 않아요. */
+        if (JSON.stringify(mine.lessons) !== JSON.stringify(fresh.lessons)) {
+          mine.lessons = fresh.lessons;
+          mine.title = fresh.title;
+          mine.subtitle = fresh.subtitle;
+          mine.emoji = fresh.emoji;
+          if (fresh.color) mine.color = fresh.color;
+          changed += 1;
+        }
+        state.seededUnits[u.id] = true;
+        return;
+      }
       if (state.seededUnits[u.id]) return;
       state.seededUnits[u.id] = true;
-      var exists = state.customUnits.some(function (x) { return x && x.id === u.id; });
-      if (!exists) {
-        state.customUnits.push(JSON.parse(JSON.stringify(u)));
-        added += 1;
-      }
+      state.customUnits.push(fresh);
+      changed += 1;
     });
-    if (added) saveState();
+    if (changed) saveState();
   }
   function ensureDay(key) {
     var k = key || dateKey();
