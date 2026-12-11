@@ -421,7 +421,7 @@
             {
               type: 'choice',
               prompt: "'어제 까먹었어요'처럼 지난 일을 말할 때 맞는 문장은?",
-              options: ['I forgot yesterday.', 'I forget yesterday.', 'I always forgot.', 'I forgetting yesterday.'],
+              options: ['I forgot yesterday.', 'I forget yesterday.', 'I forgotten yesterday.', 'I forgetting yesterday.'],
               answer: 0,
               explain: '지난 일은 과거형 forgot, 습관은 현재형 forget이에요.',
             },
