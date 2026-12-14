@@ -492,7 +492,7 @@
       id: 'ai-1214',
       date: '2026-12-14',
       title: 'Unit · 오늘 나눈 대화 (12월 14일)',
-      subtitle: 'a clear day · do you vs will you · humid · walk Sue · safely · rainy day',
+      subtitle: 'a clear day · do you vs will you · are you like · humid · walk Sue · safely · rainy day',
       emoji: '💬',
       color: 'green',
       custom: true,
