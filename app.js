@@ -8,7 +8,7 @@
 (function () {
   'use strict';
 
-  var APP_VERSION = '3.1.1';
+  var APP_VERSION = '3.2.0';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -355,6 +355,378 @@
       onError('start-failed');
       return null;
     }
+  }
+
+  /* =========================================================
+   * 2b. 내 목소리 녹음 · 다시 듣기 · 말하기 채점
+   *   한 번 누르면 녹음(MediaRecorder) → 내 목소리 다시 듣기 →
+   *   (가능하면) 음성 인식으로 단어별 채점.
+   *   인식이 안 되거나 마이크를 나눠 쓰지 못해도 녹음·재생은 늘 된다.
+   * ======================================================= */
+  var REC_MAX_MS = 15000;        /* 한 번에 최대 15초 */
+  var recSession = null;         /* 지금 녹음 중인 세션 */
+  var recAudio = null;           /* 녹음 재생은 하나만 */
+  var liveAttempt = null;        /* 지금 진행 중인 '따라 말하기' */
+  var lessonRecUrl = '';         /* 레슨 안에서 방금 녹음한 목소리 */
+
+  function recSupported() {
+    return !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder);
+  }
+  /* iOS Safari는 audio/mp4, 크롬은 audio/webm — 지원하는 첫 번째 형식을 쓴다 */
+  function recPickMime() {
+    var list = ['audio/mp4;codecs=mp4a.40.2', 'audio/mp4', 'audio/webm;codecs=opus', 'audio/webm', 'audio/ogg;codecs=opus', 'audio/ogg'];
+    try {
+      if (window.MediaRecorder && MediaRecorder.isTypeSupported) {
+        for (var i = 0; i < list.length; i++) if (MediaRecorder.isTypeSupported(list[i])) return list[i];
+      }
+    } catch (e) { }
+    return '';   /* 브라우저 기본값에 맡긴다 */
+  }
+  function recMicError(err) {
+    var n = err && err.name ? err.name : '';
+    if (n === 'NotAllowedError' || n === 'SecurityError' || n === 'PermissionDeniedError') return 'not-allowed';
+    if (n === 'NotFoundError' || n === 'DevicesNotFoundError' || n === 'OverconstrainedError') return 'no-mic';
+    if (n === 'NotReadableError' || n === 'TrackStartError' || n === 'AbortError') return 'busy';
+    return 'failed';
+  }
+  function micErrText(err) {
+    if (err === 'not-allowed') return '마이크를 쓸 수 없어요. 아이폰이면 설정 → Safari → 마이크를 허용해 주세요.';
+    if (err === 'no-mic') return '마이크를 찾지 못했어요. 이어폰·마이크를 확인해 주세요.';
+    if (err === 'busy') return '다른 앱이 마이크를 쓰고 있어요. 잠시 뒤 다시 해 주세요.';
+    if (err === 'unsupported') return '이 브라우저는 녹음을 지원하지 않아요. 사파리나 크롬에서 열어 주세요.';
+    return '녹음을 시작하지 못했어요. 다시 한 번 눌러 주세요.';
+  }
+  function recTracksStop(s) {
+    try { s.stream.getTracks().forEach(function (t) { try { t.stop(); } catch (e) { } }); } catch (e) { }
+  }
+  function recRevoke(url) {
+    if (!url) return;
+    try { URL.revokeObjectURL(url); } catch (e) { }
+  }
+
+  function recFinish(s, why) {
+    if (!s || s.finished) return;
+    s.finished = true;
+    if (s.timer) { clearInterval(s.timer); s.timer = 0; }
+    recTracksStop(s);
+    var blob = null;
+    try { blob = new Blob(s.chunks, { type: s.mime || 'audio/mp4' }); } catch (e) { blob = null; }
+    var url = '';
+    if (blob && blob.size > 0) {
+      try { url = URL.createObjectURL(blob); } catch (e) { url = ''; }
+    }
+    if (recSession === s) recSession = null;
+    s.result = { url: url, ms: Date.now() - s.startedAt, size: blob ? blob.size : 0, mime: s.mime || '', why: why || 'stop' };
+    if (s.resolveEnd) s.resolveEnd(s.result);
+  }
+
+  function recBegin(opts) {
+    opts = opts || {};
+    return new Promise(function (resolve, reject) {
+      if (!recSupported()) { reject('unsupported'); return; }
+      recAbort();   /* 남아 있던 녹음은 버린다 */
+      navigator.mediaDevices.getUserMedia({ audio: true }).then(function (stream) {
+        var mime = recPickMime();
+        var mr = null;
+        try {
+          mr = mime ? new MediaRecorder(stream, { mimeType: mime }) : new MediaRecorder(stream);
+        } catch (e) {
+          try { mr = new MediaRecorder(stream); } catch (e2) { recTracksStop({ stream: stream }); reject('start-failed'); return; }
+        }
+        var s = { mr: mr, stream: stream, chunks: [], mime: '', startedAt: Date.now(), finished: false, timer: 0, result: null, resolveEnd: null };
+        s.mime = mr.mimeType || mime || '';
+        s.promise = new Promise(function (res) { s.resolveEnd = res; });
+        mr.ondataavailable = function (ev) { try { if (ev.data && ev.data.size > 0) s.chunks.push(ev.data); } catch (e) { } };
+        mr.onerror = function () { recFinish(s, 'error'); };
+        mr.onstop = function () { recFinish(s, 'stop'); };
+        try { mr.start(250); } catch (e) { recTracksStop(s); reject('start-failed'); return; }
+        recSession = s;
+        s.timer = setInterval(function () {
+          var ms = Date.now() - s.startedAt;
+          if (opts.onTick) { try { opts.onTick(Math.floor(ms / 1000)); } catch (e) { } }
+          if (ms >= REC_MAX_MS) {
+            if (opts.onAutoStop) { try { opts.onAutoStop(); } catch (e) { } }
+            recEnd();
+          }
+        }, 220);
+        resolve(s);
+      }).catch(function (err) { reject(recMicError(err)); });
+    });
+  }
+
+  function recEnd() {
+    var s = recSession;
+    if (!s) return Promise.resolve({ url: '', ms: 0, size: 0 });
+    if (s.finished) return s.promise;
+    try {
+      if (s.mr && s.mr.state !== 'inactive') s.mr.stop();
+      else recFinish(s, 'stop');
+    } catch (e) { recFinish(s, 'stop'); }
+    return s.promise;
+  }
+
+  function recAbort() {
+    var s = recSession;
+    recSession = null;
+    if (!s) return;
+    if (s.timer) { clearInterval(s.timer); s.timer = 0; }
+    try { if (s.mr && s.mr.state !== 'inactive') s.mr.stop(); } catch (e) { }
+    recTracksStop(s);
+    s.finished = true;
+    if (s.resolveEnd) s.resolveEnd({ url: '', ms: Date.now() - s.startedAt, size: 0, why: 'abort' });
+  }
+
+  /* 녹음한 내 목소리 재생 (TTS와 겹치지 않게) */
+  function playRecorded(url, onFail) {
+    if (!url) { if (onFail) onFail(); return; }
+    TTS.stop();
+    try { if (recAudio) recAudio.pause(); } catch (e) { }
+    var a = null;
+    try { a = new Audio(url); } catch (e) { a = null; }
+    if (!a) { toast('녹음을 재생하지 못했어요.'); if (onFail) onFail(); return; }
+    recAudio = a;
+    try { a.setAttribute('playsinline', ''); } catch (e) { }
+    var p = a.play();
+    if (p && p.catch) p.catch(function () { if (onFail) onFail(); });
+  }
+
+  /* ---------- 단어별 맞춤 비교 ---------- */
+  function levChars(a, b) {
+    var m = a.length, n = b.length, i, j;
+    if (!m) return n;
+    if (!n) return m;
+    var prev = [];
+    for (j = 0; j <= n; j++) prev.push(j);
+    for (i = 1; i <= m; i++) {
+      var cur = [i];
+      for (j = 1; j <= n; j++) {
+        cur.push(Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a.charAt(i - 1) === b.charAt(j - 1) ? 0 : 1)));
+      }
+      prev = cur;
+    }
+    return prev[n];
+  }
+  /* 인식이 살짝 다르게 적은 같은 단어(walked/walking, coffee/coffe 등)는 맞은 것으로 본다 */
+  function wordNear(a, b) {
+    if (!a || !b) return false;
+    if (a === b) return true;
+    if (Math.min(a.length, b.length) < 4) return false;
+    if (Math.abs(a.length - b.length) > 1) return false;
+    return levChars(a, b) <= 1;
+  }
+  /* 원래 문장 단어들을 하나씩 맞춰 본다: eq(맞음) · miss(빠짐/다름) · extra(더 들린 말) */
+  function wordDiff(target, heard) {
+    var T = String(target || '').split(/\s+/).filter(Boolean);
+    var H = String(heard || '').split(/\s+/).filter(Boolean);
+    var tn = T.map(function (w) { return normalize(w); });
+    var hn = H.map(function (w) { return normalize(w); });
+    var m = T.length, n = H.length, i, j;
+    var dp = [];
+    for (i = 0; i <= m; i++) {
+      dp.push([]);
+      for (j = 0; j <= n; j++) dp[i].push(0);
+    }
+    for (i = 0; i <= m; i++) dp[i][0] = i;
+    for (j = 0; j <= n; j++) dp[0][j] = j;
+    for (i = 1; i <= m; i++) {
+      for (j = 1; j <= n; j++) {
+        var same = wordNear(tn[i - 1], hn[j - 1]);
+        dp[i][j] = Math.min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + (same ? 0 : 1));
+      }
+    }
+    var ops = [];
+    i = m; j = n;
+    while (i > 0 || j > 0) {
+      if (i > 0 && j > 0) {
+        var s2 = wordNear(tn[i - 1], hn[j - 1]);
+        if (s2 && dp[i][j] === dp[i - 1][j - 1]) { ops.push({ t: 'eq', w: T[i - 1] }); i--; j--; continue; }
+        if (dp[i][j] === dp[i - 1][j - 1] + 1) { ops.push({ t: 'miss', w: T[i - 1], alt: H[j - 1] }); i--; j--; continue; }
+      }
+      if (i > 0 && dp[i][j] === dp[i - 1][j] + 1) { ops.push({ t: 'miss', w: T[i - 1] }); i--; continue; }
+      if (j > 0 && dp[i][j] === dp[i][j - 1] + 1) { ops.push({ t: 'extra', w: H[j - 1] }); j--; continue; }
+      if (i > 0) { ops.push({ t: 'miss', w: T[i - 1] }); i--; }
+      else { ops.push({ t: 'extra', w: H[j - 1] }); j--; }
+    }
+    return { ops: ops.reverse(), total: m };
+  }
+
+  function speakVerdict(score, missed) {
+    var m = (missed || []).filter(Boolean);
+    if (score === null || score === undefined) {
+      return { cls: 'mid', icon: '🎧', title: '내 목소리를 들어 봐요', sub: '녹음은 저장했어요. 원어민 소리와 번갈아 들으며 스스로 확인해 보세요.' };
+    }
+    if (score >= 85) return { cls: 'ok', icon: '🎉', title: '아주 잘했어요!', sub: '발음과 문장이 아주 자연스러워요.' };
+    if (score >= 55) {
+      var tip = m.length
+        ? '“' + m.slice(0, 2).join('”, “') + '” 부분을 조금 더 또렷하게 말해 보세요.'
+        : '거의 다 들렸어요. 한 번만 더 말해 보세요.';
+      return { cls: 'mid', icon: '👍', title: '거의 다 맞았어요!', sub: tip };
+    }
+    return { cls: 'low', icon: '💪', title: '다시 한 번 해봐요!', sub: '원어민 소리를 0.78x로 먼저 듣고 천천히 따라 해 보세요.' };
+  }
+
+  function srFailText(f) {
+    if (f === 'not-allowed' || f === 'service-not-allowed') return '마이크 권한이 꺼져 있어 자동 채점을 못 했어요. 아이폰은 설정 → Safari → 마이크를 허용해 주세요. 녹음은 저장돼 있어요.';
+    if (f === 'no-speech') return '말소리가 잘 안 들려 자동 채점을 못 했어요. 조금 크게 다시 말해 보세요. 녹음은 저장돼 있어요.';
+    if (f === 'unsupported') return '이 브라우저는 자동 채점(음성 인식)을 지원하지 않아요. 녹음은 저장돼 있으니 내 목소리와 원어민 소리를 번갈아 들어 보세요.';
+    return '녹음과 인식이 동시에 잘 안 될 때가 있어요(아이폰 사파리). 녹음은 저장돼 있으니 두 소리를 번갈아 들으며 확인해 보세요.';
+  }
+
+  /* 채점 결과 + 다시 듣기 패널 */
+  function speakResultHtml(cfg) {
+    var diff = cfg.text ? wordDiff(cfg.target, cfg.text) : null;
+    var missed = diff ? diff.ops.filter(function (o) { return o.t === 'miss'; }).map(function (o) { return o.w; }) : [];
+    var v = speakVerdict(cfg.score, missed);
+    var hasScore = cfg.score !== null && cfg.score !== undefined;
+    var h = '<div class="sp-box ' + v.cls + '">';
+    h += '<div class="sp-verdict"><span class="sp-ico">' + v.icon + '</span><div class="sp-vtxt">' +
+      '<b>' + esc(v.title) + (hasScore ? ' <span class="sp-pct">(' + cfg.score + '%)</span>' : '') + '</b>' +
+      '<span>' + esc(v.sub) + '</span></div></div>';
+    if (diff && diff.ops.length) {
+      h += '<div class="sp-cmp"><div class="sp-cmp-label">내가 말한 문장' +
+        '<small>초록 = 맞게 말한 단어 · 빨강 = 빠졌거나 다르게 들린 단어</small></div>';
+      h += '<p class="sp-line">' + diff.ops.map(function (o) {
+        if (o.t === 'eq') return '<span class="sp-w ok">' + esc(o.w) + '</span>';
+        if (o.t === 'extra') return '<span class="sp-w extra" title="원래 문장에 없는 말">' + esc(o.w) + '</span>';
+        return '<button class="sp-w miss" data-sp-say="' + esc(normalize(o.w)) + '" title="' +
+          esc(o.alt ? '이렇게 들렸어요: ' + o.alt : '이 단어는 들리지 않았어요') + '">' + esc(o.w) + '</button>';
+      }).join(' ') + '</p>';
+      h += '<div class="sp-raw">인식된 말: “' + esc(cfg.text) + '” · 빨간 단어를 누르면 그 단어만 들려드려요</div>';
+      h += '</div>';
+    } else if (cfg.srFailed) {
+      h += '<p class="sp-note">' + esc(srFailText(cfg.srFailed)) + '</p>';
+    }
+    if (!cfg.url) {
+      h += '<p class="sp-note">목소리 녹음이 저장되지 않았어요. 다시 한 번 눌러 말해 주세요.</p>';
+    }
+    h += '<div class="sp-play">' +
+      (cfg.url ? '<button class="btn btn-primary btn-sm" data-sp-play="mine">▶️ 내 목소리 듣기</button>' : '') +
+      '<button class="btn btn-sky btn-sm" data-sp-play="native">🔊 원어민 듣기</button>' +
+      '<button class="btn btn-ghost btn-sm" data-sp-play="slow">🐢 0.78x</button>' +
+      '</div>';
+    if (!hasScore) {
+      h += '<div class="sp-self">' +
+        (SR ? '<button class="btn btn-ghost btn-sm" data-sp-rescore="1">🔍 자동 채점 다시</button>' : '') +
+        '<button class="btn btn-soft btn-sm" data-sp-ok="1">👍 잘 말했어요</button>' +
+        '</div>';
+    }
+    h += '</div>';
+    return h;
+  }
+
+  function bindSpeakResult(root, cfg) {
+    if (!root) return;
+    $$('[data-sp-play]', root).forEach(function (b) {
+      b.addEventListener('click', function () {
+        var k = b.getAttribute('data-sp-play');
+        Sound.click();
+        if (k === 'mine') { playRecorded(cfg.url); return; }
+        TTS.speak(cfg.target, k === 'slow' ? 0.78 : 1);
+      });
+    });
+    $$('[data-sp-say]', root).forEach(function (b) {
+      b.addEventListener('click', function () {
+        Sound.click();
+        TTS.speak(b.getAttribute('data-sp-say'), 0.7);
+      });
+    });
+    var ok = $('[data-sp-ok]', root);
+    if (ok) ok.addEventListener('click', function () {
+      Sound.correct();
+      awardXp(2);
+      ok.textContent = '✓ 확인했어요';
+      ok.disabled = true;
+      toast('좋아요! 소리 내어 말하는 연습이 가장 효과적이에요');
+    });
+    var rs = $('[data-sp-rescore]', root);
+    if (rs && cfg.onRescore) rs.addEventListener('click', function () { cfg.onRescore(); });
+  }
+
+  /* 한 번의 '따라 말하기': 녹음(핵심) + 자동 채점(가능하면) */
+  function speakAttempt(cfg) {
+    cfg = cfg || {};
+    var api = { active: false, target: String(cfg.target || ''), rec: null, sr: null, srText: '', srFailed: SR ? '' : 'unsupported' };
+    var setState = function (s, info) { if (cfg.onState) { try { cfg.onState(s, info || {}); } catch (e) { } } };
+
+    TTS.stop();
+    if (!recSupported()) {
+      api.srFailed = 'unsupported';
+      setState('error', { error: 'unsupported' });
+      return api;
+    }
+    if (liveAttempt && liveAttempt !== api) { try { liveAttempt.cancel(); } catch (e) { } }
+    liveAttempt = api;
+    api.active = true;
+    setState('starting');
+
+    recBegin({
+      onTick: function (sec) { if (cfg.onTick) { try { cfg.onTick(sec); } catch (e) { } } },
+      onAutoStop: function () { if (cfg.onAutoStop) { try { cfg.onAutoStop(); } catch (e) { } } }
+    }).then(function (s) {
+      api.rec = s;
+      if (!api.active) { recEnd(); return; }
+      setState('recording');
+      if (SR) {
+        try {
+          api.sr = listenOnce(
+            function (text) { api.srText = String(text || ''); },
+            function (err) { api.srFailed = err || 'error'; },
+            function () { if (!api.srText) api.srFailed = api.srFailed || 'no-speech'; }
+          );
+        } catch (e) { api.srFailed = 'start-failed'; }
+      }
+    }).catch(function (err) {
+      api.active = false;
+      if (liveAttempt === api) liveAttempt = null;
+      setState('error', { error: err });
+    });
+
+    /* 인식은 말이 끝난 뒤 조금 늦게 온다 — 최대 2.6초 기다린다 */
+    function settle(cb) {
+      var waited = 0;
+      (function loop() {
+        if (api.srText || api.srFailed || waited >= 2600) { cb(); return; }
+        waited += 120;
+        setTimeout(loop, 120);
+      })();
+    }
+
+    api.stop = function () {
+      if (!api.active) return;
+      if (!api.rec) { api.cancel(); return; }   /* 마이크를 여는 중에 멈추면 그냥 취소 */
+      api.active = false;
+      setState('scoring');
+      recEnd().then(function (res) {
+        settle(function () {
+          if (api.sr) { try { api.sr.abort(); } catch (e) { } api.sr = null; }
+          if (liveAttempt === api) liveAttempt = null;
+          var text = String(api.srText || '').trim();
+          var out = {
+            url: res && res.url ? res.url : '',
+            ms: res ? res.ms : 0,
+            size: res ? res.size : 0,
+            text: text,
+            score: text ? similarity(text, api.target) : null,
+            srFailed: api.srFailed
+          };
+          setState('done', out);
+          if (out.url) setTimeout(function () { playRecorded(out.url); }, 160);   /* 바로 다시 들려준다 */
+          if (cfg.onScore) { try { cfg.onScore(out); } catch (e) { } }
+        });
+      });
+    };
+    api.cancel = function () {
+      api.active = false;
+      if (api.sr) { try { api.sr.abort(); } catch (e) { } api.sr = null; }
+      if (liveAttempt === api) liveAttempt = null;
+      recAbort();
+      setState('canceled');
+    };
+    return api;
+  }
+
+  function dropLiveAttempt() {
+    if (liveAttempt) { try { liveAttempt.cancel(); } catch (e) { } liveAttempt = null; }
   }
 
   /* =========================================================
@@ -835,6 +1207,9 @@
   function renderQuestion() {
     var it = Session.items[Session.idx];
     if (!it) { finishSession(); return; }
+    dropLiveAttempt();
+    recRevoke(lessonRecUrl);
+    lessonRecUrl = '';
     Session.answered = false;
     Session.state = { arranged: [], selected: null, shadowScore: null, shadowHeard: '', typed: '' };
 
@@ -914,8 +1289,9 @@
         '<button class="btn btn-ghost btn-sm" id="slowBtn">🐢 천천히</button></div>';
       body += '</div>';
       body += '<button class="mic-big" id="micBtn" aria-label="따라 말하기">🎤</button>';
+      body += '<div class="mic-cap" id="micCap">' + (recSupported() ? '누르면 녹음해서 내 목소리를 다시 들려드려요' : '마이크 녹음을 쓸 수 없는 브라우저예요') + '</div>';
       body += '<div class="shadow-heard" id="heard"></div>';
-      body += '<div id="shadowResult"></div>';
+      body += '<div class="sp-panel" id="spPanel"></div>';
     }
 
     $('#lessonBody').innerHTML = body;
@@ -1042,37 +1418,67 @@
 
     if (q.type === 'shadow') {
       var mic = $('#micBtn');
+      var cap = $('#micCap');
+      var panel = $('#spPanel');
+      var attempt = null;
+
+      function lessonIdle(label) {
+        if (mic) mic.classList.remove('rec');
+        if (cap) cap.textContent = label;
+      }
+      function lessonShow(info) {
+        var cfg2 = {
+          target: q.en, text: info.text || '', score: info.score,
+          url: info.url || lessonRecUrl, srFailed: info.srFailed || '',
+          onRescore: function () {
+            if (!SR) return;
+            TTS.stop();
+            panel.innerHTML = '<div class="sp-box mid"><p class="sp-note">🔍 이제 조금 크게 한 번 더 말해 주세요. 듣고 있어요…</p></div>';
+            listenOnce(function (text) {
+              Session.state.shadowHeard = text;
+              Session.state.shadowScore = similarity(text, q.en);
+              lessonShow({ text: text, score: Session.state.shadowScore, srFailed: text ? '' : 'no-speech' });
+            }, function (err) {
+              lessonShow({ text: '', score: null, srFailed: err });
+            }, function () { });
+          }
+        };
+        panel.innerHTML = speakResultHtml(cfg2);
+        bindSpeakResult(panel, cfg2);
+      }
+
       mic.addEventListener('click', function () {
         if (Session.answered) return;
-        if (!SR) {
-          $('#heard').textContent = '이 브라우저는 마이크 인식을 지원하지 않아요. 아래 버튼으로 완료할 수 있어요.';
-          return;
-        }
-        TTS.stop();
-        mic.classList.add('rec');
-        $('#heard').textContent = '듣고 있어요... 영어로 따라 말해 보세요.';
-        listenOnce(function (text) {
-          mic.classList.remove('rec');
-          var score = similarity(text, q.en);
-          Session.state.shadowScore = score;
-          Session.state.shadowHeard = text;
-          $('#heard').textContent = '인식: "' + text + '"';
-          var cls = score >= 80 ? '' : score >= 50 ? 'mid' : 'low';
-          var msg = score >= 80 ? '아주 좋아요! 원어민과 거의 같아요 👏' : score >= 50 ? '좋아요! 조금 더 또렷하게 말해 보세요.' : '다시 한 번 천천히 들어 보고 따라 해 보세요.';
-          $('#shadowResult').innerHTML = '<div class="shadow-result"><div class="pct ' + cls + '">' + score + '%</div>' +
-            '<div class="sim-bar"><div class="goal-bar"><i style="width:' + score + '%"></i></div></div>' +
-            '<p class="muted">' + msg + '</p></div>';
-          Sound.click();
-        }, function (err) {
-          mic.classList.remove('rec');
-          var m = err === 'not-allowed' || err === 'service-not-allowed'
-            ? '마이크 권한이 꺼져 있어요. 브라우저의 마이크를 허용하거나 아래 버튼으로 완료해 주세요.'
-            : err === 'unsupported' ? '이 브라우저는 마이크 인식을 지원하지 않아요. 아래 버튼으로 완료해 주세요.'
-              : '잘 듣지 못했어요. 다시 시도하거나 아래 버튼으로 완료해 주세요.';
-          $('#heard').textContent = m;
-        }, function () {
-          mic.classList.remove('rec');
-          if (!Session.state.shadowScore) $('#heard').textContent = '소리가 들리지 않았어요. 다시 시도해 주세요.';
+        if (attempt && attempt.active) { attempt.stop(); return; }
+        if (panel) panel.innerHTML = '';
+        attempt = speakAttempt({
+          target: q.en,
+          onTick: function (sec) { if ($('#heard')) $('#heard').textContent = '● 녹음 중 ' + sec + '초 · 최대 15초'; },
+          onAutoStop: function () { toast('15초까지 녹음했어요. 채점해서 들려드릴게요.'); },
+          onState: function (st, info) {
+            var heard = $('#heard');
+            if (st === 'starting') {
+              mic.classList.add('rec'); if (cap) cap.textContent = '마이크 여는 중…';
+            } else if (st === 'recording') {
+              mic.classList.add('rec'); if (cap) cap.textContent = '⏹ 다시 누르면 멈춰요';
+              if (heard) heard.textContent = '● 듣고 있어요. 영어로 따라 말해 보세요.';
+            } else if (st === 'scoring') {
+              mic.classList.remove('rec'); if (cap) cap.textContent = '채점하는 중…';
+              if (heard) heard.textContent = '내 목소리를 저장하고 채점하고 있어요…';
+            } else if (st === 'done') {
+              lessonIdle('다시 들으려면 ▶️ 내 목소리 듣기');
+              if (info.url) { recRevoke(lessonRecUrl); lessonRecUrl = info.url; }
+              if (heard) heard.textContent = '';
+              Session.state.shadowScore = info.score;
+              Session.state.shadowHeard = info.text || '';
+              lessonShow({ text: info.text, score: info.score, url: info.url, srFailed: info.srFailed });
+            } else if (st === 'error') {
+              lessonIdle('누르면 녹음해서 내 목소리를 다시 들려드려요');
+              if (heard) heard.textContent = micErrText(info.error);
+            } else if (st === 'canceled') {
+              lessonIdle('누르면 녹음해서 내 목소리를 다시 들려드려요');
+            }
+          }
         });
       });
     }
@@ -1143,9 +1549,10 @@
       removeWrong(it.qid);
     }
     if (Session.mode === 'srs' && it.srsKey) srsAnswer(it.srsKey, true);
-    var fb = '<div class="feedback ok"><div class="fb-title">🎤 잘했어요!</div>' +
+    var v = speakVerdict(score, []);
+    var fb = '<div class="feedback ok"><div class="fb-title">' + v.icon + ' ' + esc(v.title) + '</div>' +
       '<div class="fb-answer">' + esc(q.en) + '</div>' +
-      (score !== null && score !== undefined ? '<div class="fb-score">유사도 ' + score + '%</div>' : '') +
+      (score !== null && score !== undefined ? '<div class="fb-score">유사도 ' + score + '% · “' + esc(v.sub) + '”</div>' : '') +
       explainBlock(q, true) + '</div>';
     $('#fbSlot').innerHTML = fb;
     updateProgress();
@@ -1394,6 +1801,7 @@
   }
 
   function closeLesson() {
+    dropLiveAttempt();
     TTS.stop();
     $('#lesson').classList.add('hidden');
     $('#result').classList.add('hidden');
@@ -1701,6 +2109,12 @@
    * 11. shadowing screen
    * ======================================================= */
   var shadowFilter = 'all';
+  var shadowRecs = {};   /* qid → 내 목소리 녹음 URL (화면을 다시 그리면 정리) */
+
+  function dropShadowRecs() {
+    Object.keys(shadowRecs).forEach(function (k) { recRevoke(shadowRecs[k]); });
+    shadowRecs = {};
+  }
 
   function collectShadow() {
     var wrongSent = {};
@@ -1739,15 +2153,20 @@
     if (shadowFilter === 'weak') list = all.filter(function (x) { return x.weak; });
     var weakCount = all.filter(function (x) { return x.weak; }).length;
 
-    var h = '<div class="page-head"><h1>🎤 섀도잉</h1><p>내가 한 문장만 듣고 그대로 따라 말해요. 마이크로 얼마나 비슷한지 확인할 수 있어요.</p></div>';
+    dropLiveAttempt();
+    dropShadowRecs();
+
+    var h = '<div class="page-head"><h1>🎤 섀도잉</h1><p>원어민 소리를 듣고 그대로 따라 말해요. 녹음해서 <b>내 목소리를 다시 듣고</b>, 얼마나 비슷하게 말했는지 바로 확인할 수 있어요.</p></div>';
     h += '<div class="filter-row">';
     h += '<button class="chip-filter ' + (shadowFilter === 'all' ? 'active' : '') + '" data-filter="all">전체 ' + all.length + '</button>';
     h += '<button class="chip-filter ' + (shadowFilter === 'new' ? 'active' : '') + '" data-filter="new">최근 대화</button>';
     h += '<button class="chip-filter ' + (shadowFilter === 'weak' ? 'active' : '') + '" data-filter="weak">취약 ' + weakCount + '</button>';
     h += '</div>';
 
-    if (!SR) {
-      h += '<div class="notice">이 브라우저는 마이크 인식을 지원하지 않아요. 듣고 따라 읽은 뒤 ‘읽었어요’로 체크할 수 있어요. (Safari·Chrome 권장)</div>';
+    if (!recSupported()) {
+      h += '<div class="notice">이 브라우저는 녹음(마이크)을 지원하지 않아요. 아이폰은 사파리에서 열거나 홈 화면 앱으로 다시 열어 주세요.</div>';
+    } else if (!SR) {
+      h += '<div class="notice">이 브라우저는 자동 채점(음성 인식)이 안 돼요. 녹음해서 내 목소리는 들을 수 있고, ‘원어민’ 소리와 번갈아 들으며 스스로 확인할 수 있어요.</div>';
     }
     if (!list.length) {
       h += '<div class="review-empty"><div class="big">🎧</div><p class="muted">해당하는 문장이 없어요.</p></div>';
@@ -1761,12 +2180,14 @@
       if (it.ko) h += '<div class="shadow-ko">' + esc(it.ko) + '</div>';
       if (it.pron) h += '<div class="shadow-pron">🗣 ' + esc(it.pron) + '</div>';
       h += '<div class="shadow-actions">' +
-        '<button class="btn btn-sky btn-sm" data-play="1">🔊 보통</button>' +
+        '<button class="btn btn-sky btn-sm" data-play="1">🔊 원어민</button>' +
         '<button class="btn btn-ghost btn-sm" data-play="0.72">🐢 천천히</button>' +
-        '<button class="btn btn-mint btn-sm" data-mic="1">🎤 따라 말하기</button>' +
         '<button class="btn btn-soft btn-sm" data-check="1">✓ 읽었어요</button>' +
         '</div>';
-      h += '<div class="shadow-heard" data-heard></div><div data-result></div>';
+      h += '<button class="btn btn-mint sp-mic" data-mic="1">' +
+        '<span class="sp-mic-ico">🎤</span><span data-mic-label>따라 말하기</span></button>';
+      h += '<div class="shadow-heard" data-heard></div>';
+      h += '<div class="sp-panel" data-panel></div>';
       h += '</div>';
     });
 
@@ -1785,36 +2206,78 @@
       for (var i = 0; i < all.length; i++) if (all[i].qid === qid) item = all[i];
       if (!item) return;
       var en = item.en;
+      var micBtn = $('[data-mic]', card);
+      var micLabel = $('[data-mic-label]', card);
+      var heard = $('[data-heard]', card);
+      var panel = $('[data-panel]', card);
+      var attempt = null;
+
+      function idle(label) {
+        if (micBtn) micBtn.classList.remove('rec');
+        if (micLabel) micLabel.textContent = label || '다시 말하기';
+      }
+      function showResult(info) {
+        if (!panel) return;
+        var cfg2 = {
+          target: en, text: info.text || '', score: info.score,
+          url: info.url || shadowRecs[qid] || '', srFailed: info.srFailed || '',
+          onRescore: rescore
+        };
+        panel.innerHTML = speakResultHtml(cfg2);
+        bindSpeakResult(panel, cfg2);
+      }
+      /* 자동 채점만 다시 — 녹음은 그대로 두고 한 번 더 말해 본다 */
+      function rescore() {
+        if (!SR || !panel) return;
+        TTS.stop();
+        panel.innerHTML = '<div class="sp-box mid"><p class="sp-note">🔍 이제 조금 크게 한 번 더 말해 주세요. 듣고 있어요…</p></div>';
+        listenOnce(function (text) {
+          showResult({ text: text, score: similarity(text, en), srFailed: text ? '' : 'no-speech' });
+        }, function (err) {
+          showResult({ text: '', score: null, srFailed: err });
+        }, function () { if (!panel.querySelector('.sp-cmp')) showResult({ text: '', score: null, srFailed: 'no-speech' }); });
+      }
+
       $$('[data-play]', card).forEach(function (b) {
         b.addEventListener('click', function () {
           TTS.speak(en, parseFloat(b.getAttribute('data-play')));
           Sound.click();
         });
       });
-      var micBtn = $('[data-mic]', card);
-      var heard = $('[data-heard]', card);
-      var resultEl = $('[data-result]', card);
       micBtn.addEventListener('click', function () {
-        if (!SR) { heard.textContent = '마이크 인식을 지원하지 않는 브라우저예요. ‘읽었어요’로 체크해 주세요.'; return; }
-        TTS.stop();
-        micBtn.classList.add('rec');
-        heard.textContent = '듣고 있어요... 따라 말해 보세요.';
-        listenOnce(function (text) {
-          micBtn.classList.remove('rec');
-          var score = similarity(text, en);
-          heard.textContent = '인식: "' + text + '"';
-          var cls = score >= 80 ? '' : score >= 50 ? 'mid' : 'low';
-          resultEl.innerHTML = '<div class="shadow-result"><span class="pct ' + cls + '">' + score + '%</span>' +
-            '<div class="sim-bar"><div class="goal-bar"><i style="width:' + score + '%"></i></div></div></div>';
-        }, function (err) {
-          micBtn.classList.remove('rec');
-          heard.textContent = err === 'not-allowed' ? '마이크 권한을 허용해 주세요.' : '다시 시도해 주세요.';
-        }, function () {
-          micBtn.classList.remove('rec');
+        if (attempt && attempt.active) { attempt.stop(); return; }
+        if (heard) heard.textContent = '';
+        if (panel) panel.innerHTML = '';
+        attempt = speakAttempt({
+          target: en,
+          onTick: function (sec) { if (heard) heard.textContent = '● 녹음 중 ' + sec + '초 · 최대 15초'; },
+          onAutoStop: function () { toast('15초까지 녹음했어요. 채점해서 들려드릴게요.'); },
+          onState: function (st, info) {
+            if (st === 'starting') {
+              micBtn.classList.add('rec'); micLabel.textContent = '마이크 여는 중…';
+            } else if (st === 'recording') {
+              micBtn.classList.add('rec'); micLabel.textContent = '⏹ 그만 말하기';
+              if (heard) heard.textContent = '● 듣고 있어요. 천천히 말해 보세요.';
+            } else if (st === 'scoring') {
+              micBtn.classList.remove('rec'); micLabel.textContent = '채점하는 중…';
+              if (heard) heard.textContent = '내 목소리를 저장하고 채점하고 있어요…';
+            } else if (st === 'done') {
+              idle('다시 말하기');
+              if (info.url) { recRevoke(shadowRecs[qid]); shadowRecs[qid] = info.url; }
+              if (heard) heard.textContent = '';
+              showResult({ text: info.text, score: info.score, url: info.url, srFailed: info.srFailed });
+              if (panel && panel.scrollIntoView) { try { panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); } catch (e) { } }
+            } else if (st === 'error') {
+              idle('따라 말하기');
+              if (heard) heard.textContent = micErrText(info.error);
+            } else if (st === 'canceled') {
+              idle('따라 말하기');
+            }
+          }
         });
       });
       $('[data-check]', card).addEventListener('click', function () {
-        heard.textContent = '따라 읽기 완료 ✓';
+        if (heard) heard.textContent = '따라 읽기 완료 ✓';
         Sound.correct();
         awardXp(2);
         toast('좋아요! 소리 내어 말하는 연습이 가장 효과적이에요');
