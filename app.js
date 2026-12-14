@@ -555,7 +555,11 @@
     if (score === null || score === undefined) {
       return { cls: 'mid', icon: '🎧', title: '내 목소리를 들어 봐요', sub: '녹음은 저장했어요. 원어민 소리와 번갈아 들으며 스스로 확인해 보세요.' };
     }
-    if (score >= 85) return { cls: 'ok', icon: '🎉', title: '아주 잘했어요!', sub: '발음과 문장이 아주 자연스러워요.' };
+    if (score >= 85) {
+      return { cls: 'ok', icon: '🎉', title: '아주 잘했어요!', sub: m.length
+        ? '아주 자연스러워요. “' + m.slice(0, 2).join('”, “') + '”만 조금 더 또렷하게 말해 보세요.'
+        : '발음과 문장이 아주 자연스러워요.' };
+    }
     if (score >= 55) {
       var tip = m.length
         ? '“' + m.slice(0, 2).join('”, “') + '” 부분을 조금 더 또렷하게 말해 보세요.'
@@ -583,15 +587,14 @@
       '<b>' + esc(v.title) + (hasScore ? ' <span class="sp-pct">(' + cfg.score + '%)</span>' : '') + '</b>' +
       '<span>' + esc(v.sub) + '</span></div></div>';
     if (diff && diff.ops.length) {
-      h += '<div class="sp-cmp"><div class="sp-cmp-label">내가 말한 문장' +
-        '<small>초록 = 맞게 말한 단어 · 빨강 = 빠졌거나 다르게 들린 단어</small></div>';
-      h += '<p class="sp-line">' + diff.ops.map(function (o) {
+      h += '<div class="sp-cmp"><div class="sp-cmp-label">🎯 이렇게 말해야 해요' +
+        '<small>초록 = 맞게 말한 단어 · 빨강 = 빠지거나 다르게 들린 단어</small></div>';
+      h += '<p class="sp-line">' + diff.ops.filter(function (o) { return o.t !== 'extra'; }).map(function (o) {
         if (o.t === 'eq') return '<span class="sp-w ok">' + esc(o.w) + '</span>';
-        if (o.t === 'extra') return '<span class="sp-w extra" title="원래 문장에 없는 말">' + esc(o.w) + '</span>';
         return '<button class="sp-w miss" data-sp-say="' + esc(normalize(o.w)) + '" title="' +
           esc(o.alt ? '이렇게 들렸어요: ' + o.alt : '이 단어는 들리지 않았어요') + '">' + esc(o.w) + '</button>';
       }).join(' ') + '</p>';
-      h += '<div class="sp-raw">인식된 말: “' + esc(cfg.text) + '” · 빨간 단어를 누르면 그 단어만 들려드려요</div>';
+      h += '<div class="sp-raw">🗣 들린 말: “' + esc(cfg.text) + '” · 빨간 단어를 누르면 그 단어만 들려드려요</div>';
       h += '</div>';
     } else if (cfg.srFailed) {
       h += '<p class="sp-note">' + esc(srFailText(cfg.srFailed)) + '</p>';
