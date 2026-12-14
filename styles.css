@@ -120,6 +120,7 @@ b { font-weight: 900; }
 .tab em { font-style: normal; font-size: 11.5px; font-weight: 900; }
 .tab.active { color: var(--green-ink); background: var(--green-soft); }
 .tab.active span { filter: none; transform: translateY(-1px) scale(1.06); }
+.tab-count[hidden] { display: none !important; }
 .tab-count {
   position: absolute; top: 2px; right: 16%;
   min-width: 18px; height: 18px; padding: 0 5px;

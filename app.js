@@ -8,7 +8,7 @@
 (function () {
   'use strict';
 
-  var APP_VERSION = '3.0.4';
+  var APP_VERSION = '3.0.5';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -1490,7 +1490,8 @@
       if (pending.length) {
         var next = pending[0].due || '';
         var days = next ? daysBetween(today, next) : 0;
-        h += '<p class="muted">다음 복습은 ' + esc(next) + (days > 0 ? ' (' + days + '일 뒤)' : '') + ' · 대기 중인 문장 ' + pending.length + '개</p>';
+        var nextLabel = next ? String(dayLabel(next)).split(' · ')[0] : '내일';
+        h += '<p class="muted">다음 복습은 ' + esc(nextLabel) + (days > 0 ? ' (' + days + '일 뒤)' : '') + ' · 대기 중인 문장 ' + pending.length + '개</p>';
         h += '<button class="btn btn-ghost btn-sm" id="previewReview">미리 복습하기 · ' + Math.min(pending.length, 20) + '문장</button>';
       } else {
         h += '<p class="muted">퀴즈에서 틀리거나 문장 옆 ☆를 누르면 1일·3일·7일 간격으로 다시 만나요.</p>';
