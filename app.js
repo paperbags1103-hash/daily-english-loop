@@ -8,7 +8,7 @@
 (function () {
   'use strict';
 
-  var APP_VERSION = '3.0.1';
+  var APP_VERSION = '3.0.2';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -511,30 +511,36 @@
     var sentences = 0, questions = 0, tips = 0;
     unitLessons(u).forEach(function (l) {
       sentences += (l.phrases || []).length;
-      (l.questions || []).forEach(function (q) { questions++; if (q.explain || q.tip || q.pron) tips++; });
+      questions += (l.questions || []).length;
+      tips += noteTipsOf(l).length;
     });
     return { sentences: sentences, questions: questions, tips: tips };
   }
 
+  /* 해설 노트 — 같은 문장은 하나로 모으고, 가장 자세한 설명을 고른다 */
   function noteTipsOf(lesson) {
-    var out = [], seen = {};
+    var order = [], map = {};
     (lesson.questions || []).forEach(function (q) {
       var tip = q.explain || q.tip || q.pron || '';
       if (!tip) return;
       var en = qSentence(q);
-      var key = normalize(en) + '|' + tip.slice(0, 18);
-      if (seen[key]) return;
-      seen[key] = true;
-      var ko = q.ko || '';
       var koreanAnswer = '';
       if (q.type === 'choice' && !isEnglish(en)) {
         koreanAnswer = en;
         en = q.prompt || '';
-        ko = '';
       }
-      out.push({ en: en, ko: ko, tip: tip, prompt: q.type === 'choice' ? (q.prompt || '') : '', koreanAnswer: koreanAnswer });
+      var key = normalize(en) || ('#' + order.length);
+      var prev = map[key];
+      if (prev) {
+        if (tip.length > prev.tip.length) prev.tip = tip;
+        if (!prev.koreanAnswer && koreanAnswer) prev.koreanAnswer = koreanAnswer;
+        if (!prev.ko && q.ko) prev.ko = q.ko;
+        return;
+      }
+      map[key] = { en: en, ko: q.ko || '', tip: tip, koreanAnswer: koreanAnswer };
+      order.push(map[key]);
     });
-    return out;
+    return order;
   }
 
   function notePanelHtml(u) {
@@ -1566,29 +1572,32 @@
   var shadowFilter = 'all';
 
   function collectShadow() {
-    var out = [];
+    var wrongSent = {};
+    Object.keys(state.wrong || {}).forEach(function (k) {
+      var w = state.wrong[k];
+      if (!w || !w.q) return;
+      var s = qSentence(w.q);
+      if (s) wrongSent[normalize(s)] = true;
+      if (w.q.en) wrongSent[normalize(w.q.en)] = true;
+    });
+    var out = [], seen = {};
     ORDER.forEach(function (u) {
       unitLessons(u).forEach(function (l) {
         (l.phrases || []).forEach(function (p, i) {
-          var qid = u.id + '/' + l.id + '/p' + i;
+          var key = normalize(p.en);
+          if (!key || seen[key]) return;   /* 같은 문장은 가장 최근 유닛 것 하나만 */
+          seen[key] = true;
           out.push({
             en: p.en, ko: p.ko || '', pron: p.pron || '',
-            qid: qid, unitId: u.id, unitTitle: u.title, lessonTitle: l.title, date: u.date || '',
+            qid: u.id + '/' + l.id + '/p' + i, unitId: u.id, unitTitle: u.title,
+            lessonTitle: l.title, date: u.date || '',
             done: isDone(u.id, l.id),
-            weak: !!state.wrong[u.id + '/' + l.id + '/' + i] || weakByLesson(u.id, l.id),
+            weak: !!wrongSent[key],
           });
         });
       });
     });
     return out;
-  }
-  function weakByLesson(uid, lid) {
-    var keys = Object.keys(state.wrong || {});
-    for (var i = 0; i < keys.length; i++) {
-      var w = state.wrong[keys[i]];
-      if (w && w.unitId === uid && w.lessonId === lid) return true;
-    }
-    return false;
   }
 
   function renderShadow() {
