@@ -11,12 +11,17 @@
 
 | 날짜 | 유닛 | 내용 |
 | --- | --- | --- |
-| 12월 14일 | 💬 오늘 나눈 대화 | a clear day · do you vs will you · change it into · humid (on Duolingo) · safely · rainy day |
+| 12월 14일 | 💬 오늘 나눈 대화 | a clear day · do you vs will you · change it into · humid (on Duolingo) · safely · rainy day · 📞 오후 1시 통화 |
 | 12월 11일 | 🎯 막힌 표현 3개 복습 | always forget · walk my dog · Korean set meal · Ask me a question |
 | 12월 11일 | ☁️ 수다 복습 회화 | 기분·날씨·음악·하루 리듬 (3레슨) |
 | 12월 10일 | 🗣️ 오늘 통화 문장 복습 | 내가 직접 말한 문장 11개 |
 | 12월 10일 | ✨ 통화 복습 회화 | That's a bit much · I feel pressured |
 | 12월 6일 | 🌱 아주 쉬운 회화 | I'm ~ 로 내 상태 말하기 |
+| 12월 2일 | 🏥 12월 2일 회화 | I'm here to ~ · 스페인어와 고양이 |
+| 12월 1일 | 🗓️ 12월 1일 통화 회화 | 감정과 관계 · 약속 잡기 · 산책과 언니 방문 · 공항 마중 전 |
+| 11월 30일 | 🛋️ 아침 통화와 소파 수다 | I get up at 4 a.m. · I'm addicted to shorts · We keep doing the same thing |
+| 11월 29일 | 🥝 나를 소개하는 말 | 가족 소개 · I'm a shopper |
+| 11월 28일 | ☎️ 첫 통화 회화 | 아구찜 점심 수다 · 첫 만남 인사 |
 
 새 대화는 `daily-lessons.js`에 유닛으로 추가하면 홈 맨 위에 자동으로 나타납니다.
 
