@@ -11,7 +11,7 @@
 
 | 날짜 | 유닛 | 내용 |
 | --- | --- | --- |
-| 12월 14일 | 💬 오늘 나눈 대화 | a clear day · do you vs will you · change it into · humid (on Duolingo) · safely · rainy day · 📞 오후 1시 통화 |
+| 12월 14일 | 💬 오늘 나눈 대화 | a clear day · do you vs will you · change it into · humid (on Duolingo) · safely · rainy day · 📞 오후 1시 통화 · 🚶 동네 산책과 점심 |
 | 12월 11일 | 🎯 막힌 표현 3개 복습 | always forget · walk my dog · Korean set meal · Ask me a question |
 | 12월 11일 | ☁️ 수다 복습 회화 | 기분·날씨·음악·하루 리듬 (3레슨) |
 | 12월 10일 | 🗣️ 오늘 통화 문장 복습 | 내가 직접 말한 문장 11개 |
