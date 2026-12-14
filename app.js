@@ -8,7 +8,7 @@
 (function () {
   'use strict';
 
-  var APP_VERSION = '3.2.14';
+  var APP_VERSION = '3.2.15';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
