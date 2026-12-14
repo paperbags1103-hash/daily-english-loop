@@ -8,7 +8,7 @@
 (function () {
   'use strict';
 
-  var APP_VERSION = '3.2.1';
+  var APP_VERSION = '3.2.2';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -445,8 +445,9 @@
           var ms = Date.now() - s.startedAt;
           if (opts.onTick) { try { opts.onTick(Math.floor(ms / 1000)); } catch (e) { } }
           if (ms >= REC_MAX_MS) {
-            if (opts.onAutoStop) { try { opts.onAutoStop(); } catch (e) { } }
-            recEnd();
+            var handled = false;
+            if (opts.onLimit) { try { opts.onLimit(); handled = true; } catch (e) { } }
+            if (!handled) recEnd();   /* 한계 도달: 정해진 처리(채점까지)가 없으면 그냥 멈춘다 */
           }
         }, 220);
         resolve(s);
@@ -664,7 +665,10 @@
 
     recBegin({
       onTick: function (sec) { if (cfg.onTick) { try { cfg.onTick(sec); } catch (e) { } } },
-      onAutoStop: function () { if (cfg.onAutoStop) { try { cfg.onAutoStop(); } catch (e) { } } }
+      onLimit: function () {
+        if (cfg.onAutoStop) { try { cfg.onAutoStop(); } catch (e) { } }
+        api.stop();   /* 15초가 차면 채점해서 결과까지 보여 준다 */
+      }
     }).then(function (s) {
       api.rec = s;
       if (!api.active) { recEnd(); return; }
