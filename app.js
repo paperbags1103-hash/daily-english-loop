@@ -8,7 +8,7 @@
 (function () {
   'use strict';
 
-  var APP_VERSION = '3.2.2';
+  var APP_VERSION = '3.2.3';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -913,6 +913,7 @@
 
   function switchTab(tab) {
     currentTab = tab;
+    dropLiveAttempt();   /* 다른 탭으로 옮겨도 마이크는 꺼 둔다 */
     $$('.tab').forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-tab') === tab); });
     $$('.screen').forEach(function (s) { s.classList.remove('active'); });
     var scr = $('#screen-' + tab);
@@ -1541,6 +1542,7 @@
 
   function submitShadow(it) {
     if (Session.answered) return;
+    dropLiveAttempt();
     var q = it.q;
     var score = Session.state.shadowScore;
     Session.answered = true;
