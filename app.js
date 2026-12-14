@@ -8,7 +8,7 @@
 (function () {
   'use strict';
 
-  var APP_VERSION = '3.2.19';
+  var APP_VERSION = '3.2.20';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -55,14 +55,16 @@
     return String(s).toLowerCase().replace(/[.,!?;:'"’”“]/g, '').replace(/\s+/g, ' ').trim();
   }
 
-  /* 직접 쓰기(type) 채점용 — 철자는 살리고, 대소문자·앞뒤 공백·끝 문장부호만 봐 준다 */
+  /* 직접 쓰기(type) 채점용 — 철자는 살리고, 대소문자·공백·문장부호(, . ! ? ; :)는 무시한다
+     예: 'no not yet' == 'No, not yet.'  (중간 쉼표가 없어도 정답) */
   function normTyped(s) {
     var t = String(s == null ? '' : s);
-    t = t.replace(/[\u2018\u2019\u02BC\u00B4`]/g, "'").replace(/[\u201C\u201D]/g, '"');
+    t = t.replace(/[\u2018\u2019\u02BC\u00B4`]/g, "'").replace(/[\u201C\u201D\u00AB\u00BB]/g, '"');
     t = t.replace(/[\u2013\u2014]/g, '-');
     t = t.replace(/\s+/g, ' ').trim();
-    t = t.replace(/[.?!]+$/, '').trim();
-    t = t.replace(/\s+([,.!?;:])/g, '$1');
+    t = t.replace(/[,;:]/g, ' ');   /* 중간 쉼표는 띄어쓰기로 — 'No, not yet' → 'no not yet' */
+    t = t.replace(/[.!?]/g, '');    /* 마침표·물음표·느낌표는 빼고 비교 — 'No, not yet.' → 'no not yet' */
+    t = t.replace(/\s+/g, ' ').trim();
     return t.toLowerCase();
   }
   function typeCandidates(q) {
@@ -1292,7 +1294,7 @@
         (q.tts || q.answer ? '<button class="btn btn-ghost btn-sm" id="typeListen">🔊 듣기</button>' : '') +
         '</div>';
       body += '<div class="type-hint hidden" id="typeHintBox"></div>';
-      body += '<p class="q-hint">대소문자·마지막 마침표는 상관없어요. 철자만 맞춰 보세요.</p>';
+      body += '<p class="q-hint">대소문자·문장부호는 상관없어요. 철자만 맞춰 보세요.</p>';
     } else if (q.type === 'listen') {
       body += '<p class="q-prompt">잘 듣고, 들은 문장을 고르세요.</p>';
       body += '<div class="speaker-wrap">';
