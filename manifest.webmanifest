@@ -1,7 +1,7 @@
 {
-  "name": "Daily Lingo — 매일 영어 회화",
+  "name": "Daily Lingo — 시중이랑 나눈 영어 대화",
   "short_name": "Daily Lingo",
-  "description": "매일 10분 영어 회화 학습 앱. Step 1~3 단계별 12유닛·36레슨 216문항과 패턴 90·연음 30·시나리오 47턴·워밍업 30문항, 간격 복습으로 입과 귀를 함께 뚫어요.",
+  "description": "시중이와 나눈 영어 대화만 모아 둔 복습 앱. 내가 한 문장, 틀린 표현, 궁금했던 해설까지 날짜별로 다시 보고 듣고 따라 말해요.",
   "lang": "ko",
   "dir": "ltr",
   "id": "./",
@@ -9,7 +9,7 @@
   "scope": "./",
   "display": "standalone",
   "display_override": ["standalone", "minimal-ui", "browser"],
-  "background_color": "#ffffff",
+  "background_color": "#fbfdf8",
   "theme_color": "#58cc02",
   "categories": ["education", "productivity"],
   "icons": [
