@@ -13,7 +13,7 @@ import sys
 import esprima
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TYPES = {'assemble', 'choice', 'blank', 'listen', 'shadow'}
+TYPES = {'assemble', 'choice', 'blank', 'listen', 'shadow', 'type'}
 
 errors = []
 warnings = []
@@ -158,6 +158,28 @@ def main():
                         err('%s: ko 필요' % qw)
                     if t == 'assemble' and not nonempty(q.get('tip')):
                         warn('%s: tip 없음' % qw)
+                    uq += 1
+                    continue
+                if t == 'type':
+                    # 직접 쓰기: answer(정답) 필수, sentence는 선택이지만 있으면 ___ 포함
+                    if not nonempty(q.get('answer')):
+                        err('%s: answer(정답) 필요' % qw)
+                    if not nonempty(q.get('prompt')) and not nonempty(q.get('ko')):
+                        err('%s: prompt 또는 ko 필요' % qw)
+                    sent = q.get('sentence')
+                    if sent is not None and '___' not in str(sent):
+                        err('%s: sentence에 ___ 필요' % qw)
+                    if not nonempty(q.get('tip')) and not nonempty(q.get('explain')):
+                        warn('%s: tip 없음' % qw)
+                    acc = q.get('accept')
+                    if acc is not None and not isinstance(acc, list):
+                        err('%s: accept는 배열이어야 함' % qw)
+                    elif isinstance(acc, list):
+                        for ai, a in enumerate(acc):
+                            if not nonempty(a):
+                                err('%s.accept[%d]: 빈 값' % (qw, ai))
+                            elif str(a).strip().lower() == str(q.get('answer', '')).strip().lower():
+                                warn('%s.accept[%d]: answer와 같은 값 %r' % (qw, ai, a))
                     uq += 1
                     continue
                 opts = [o for o in (q.get('options') or []) if nonempty(o)]

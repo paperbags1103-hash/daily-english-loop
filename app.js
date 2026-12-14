@@ -8,7 +8,7 @@
 (function () {
   'use strict';
 
-  var APP_VERSION = '3.0.5';
+  var APP_VERSION = '3.1.0';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -53,6 +53,41 @@
   }
   function normalize(s) {
     return String(s).toLowerCase().replace(/[.,!?;:'"’”“]/g, '').replace(/\s+/g, ' ').trim();
+  }
+
+  /* 직접 쓰기(type) 채점용 — 철자는 살리고, 대소문자·앞뒤 공백·끝 문장부호만 봐 준다 */
+  function normTyped(s) {
+    var t = String(s == null ? '' : s);
+    t = t.replace(/[\u2018\u2019\u02BC\u00B4`]/g, "'").replace(/[\u201C\u201D]/g, '"');
+    t = t.replace(/[\u2013\u2014]/g, '-');
+    t = t.replace(/\s+/g, ' ').trim();
+    t = t.replace(/[.?!]+$/, '').trim();
+    t = t.replace(/\s+([,.!?;:])/g, '$1');
+    return t.toLowerCase();
+  }
+  function typeCandidates(q) {
+    var list = [];
+    if (nonEmpty(q && q.answer)) list.push(String(q.answer));
+    ((q && q.accept) || []).forEach(function (a) { if (nonEmpty(a)) list.push(String(a)); });
+    return list;
+  }
+  /* 'ok' 정답 · 'apos' 어퍼스트로피만 빠짐(dont → don't) · 'no' 오답 */
+  function checkTyped(typed, q) {
+    var t = normTyped(typed);
+    if (!t) return 'no';
+    var cands = typeCandidates(q), i;
+    for (i = 0; i < cands.length; i++) if (normTyped(cands[i]) === t) return 'ok';
+    var bare = t.replace(/'/g, '');
+    for (i = 0; i < cands.length; i++) if (normTyped(cands[i]).replace(/'/g, '') === bare) return 'apos';
+    return 'no';
+  }
+  function typeHintText(q) {
+    if (nonEmpty(q && q.hint)) return String(q.hint);
+    var ans = String((q && (q.answer || (q.accept || [])[0])) || '');
+    var words = ans.split(/\s+/).filter(Boolean);
+    if (!ans) return '정답을 먼저 들어 보세요.';
+    if (words.length <= 1) return ans.charAt(0) + '로 시작 · ' + ans.length + '글자';
+    return words[0] + '로 시작 · ' + words.length + '단어 · ' + ans.length + '글자';
   }
   function clamp(n, lo, hi) { return Math.max(lo, Math.min(hi, n)); }
 
@@ -408,11 +443,20 @@
     });
   });
 
-  function qText(q) { return q.en || q.sentence || q.prompt || ''; }
+  function qText(q) {
+    if (!q) return '';
+    if (q.type === 'type') return qSentence(q) || q.sentence || q.prompt || '';
+    return q.en || q.sentence || q.prompt || '';
+  }
   function qKo(q) { return q.ko || ''; }
   function qTip(q) { return q.explain || q.tip || ''; }
   function qSentence(q) {
     if (!q) return '';
+    if (q.type === 'type') {
+      var ans = String(q.answer || '');
+      if (q.sentence) return String(q.sentence).replace('___', function () { return ans; });
+      return ans;
+    }
     if (q.type === 'blank') {
       var opt = q.options && q.options[q.answer];
       return String(q.sentence || '').replace('___', opt == null ? '' : opt);
@@ -730,6 +774,7 @@
     blank: '빈칸 채우기',
     listen: '듣기',
     shadow: '따라 말하기',
+    type: '직접 쓰기',
   };
 
   function startLesson(unit, lesson) {
@@ -791,7 +836,7 @@
     var it = Session.items[Session.idx];
     if (!it) { finishSession(); return; }
     Session.answered = false;
-    Session.state = { arranged: [], selected: null, shadowScore: null, shadowHeard: '' };
+    Session.state = { arranged: [], selected: null, shadowScore: null, shadowHeard: '', typed: '' };
 
     var q = it.q;
     var label = Session.mode === 'review' ? '오답 복습 · ' + TYPE_LABEL[q.type]
@@ -826,6 +871,28 @@
       body += '<div class="opt-list">' + q.options.map(function (o, i) {
         return '<button class="opt" data-opt="' + i + '">' + esc(o) + '</button>';
       }).join('') + '</div>';
+    } else if (q.type === 'type') {
+      var tPrompt = nonEmpty(q.prompt) ? q.prompt
+        : (q.sentence ? '빈칸에 들어갈 철자를 직접 써 보세요.' : '영어로 직접 써 보세요.');
+      body += '<p class="q-prompt">' + esc(tPrompt) + '</p>';
+      if (q.sentence) {
+        var tParts = String(q.sentence).split('___');
+        var tTail = String(tParts[1] || '');
+        var tTight = /^[.,!?;:~ ]*$/.test(tTail);
+        body += '<div class="blank-sentence type-sentence">' + esc(tParts[0]) +
+          '<span class="blank-slot type-slot' + (tTight ? ' tight' : '') + '" id="typeSlot">?</span>' + esc(tTail) + '</div>';
+      }
+      if (q.ko) body += '<p class="q-ko">' + esc(q.ko) + '</p>';
+      body += '<input class="type-input" id="typeInput" type="text" inputmode="text" enterkeyhint="done" lang="en" ' +
+        'autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" ' +
+        'placeholder="' + esc(q.sentence ? '빈칸에 들어갈 단어를 써 보세요' : '문장을 그대로 써 보세요') + '" ' +
+        'aria-label="답을 직접 쓰기" />';
+      body += '<div class="type-tools">' +
+        '<button class="btn btn-ghost btn-sm" id="hintBtn">💡 힌트</button>' +
+        (q.tts || q.answer ? '<button class="btn btn-ghost btn-sm" id="typeListen">🔊 듣기</button>' : '') +
+        '</div>';
+      body += '<div class="type-hint hidden" id="typeHintBox"></div>';
+      body += '<p class="q-hint">대소문자·마지막 마침표는 상관없어요. 철자만 맞춰 보세요.</p>';
     } else if (q.type === 'listen') {
       body += '<p class="q-prompt">잘 듣고, 들은 문장을 고르세요.</p>';
       body += '<div class="speaker-wrap">';
@@ -910,6 +977,42 @@
           Sound.click();
           setCheckEnabled(true);
         });
+      });
+    }
+
+    if (q.type === 'type') {
+      var inp = $('#typeInput');
+      var slotEl = $('#typeSlot');
+      if (inp) {
+        inp.addEventListener('input', function () {
+          if (Session.answered) return;
+          Session.state.typed = inp.value;
+          var v = inp.value.trim();
+          if (slotEl) {
+            slotEl.textContent = v || '?';
+            slotEl.classList.toggle('filled', !!v);
+          }
+          setCheckEnabled(v.length > 0);
+        });
+        inp.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.keyCode === 13) {
+            e.preventDefault();
+            if (!Session.answered && inp.value.trim()) submitAnswer(it);
+          }
+        });
+      }
+      var hintBtn = $('#hintBtn');
+      if (hintBtn) hintBtn.addEventListener('click', function () {
+        var box = $('#typeHintBox');
+        if (!box) return;
+        box.textContent = '힌트 · ' + typeHintText(q);
+        box.classList.remove('hidden');
+        Sound.click();
+      });
+      var listenBtn = $('#typeListen');
+      if (listenBtn) listenBtn.addEventListener('click', function () {
+        TTS.speak(q.tts || q.answer, 1);
+        Sound.click();
       });
     }
 
@@ -1057,8 +1160,23 @@
     var q = it.q;
     var ok = false;
     var correctText = '';
+    var aposOnly = false;
 
-    if (q.type === 'assemble') {
+    if (q.type === 'type') {
+      var typed = String(Session.state.typed || '').trim();
+      correctText = String(q.answer || '');
+      var verdict = checkTyped(typed, q);
+      ok = verdict !== 'no';
+      aposOnly = verdict === 'apos';
+      Session.state.typed = typed;
+      Session.answered = true;
+      var typeIn = $('#typeInput');
+      if (typeIn) {
+        typeIn.readOnly = true;
+        typeIn.classList.add(ok ? 'ok' : 'no');
+        try { typeIn.blur(); } catch (e) { }
+      }
+    } else if (q.type === 'assemble') {
       var built = Session.state.arranged.map(function (i) { return Session.state.bank[i]; }).join(' ');
       correctText = q.en;
       ok = normalize(built) === normalize(q.en);
@@ -1104,12 +1222,24 @@
     var fb = '';
     if (ok) {
       fb += '<div class="feedback ok"><div class="fb-title">🎉 정답이에요!' + (Session.combo >= 3 ? ' ' + Session.combo + '연속!' : '') + '</div>';
-      fb += '<div class="fb-answer">' + esc(correctText) + (q.type === 'listen' && q.ko ? ' — ' + esc(q.ko) : '') + '</div>';
+      if (q.type === 'type') {
+        fb += '<div class="fb-typed-ok">내가 쓴 답: ' + esc(Session.state.typed) + ' ✓</div>';
+        fb += '<div class="fb-answer">' + esc(correctText) + '</div>';
+        if (aposOnly) fb += '<div class="fb-ko">어퍼스트로피(\')까지 쓰면 더 정확해요 — ' + esc(correctText) + '</div>';
+      } else {
+        fb += '<div class="fb-answer">' + esc(correctText) + (q.type === 'listen' && q.ko ? ' — ' + esc(q.ko) : '') + '</div>';
+      }
       fb += explainBlock(q, true);
       fb += '</div>';
     } else {
       fb += '<div class="feedback no"><div class="fb-title">😅 아쉬워요</div>';
-      fb += '<div class="fb-answer">정답: ' + esc(correctText) + '</div>';
+      if (q.type === 'type') {
+        fb += '<div class="fb-typed">내가 쓴 답: ' + esc(Session.state.typed || '(아무것도 안 썼어요)') + '</div>';
+        fb += '<div class="fb-answer">정답: <b class="fb-right">' + esc(correctText) + '</b></div>';
+        if (q.sentence) fb += '<div class="fb-filled">' + esc(qSentence(q)) + '</div>';
+      } else {
+        fb += '<div class="fb-answer">정답: ' + esc(correctText) + '</div>';
+      }
       if (q.ko) fb += '<div class="fb-ko">' + esc(q.ko) + '</div>';
       fb += explainBlock(q, false);
       fb += '</div>';
