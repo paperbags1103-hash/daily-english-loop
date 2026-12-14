@@ -2927,7 +2927,7 @@
               type: 'blank',
               sentence: 'I have ___ umbrella.',
               ko: '우산 있어요.',
-              options: ['an', 'a', 'the some', 'two'],
+              options: ['an', 'a', 'the', 'two'],
               answer: 0,
               explain: "umbrella는 '엄' 하고 모음 소리로 시작해서 a가 아니라 an을 써요. a umbrella라고 쓰면 소리가 붙어 버려요.",
             },
