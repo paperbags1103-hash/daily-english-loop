@@ -8,7 +8,7 @@
 (function () {
   'use strict';
 
-  var APP_VERSION = '3.2.3';
+  var APP_VERSION = '3.2.4';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -1218,10 +1218,27 @@
     dropLiveAttempt();
     recRevoke(lessonRecUrl);
     lessonRecUrl = '';
-    Session.answered = false;
-    Session.state = { arranged: [], selected: null, shadowScore: null, shadowHeard: '', typed: '' };
-
     var q = it.q;
+    var opts = (q.options || []).slice();
+    var ansIdx = q.answer;
+    if (opts.length > 1 && (q.type === 'choice' || q.type === 'blank' || q.type === 'listen')) {
+      var indices = [];
+      for (var oi = 0; oi < opts.length; oi++) indices.push(oi);
+      var shuffled = shuffle(indices);
+      opts = shuffled.map(function (idx) { return q.options[idx]; });
+      ansIdx = shuffled.indexOf(q.answer);
+    }
+
+    Session.answered = false;
+    Session.state = {
+      arranged: [],
+      selected: null,
+      shadowScore: null,
+      shadowHeard: '',
+      typed: '',
+      options: opts,
+      answer: ansIdx
+    };
     var label = Session.mode === 'review' ? '오답 복습 · ' + TYPE_LABEL[q.type]
       : Session.mode === 'srs' ? '간격 복습 · ' + TYPE_LABEL[q.type]
         : TYPE_LABEL[q.type];
@@ -1241,7 +1258,7 @@
       body += '<p class="q-hint">단어를 탭하면 위로 올라가요. 다시 탭하면 되돌아가요.</p>';
     } else if (q.type === 'choice') {
       body += '<p class="q-prompt">' + esc(q.prompt) + '</p>';
-      body += q.options.map(function (o, i) {
+      body += Session.state.options.map(function (o, i) {
         return '<button class="opt" data-opt="' + i + '">' + esc(o) + '</button>';
       }).join('');
     } else if (q.type === 'blank') {
@@ -1251,7 +1268,7 @@
       body += '<div class="blank-sentence" id="blankSentence">' + esc(parts[0]) +
         '<span class="blank-slot' + (tight ? ' tight' : '') + '" id="blankSlot">?</span>' + esc(tail) + '</div>';
       if (q.ko) body += '<p class="q-ko">' + esc(q.ko) + '</p>';
-      body += '<div class="opt-list">' + q.options.map(function (o, i) {
+      body += '<div class="opt-list">' + Session.state.options.map(function (o, i) {
         return '<button class="opt" data-opt="' + i + '">' + esc(o) + '</button>';
       }).join('') + '</div>';
     } else if (q.type === 'type') {
@@ -1283,7 +1300,7 @@
       body += '<div class="speaker-side"><button class="btn btn-ghost btn-sm" id="normalBtn">▶︎ 보통</button>' +
         '<button class="btn btn-ghost btn-sm" id="slowBtn">🐢 천천히</button></div>';
       body += '</div>';
-      body += q.options.map(function (o, i) {
+      body += Session.state.options.map(function (o, i) {
         return '<button class="opt" data-opt="' + i + '">' + esc(o) + '</button>';
       }).join('');
     } else if (q.type === 'shadow') {
@@ -1356,7 +1373,7 @@
           o.classList.add('sel');
           if (q.type === 'blank') {
             var slot = $('#blankSlot');
-            if (slot) { slot.textContent = q.options[i]; slot.classList.add('filled'); }
+            if (slot) { slot.textContent = Session.state.options[i]; slot.classList.add('filled'); }
           }
           Sound.click();
           setCheckEnabled(true);
@@ -1600,20 +1617,22 @@
       $$('.chip', $('#answerZone')).forEach(function (c) { c.style.pointerEvents = 'none'; });
     } else {
       var sel = Session.state.selected;
-      correctText = q.options[q.answer];
+      var curOpts = Session.state.options || q.options || [];
+      var curAns = (Session.state.answer !== undefined && Session.state.answer !== null) ? Session.state.answer : q.answer;
+      correctText = curOpts[curAns];
       if (q.type === 'listen') correctText = q.en;
-      ok = sel === q.answer;
+      ok = sel === curAns;
       Session.answered = true;
       $$('.opt', $('#lessonBody')).forEach(function (o) {
         var i = parseInt(o.getAttribute('data-opt'), 10);
         o.classList.add('dim');
-        if (i === q.answer) o.classList.add('right');
+        if (i === curAns) o.classList.add('right');
         if (i === sel && !ok) o.classList.add('wrong');
         o.style.pointerEvents = 'none';
       });
       if (q.type === 'blank') {
         var slot = $('#blankSlot');
-        if (slot) { slot.textContent = q.options[q.answer]; slot.classList.add(ok ? 'ok' : 'no'); }
+        if (slot) { slot.textContent = curOpts[curAns]; slot.classList.add(ok ? 'ok' : 'no'); }
       }
     }
 
