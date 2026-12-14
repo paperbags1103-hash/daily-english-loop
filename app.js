@@ -8,7 +8,7 @@
 (function () {
   'use strict';
 
-  var APP_VERSION = '3.0.2';
+  var APP_VERSION = '3.0.3';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -1749,7 +1749,7 @@
     if (!wrongs.length) h += '<div class="empty-line">아직 없어요 🌱</div>';
     wrongs.slice(0, 5).forEach(function (w) {
       h += '<div class="wrong-item compact"><div class="w-body"><b>' + esc(qSentence(w.q) || qText(w.q)) + '</b>' +
-        '<small>' + esc(q.ko || '') + '</small></div><span class="pill">' + w.count + '회</span></div>';
+        '<small>' + esc(w.q.ko || '') + '</small></div><span class="pill">' + w.count + '회</span></div>';
     });
 
     h += '<button class="btn btn-primary btn-block" id="copyReport">📋 오늘 기록 복사하기</button>';
