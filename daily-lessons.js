@@ -132,6 +132,7 @@
               explain: "your 다음에 name. What is your name?을 줄인 말이 What's your name?이에요.",
             },
             { type: 'shadow', en: "Nice to meet you. I'm from Korea.", ko: '만나서 반가워요. 저는 한국에서 왔어요.', pron: "두 문장을 한 호흡에 '나이스 투 미트 유, 아임 프롬 코리아'로." },
+            { type: 'shadow', en: "What's your name?", ko: '이름이 뭐예요?', pron: "What's your는 '왓츠 유어'로 붙여서." },
             {
               type: 'type',
               prompt: '빈칸에 들어갈 단어를 직접 써 보세요.',
@@ -688,6 +689,7 @@
               explain: '시간 앞에는 at, 오후는 p.m.이에요. 요일이 나와도 시간에는 at을 써요.',
             },
             { type: 'shadow', en: "Let's meet at the station at six.", ko: '6시에 역에서 만나요.', pron: 'at the station at six — 장소 다음에 시간을 붙여요.' },
+            { type: 'shadow', en: "I'm free at 3 p.m. tomorrow.", ko: '내일 오후 3시에 시간 돼.', pron: "p.m.은 '피 엠'으로 또박또박." },
             {
               type: 'type',
               prompt: '빈칸에 들어갈 말을 직접 써 보세요.',
@@ -851,6 +853,7 @@
               explain: '생각을 물을 때는 Do you think so?예요.',
             },
             { type: 'shadow', en: "The words don't come out.", ko: '말이 잘 안 나와.', pron: "words는 '워즈', come out은 '컴 아웃'." },
+            { type: 'shadow', en: "She is coming at 5 o'clock.", ko: '언니는 5시에 와.', pron: "o'clock은 '어클락'." },
             {
               type: 'type',
               prompt: '빈칸에 들어갈 단어를 직접 써 보세요.',
