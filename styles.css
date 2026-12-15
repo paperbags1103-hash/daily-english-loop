@@ -780,7 +780,7 @@ b { font-weight: 900; }
 
 /* ---------- 망각곡선 카드 탭 ---------- */
 .cards-hero {
-  padding: 16px; margin-bottom: 14px;
+  padding: 14px; margin-bottom: 10px;
   border-radius: 22px;
   background: linear-gradient(160deg, #f2ffdf 0%, #fbfff5 60%, #ffffff 100%);
   border: 2px solid #e3f5cf; box-shadow: 0 4px 0 #eef7e3;
@@ -788,20 +788,23 @@ b { font-weight: 900; }
 .ch-top { display: flex; align-items: baseline; justify-content: space-between; }
 .ch-kicker { font-size: 12.5px; font-weight: 900; color: var(--green-dark); }
 .ch-all { font-size: 12px; color: var(--muted); font-weight: 800; }
-.ch-num { margin-top: 6px; font-size: 14px; color: #55664f; font-weight: 800; }
-.ch-num b { font-size: 28px; font-weight: 900; color: #253325; letter-spacing: -1px; }
-.ch-sub { margin-top: 4px; font-size: 12px; color: #7d8a7d; font-weight: 800; }
-.card-tools { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 0 2px 12px; }
+.ch-num { margin-top: 4px; font-size: 14px; color: #55664f; font-weight: 800; }
+.ch-num b { font-size: 26px; font-weight: 900; color: #253325; letter-spacing: -1px; }
+.ch-sub { margin-top: 2px; font-size: 12px; color: #7d8a7d; font-weight: 800; }
+.card-tools { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 0 2px 8px; }
 .ct-label { font-size: 12px; font-weight: 900; color: var(--muted); }
 
-.flash-wrap { margin-bottom: 12px; }
+.flash-wrap { margin-bottom: 4px; }
+#screen-cards .page-head { padding-bottom: 10px; }
+#screen-cards .filter-row { margin-bottom: 10px; }
+#screen-cards .foot-note { margin-top: 12px; }
 .flash { perspective: 1400px; display: block; cursor: pointer; }
 .flash-inner { display: grid; transform-style: preserve-3d; transition: transform .5s cubic-bezier(.2, .8, .2, 1); }
 .flash-wrap.flipped .flash-inner { transform: rotateY(180deg); }
 .flash-face {
   grid-area: 1 / 1;
   display: flex; flex-direction: column; gap: 10px;
-  min-height: 244px; padding: 18px;
+  min-height: 218px; padding: 16px;
   border-radius: 22px; background: var(--card);
   border: 2px solid var(--line); box-shadow: 0 4px 0 var(--line-2);
   backface-visibility: hidden; -webkit-backface-visibility: hidden;
@@ -832,7 +835,7 @@ b { font-weight: 900; }
 }
 .ff-tip-ico { margin-right: 4px; }
 
-.rate-row { display: flex; gap: 8px; margin-top: 12px; transition: opacity .2s ease; }
+.rate-row { display: flex; gap: 8px; margin-top: 10px; transition: opacity .2s ease; }
 .rate-row.idle { opacity: .35; pointer-events: none; }
 .rate-btn {
   flex: 1; display: flex; flex-direction: column; align-items: center; gap: 2px;

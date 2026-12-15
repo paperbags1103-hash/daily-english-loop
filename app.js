@@ -1052,7 +1052,7 @@
     h += '<span class="cc-chev" aria-hidden="true">▾</span>';
     h += '</span>';
     h += '</button>';
-    h += '<div class="cc-body" id="cc-body-' + esc(u.id) + '"><div class="cc-body-in">';
+    h += '<div class="cc-body" id="cc-body-' + esc(u.id) + '"' + (open ? '' : ' inert') + '><div class="cc-body-in">';
     h += '<div class="cc-lessons">';
     unitLessons(u).forEach(function (l) { h += lessonRowHtml(u, l); });
     h += '</div>';
@@ -2211,6 +2211,10 @@
     cardSession.flipped = flip;
     var row = $('#rateRow');
     if (row) row.classList.toggle('idle', !flip);
+    var front = $('.flash-face.front', wrap);
+    var back = $('.flash-face.back', wrap);
+    if (front) front.inert = flip;          /* 안 보이는 면은 읽기도 누르기도 안 되게 */
+    if (back) back.inert = !flip;
     Sound.click();
   }
 
@@ -2245,8 +2249,8 @@
     h += '<div class="ch-top"><span class="ch-kicker">오늘 복습할 카드</span><span class="ch-all">전체 ' + total + '장</span></div>';
     h += '<div class="ch-num"><b>' + due + '</b>장 <span>기다려요</span></div>';
     h += '<div class="ch-sub">' + (cardSession.filter === 'all'
-      ? '전체 카드 ' + total + '장 중 ' + Math.min(cardSession.pos + 1, total) + '장째'
-      : '오늘 몫 ' + Math.min(cardSession.pos, cardSession.keys.length) + '/' + cardSession.keys.length + '장') + '</div>';
+      ? '전체 ' + total + '장 · ' + Math.min(cardSession.pos + 1, total) + '장째'
+      : '오늘 몫 ' + cardSession.keys.length + '장 · ' + Math.min(cardSession.pos + 1, cardSession.keys.length) + '장째') + '</div>';
     h += '</div>';
 
     h += '<div class="filter-row">';
@@ -2293,14 +2297,14 @@
     h += '<div class="flash" id="flashCard" role="button" tabindex="0" aria-label="카드를 눌러 정답 보기">';
     h += '<div class="flash-inner">';
 
-    h += '<div class="flash-face front">';
+    h += '<div class="flash-face front"' + (cardSession.flipped ? ' inert' : '') + '>';
     h += '<div class="ff-top"><span class="ff-tag">' + esc(card.dateText) + (card.context ? ' · ' + esc(card.context) : '') + '</span><span class="ff-level">' + cardLevelLabel(card) + '</span></div>';
     h += '<p class="ff-text">' + esc(frontText) + '</p>';
     if (dir === 'en') h += '<button class="btn btn-sky btn-sm ff-say" data-say="' + esc(encodeURIComponent(card.en)) + '">🔊 듣기</button>';
     h += '<span class="ff-hint">👆 카드를 누르면 ' + (dir === 'ko' ? '영어 문장' : '뜻') + '이 보여요</span>';
     h += '</div>';
 
-    h += '<div class="flash-face back">';
+    h += '<div class="flash-face back"' + (cardSession.flipped ? '' : ' inert') + '>';
     h += '<div class="ff-top"><span class="ff-tag">' + (dir === 'ko' ? '영어로' : '뜻은') + '</span><span class="ff-level">' + cardLevelLabel(card) + '</span></div>';
     h += '<p class="ff-en">' + esc(card.en) + '</p>';
     if (card.ko) h += '<p class="ff-ko">' + esc(card.ko) + '</p>';
@@ -2750,6 +2754,8 @@
         card.classList.toggle('is-closed', !willOpen);
         card.setAttribute('data-open', willOpen ? 'true' : 'false');
         t.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+        var body = $('[id="cc-body-' + uid + '"]', card);
+        if (body) body.inert = !willOpen;
         unitOpen[uid] = willOpen;
         Sound.click();
         if (willOpen) card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
