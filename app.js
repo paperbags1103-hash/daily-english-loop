@@ -2215,6 +2215,14 @@
     var back = $('.flash-face.back', wrap);
     if (front) { front.inert = flip; front.setAttribute('aria-hidden', flip ? 'true' : 'false'); }
     if (back) { back.inert = !flip; back.setAttribute('aria-hidden', flip ? 'false' : 'true'); }
+    /* 정답을 보면 바로 채점할 수 있게 버튼을 탭바 위로 끌어올린다 */
+    if (flip && row) {
+      var r = row.getBoundingClientRect();
+      var limit = window.innerHeight - 76;
+      if (r.bottom > limit && window.scrollBy) {
+        window.scrollBy({ top: r.bottom - limit + 8, behavior: 'smooth' });
+      }
+    }
     Sound.click();
   }
 
@@ -2243,14 +2251,14 @@
     var dir = cardDir();
     var remaining = cardSession.filter === 'all' ? Math.max(0, cardSession.keys.length - cardSession.pos) : due;
 
-    var h = '<div class="page-head"><h1>🃏 카드</h1><p>한 장씩 넘기며 잊어버릴 때를 맞춰 다시 봐요. 외운 카드는 1 → 3 → 7 → 14 → 30일 간격으로 벌어져요.</p></div>';
+    var h = '<div class="page-head"><h1>🃏 카드</h1><p>한 장씩 넘기며 잊어버릴 때 맞춰 다시 봐요. 외운 카드는 간격이 벌어져요.</p></div>';
 
     h += '<div class="cards-hero">';
     h += '<div class="ch-top"><span class="ch-kicker">오늘 복습할 카드</span><span class="ch-all">전체 ' + total + '장</span></div>';
     h += '<div class="ch-num"><b>' + due + '</b>장 <span>기다려요</span></div>';
     h += '<div class="ch-sub">' + (cardSession.filter === 'all'
       ? '전체 ' + total + '장 · ' + Math.min(cardSession.pos + 1, total) + '장째'
-      : '오늘 몫 ' + cardSession.keys.length + '장 · ' + Math.min(cardSession.pos + 1, cardSession.keys.length) + '장째') + '</div>';
+      : '오늘 몫 ' + cardSession.keys.length + '장 · ' + Math.min(cardSession.pos + 1, cardSession.keys.length) + '장째') + ' · 간격 1→3→7→14→30일</div>';
     h += '</div>';
 
     h += '<div class="filter-row">';
