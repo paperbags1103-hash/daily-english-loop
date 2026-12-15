@@ -3562,7 +3562,7 @@
               sentence: "I'm back ___ safely.",
               ko: '집에 무사히 돌아왔어요.',
               answer: 'home',
-              hint: '집을 뜻하는 네 글자 · 4글자',
+              hint: '집을 뜻하는 짧은 단어 · 4글자',
               tts: "I'm back home safely.",
               tip: "통화에서 I'm back safely.라고 하셨는데, home을 넣어야 '집에'가 살아요. home은 back 뒤에 아무 전치사 없이 그냥 붙여요.",
             },
