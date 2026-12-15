@@ -8,7 +8,7 @@
 (function () {
   'use strict';
 
-  var APP_VERSION = '3.2.27';
+  var APP_VERSION = '3.3.0';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -756,6 +756,8 @@
       wrong: {},
       days: {},
       srs: {},
+      cards: {},
+      cardsDir: 'ko',
     };
   }
   function loadState() {
@@ -765,13 +767,15 @@
     if (!raw) return st;
     try {
       var parsed = JSON.parse(raw);
-      ['xp', 'streak', 'lastStudyDate', 'dailyGoal', 'muted', 'ttsRate', 'lessons', 'wrong', 'days', 'srs'].forEach(function (k) {
+      ['xp', 'streak', 'lastStudyDate', 'dailyGoal', 'muted', 'ttsRate', 'lessons', 'wrong', 'days', 'srs', 'cards', 'cardsDir'].forEach(function (k) {
         if (parsed[k] !== undefined && parsed[k] !== null) st[k] = parsed[k];
       });
       if (!st.lessons || typeof st.lessons !== 'object') st.lessons = {};
       if (!st.wrong || typeof st.wrong !== 'object') st.wrong = {};
       if (!st.days || typeof st.days !== 'object') st.days = {};
       if (!st.srs || typeof st.srs !== 'object') st.srs = {};
+      if (!st.cards || typeof st.cards !== 'object') st.cards = {};
+      if (st.cardsDir !== 'en' && st.cardsDir !== 'ko') st.cardsDir = 'ko';
       if (typeof st.ttsRate !== 'number' || !(st.ttsRate >= 0.8 && st.ttsRate <= 1.05)) st.ttsRate = 0.92;
     } catch (e) { return defaultState(); }
     return st;
@@ -911,6 +915,12 @@
       dot.hidden = due === 0;
       dot.textContent = due > 99 ? '99+' : String(due);
     }
+    var cdue = cardDueCount();
+    var cdot = $('#cardDot');
+    if (cdot) {
+      cdot.hidden = cdue === 0;
+      cdot.textContent = cdue > 99 ? '99+' : String(cdue);
+    }
   }
 
   function switchTab(tab) {
@@ -922,9 +932,11 @@
     if (scr) scr.classList.add('active');
     if (tab === 'home') renderHome();
     else if (tab === 'review') renderReview();
+    else if (tab === 'cards') renderCards();
     else if (tab === 'shadow') renderShadow();
     else if (tab === 'report') renderReport();
     TTS.stop();
+    refreshHud();
     if (window.scrollTo) window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
@@ -932,6 +944,13 @@
    * 6. home
    * ======================================================= */
   var noteOpen = {};
+  /* 날짜 유닛 접기 상태 — 기본은 최신 2개만 펼친다 */
+  var HOME_OPEN_COUNT = 2;
+  var unitOpen = {};
+  function unitOpenOf(uid, index) {
+    if (unitOpen[uid] !== undefined) return !!unitOpen[uid];
+    return index < HOME_OPEN_COUNT;
+  }
 
   function unitMeta(u) {
     var sentences = 0, questions = 0, tips = 0;
@@ -1014,26 +1033,38 @@
       '</div>';
   }
 
-  function unitCardHtml(u) {
+  function unitCardHtml(u, index) {
     var meta = unitMeta(u);
+    var total = unitLessons(u).length;
     var done = unitLessons(u).filter(function (l) { return isDone(u.id, l.id); }).length;
-    var open = !!noteOpen[u.id];
-    var h = '<article class="conv-card" data-color="' + esc(u.color || 'green') + '" data-unit="' + esc(u.id) + '">';
-    h += '<div class="cc-top"><span class="cc-date">' + esc(dayLabel(u.date)) + '</span>';
-    h += '<span class="cc-meta">문장 ' + meta.sentences + ' · 문항 ' + meta.questions + '</span></div>';
-    h += '<h2 class="cc-title"><span class="cc-emoji">' + esc(u.emoji || '💬') + '</span>' + esc(cardTitle(u)) + '</h2>';
-    if (u.subtitle) h += '<p class="cc-sub">' + esc(u.subtitle) + '</p>';
+    var open = unitOpenOf(u.id, index);
+    var openNote = !!noteOpen[u.id];
+    var allDone = total > 0 && done === total;
+    var h = '<article class="conv-card' + (open ? ' is-open' : ' is-closed') + '" data-color="' + esc(u.color || 'green') + '" data-unit="' + esc(u.id) + '" data-open="' + (open ? 'true' : 'false') + '">';
+    h += '<button class="cc-head" data-unit-toggle="' + esc(u.id) + '" aria-expanded="' + (open ? 'true' : 'false') + '" aria-controls="cc-body-' + esc(u.id) + '">';
+    h += '<span class="cc-head-main">';
+    h += '<span class="cc-date">' + esc(dayLabel(u.date)) + '</span>';
+    h += '<span class="cc-head-title"><span class="cc-emoji">' + esc(u.emoji || '💬') + '</span><span>' + esc(cardTitle(u)) + '</span></span>';
+    if (u.subtitle) h += '<span class="cc-head-sub">' + esc(u.subtitle) + '</span>';
+    h += '</span>';
+    h += '<span class="cc-head-side">';
+    h += '<span class="cc-prog' + (allDone ? ' done' : '') + '">' + done + '/' + total + ' 완료</span>';
+    h += '<span class="cc-chev" aria-hidden="true">▾</span>';
+    h += '</span>';
+    h += '</button>';
+    h += '<div class="cc-body" id="cc-body-' + esc(u.id) + '"><div class="cc-body-in">';
     h += '<div class="cc-lessons">';
     unitLessons(u).forEach(function (l) { h += lessonRowHtml(u, l); });
     h += '</div>';
     h += '<div class="cc-actions">';
-    h += '<button class="btn btn-primary" data-unit-start="' + esc(u.id) + '">▶ ' + (done && done === unitLessons(u).length ? '다시 풀기' : '바로 풀기') + '</button>';
-    h += '<button class="btn btn-ghost' + (open ? ' active' : '') + '" data-note-toggle="' + esc(u.id) + '" aria-expanded="' + (open ? 'true' : 'false') + '">📖 문장·해설 보기</button>';
+    h += '<button class="btn btn-primary" data-unit-start="' + esc(u.id) + '">▶ ' + (allDone ? '다시 풀기' : '바로 풀기') + '</button>';
+    h += '<button class="btn btn-ghost' + (openNote ? ' active' : '') + '" data-note-toggle="' + esc(u.id) + '" aria-expanded="' + (openNote ? 'true' : 'false') + '">📖 문장·해설 보기</button>';
     h += '</div>';
-    h += '<div class="note-panel' + (open ? '' : ' hidden') + '" data-note-panel="' + esc(u.id) + '">' + (open ? notePanelHtml(u) : '') + '</div>';
-    h += '<div class="cc-foot"><span>완료 ' + done + '/' + unitLessons(u).length + ' 레슨</span>';
+    h += '<div class="note-panel' + (openNote ? '' : ' hidden') + '" data-note-panel="' + esc(u.id) + '">' + (openNote ? notePanelHtml(u) : '') + '</div>';
+    h += '<div class="cc-foot"><span>완료 ' + done + '/' + total + ' 레슨</span>';
     if (meta.tips) h += '<span>해설 ' + meta.tips + '개</span>';
     h += '</div>';
+    h += '</div></div>';
     h += '</article>';
     return h;
   }
@@ -1064,8 +1095,9 @@
     h += '</div>';
 
     h += '<div class="list-head"><b>대화 복습</b><span>최신순 · ' + ORDER.length + '개</span></div>';
+    h += '<p class="list-hint">최신 ' + Math.min(HOME_OPEN_COUNT, ORDER.length) + '개는 펼쳐 두었어요. 날짜 카드를 누르면 접히거나 펼쳐져요.</p>';
     h += '<div class="conv-list">';
-    ORDER.forEach(function (u) { h += unitCardHtml(u); });
+    ORDER.forEach(function (u, i) { h += unitCardHtml(u, i); });
     h += '</div>';
     h += '<p class="foot-note">시중이랑 대화를 나누면 새 복습이 이 목록 맨 위에 들어와요.</p>';
 
@@ -2033,6 +2065,292 @@
   }
 
   /* =========================================================
+   * 9b. 망각곡선 카드 (간격 반복 플래시카드)
+   *   daily-lessons.js 의 모든 문장을 중복 없이 모아
+   *   1 → 3 → 7 → 14 → 30일 간격으로 다시 만난다.
+   * ======================================================= */
+  var CARD_DAY = 86400000;
+  var CARD_AGAIN_MS = 10 * 60000;        /* 😵 다시 → 10분 뒤 큐 */
+  var CARD_STEPS = [1, 3, 7, 14, 30];    /* 😎 외웠어요 간격 */
+
+  function cardStore() { if (!state.cards || typeof state.cards !== 'object') state.cards = {}; return state.cards; }
+
+  /* 모든 유닛의 표현(phrases) + 문제 문장을 영어 기준으로 중복 없이 모은다 */
+  var DECK = (function () {
+    var seen = {}, out = [];
+    function put(en, ko, pron, tip, u, l) {
+      en = String(en == null ? '' : en).trim();
+      if (!en || !isEnglish(en)) return;
+      var key = normalize(en);
+      if (!key) return;
+      var prev = seen[key];
+      if (prev) {                        /* 같은 문장은 빈 뜻·발음·해설만 채운다 */
+        if (!prev.ko && ko) prev.ko = String(ko);
+        if (!prev.pron && pron) prev.pron = String(pron);
+        if (!prev.tip && tip) prev.tip = String(tip);
+        return;
+      }
+      var card = {
+        key: key, en: en, ko: String(ko || ''), pron: String(pron || ''), tip: String(tip || ''),
+        uid: u.id, date: u.date || '', dateText: dayLabel(u.date), context: (l && l.title) || '',
+        emoji: u.emoji || '💬', unitTitle: cardTitle(u),
+      };
+      seen[key] = card;
+      out.push(card);
+    }
+    ORDER.forEach(function (u) {
+      unitLessons(u).forEach(function (l) {
+        (l.phrases || []).forEach(function (p) { if (p) put(p.en, p.ko, p.pron, '', u, l); });
+        (l.questions || []).forEach(function (q) {
+          if (!q) return;
+          put(qSentence(q), q.ko, q.pron || '', q.explain || q.tip || '', u, l);
+        });
+      });
+    });
+    return out;
+  })();
+  var DECK_BY_KEY = {};
+  DECK.forEach(function (c) { DECK_BY_KEY[c.key] = c; });
+
+  function isCardDue(c) {
+    var r = cardStore()[c.key];
+    if (!r) return true;                              /* 아직 안 본 새 카드 */
+    return (typeof r.due === 'number' ? r.due : 0) <= Date.now();
+  }
+  function cardDueList() { return DECK.filter(isCardDue); }
+  function cardDueCount() { return cardDueList().length; }
+  function cardIntervalOf(c) { var r = cardStore()[c.key]; return r && typeof r.interval === 'number' ? r.interval : 0; }
+  function cardLevelOf(c) { var r = cardStore()[c.key]; return r ? (r.level || 'new') : 'new'; }
+
+  function cardNextGap(c) {
+    var cur = cardIntervalOf(c), next = CARD_STEPS[0];
+    for (var i = 0; i < CARD_STEPS.length; i++) {
+      if (CARD_STEPS[i] > cur) { next = CARD_STEPS[i]; break; }
+      if (i === CARD_STEPS.length - 1) next = CARD_STEPS[i];
+    }
+    return next;
+  }
+  function cardLevelLabel(c) {
+    var lv = cardLevelOf(c), gap = cardIntervalOf(c);
+    if (lv === 'mastered') return '😎 외움';
+    if (lv === 'learning') return gap ? '📚 간격 ' + gap + '일' : '📚 다시 보는 중';
+    return '✨ 새 카드';
+  }
+  function dueWhenLabel(ts) {
+    var diff = ts - Date.now();
+    if (diff <= 0) return '지금';
+    if (diff < 3600000) return Math.max(1, Math.round(diff / 60000)) + '분 뒤';
+    if (diff < CARD_DAY) return Math.round(diff / 3600000) + '시간 뒤';
+    var d = new Date(ts);
+    return (d.getMonth() + 1) + '월 ' + d.getDate() + '일';
+  }
+  function nextCardDueText() {
+    var soon = null;
+    DECK.forEach(function (c) {
+      var r = cardStore()[c.key];
+      if (!r || typeof r.due !== 'number') return;
+      if (soon === null || r.due < soon) soon = r.due;
+    });
+    return soon === null ? '' : dueWhenLabel(soon);
+  }
+
+  /* 카드 한 장 채점 — interval·due·reps·level 저장 */
+  function rateCard(card, kind) {
+    var store = cardStore();
+    var now = Date.now();
+    var e = store[card.key] || { interval: 0, due: 0, reps: 0, level: 'new', lapses: 0 };
+    if (kind === 'again') {
+      e.interval = 0;
+      e.due = now + CARD_AGAIN_MS;
+      e.level = 'learning';
+      e.lapses = (e.lapses || 0) + 1;
+    } else if (kind === 'hard') {
+      e.interval = 1;
+      e.due = now + CARD_DAY;
+      e.level = 'learning';
+      e.lapses = (e.lapses || 0) + 1;
+    } else {
+      var next = cardNextGap(card);
+      e.interval = next;
+      e.due = now + next * CARD_DAY;
+      e.level = next >= 30 ? 'mastered' : 'learning';
+    }
+    e.reps = (e.reps || 0) + 1;
+    e.lastAt = now;
+    if (!e.en) e.en = card.en;
+    store[card.key] = e;
+    saveState();
+  }
+
+  var cardSession = { filter: 'due', keys: [], pos: 0, flipped: false, stat: { again: 0, hard: 0, good: 0 }, inited: false };
+
+  function cardDir() { return state.cardsDir === 'en' ? 'en' : 'ko'; }
+
+  function startCardSession(filter) {
+    cardSession.filter = filter === 'all' ? 'all' : 'due';
+    if (cardSession.filter === 'all') {
+      cardSession.keys = DECK.map(function (c) { return c.key; });
+    } else {
+      var store = cardStore();
+      cardSession.keys = cardDueList().sort(function (a, b) {
+        var ra = store[a.key], rb = store[b.key];
+        return ((ra && ra.due) || 0) - ((rb && rb.due) || 0);
+      }).map(function (c) { return c.key; });
+    }
+    cardSession.pos = 0;
+    cardSession.flipped = false;
+    cardSession.stat = { again: 0, hard: 0, good: 0 };
+    cardSession.inited = true;
+  }
+
+  function flipCard() {
+    var wrap = $('#flashWrap');
+    if (!wrap) return;
+    var flip = !wrap.classList.contains('flipped');
+    wrap.classList.toggle('flipped', flip);
+    cardSession.flipped = flip;
+    var row = $('#rateRow');
+    if (row) row.classList.toggle('idle', !flip);
+    Sound.click();
+  }
+
+  function answerCard(kind) {
+    var key = cardSession.keys[cardSession.pos];
+    var card = key ? DECK_BY_KEY[key] : null;
+    if (!card) return;
+    if (!cardSession.flipped) { flipCard(); return; }   /* 정답을 먼저 보게 한다 */
+    rateCard(card, kind);
+    if (kind === 'again') cardSession.stat.again++;
+    else if (kind === 'hard') cardSession.stat.hard++;
+    else cardSession.stat.good++;
+    cardSession.pos += 1;
+    cardSession.flipped = false;
+    if (kind !== 'again') awardXp(2);
+    renderCards();
+    refreshHud();
+    if (cardSession.pos >= cardSession.keys.length) Sound.complete();
+  }
+
+  function renderCards() {
+    var scr = $('#screen-cards');
+    if (!scr) return;
+    if (!cardSession.inited) startCardSession('due');
+    var due = cardDueCount(), total = DECK.length;
+    var dir = cardDir();
+    var remaining = cardSession.filter === 'all' ? Math.max(0, cardSession.keys.length - cardSession.pos) : due;
+
+    var h = '<div class="page-head"><h1>🃏 카드</h1><p>한 장씩 넘기며 잊어버릴 때를 맞춰 다시 봐요. 외운 카드는 1 → 3 → 7 → 14 → 30일 간격으로 벌어져요.</p></div>';
+
+    h += '<div class="cards-hero">';
+    h += '<div class="ch-top"><span class="ch-kicker">오늘 복습할 카드</span><span class="ch-all">전체 ' + total + '장</span></div>';
+    h += '<div class="ch-num"><b>' + due + '</b>장 <span>기다려요</span></div>';
+    h += '<div class="ch-sub">' + (cardSession.filter === 'all'
+      ? '전체 카드 ' + total + '장 중 ' + Math.min(cardSession.pos + 1, total) + '장째'
+      : '오늘 몫 ' + Math.min(cardSession.pos, cardSession.keys.length) + '/' + cardSession.keys.length + '장') + '</div>';
+    h += '</div>';
+
+    h += '<div class="filter-row">';
+    h += '<button class="chip-filter' + (cardSession.filter === 'due' ? ' active' : '') + '" data-card-filter="due">오늘 복습 ' + due + '</button>';
+    h += '<button class="chip-filter' + (cardSession.filter === 'all' ? ' active' : '') + '" data-card-filter="all">전체 카드 ' + total + '</button>';
+    h += '</div>';
+
+    h += '<div class="card-tools"><span class="ct-label">앞면</span><div class="seg">';
+    h += '<button data-card-dir="ko" class="' + (dir === 'ko' ? 'active' : '') + '">한 → 영</button>';
+    h += '<button data-card-dir="en" class="' + (dir === 'en' ? 'active' : '') + '">영 → 한</button>';
+    h += '</div></div>';
+
+    var key = cardSession.keys[cardSession.pos];
+    var card = key ? DECK_BY_KEY[key] : null;
+
+    if (!card) {
+      var noneToday = cardSession.keys.length === 0;
+      h += '<div class="cards-done">';
+      h += '<div class="cd-big">' + (noneToday ? '🌿' : '🎉') + '</div>';
+      h += '<h2>' + (noneToday ? '오늘 복습할 카드가 없어요' : '오늘 카드 다 넘겼어요!') + '</h2>';
+      if (noneToday) {
+        var nextDue = nextCardDueText();
+        h += '<p>' + (nextDue ? '다음 복습은 <b>' + esc(nextDue) + '</b>에 있어요.' : '아직 저장된 카드가 없어요.') + '</p>';
+      } else {
+        h += '<p>' + cardSession.keys.length + '장을 넘겼어요. 기억이 흐려질 때 다시 나와요.</p>';
+        h += '<div class="cd-stats">';
+        h += '<span>😵 다시 <b>' + cardSession.stat.again + '</b></span>';
+        h += '<span>🤔 헷갈림 <b>' + cardSession.stat.hard + '</b></span>';
+        h += '<span>😎 외웠어요 <b>' + cardSession.stat.good + '</b></span>';
+        h += '</div>';
+        if (due > 0) h += '<p class="cd-note">10분 뒤·내일 다시 볼 카드 ' + due + '장이 남아 있어요.</p>';
+      }
+      h += '<div class="cd-actions">';
+      h += '<button class="btn btn-primary" data-card-restart>🔄 오늘 복습 다시 보기</button>';
+      h += '<button class="btn btn-ghost" data-card-all>🗂 전체 카드 보기</button>';
+      h += '</div>';
+      h += '</div>';
+      scr.innerHTML = h;
+      return;
+    }
+
+    var frontText = dir === 'ko' ? (card.ko || card.en) : card.en;
+    h += '<div class="flash-wrap' + (cardSession.flipped ? ' flipped' : '') + '" id="flashWrap">';
+    h += '<div class="flash" id="flashCard" role="button" tabindex="0" aria-label="카드를 눌러 정답 보기">';
+    h += '<div class="flash-inner">';
+
+    h += '<div class="flash-face front">';
+    h += '<div class="ff-top"><span class="ff-tag">' + esc(card.dateText) + (card.context ? ' · ' + esc(card.context) : '') + '</span><span class="ff-level">' + cardLevelLabel(card) + '</span></div>';
+    h += '<p class="ff-text">' + esc(frontText) + '</p>';
+    if (dir === 'en') h += '<button class="btn btn-sky btn-sm ff-say" data-say="' + esc(encodeURIComponent(card.en)) + '">🔊 듣기</button>';
+    h += '<span class="ff-hint">👆 카드를 누르면 ' + (dir === 'ko' ? '영어 문장' : '뜻') + '이 보여요</span>';
+    h += '</div>';
+
+    h += '<div class="flash-face back">';
+    h += '<div class="ff-top"><span class="ff-tag">' + (dir === 'ko' ? '영어로' : '뜻은') + '</span><span class="ff-level">' + cardLevelLabel(card) + '</span></div>';
+    h += '<p class="ff-en">' + esc(card.en) + '</p>';
+    if (card.ko) h += '<p class="ff-ko">' + esc(card.ko) + '</p>';
+    h += '<div class="ff-actions"><button class="btn btn-sky btn-sm" data-say="' + esc(encodeURIComponent(card.en)) + '">🔊 원어민 발음</button></div>';
+    if (card.pron) h += '<p class="ff-pron">🗣 ' + esc(card.pron) + '</p>';
+    if (card.tip) h += '<p class="ff-tip"><span class="ff-tip-ico">💡</span>' + esc(card.tip) + '</p>';
+    h += '</div>';
+
+    h += '</div></div>';
+
+    h += '<div class="rate-row' + (cardSession.flipped ? '' : ' idle') + '" id="rateRow">';
+    h += '<button class="rate-btn again" data-rate="again"><span>😵</span><b>다시</b><small>10분 뒤</small></button>';
+    h += '<button class="rate-btn hard" data-rate="hard"><span>🤔</span><b>헷갈림</b><small>1일 뒤</small></button>';
+    h += '<button class="rate-btn good" data-rate="good"><span>😎</span><b>외웠어요</b><small>' + cardNextGap(card) + '일 뒤</small></button>';
+    h += '</div>';
+    h += '</div>';
+
+    h += '<p class="foot-note">' + remaining + '장 남았어요 · 카드를 누르면 뒤집혀요</p>';
+
+    scr.innerHTML = h;
+  }
+
+  function bindCards() {
+    var scr = $('#screen-cards');
+    if (!scr) return;
+    scr.addEventListener('click', function (e) {
+      var t;
+      if ((t = e.target.closest('[data-say]'))) { Sound.click(); TTS.speak(decodeSay(t), 1); return; }
+      if ((t = e.target.closest('[data-rate]'))) { answerCard(t.getAttribute('data-rate')); return; }
+      if ((t = e.target.closest('[data-card-dir]'))) {
+        state.cardsDir = t.getAttribute('data-card-dir') === 'en' ? 'en' : 'ko';
+        saveState();
+        cardSession.flipped = false;
+        renderCards();
+        return;
+      }
+      if ((t = e.target.closest('[data-card-filter]'))) { startCardSession(t.getAttribute('data-card-filter')); renderCards(); return; }
+      if ((t = e.target.closest('[data-card-restart]'))) { startCardSession(cardSession.filter); renderCards(); return; }
+      if ((t = e.target.closest('[data-card-all]'))) { startCardSession('all'); renderCards(); return; }
+      if ((t = e.target.closest('#flashCard'))) { flipCard(); return; }
+    });
+    scr.addEventListener('keydown', function (e) {
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      if (!e.target.closest('#flashCard')) return;
+      e.preventDefault();
+      flipCard();
+    });
+  }
+
+  /* =========================================================
    * 10. review screen
    * ======================================================= */
   function renderReview() {
@@ -2423,6 +2741,20 @@
     var scr = $('#screen-home');
     scr.addEventListener('click', function (e) {
       var t;
+      if ((t = e.target.closest('[data-unit-toggle]'))) {
+        var uid = t.getAttribute('data-unit-toggle');
+        var card = t.closest('.conv-card');
+        if (!card) return;
+        var willOpen = !card.classList.contains('is-open');
+        card.classList.toggle('is-open', willOpen);
+        card.classList.toggle('is-closed', !willOpen);
+        card.setAttribute('data-open', willOpen ? 'true' : 'false');
+        t.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+        unitOpen[uid] = willOpen;
+        Sound.click();
+        if (willOpen) card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        return;
+      }
       if ((t = e.target.closest('[data-lesson-start]'))) { startLessonByKey(t.getAttribute('data-lesson-start')); return; }
       if ((t = e.target.closest('[data-unit-start]'))) { playUnitNow(t.getAttribute('data-unit-start')); return; }
       if ((t = e.target.closest('[data-lesson-open]'))) {
@@ -2486,6 +2818,7 @@
     renderHome();
     bindHome();
     bindGlobal();
+    bindCards();
     refreshHud();
     window.DL_APP_VERSION = APP_VERSION;
   }
