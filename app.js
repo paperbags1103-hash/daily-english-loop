@@ -1052,7 +1052,7 @@
     h += '<span class="cc-chev" aria-hidden="true">▾</span>';
     h += '</span>';
     h += '</button>';
-    h += '<div class="cc-body" id="cc-body-' + esc(u.id) + '"' + (open ? '' : ' inert') + '><div class="cc-body-in">';
+    h += '<div class="cc-body" id="cc-body-' + esc(u.id) + '"' + (open ? ' aria-hidden="false"' : ' aria-hidden="true" inert') + '><div class="cc-body-in">';
     h += '<div class="cc-lessons">';
     unitLessons(u).forEach(function (l) { h += lessonRowHtml(u, l); });
     h += '</div>';
@@ -2213,8 +2213,8 @@
     if (row) row.classList.toggle('idle', !flip);
     var front = $('.flash-face.front', wrap);
     var back = $('.flash-face.back', wrap);
-    if (front) front.inert = flip;          /* 안 보이는 면은 읽기도 누르기도 안 되게 */
-    if (back) back.inert = !flip;
+    if (front) { front.inert = flip; front.setAttribute('aria-hidden', flip ? 'true' : 'false'); }
+    if (back) { back.inert = !flip; back.setAttribute('aria-hidden', flip ? 'false' : 'true'); }
     Sound.click();
   }
 
@@ -2297,14 +2297,14 @@
     h += '<div class="flash" id="flashCard" role="button" tabindex="0" aria-label="카드를 눌러 정답 보기">';
     h += '<div class="flash-inner">';
 
-    h += '<div class="flash-face front"' + (cardSession.flipped ? ' inert' : '') + '>';
+    h += '<div class="flash-face front"' + (cardSession.flipped ? ' inert aria-hidden="true"' : '') + '>';
     h += '<div class="ff-top"><span class="ff-tag">' + esc(card.dateText) + (card.context ? ' · ' + esc(card.context) : '') + '</span><span class="ff-level">' + cardLevelLabel(card) + '</span></div>';
     h += '<p class="ff-text">' + esc(frontText) + '</p>';
     if (dir === 'en') h += '<button class="btn btn-sky btn-sm ff-say" data-say="' + esc(encodeURIComponent(card.en)) + '">🔊 듣기</button>';
     h += '<span class="ff-hint">👆 카드를 누르면 ' + (dir === 'ko' ? '영어 문장' : '뜻') + '이 보여요</span>';
     h += '</div>';
 
-    h += '<div class="flash-face back"' + (cardSession.flipped ? '' : ' inert') + '>';
+    h += '<div class="flash-face back"' + (cardSession.flipped ? '' : ' inert aria-hidden="true"') + '>';
     h += '<div class="ff-top"><span class="ff-tag">' + (dir === 'ko' ? '영어로' : '뜻은') + '</span><span class="ff-level">' + cardLevelLabel(card) + '</span></div>';
     h += '<p class="ff-en">' + esc(card.en) + '</p>';
     if (card.ko) h += '<p class="ff-ko">' + esc(card.ko) + '</p>';
@@ -2755,7 +2755,10 @@
         card.setAttribute('data-open', willOpen ? 'true' : 'false');
         t.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
         var body = $('[id="cc-body-' + uid + '"]', card);
-        if (body) body.inert = !willOpen;
+        if (body) {
+          body.inert = !willOpen;
+          body.setAttribute('aria-hidden', willOpen ? 'false' : 'true');
+        }
         unitOpen[uid] = willOpen;
         Sound.click();
         if (willOpen) card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
