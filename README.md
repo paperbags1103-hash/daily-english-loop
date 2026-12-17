@@ -48,9 +48,20 @@
 - `index.html` — 껍데기(탭 4개 + 레슨 오버레이)
 - `app.js` — 학습 엔진(localStorage 상태·SRS·TTS·음성 인식·렌더링)
 - `daily-lessons.js` — 시중이와 나눈 대화 유닛 데이터
+- `audio-map.js` — 문장 → 자연 음성 MP3 매핑 (아래 '낭독 음성' 참고)
+- `audio/` — 영어 문장별 자연 음성 MP3 (10자리 해시 파일명)
 - `styles.css` — 모바일 우선(390×844) 스타일
 - `tools/check_app_units.py` — 유닛 데이터 검사 (`python3 tools/check_app_units.py`)
 - `tools/deck_audit.py` — 망각곡선 카드(DECK) 전수 점검 (`python3 tools/deck_audit.py --pairs`)
+- `tools/build_audio.py` — 문장 목록·`audio-map.js`·MP3 생성기 (`--generate`)
+
+## 낭독 음성 (v3.4.0)
+
+브라우저 내장 음성(`speechSynthesis`)의 기계음 대신, 문장마다 미리 만든 **자연 음성 MP3(Aoede)**를
+재생합니다. `TTS.speak()`이 문장을 `speakable()` 규칙으로 정규화해 `audio-map.js`에서 파일을 찾고,
+말하기 속도는 `playbackRate`(0.86~1.0)로 맞춥니다. 맵에 없는 문장(단어 하나, 새로 추가한 문장)과
+재생 실패는 그대로 내장 음성으로 넘어가니, 대화를 새로 넣은 뒤 `python3 tools/build_audio.py --generate`
+한 번 돌리면 그 문장도 자연 음성으로 바뀝니다.
 
 ## 기록 호환
 
