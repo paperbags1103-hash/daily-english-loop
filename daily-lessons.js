@@ -4735,7 +4735,7 @@
           intro: "오후 4시 재시도 통화에서 점심·온라인 쇼핑·수 산책·축구까지 네 문장을 끝까지 만들어 내셨어요. lunch가 자꾸 launch로 나와서 입 모양을 짚어 드렸고, walk도 work처럼 들려 한 번 더 갈랐어요. 'Can you repeat, please?'는 스스로 꺼내 쓴 문장이라 그대로 카드로 넣어요. lunch와 launch, walk와 work를 소리 내어 갈라 봐요.",
           phrases: [
             { en: 'I had lunch.', ko: '나 점심 먹었어요.', pron: "lunch는 입을 옆으로 살짝 벌려 짧게 '런치'. launch는 입을 크게 벌려 '라운치'예요." },
-            { en: 'I had lunch at home.', ko: '나 집에서 점심 먹었어요.', pron: "had lunch는 '해드 런치'로 붙여서, at home은 '앳 홈'." },
+            { en: 'Did you have lunch?', ko: '점심 먹었어요?', pron: "Did you는 '디쥬'로 붙여서, have lunch는 '해브 런치'." },
             { en: 'I like online shopping because it is convenient.', ko: '편리해서 온라인 쇼핑을 좋아해요.', pron: "online은 '온라인', convenient는 '컨비니언트'로 끝을 또렷하게." },
             { en: 'Online shopping is very convenient.', ko: '온라인 쇼핑은 아주 편리해요.', pron: "convenient는 '컨-비-니-언트' 네 박자로 천천히." },
             { en: 'I walked Sue in the morning.', ko: '나 아침에 수를 산책시켰어요.', pron: "walked는 입을 크게 '와-크트'. work의 '워-크'와 달라요. morning 앞에는 the를 붙여요." },
