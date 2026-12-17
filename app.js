@@ -8,7 +8,7 @@
 (function () {
   'use strict';
 
-  var APP_VERSION = '3.3.8';
+  var APP_VERSION = '3.3.9';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -2128,11 +2128,12 @@
       if (!en || !isEnglish(en)) return;
       if (!ko || !/[가-힣]/.test(ko)) return;              /* 뜻이 없으면 카드 아님 */
       if (strict && !cardableSentence(en)) return;         /* 문제 보기 조각은 카드 아님 */
+      if (strict && /^(a|b)\s*[:,]/i.test(en)) return;        /* 'A: … B: …' 대화 연습은 카드 아님 */
       var key = normalize(en);                             /* 저장 키 — 그대로인 카드는 예전 학습 기록이 이어진다 */
       var dk = cardKey(en);                                /* 합치기용 키 — 축약형만 다른 문장을 묶는다 */
       if (!key || !dk) return;
       raw.push({
-        key: key, dk: dk, koKey: cardKoKey(ko), en: en, ko: ko,
+        key: key, dk: dk, koKey: cardKoKey(ko), en: en, ko: ko, own: !strict,
         pron: String(pron || ''), tip: String(tip || ''),
         uid: u.id, date: u.date || '', dateText: dayLabel(u.date), context: (l && l.title) || '',
         emoji: u.emoji || '💬', unitTitle: cardTitle(u),
@@ -2158,17 +2159,20 @@
     }
     function adopt(cur, c) {             /* 더 나은 표기를 대표로 삼는다 */
       var pron = cur.pron, tip = cur.tip;
-      cur.en = c.en; cur.key = c.key; cur.dk = c.dk; cur.ko = c.ko || cur.ko;
+      cur.en = c.en; cur.key = c.key; cur.dk = c.dk; cur.ko = c.ko || cur.ko; cur.own = cur.own || c.own;
       cur.pron = pron || c.pron; cur.tip = tip || c.tip;
       cur.uid = c.uid; cur.date = c.date; cur.dateText = c.dateText;
       cur.context = c.context; cur.emoji = c.emoji; cur.unitTitle = c.unitTitle;
     }
 
+    /* 내가 한 문장(phrases)을 먼저 넣고, 문제에서만 나온 문장은 뒤에 붙인다.
+       겹치면 내가 한 문장이 대표가 된다(카드는 표현 중심으로 짧게). */
     var byEn = {}, list = [];
     raw.forEach(function (c) {
       var cur = byEn[c.dk];
       if (!cur) { byEn[c.dk] = c; list.push(c); return; }
       fill(cur, c);                     /* I'm / I am 은 먼저 나온 표기를 그대로 둔다 */
+      if (!cur.own && c.own) adopt(cur, c);
     });
 
     var byKo = {}, out = [];
@@ -2177,7 +2181,7 @@
       var cur = byKo[c.koKey];
       if (!cur) { byKo[c.koKey] = c; out.push(c); return; }
       fill(cur, c);
-      if (cardScore(c) > cardScore(cur)) adopt(cur, c);
+      if (cur.own === c.own ? cardScore(c) > cardScore(cur) : c.own) adopt(cur, c);
     });
     window.DL_DECK = out;                /* 검증용: 카드 전체를 그대로 들여다볼 수 있게 */
     return out;
@@ -2256,6 +2260,7 @@
   }
 
   var cardSession = { filter: 'due', keys: [], pos: 0, flipped: false, stat: { again: 0, hard: 0, good: 0 }, inited: false };
+  var CARD_BATCH = 20;                   /* 한 번에 넘기는 카드 수 — 하루에 다 몰아 보지 않게 */
 
   function cardDir() { return state.cardsDir === 'en' ? 'en' : 'ko'; }
 
@@ -2268,7 +2273,7 @@
       cardSession.keys = cardDueList().sort(function (a, b) {
         var ra = store[a.key], rb = store[b.key];
         return ((ra && ra.due) || 0) - ((rb && rb.due) || 0);
-      }).map(function (c) { return c.key; });
+      }).slice(0, CARD_BATCH).map(function (c) { return c.key; });
     }
     cardSession.pos = 0;
     cardSession.flipped = false;
@@ -2322,20 +2327,19 @@
     if (!cardSession.inited) startCardSession('due');
     var due = cardDueCount(), total = DECK.length;
     var dir = cardDir();
-    var remaining = cardSession.filter === 'all' ? Math.max(0, cardSession.keys.length - cardSession.pos) : due;
+    var batchLeft = Math.max(0, cardSession.keys.length - cardSession.pos);
+    var remaining = cardSession.filter === 'all' ? batchLeft : (cardSession.keys.length ? batchLeft : due);
 
     var h = '<div class="page-head"><h1>🃏 카드</h1><p>한 장씩 넘기며 잊어버릴 때 맞춰 다시 봐요. 외운 카드는 간격이 벌어져요.</p></div>';
 
     h += '<div class="cards-hero">';
-    h += '<div class="ch-top"><span class="ch-kicker">오늘 복습할 카드</span><span class="ch-all">전체 ' + total + '장</span></div>';
-    h += '<div class="ch-num"><b>' + due + '</b>장 <span>기다려요</span></div>';
-    h += '<div class="ch-sub">' + (cardSession.filter === 'all'
-      ? '전체 ' + total + '장 · ' + Math.min(cardSession.pos + 1, total) + '장째'
-      : '오늘 몫 ' + cardSession.keys.length + '장 · ' + Math.min(cardSession.pos + 1, cardSession.keys.length) + '장째') + ' · 간격 1→3→7→14→30일</div>';
+    h += '<div class="ch-top"><span class="ch-kicker">오늘 볼 카드</span><span class="ch-all">전체 ' + total + '장</span></div>';
+    h += '<div class="ch-num"><b>' + Math.min(due, CARD_BATCH) + '</b>장 <span>준비됐어요</span></div>';
+    h += '<div class="ch-sub">한 번에 ' + CARD_BATCH + '장씩 · 복습할 카드 ' + due + '장 중에서 골라요 · 간격 1→3→7→14→30일</div>';
     h += '</div>';
 
     h += '<div class="filter-row">';
-    h += '<button class="chip-filter' + (cardSession.filter === 'due' ? ' active' : '') + '" data-card-filter="due">오늘 복습 ' + due + '</button>';
+    h += '<button class="chip-filter' + (cardSession.filter === 'due' ? ' active' : '') + '" data-card-filter="due">오늘 복습 ' + Math.min(due, CARD_BATCH) + '</button>';
     h += '<button class="chip-filter' + (cardSession.filter === 'all' ? ' active' : '') + '" data-card-filter="all">전체 카드 ' + total + '</button>';
     h += '</div>';
 
@@ -2362,10 +2366,10 @@
         h += '<span>🤔 헷갈림 <b>' + cardSession.stat.hard + '</b></span>';
         h += '<span>😎 외웠어요 <b>' + cardSession.stat.good + '</b></span>';
         h += '</div>';
-        if (due > 0) h += '<p class="cd-note">10분 뒤·내일 다시 볼 카드 ' + due + '장이 남아 있어요.</p>';
+        if (due > 0) h += '<p class="cd-note">아직 오늘 볼 카드가 ' + due + '장 더 있어요. 한 번에 ' + CARD_BATCH + '장씩 나눠 봐요.</p>';
       }
       h += '<div class="cd-actions">';
-      h += '<button class="btn btn-primary" data-card-restart>🔄 오늘 복습 다시 보기</button>';
+      h += '<button class="btn btn-primary" data-card-next>' + (due > 0 ? '▶ 다음 ' + Math.min(CARD_BATCH, due) + '장 보기' : '🔄 오늘 복습 다시 보기') + '</button>';
       h += '<button class="btn btn-ghost" data-card-all>🗂 전체 카드 보기</button>';
       h += '</div>';
       h += '</div>';
@@ -2424,6 +2428,7 @@
       }
       if ((t = e.target.closest('[data-card-filter]'))) { startCardSession(t.getAttribute('data-card-filter')); renderCards(); return; }
       if ((t = e.target.closest('[data-card-restart]'))) { startCardSession(cardSession.filter); renderCards(); return; }
+      if ((t = e.target.closest('[data-card-next]'))) { startCardSession('due'); renderCards(); return; }
       if ((t = e.target.closest('[data-card-all]'))) { startCardSession('all'); renderCards(); return; }
       if ((t = e.target.closest('#flashCard'))) { flipCard(); return; }
     });

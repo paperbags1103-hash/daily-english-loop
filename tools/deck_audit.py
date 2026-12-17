@@ -175,11 +175,13 @@ def build_deck(units):
             reason = '한국어 뜻 없음'
         elif strict and not cardable_sentence(en):
             reason = '문장 아님'
+        elif strict and re.match(r'^(a|b)\s*[:,]', en, re.I):
+            reason = '대화 연습 문장'
         if reason:
             dropped.append({'en': en, 'ko': ko, 'origin': origin, 'why': reason,
                             'unit': u.get('id'), 'lesson': l.get('id')})
             return
-        raw.append({'key': normalize(en), 'dk': card_key(en), 'koKey': card_ko_key(ko), 'en': en, 'ko': ko,
+        raw.append({'key': normalize(en), 'dk': card_key(en), 'koKey': card_ko_key(ko), 'en': en, 'ko': ko, 'own': not strict,
                     'pron': str(pron or ''), 'tip': str(tip or ''),
                     'unit': u.get('id'), 'lesson': l.get('id'), 'origin': origin})
 
@@ -210,6 +212,7 @@ def build_deck(units):
         cur['en'] = c['en']
         cur['key'] = c['key']
         cur['dk'] = c['dk']
+        cur['own'] = cur['own'] or c['own']
         cur['ko'] = c['ko'] or cur['ko']
         cur['pron'] = pron or c['pron']
         cur['tip'] = tip or c['tip']
@@ -226,6 +229,8 @@ def build_deck(units):
             continue
         fill(cur, c)
         merges.append((cur, c, '표기'))
+        if not cur['own'] and c['own']:
+            adopt(cur, c)
 
     by_ko, out = {}, []
     for c in lst:
@@ -238,11 +243,9 @@ def build_deck(units):
             out.append(c)
             continue
         fill(cur, c)
-        if card_score(c) > card_score(cur):
-            merges.append((cur, c, '뜻'))
+        merges.append((cur, c, '뜻'))
+        if (card_score(c) > card_score(cur)) if cur['own'] == c['own'] else c['own']:
             adopt(cur, c)
-        else:
-            merges.append((cur, c, '뜻'))
     return out, merges, dropped
 
 
