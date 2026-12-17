@@ -8,7 +8,7 @@
 (function () {
   'use strict';
 
-  var APP_VERSION = '3.3.13';
+  var APP_VERSION = '3.4.0';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -212,9 +212,35 @@
     },
 
     voiceLabel: function () {
+      if (this.audioCount() > 0) return '시중이 스타일 자연 음성 (Aoede)';
       var v = this.voice || this.pick();
       if (!v) return '브라우저 기본 음성';
       return String(v.name || '기본 음성') + ' · ' + String(v.lang || 'en-US').replace(/_/g, '-');
+    },
+
+    /* audio-map.js가 등록한 자연 음성 MP3 — 문장(대소문자 무시)으로 찾는다 */
+    audioSrcFor: function (say) {
+      var map = window.AUDIO_MAP;
+      if (!map || !say) return '';
+      if (Object.prototype.hasOwnProperty.call(map, say) && map[say]) return map[say];
+      if (!this._mapLow) {
+        var low = {};
+        for (var k in map) {
+          if (!Object.prototype.hasOwnProperty.call(map, k)) continue;
+          var lk = String(k).toLowerCase();
+          if (!Object.prototype.hasOwnProperty.call(low, lk)) low[lk] = map[k];
+        }
+        this._mapLow = low;
+      }
+      var key = String(say).toLowerCase();
+      return Object.prototype.hasOwnProperty.call(this._mapLow, key) ? this._mapLow[key] : '';
+    },
+    audioCount: function () {
+      if (this._acount != null) return this._acount;
+      var map = window.AUDIO_MAP, n = 0;
+      if (map) for (var k in map) if (Object.prototype.hasOwnProperty.call(map, k)) n++;
+      this._acount = n;
+      return n;
     },
 
     /* 낭독처럼 끊기지 않게 대화하듯 읽도록 문장을 다듬는다 */
@@ -252,13 +278,66 @@
       return Math.max(0.7, Math.min(this.SLOW_RATE, base - 0.12));
     },
 
+    /* 자연 음성 MP3가 있으면 그것부터 재생하고, 없거나 실패하면 speechSynthesis로 넘어간다 */
     speak: function (text, rate, onEnd) {
-      if (!this.ready) { toast('이 브라우저는 음성 재생을 지원하지 않아요.'); return; }
-      var synth = window.speechSynthesis;
       var say = this.speakable(text);
       if (!say) { if (onEnd) onEnd(); return; }
+      var src = this.audioSrcFor(say);
+      if (src && this.playAudio(src, rate, say, onEnd)) return;
+      if (!this.ready) { toast('이 브라우저는 음성 재생을 지원하지 않아요.'); return; }
+      var tok = (this._tok = (this._tok || 0) + 1);
+      this.speakSynth(say, rate, onEnd, tok);
+    },
+
+    /* MP3 재생을 시작했으면 true — 실패하면 false를 돌려 기계음으로 대체하게 한다 */
+    playAudio: function (src, rate, say, onEnd) {
       var self = this;
       var tok = (this._tok = (this._tok || 0) + 1);
+      this._stopAudio();
+      try {
+        var synth0 = window.speechSynthesis;
+        if (synth0 && (synth0.speaking || synth0.pending)) synth0.cancel();
+      } catch (e) { }
+      var a;
+      try { a = new Audio(src); } catch (e) { a = null; }
+      if (!a || typeof a.play !== 'function') return false;
+      a.preload = 'auto';
+      try { a.playbackRate = clamp(this.tuneRate(rate), 0.5, 1.5); } catch (e) { }
+      try { if ('preservesPitch' in a) a.preservesPitch = true; } catch (e) { }
+      a.onended = function () {
+        if (self._audioEl === a) self._audioEl = null;
+        if (onEnd) onEnd();
+      };
+      a.onerror = function () {
+        if (self._audioEl === a) self._audioEl = null;
+        if (tok === self._tok) self.speakSynth(say, rate, onEnd, tok);
+        else if (onEnd) onEnd();
+      };
+      this._audioEl = a;
+      var p = null;
+      try { p = a.play(); } catch (e) { this._audioEl = null; return false; }
+      if (p && typeof p.catch === 'function') {
+        p.catch(function () {   /* 자동재생 차단·디코딩 실패 → 기계음으로 */
+          if (self._audioEl === a) self._audioEl = null;
+          if (tok === self._tok) self.speakSynth(say, rate, onEnd, tok);
+          else if (onEnd) onEnd();
+        });
+      }
+      return true;
+    },
+
+    _stopAudio: function () {
+      var a = this._audioEl;
+      this._audioEl = null;
+      if (!a) return;
+      try { a.onended = null; a.onerror = null; a.pause(); a.currentTime = 0; } catch (e) { }
+    },
+
+    /* 브라우저 내장 음성 — MP3가 없는 문장(단어·설정 등)만 여기로 온다 */
+    speakSynth: function (say, rate, onEnd, tok) {
+      var synth = window.speechSynthesis;
+      if (!synth) { if (onEnd) onEnd(); return; }
+      var self = this;
       var fire = function () {
         if (tok !== self._tok) { if (onEnd) onEnd(); return; }
         var v = self.voice || self.pick();
@@ -282,8 +361,9 @@
     },
 
     stop: function () {
-      if (!this.ready) return;
       this._tok = (this._tok || 0) + 1;
+      this._stopAudio();
+      if (!this.ready) return;
       try { window.speechSynthesis.cancel(); } catch (e) { }
     },
   };
