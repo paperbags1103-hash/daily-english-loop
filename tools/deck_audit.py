@@ -179,7 +179,7 @@ def build_deck(units):
             dropped.append({'en': en, 'ko': ko, 'origin': origin, 'why': reason,
                             'unit': u.get('id'), 'lesson': l.get('id')})
             return
-        raw.append({'key': card_key(en), 'koKey': card_ko_key(ko), 'en': en, 'ko': ko,
+        raw.append({'key': normalize(en), 'dk': card_key(en), 'koKey': card_ko_key(ko), 'en': en, 'ko': ko,
                     'pron': str(pron or ''), 'tip': str(tip or ''),
                     'unit': u.get('id'), 'lesson': l.get('id'), 'origin': origin})
 
@@ -209,6 +209,7 @@ def build_deck(units):
         pron, tip = cur['pron'], cur['tip']
         cur['en'] = c['en']
         cur['key'] = c['key']
+        cur['dk'] = c['dk']
         cur['ko'] = c['ko'] or cur['ko']
         cur['pron'] = pron or c['pron']
         cur['tip'] = tip or c['tip']
@@ -218,9 +219,9 @@ def build_deck(units):
 
     by_en, lst, merges = {}, [], []
     for c in raw:
-        cur = by_en.get(c['key'])
+        cur = by_en.get(c['dk'])
         if not cur:
-            by_en[c['key']] = c
+            by_en[c['dk']] = c
             lst.append(c)
             continue
         fill(cur, c)

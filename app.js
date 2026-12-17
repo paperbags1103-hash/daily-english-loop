@@ -2128,10 +2128,11 @@
       if (!en || !isEnglish(en)) return;
       if (!ko || !/[가-힣]/.test(ko)) return;              /* 뜻이 없으면 카드 아님 */
       if (strict && !cardableSentence(en)) return;         /* 문제 보기 조각은 카드 아님 */
-      var key = cardKey(en);
-      if (!key) return;
+      var key = normalize(en);                             /* 저장 키 — 그대로인 카드는 예전 학습 기록이 이어진다 */
+      var dk = cardKey(en);                                /* 합치기용 키 — 축약형만 다른 문장을 묶는다 */
+      if (!key || !dk) return;
       raw.push({
-        key: key, koKey: cardKoKey(ko), en: en, ko: ko,
+        key: key, dk: dk, koKey: cardKoKey(ko), en: en, ko: ko,
         pron: String(pron || ''), tip: String(tip || ''),
         uid: u.id, date: u.date || '', dateText: dayLabel(u.date), context: (l && l.title) || '',
         emoji: u.emoji || '💬', unitTitle: cardTitle(u),
@@ -2157,7 +2158,7 @@
     }
     function adopt(cur, c) {             /* 더 나은 표기를 대표로 삼는다 */
       var pron = cur.pron, tip = cur.tip;
-      cur.en = c.en; cur.key = c.key; cur.ko = c.ko || cur.ko;
+      cur.en = c.en; cur.key = c.key; cur.dk = c.dk; cur.ko = c.ko || cur.ko;
       cur.pron = pron || c.pron; cur.tip = tip || c.tip;
       cur.uid = c.uid; cur.date = c.date; cur.dateText = c.dateText;
       cur.context = c.context; cur.emoji = c.emoji; cur.unitTitle = c.unitTitle;
@@ -2165,8 +2166,8 @@
 
     var byEn = {}, list = [];
     raw.forEach(function (c) {
-      var cur = byEn[c.key];
-      if (!cur) { byEn[c.key] = c; list.push(c); return; }
+      var cur = byEn[c.dk];
+      if (!cur) { byEn[c.dk] = c; list.push(c); return; }
       fill(cur, c);                     /* I'm / I am 은 먼저 나온 표기를 그대로 둔다 */
     });
 
