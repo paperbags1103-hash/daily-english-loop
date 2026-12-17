@@ -8,7 +8,7 @@
 (function () {
   'use strict';
 
-  var APP_VERSION = '3.3.7';
+  var APP_VERSION = '3.3.8';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -2075,38 +2075,110 @@
 
   function cardStore() { if (!state.cards || typeof state.cards !== 'object') state.cards = {}; return state.cards; }
 
-  /* 모든 유닛의 표현(phrases) + 문제 문장을 영어 기준으로 중복 없이 모은다 */
+  /* 카드 키 — 축약형(I'm ↔ I am)만 다른 문장은 같은 카드로 본다 */
+  var CARD_SAME_FORM = [
+    [/\bim\b/g, 'i am'], [/\bive\b/g, 'i have'], [/\byoure\b/g, 'you are'],
+    [/\btheyre\b/g, 'they are'], [/\bhes\b/g, 'he is'], [/\bshes\b/g, 'she is'],
+    [/\bits\b/g, 'it is'], [/\bthats\b/g, 'that is'], [/\bwhats\b/g, 'what is'],
+    [/\bwheres\b/g, 'where is'], [/\bwhos\b/g, 'who is'],
+    [/\bdont\b/g, 'do not'], [/\bdoesnt\b/g, 'does not'], [/\bdidnt\b/g, 'did not'],
+    [/\bcant\b/g, 'cannot'], [/\bwont\b/g, 'will not'], [/\bhavent\b/g, 'have not'],
+    [/\bhasnt\b/g, 'has not'], [/\bisnt\b/g, 'is not'], [/\barent\b/g, 'are not'],
+    [/\bwasnt\b/g, 'was not'], [/\bwerent\b/g, 'were not'],
+    [/\bwouldnt\b/g, 'would not'], [/\bshouldnt\b/g, 'should not'], [/\bcouldnt\b/g, 'could not'],
+    [/\blets\b/g, 'let us'],
+  ];
+  function cardKey(en) {
+    var k = normalize(en);
+    for (var i = 0; i < CARD_SAME_FORM.length; i++) k = k.replace(CARD_SAME_FORM[i][0], CARD_SAME_FORM[i][1]);
+    return k;
+  }
+  /* 한국어 뜻 키 — 앞의 '나·네·A:'나 '(설명)' 괄호만 다른 뜻은 같은 카드로 본다 */
+  function cardKoKey(ko) {
+    var k = normalize(ko);
+    k = k.replace(/\([^)]*\)/g, ' ').replace(/다시\s*한\s*번/g, '다시');
+    k = k.replace(/\s+/g, ' ').trim();
+    k = k.replace(/^(a|b|나|나는|내가|저|저는|네|예|아니요|아니)\s+/, '');
+    return k;
+  }
+  /* 대표 카드 고르기 — 긴 문장 우선, 'No,' 같은 대답 문장은 뒤로 */
+  function cardScore(c) {
+    var n = String(c.en).split(/\s+/).length;
+    if (/^(no|yes|a|b)\b/i.test(String(c.en).trim())) n -= 1;
+    return n;
+  }
+  /* 카드로 쓸 수 있는 문장인지 — 단어 하나짜리 보기나 소문자 조각은 카드로 만들지 않는다 */
+  function cardableSentence(en) {
+    var s = String(en || '').trim();
+    if (!s) return false;
+    var words = s.split(/\s+/).length;
+    if (words < 2) return false;
+    if (words < 3 && !/^["'A-Z0-9]/.test(s)) return false;   /* 두 단어짜리 소문자 조각(예: take a nap) 제외 */
+    return true;
+  }
+
+  /* 모든 유닛의 표현(phrases) + 문제 문장을 영어·한국어 뜻 기준으로 중복 없이 모은다
+     · 한국어 뜻이 없으면 카드에 넣지 않는다(영어-영어 카드 방지)
+     · I'm/I am, 문장부호만 다른 문장과 뜻이 같은 카드는 1장으로 합친다 */
   var DECK = (function () {
-    var seen = {}, out = [];
-    function put(en, ko, pron, tip, u, l) {
+    var raw = [];
+    function put(en, ko, pron, tip, u, l, strict) {
       en = String(en == null ? '' : en).trim();
+      ko = String(ko == null ? '' : ko).trim();
       if (!en || !isEnglish(en)) return;
-      var key = normalize(en);
+      if (!ko || !/[가-힣]/.test(ko)) return;              /* 뜻이 없으면 카드 아님 */
+      if (strict && !cardableSentence(en)) return;         /* 문제 보기 조각은 카드 아님 */
+      var key = cardKey(en);
       if (!key) return;
-      var prev = seen[key];
-      if (prev) {                        /* 같은 문장은 빈 뜻·발음·해설만 채운다 */
-        if (!prev.ko && ko) prev.ko = String(ko);
-        if (!prev.pron && pron) prev.pron = String(pron);
-        if (!prev.tip && tip) prev.tip = String(tip);
-        return;
-      }
-      var card = {
-        key: key, en: en, ko: String(ko || ''), pron: String(pron || ''), tip: String(tip || ''),
+      raw.push({
+        key: key, koKey: cardKoKey(ko), en: en, ko: ko,
+        pron: String(pron || ''), tip: String(tip || ''),
         uid: u.id, date: u.date || '', dateText: dayLabel(u.date), context: (l && l.title) || '',
         emoji: u.emoji || '💬', unitTitle: cardTitle(u),
-      };
-      seen[key] = card;
-      out.push(card);
+      });
     }
     ORDER.forEach(function (u) {
       unitLessons(u).forEach(function (l) {
-        (l.phrases || []).forEach(function (p) { if (p) put(p.en, p.ko, p.pron, '', u, l); });
+        (l.phrases || []).forEach(function (p) {
+          if (!p || p.noCard) return;
+          put(p.en, p.ko, p.pron, '', u, l, false);
+        });
         (l.questions || []).forEach(function (q) {
-          if (!q) return;
-          put(qSentence(q), q.ko, q.pron || '', q.explain || q.tip || '', u, l);
+          if (!q || q.noCard) return;
+          if (q.type === 'type' && String(q.answer || '').trim().indexOf(' ') < 0) return;  /* 단어 받아쓰기 문제 */
+          put(qSentence(q), q.ko, q.pron || '', q.explain || q.tip || '', u, l, true);
         });
       });
     });
+
+    function fill(cur, c) {              /* 빈 발음·해설은 채워 준다 */
+      if (!cur.pron && c.pron) cur.pron = c.pron;
+      if (!cur.tip && c.tip) cur.tip = c.tip;
+    }
+    function adopt(cur, c) {             /* 더 나은 표기를 대표로 삼는다 */
+      var pron = cur.pron, tip = cur.tip;
+      cur.en = c.en; cur.key = c.key; cur.ko = c.ko || cur.ko;
+      cur.pron = pron || c.pron; cur.tip = tip || c.tip;
+      cur.uid = c.uid; cur.date = c.date; cur.dateText = c.dateText;
+      cur.context = c.context; cur.emoji = c.emoji; cur.unitTitle = c.unitTitle;
+    }
+
+    var byEn = {}, list = [];
+    raw.forEach(function (c) {
+      var cur = byEn[c.key];
+      if (!cur) { byEn[c.key] = c; list.push(c); return; }
+      fill(cur, c);                     /* I'm / I am 은 먼저 나온 표기를 그대로 둔다 */
+    });
+
+    var byKo = {}, out = [];
+    list.forEach(function (c) {
+      if (!c.koKey) { out.push(c); return; }
+      var cur = byKo[c.koKey];
+      if (!cur) { byKo[c.koKey] = c; out.push(c); return; }
+      fill(cur, c);
+      if (cardScore(c) > cardScore(cur)) adopt(cur, c);
+    });
+    window.DL_DECK = out;                /* 검증용: 카드 전체를 그대로 들여다볼 수 있게 */
     return out;
   })();
   var DECK_BY_KEY = {};

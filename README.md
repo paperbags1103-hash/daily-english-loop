@@ -50,6 +50,7 @@
 - `daily-lessons.js` — 시중이와 나눈 대화 유닛 데이터
 - `styles.css` — 모바일 우선(390×844) 스타일
 - `tools/check_app_units.py` — 유닛 데이터 검사 (`python3 tools/check_app_units.py`)
+- `tools/deck_audit.py` — 망각곡선 카드(DECK) 전수 점검 (`python3 tools/deck_audit.py --pairs`)
 
 ## 기록 호환
 

@@ -684,6 +684,7 @@
             {
               type: 'choice',
               prompt: "'금요일 오후 3시는 어때요?'에 맞는 문장은?",
+              ko: '금요일 오후 3시는 어때요?',
               options: ['How about Friday at three p.m.?', 'How about Friday on three p.m.?', 'How is Friday at three a.m.?', 'How about at Friday three p.m.?'],
               answer: 0,
               explain: '시간 앞에는 at, 오후는 p.m.이에요. 요일이 나와도 시간에는 at을 써요.',
@@ -1457,6 +1458,7 @@
             {
               type: 'choice',
               prompt: "'어제 까먹었어요'처럼 지난 일을 말할 때 맞는 문장은?",
+              ko: '어제 까먹었어요.',
               options: ['I forgot yesterday.', 'I forget yesterday.', 'I forgotten yesterday.', 'I forgetting yesterday.'],
               answer: 0,
               explain: '지난 일은 과거형 forgot, 습관은 현재형 forget이에요.',
@@ -1741,6 +1743,7 @@
             {
               type: 'choice',
               prompt: "'공부할 것 같아'에 맞는 문장은?",
+              ko: '공부할 것 같아.',
               options: ["I think I'll study.", 'I think study.', "I'll think study.", 'I think I study.'],
               answer: 0,
               explain: "I think I'll ~는 '내가 ~할 것 같아'라는 틀이에요.",
@@ -2528,6 +2531,7 @@
             {
               type: 'choice',
               prompt: "'How are you?'에 대한 대답으로 알맞은 것은?",
+              ko: '잘 지내요.',
               options: ["I'm doing well.", 'I can hear you well.', 'Yes, I do.', 'It is gray.'],
               answer: 0,
               explain: "How are you?는 안부를 묻는 말이라 I'm doing well.로 답해요. I can hear you well.은 '목소리가 잘 들려요'라는 뜻이에요.",
@@ -2782,7 +2786,7 @@
             {
               type: 'blank',
               sentence: 'A: thx! B: ___!',
-              ko: '천만에!',
+              ko: 'A: 고마워! B: 천만에!',
               options: ['np', 'thx', 'plz', 'gn'],
               answer: 0,
               explain: 'np는 no problem의 줄임말로 천만에라는 뜻이에요. thx는 고마워, plz는 제발이에요.',
@@ -2814,6 +2818,7 @@
             {
               type: 'choice',
               prompt: "'점심 먹었어요'에 맞는 문장은?",
+              ko: '점심 먹었어요.',
               options: ['I had lunch.', 'I have lunch.', 'I have a lunch.', 'I had a lunch.'],
               answer: 0,
               explain: "이미 먹은 일은 과거형 had를 써요. 'I have lunch'는 평소에 점심을 먹는다는 뜻이에요. lunch 앞에는 a를 붙이지 않아요.",
@@ -3027,6 +3032,7 @@
             {
               type: 'choice',
               prompt: "'저녁 먹었어요'에 맞는 문장은?",
+              ko: '저녁 먹었어요.',
               options: ['I had dinner.', 'I had a dinner.', 'I had an dinner.', 'I have dinner yesterday.'],
               answer: 0,
               explain: "dinner는 lunch처럼 하나 둘로 세지 않는 말이라 a를 붙이지 않아요. 지난 일을 말하니 have가 아니라 had를 써서 I had dinner.라고 해요.",
@@ -3464,6 +3470,7 @@
             },
             {
               type: 'type',
+              noCard: true,   /* 'I like having guests.' 카드와 같은 뜻이라 카드 탭에는 한 장만 */
               prompt: "'집에 손님 오는 거 좋아해요' — 빈칸에 들어갈 두 단어를 써 보세요.",
               sentence: 'I like ___ at home.',
               ko: '집에 손님 오는 거 좋아해요.',
@@ -3948,12 +3955,12 @@
           id: 'ai-1216-l3',
           title: '12/16 1시 점심 전 퀴즈 · have to',
           emoji: '🍲',
-          intro: "점심 드시기 직전에 걸린 1분 남짓의 짧은 통화였어요. '아직 점심 안 먹었어요'와 '부대찌개 먹을 거야'를 영어로 끝까지 말하셨고, 마지막에 하신 'Sorry, I'm have to eat right now.'를 'I have to eat right now.'로 고쳐 익혀요.",
+          intro: "점심 드시기 직전에 걸린 1분 남짓의 짧은 통화였어요. '아직 점심 안 먹었어요'와 '점심 먹을 거야'를 영어로 끝까지 말하셨고, 마지막에 하신 'Sorry, I'm have to eat right now.'를 'I have to eat right now.'로 고쳐 익혀요.",
           phrases: [
             { en: 'Did you have lunch yet?', ko: '점심 벌써 먹었어요?', pron: "Did you는 '디쥬'로 붙여서, have lunch yet은 '해브 런치 옛'." },
             { en: "I haven't had lunch yet.", ko: '나 아직 점심 안 먹었어요.', pron: "haven't had는 '해븐 해드'로 이어서, lunch는 '런치', yet은 '옛'으로 짧게." },
             { en: 'What are you going to eat?', ko: '뭐 먹을 거예요?', pron: "What are you는 '왓 아 유'로 붙여서, going to eat은 '고잉 투 잇'." },
-            { en: "I'm going to eat budae jjigae.", ko: '나 부대찌개 먹을 거예요.', pron: "I'm going to는 '아임 고잉 투'로 붙여서, budae jjigae는 '부대 찌개' 그대로." },
+            { en: "I'm going to eat lunch.", ko: '나 점심 먹을 거예요.', pron: "I'm going to는 '아임 고잉 투'로 붙여서, eat lunch는 '잇 런치'." },
             { en: 'Sorry, I have to eat right now.', ko: '미안해요, 나 지금 밥 먹어야 해요.', pron: "have to는 '해브 투', right now는 '라잇 나우'. I'm have to가 아니라 I have to." },
             { en: 'I have to go now.', ko: '나 지금 가야 해요.', pron: "I have to는 '아이 해브 투'로 붙여서, go now는 '고우 나우'." },
           ],
@@ -3990,27 +3997,27 @@
             },
             {
               type: 'type',
-              prompt: "통화에서 '부대찌개'를 영어로 그대로 말하셨어요. 직접 써 보세요.",
-              ko: '부대찌개',
-              answer: 'budae jjigae',
-              hint: 'b-u-d-a-e j-j-i-g-a-e · 11글자',
-              tts: 'budae jjigae',
-              tip: "된소리 ㄸ는 d가 아니라 jj로 써요. jjigae는 j-j-i-g-a-e이고, 두 단어라 가운데를 띄어 써요.",
+              prompt: "'점심'을 영어로 직접 써 보세요. 저녁은 dinner예요.",
+              ko: '점심',
+              answer: 'lunch',
+              hint: 'l-u-n-c-h · 5글자',
+              tts: 'lunch',
+              tip: "lunch는 '런치'로 짧게 읽어요. launch(시작하다·발사하다)와 철자가 비슷하니 u 앞 모양을 보고 구분해요.",
             },
             {
               type: 'blank',
-              sentence: "I'm going ___ eat budae jjigae.",
-              ko: '나 부대찌개 먹을 거예요.',
+              sentence: "I'm going ___ eat lunch.",
+              ko: '나 점심 먹을 거예요.',
               options: ['for', 'at', 'to', 'and'],
               answer: 2,
               explain: "be going to + 동사원형이 '~할 거예요'예요. go 뒤에 eat을 바로 붙이지 않고 to를 넣어요.",
             },
             {
               type: 'assemble',
-              ko: '나 부대찌개 먹을 거예요.',
-              en: "I'm going to eat budae jjigae.",
-              tip: "통화에서 I'm. Going to. Eat처럼 끊어 말하셨는데, I'm going to eat을 한 덩어리로 이어 말해요. budae jjigae는 두 단어예요.",
-              pron: "I'm going to는 '아임 고잉 투'로 붙여서, budae jjigae는 '부대 찌개'.",
+              ko: '나 점심 먹을 거예요.',
+              en: "I'm going to eat lunch.",
+              tip: "통화에서 I'm. Going to. Eat처럼 끊어 말하셨는데, I'm going to eat을 한 덩어리로 이어 말하고 뒤에 lunch를 붙여요.",
+              pron: "I'm going to는 '아임 고잉 투'로 붙여서, eat lunch는 '잇 런치'.",
             },
             {
               type: 'choice',
@@ -4035,13 +4042,13 @@
             },
             {
               type: 'listen',
-              en: "I'm going to eat budae jjigae.",
-              ko: '나 부대찌개 먹을 거예요.',
+              en: "I'm going to eat lunch.",
+              ko: '나 점심 먹을 거예요.',
               options: [
                 "I'm going to eat some kimchi.",
-                "I'm going to eat budae jjigae.",
-                "I'm going to meet budae jjigae.",
-                "I'm go to eat budae jjigae.",
+                "I'm going to eat lunch.",
+                "I'm going to meet lunch.",
+                "I'm go to eat lunch.",
               ],
               answer: 1,
               explain: "going to 뒤에는 동사원형 eat이 와요. go to가 아니라 going to예요.",
