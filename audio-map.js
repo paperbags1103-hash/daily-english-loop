@@ -3,6 +3,17 @@
  */
 (function (g) {
   g.AUDIO_MAP = {
+    "What are you doing right now?": "audio/9177100533.mp3",
+    "I am in the bathroom.": "audio/02aa31194a.mp3",
+    "Do you feel tired this Saturday morning?": "audio/d712368a07.mp3",
+    "I don't feel tired.": "audio/aefac8d49c.mp3",
+    "Will you walk Sue today?": "audio/1b1aa508b0.mp3",
+    "I will walk Sue.": "audio/6520c2bb6e.mp3",
+    "Uploading makes me happy.": "audio/ed33445a59.mp3",
+    "Uploading YouTube videos makes me happy.": "audio/1809c6f2e8.mp3",
+    "What small thing will make you happy this weekend?": "audio/1d82ede58d.mp3",
+    "I'm in the bathroom.": "audio/94f94bc5be.mp3",
+    "I do not feel tired.": "audio/3b77477804.mp3",
     "I slept well.": "audio/492ec6be70.mp3",
     "I'm still talking.": "audio/2c461a7f04.mp3",
     "One cat is black, another is white, and another is gray.": "audio/8c8ce485cf.mp3",
