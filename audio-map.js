@@ -3,6 +3,20 @@
  */
 (function (g) {
   g.AUDIO_MAP = {
+    "rural": "audio/9ba97332d1.mp3",
+    "urban": "audio/ba7a82a981.mp3",
+    "I live in a rural area.": "audio/8f2c1dfe17.mp3",
+    "It's a quiet rural town.": "audio/8d11981c8d.mp3",
+    "Do you prefer rural or urban life?": "audio/ce54a61d2b.mp3",
+    "What does \"rural\" mean?": "audio/2fe06d1a5e.mp3",
+    "Don't call me today.": "audio/2e94b3795d.mp3",
+    "Take it easy.": "audio/cce317a97f.mp3",
+    "It is a quiet rural town.": "audio/23e19d64be.mp3",
+    "What does rural mean?": "audio/eaffe6e0bc.mp3",
+    "What do you mean?": "audio/c0ce14ad7f.mp3",
+    "What do these words mean?": "audio/f54742ad92.mp3",
+    "He is mean.": "audio/7013f91eca.mp3",
+    "Do not call me today.": "audio/0282eee17a.mp3",
     "I'm tired this morning.": "audio/37f4033927.mp3",
     "It's a gloomy day.": "audio/abcf716f89.mp3",
     "I got up at 2, 30.": "audio/8d53597d68.mp3",
@@ -108,7 +122,6 @@
     "That is what I meant!": "audio/64e720ca6c.mp3",
     "I walked Sue this morning.": "audio/8238e24d6f.mp3",
     "I'm not busy right now.": "audio/1ddfc7a82d.mp3",
-    "Take it easy.": "audio/cce317a97f.mp3",
     "I will stay at home.": "audio/939f484b18.mp3",
     "Because it's a rainy weekend.": "audio/4e55cd4431.mp3",
     "I am not busy right now.": "audio/292fee4921.mp3",
