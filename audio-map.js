@@ -3,6 +3,15 @@
  */
 (function (g) {
   g.AUDIO_MAP = {
+    "picture frame": "audio/2630648ef2.mp3",
+    "photo frame": "audio/953796cba9.mp3",
+    "frame": "audio/39d88b573c.mp3",
+    "picture": "audio/0e66b49d04.mp3",
+    "I bought a picture frame.": "audio/30fd3068d8.mp3",
+    "Hang it on the wall.": "audio/f2943ca64b.mp3",
+    "Put the photo in the frame.": "audio/6749d10593.mp3",
+    "I hung it on the wall.": "audio/d09ab46be0.mp3",
+    "a picture frame": "audio/0d6cccbe01.mp3",
     "rural": "audio/9ba97332d1.mp3",
     "urban": "audio/ba7a82a981.mp3",
     "I live in a rural area.": "audio/8f2c1dfe17.mp3",
