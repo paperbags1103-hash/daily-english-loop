@@ -3,6 +3,15 @@
  */
 (function (g) {
   g.AUDIO_MAP = {
+    "Yes, I have to.": "audio/4ddb4fce4f.mp3",
+    "I have to rest.": "audio/716290971d.mp3",
+    "I'm going to do that.": "audio/c9344de9a3.mp3",
+    "I plan to do that.": "audio/e29dfb4076.mp3",
+    "I need to rest.": "audio/e9891eadcc.mp3",
+    "Let's start tomorrow.": "audio/f686870247.mp3",
+    "I'll take it easy today.": "audio/69faead0a3.mp3",
+    "My stomach hurts.": "audio/1b1a674aeb.mp3",
+    "I'm gonna do that.": "audio/3af355521a.mp3",
     "picture frame": "audio/2630648ef2.mp3",
     "photo frame": "audio/953796cba9.mp3",
     "frame": "audio/39d88b573c.mp3",
