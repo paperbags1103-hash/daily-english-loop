@@ -3,6 +3,20 @@
  */
 (function (g) {
   g.AUDIO_MAP = {
+    "I rescued a dog.": "audio/067e83c885.mp3",
+    "I'm going to meet Boksoon, a dog I rescued.": "audio/ca7717f75c.mp3",
+    "Do you want to meditate today, or rest?": "audio/f1f351b287.mp3",
+    "I didn't understand that sentence.": "audio/01f62c5224.mp3",
+    "I didn't do anything yesterday.": "audio/a5388b5073.mp3",
+    "I had breakfast.": "audio/670bc7646e.mp3",
+    "I always have apples, bread, peanut butter, and coffee.": "audio/6dfa6b23c2.mp3",
+    "I like snow, and my dog likes it too.": "audio/d749fbb013.mp3",
+    "Por favor.": "audio/0cb4dc0070.mp3",
+    "a dog I rescued": "audio/cdf2062d58.mp3",
+    "meditate": "audio/3d541536a8.mp3",
+    "I want to meditate today.": "audio/b535c28695.mp3",
+    "too": "audio/164a5c24f5.mp3",
+    "I feel better. Thank you.": "audio/c412adc682.mp3",
     "Yes, I have to.": "audio/4ddb4fce4f.mp3",
     "I have to rest.": "audio/716290971d.mp3",
     "I'm going to do that.": "audio/c9344de9a3.mp3",
@@ -57,7 +71,6 @@
     "It took 3 hours.": "audio/4743a38838.mp3",
     "I went to bed at eight.": "audio/3b15912069.mp3",
     "I got up at six.": "audio/8f1e6c4623.mp3",
-    "I had breakfast.": "audio/670bc7646e.mp3",
     "If it doesn't rain, I will walk my dog.": "audio/78bd1329a0.mp3",
     "If it isn't going to rain, I will walk my dog.": "audio/0af29c24cf.mp3",
     "My friend appeared in my dream.": "audio/c5d586013d.mp3",
