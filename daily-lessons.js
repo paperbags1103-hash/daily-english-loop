@@ -9191,8 +9191,8 @@
     {
       id: 'ai-1225',
       date: '2026-12-25',
-      title: "12월 25일 · a dog I rescued·prefer sad movies·what you recommended·I had to vacuum·Buenas noches",
-      subtitle: "I rescued a dog. · I'm going to meet Boksoon, a dog I rescued. · Do you want to meditate today, or rest? · I didn't understand that sentence. · I didn't do anything yesterday. · I had breakfast. · I always have apples, bread, peanut butter, and coffee. · I like snow, and my dog likes it too. · Por favor. · I watched two episodes so far. · I prefer sad movies. · Sad movies make me cry. · What is the movie about? · When I feel happy, I listen to gloomy music. · I don't remember the title. · I like a peaceful place. · Can you use easier sentences? · But I did so badly, right? · Sumimasen. · I know what I like. · So-so. · I had what you recommended. · I ate what you recommended. · I ordered what you recommended. · I got it right! · I was right! · I guessed right! · Sorry, I didn't hear that. · Slowly, please. · I found a cat on the street. · I didn't clean my room yesterday. · I had to vacuum. · I liked what you said. · I drank coffee. · I prefer peaceful places. · Two or three cups so far. · Buenas noches.",
+      title: "12월 25일 · a dog I rescued·prefer sad movies·what you recommended·I had to vacuum·Buenas noches·Taiwanese food·I found a flower·Ohayō",
+      subtitle: "I rescued a dog. · I'm going to meet Boksoon, a dog I rescued. · Do you want to meditate today, or rest? · I didn't understand that sentence. · I didn't do anything yesterday. · I had breakfast. · I always have apples, bread, peanut butter, and coffee. · I like snow, and my dog likes it too. · Por favor. · I watched two episodes so far. · I prefer sad movies. · Sad movies make me cry. · What is the movie about? · When I feel happy, I listen to gloomy music. · I don't remember the title. · I like a peaceful place. · Can you use easier sentences? · But I did so badly, right? · Sumimasen. · I know what I like. · So-so. · I had what you recommended. · I ate what you recommended. · I ordered what you recommended. · I got it right! · I was right! · I guessed right! · Sorry, I didn't hear that. · Slowly, please. · I found a cat on the street. · I didn't clean my room yesterday. · I had to vacuum. · I liked what you said. · I drank coffee. · I prefer peaceful places. · Two or three cups so far. · Buenas noches. · I think I can hear you. · I had lunch outside. · Taiwanese food was good. · I prefer Korean food. · I don't have one. · I like salty snacks. · I'm not gonna do anything. · I don't have to work. · I found a flower. · Ohayō gozaimasu.",
       emoji: '🎄',
       color: 'green',
       custom: true,
@@ -11668,6 +11668,1032 @@
               ],
               "answer": 0,
               "explain": "Buenos días는 '좋은 아침'이에요. '좋은 밤'은 Buenas noches예요."
+            }
+          ]
+        },
+        {
+          "id": "ai-1225-l5",
+          "title": "🥟 Taiwanese food · I found a flower · Ohayō",
+          "emoji": "🥟",
+          "intro": "12월 25일 오후 6시 재시도 영어 통화에서 나눈 표현을 모았어요. 전화가 잘 들리는지 물었을 때 I think I can heal you.라고 하셨는데, '치료하다' heal('힐')이 아니라 '듣다' hear('히어')예요. 점심은 I had lunch outside.('밖에서 점심을 먹었어요') — lunch·breakfast·dinner 앞에는 a를 붙이지 않아요. 대만 음식은 Taiwan food가 아니라 Taiwanese food('타이와니즈')이고, 지난 일이라 was good이에요. '당연하죠' Absolutely.도 정말 잘 쓰셨어요! 가지고 있는 게 없을 때는 I don't have one.처럼 목적어 one까지 붙여요. 짠 과자는 I like salty snacks.(sweet snacks는 단 과자) 오늘 밤 계획은 I'm not gonna do anything.(gonna = going to) 일할 필요 없을 때는 I don't have to work., 꽃 한 송이를 찾았을 때는 I found a flower.(find → found)예요. 마지막 일본어 퀴즈 '좋은 아침이에요'는 Ohayō gozaimasu.(おはようございます)! こんにちは(안녕하세요)·ありがとう(고마워요)·すみません(실례합니다)와 함께 기억해요. Great job today!",
+          "phrases": [
+            {
+              "en": "I think I can hear you.",
+              "ko": "들리는 것 같아요.",
+              "pron": "hear는 '히어'! heal('힐')과 달리 끝을 r 소리로 혀를 살짝 말아요. I think은 '아이 씽크'."
+            },
+            {
+              "en": "I had lunch outside.",
+              "ko": "밖에서 점심을 먹었어요.",
+              "pron": "had lunch는 '해드 런치', outside는 '아웃사이드'. lunch 앞에는 a를 붙이지 않아요."
+            },
+            {
+              "en": "Taiwanese food was good.",
+              "ko": "대만 음식이 맛있었어요.",
+              "pron": "Taiwanese는 '타이와니즈'(대만의), Taiwan은 나라 이름 '타이완'. was good은 '워즈 굿'."
+            },
+            {
+              "en": "I prefer Korean food.",
+              "ko": "한식을 더 선호해요.",
+              "pron": "prefer는 '프리퍼', Korean food는 '코리안 푸드'. absolutely는 '앱솔루틀리'."
+            },
+            {
+              "en": "I don't have one.",
+              "ko": "저는 없어요.",
+              "pron": "don't have one은 '돈트 해브 원'으로 붙여요. one을 빼먹지 마세요."
+            },
+            {
+              "en": "I like salty snacks.",
+              "ko": "짠 과자를 좋아해요.",
+              "pron": "salty는 '쏠티', snacks는 '스낵스'. sweet snacks는 '스위트 스낵스'(단 과자)."
+            },
+            {
+              "en": "I'm not gonna do anything.",
+              "ko": "아무것도 안 할 거예요.",
+              "pron": "I'm not gonna는 '아임 낫 거너'(= going to), anything은 '애니띵'."
+            },
+            {
+              "en": "I don't have to work.",
+              "ko": "일할 필요 없어요.",
+              "pron": "don't have to는 '돈트 해프 투'(빠르면 '돈트 해투'), work는 '워크'."
+            },
+            {
+              "en": "I found a flower.",
+              "ko": "꽃 한 송이를 찾았어요.",
+              "pron": "found는 '파운드'(find의 과거), a flower는 '어 플라워'. It was green은 '잇 워즈 그린'."
+            },
+            {
+              "en": "Ohayō gozaimasu.",
+              "ko": "일본어로 '좋은 아침이에요' (おはようございます).",
+              "pron": "일본어 '오하요오 고자이마스'. おはようございます는 '좋은 아침이에요'의 정중한 인사예요."
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "prompt": "'들리는 것 같아요.'에 맞는 문장은?",
+              "options": [
+                "I think I can hear you.",
+                "I think I can heal you.",
+                "I think I can hear to you.",
+                "I think hear can you."
+              ],
+              "answer": 0,
+              "explain": "hear는 '듣다'예요. heal은 '치료하다'라서 뜻이 달라요. can 뒤에는 동사원형 hear가 와요."
+            },
+            {
+              "type": "choice",
+              "prompt": "통화에서 \"I think I can heal you.\"라고 하셨어요. '들리는 것 같아요.'라고 하려면?",
+              "options": [
+                "I think I can hear you.",
+                "I think I can heal you.",
+                "I think I can hear to you.",
+                "I think I can listening you."
+              ],
+              "answer": 0,
+              "explain": "hear('히어')는 끝을 r 소리로 혀를 살짝 말고, heal('힐')은 l 소리로 혀를 윗니 뒤에 붙여요. '듣다'는 hear예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'hear'와 'heal'을 바르게 짝지은 것은?",
+              "options": [
+                "hear = 듣다 ('히어'), heal = 치료하다 ('힐')",
+                "hear = 치료하다 ('히어'), heal = 듣다 ('힐')",
+                "hear와 heal은 발음이 똑같다",
+                "hear = 듣다 ('힐'), heal = 치료하다 ('히어')"
+              ],
+              "answer": 0,
+              "explain": "hear는 '히어', heal은 '힐'이에요. r 소리와 l 소리를 구별해요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I think I ___ hear you.",
+              "ko": "들리는 것 같아요.",
+              "options": [
+                "can",
+                "cans",
+                "to",
+                "am"
+              ],
+              "answer": 0,
+              "explain": "can 뒤에는 동사원형 hear를 써요. can에 s를 붙이지 않아요."
+            },
+            {
+              "type": "type",
+              "prompt": "'들리는 것 같아요.'를 직접 써 보세요.",
+              "ko": "들리는 것 같아요.",
+              "answer": "I think I can hear you.",
+              "hint": "I think I can hear you · 6단어",
+              "tts": "I think I can hear you.",
+              "tip": "hear는 '히어'로 끝을 r 소리. heal('힐')이 아니에요."
+            },
+            {
+              "type": "shadow",
+              "en": "I think I can hear you.",
+              "ko": "들리는 것 같아요.",
+              "pron": "I think은 '아이 씽크', can hear you는 '캔 히어 유'로 붙여서."
+            },
+            {
+              "type": "listen",
+              "en": "I think I can hear you.",
+              "ko": "들리는 것 같아요.",
+              "options": [
+                "I think I can hear you.",
+                "I think I can heal you.",
+                "I think I can hear your.",
+                "I think I can here you."
+              ],
+              "answer": 0,
+              "explain": "hear('히어')와 you('유')를 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "통화에서 \"I had a lunch outside.\"라고 하셨어요. 자연스럽게 고치면?",
+              "options": [
+                "I had lunch outside.",
+                "I had a lunch outside.",
+                "I had lunch in outside.",
+                "I had lunch out side."
+              ],
+              "answer": 0,
+              "explain": "lunch·breakfast·dinner 앞에는 a를 붙이지 않아요. I had lunch outside.예요. outside는 한 단어예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'밖에서 점심을 먹었어요.'에 맞는 문장은?",
+              "options": [
+                "I had lunch outside.",
+                "I had a lunch outside.",
+                "I had lunch out side.",
+                "I had lunch outside to."
+              ],
+              "answer": 0,
+              "explain": "lunch 앞에 a를 붙이지 않고, 밖은 outside 한 단어로 써요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I had ___ outside.",
+              "ko": "밖에서 점심을 먹었어요.",
+              "options": [
+                "lunch",
+                "a lunch",
+                "the lunch",
+                "lunches"
+              ],
+              "answer": 0,
+              "explain": "식사 이름 lunch에는 a를 붙이지 않아요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I ___ lunch outside.",
+              "ko": "밖에서 점심을 먹었어요.",
+              "options": [
+                "had",
+                "have",
+                "has",
+                "having"
+              ],
+              "answer": 0,
+              "explain": "먹은 건 이미 지난 일이라 과거형 had예요."
+            },
+            {
+              "type": "type",
+              "prompt": "'밖에서 점심을 먹었어요.'를 직접 써 보세요.",
+              "ko": "밖에서 점심을 먹었어요.",
+              "answer": "I had lunch outside.",
+              "hint": "I had lunch outside · 4단어",
+              "tts": "I had lunch outside.",
+              "tip": "lunch 앞에 a를 붙이지 마세요! outside는 한 단어예요."
+            },
+            {
+              "type": "shadow",
+              "en": "I had lunch outside.",
+              "ko": "밖에서 점심을 먹었어요.",
+              "pron": "had lunch는 '해드 런치', outside는 '아웃사이드'."
+            },
+            {
+              "type": "listen",
+              "en": "I had lunch outside.",
+              "ko": "밖에서 점심을 먹었어요.",
+              "options": [
+                "I had lunch outside.",
+                "I had a lunch outside.",
+                "I have lunch outside.",
+                "I had lunch out side."
+              ],
+              "answer": 0,
+              "explain": "had('해드')와 lunch('런치'), outside('아웃사이드')를 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'outside'의 발음으로 가장 가까운 것은?",
+              "options": [
+                "'아웃사이드'",
+                "'아웃사이투'",
+                "'아우사이드'",
+                "'아웃스이드'"
+              ],
+              "answer": 0,
+              "explain": "outside는 '아웃사이드'예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'아침을 먹었어요.'와 '저녁을 먹었어요.'를 바르게 쓴 것은?",
+              "options": [
+                "I had breakfast. / I had dinner.",
+                "I had a breakfast. / I had a dinner.",
+                "I had breakfasts. / I had dinners.",
+                "I had the breakfast. / I had the dinner."
+              ],
+              "answer": 0,
+              "explain": "breakfast·lunch·dinner 모두 a 없이 써요. I had lunch outside.도 같은 규칙이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "통화에서 \"Taiwan food was good.\"라고 하셨어요. '대만 음식'은?",
+              "options": [
+                "Taiwanese food",
+                "Taiwan food",
+                "Taiwan's food",
+                "Taiwanish food"
+              ],
+              "answer": 0,
+              "explain": "나라 이름 Taiwan에 -ese를 붙인 Taiwanese('타이와니즈')가 '대만의, 대만 음식'이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'대만 음식이 맛있었어요.'에 맞는 문장은?",
+              "options": [
+                "Taiwanese food was good.",
+                "Taiwanese food is good yesterday.",
+                "Taiwan food was good.",
+                "Taiwanese foods was good."
+              ],
+              "answer": 0,
+              "explain": "Taiwanese는 형용사라 food 앞에 와요. 지난 일이라 was good이에요."
+            },
+            {
+              "type": "blank",
+              "sentence": "___ food was good.",
+              "ko": "대만 음식이 맛있었어요.",
+              "options": [
+                "Taiwanese",
+                "Taiwan",
+                "Taiwanish",
+                "Taiwan's"
+              ],
+              "answer": 0,
+              "explain": "Taiwan은 나라 이름, Taiwanese는 '대만의'라는 형용사예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "Taiwanese food ___ good.",
+              "ko": "대만 음식이 맛있었어요.",
+              "options": [
+                "was",
+                "were",
+                "is",
+                "are"
+              ],
+              "answer": 0,
+              "explain": "food는 단수라 과거 was예요."
+            },
+            {
+              "type": "type",
+              "prompt": "'대만 음식이 맛있었어요.'를 직접 써 보세요.",
+              "ko": "대만 음식이 맛있었어요.",
+              "answer": "Taiwanese food was good.",
+              "hint": "Taiwanese food was good · 4단어",
+              "tts": "Taiwanese food was good.",
+              "tip": "Taiwanese는 T-a-i-w-a-n-e-s-e! 끝에 -ese를 붙여요."
+            },
+            {
+              "type": "shadow",
+              "en": "Taiwanese food was good.",
+              "ko": "대만 음식이 맛있었어요.",
+              "pron": "Taiwanese는 '타이와니즈', food는 '푸드', was good은 '워즈 굿'."
+            },
+            {
+              "type": "listen",
+              "en": "Taiwanese food was good.",
+              "ko": "대만 음식이 맛있었어요.",
+              "options": [
+                "Taiwanese food was good.",
+                "Taiwan food was good.",
+                "Taiwanese food is good.",
+                "Taiwanese foods was good."
+              ],
+              "answer": 0,
+              "explain": "Taiwanese('타이와니즈')와 was good('워즈 굿')을 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'Taiwanese'의 발음으로 가장 가까운 것은?",
+              "options": [
+                "'타이와니즈'",
+                "'타이완'",
+                "'타이와니스'",
+                "'타이완즈'"
+              ],
+              "answer": 0,
+              "explain": "Taiwanese는 '타이와니즈'예요. Taiwan('타이완')과 달라요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'한식을 더 선호해요.'에 맞는 문장은?",
+              "options": [
+                "I prefer Korean food.",
+                "I prefer Korean foods.",
+                "I prefer to Korean food.",
+                "I prefer than Korean food."
+              ],
+              "answer": 0,
+              "explain": "prefer 뒤에 명사 Korean food를 바로 써요."
+            },
+            {
+              "type": "choice",
+              "prompt": "통화에서 'Absolutely!'라고 하셨어요. 이 말의 뜻은?",
+              "options": [
+                "정말 / 당연히",
+                "절대 안 돼요",
+                "가끔",
+                "아마도"
+              ],
+              "answer": 0,
+              "explain": "Absolutely는 '정말, 당연히'라는 뜻의 강조 표현이에요. 통화에서 정말 잘 쓰셨어요!"
+            },
+            {
+              "type": "blank",
+              "sentence": "I prefer ___ food.",
+              "ko": "한식을 더 선호해요.",
+              "options": [
+                "Korean",
+                "Korea",
+                "Koreans",
+                "Koreanish"
+              ],
+              "answer": 0,
+              "explain": "Korea는 나라 이름, Korean은 '한국의'라는 형용사예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I ___ Korean food.",
+              "ko": "한식을 더 선호해요.",
+              "options": [
+                "prefer",
+                "prefers",
+                "prefer to",
+                "preferring"
+              ],
+              "answer": 0,
+              "explain": "주어 I 뒤에는 동사원형 prefer예요."
+            },
+            {
+              "type": "type",
+              "prompt": "'한식을 더 선호해요.'를 직접 써 보세요.",
+              "ko": "한식을 더 선호해요.",
+              "answer": "I prefer Korean food.",
+              "hint": "I prefer Korean food · 4단어",
+              "tts": "I prefer Korean food.",
+              "tip": "prefer는 '프리퍼', Korean은 '코리안'."
+            },
+            {
+              "type": "shadow",
+              "en": "I prefer Korean food.",
+              "ko": "한식을 더 선호해요.",
+              "pron": "prefer는 '프리퍼', Korean food는 '코리안 푸드'."
+            },
+            {
+              "type": "listen",
+              "en": "I prefer Korean food.",
+              "ko": "한식을 더 선호해요.",
+              "options": [
+                "I prefer Korean food.",
+                "I prefer Korean foods.",
+                "I prefer to Korean food.",
+                "I prefers Korean food."
+              ],
+              "answer": 0,
+              "explain": "prefer('프리퍼')와 Korean food('코리안 푸드')를 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'prefer'의 뜻은?",
+              "options": [
+                "더 좋아하다",
+                "싫어하다",
+                "필요하다",
+                "준비하다"
+              ],
+              "answer": 0,
+              "explain": "prefer는 '더 좋아하다'예요. I prefer Korean food. = 한식을 더 좋아해요."
+            },
+            {
+              "type": "choice",
+              "prompt": "통화에서 \"I don't have.\"라고 하셨어요. '저는 없어요.'라고 하려면?",
+              "options": [
+                "I don't have one.",
+                "I don't have.",
+                "I don't have it one.",
+                "I no have one."
+              ],
+              "answer": 0,
+              "explain": "영어에서는 목적어 one까지 붙여야 자연스러워요. I don't have one.예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'I don't have one.'의 뜻은?",
+              "options": [
+                "저는 없어요.",
+                "저는 하나 있어요.",
+                "저는 못 해요.",
+                "저는 안 가요."
+              ],
+              "answer": 0,
+              "explain": "have는 '가지다', one은 앞에 나온 물건 하나를 가리켜요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I don't have ___.",
+              "ko": "저는 없어요.",
+              "options": [
+                "one",
+                "it",
+                "a",
+                "ones"
+              ],
+              "answer": 0,
+              "explain": "앞에 나온 물건 하나를 가리킬 때는 one을 써요."
+            },
+            {
+              "type": "type",
+              "prompt": "'저는 없어요.'를 직접 써 보세요.",
+              "ko": "저는 없어요.",
+              "answer": "I don't have one.",
+              "hint": "I don't have one · 4단어",
+              "tts": "I don't have one.",
+              "tip": "don't have one을 '돈트 해브 원'으로 붙여요. one을 빼먹지 마세요."
+            },
+            {
+              "type": "shadow",
+              "en": "I don't have one.",
+              "ko": "저는 없어요.",
+              "pron": "don't have one은 '돈트 해브 원'으로 붙여요."
+            },
+            {
+              "type": "listen",
+              "en": "I don't have one.",
+              "ko": "저는 없어요.",
+              "options": [
+                "I don't have one.",
+                "I don't have.",
+                "I don't have it one.",
+                "I no have one."
+              ],
+              "answer": 0,
+              "explain": "don't('돈트') have one('해브 원')을 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'I don't have one.'의 발음으로 가장 가까운 것은?",
+              "options": [
+                "'아이 돈트 해브 원'",
+                "'아이 돈 해브 원'",
+                "'아이 돈트 하브 온'",
+                "'아이 노트 해브 원'"
+              ],
+              "answer": 0,
+              "explain": "don't는 '돈트', have는 '해브', one은 '원'이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'짠 과자를 좋아해요.'에 맞는 문장은?",
+              "options": [
+                "I like salty snacks.",
+                "I like salty snack.",
+                "I like salt snacks.",
+                "I like salties snacks."
+              ],
+              "answer": 0,
+              "explain": "짠맛은 salty('쏠티'), 과자는 복수 snacks예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'단 과자'와 '짠 과자'를 바르게 짝지은 것은?",
+              "options": [
+                "sweet snacks = 단 과자, salty snacks = 짠 과자",
+                "sweet snacks = 짠 과자, salty snacks = 단 과자",
+                "둘 다 같은 뜻이다",
+                "salty snacks = 매운 과자"
+              ],
+              "answer": 0,
+              "explain": "salty는 '짠', sweet는 '단'이에요. snacks는 복수라 s를 붙여요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I like ___ snacks.",
+              "ko": "짠 과자를 좋아해요.",
+              "options": [
+                "salty",
+                "salt",
+                "salting",
+                "sweety"
+              ],
+              "answer": 0,
+              "explain": "맛을 나타내는 형용사는 salty예요. salt는 명사 '소금'이에요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I like salty ___.",
+              "ko": "짠 과자를 좋아해요.",
+              "options": [
+                "snacks",
+                "snack",
+                "snackes",
+                "snacking"
+              ],
+              "answer": 0,
+              "explain": "여러 과자를 말하니 복수 snacks예요."
+            },
+            {
+              "type": "type",
+              "prompt": "'짠 과자를 좋아해요.'를 직접 써 보세요.",
+              "ko": "짠 과자를 좋아해요.",
+              "answer": "I like salty snacks.",
+              "hint": "I like salty snacks · 4단어",
+              "tts": "I like salty snacks.",
+              "tip": "salty는 '쏠티', snacks는 '스낵스'."
+            },
+            {
+              "type": "shadow",
+              "en": "I like salty snacks.",
+              "ko": "짠 과자를 좋아해요.",
+              "pron": "salty는 '쏠티', snacks는 '스낵스'."
+            },
+            {
+              "type": "listen",
+              "en": "I like salty snacks.",
+              "ko": "짠 과자를 좋아해요.",
+              "options": [
+                "I like salty snacks.",
+                "I like sweet snacks.",
+                "I like salty snack.",
+                "I likes salty snacks."
+              ],
+              "answer": 0,
+              "explain": "salty('쏠티')와 snacks('스낵스')를 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'sweet snacks'의 뜻은?",
+              "options": [
+                "단 과자",
+                "짠 과자",
+                "매운 과자",
+                "싱거운 과자"
+              ],
+              "answer": 0,
+              "explain": "sweet은 '단', salty는 '짠'이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "통화에서 \"I don't do anything.\"이라고 하셨어요. '오늘 밤 아무것도 안 할 거예요.'라고 하려면?",
+              "options": [
+                "I'm not gonna do anything.",
+                "I don't do anything.",
+                "I'm not gonna doing anything.",
+                "I'm not going do anything."
+              ],
+              "answer": 0,
+              "explain": "앞으로 할 일은 be going to(말할 때 gonna)로 말해요. gonna 뒤에는 동사원형 do가 와요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'gonna'는 무엇의 줄임말인가요?",
+              "options": [
+                "going to",
+                "got to",
+                "gonna to",
+                "do to"
+              ],
+              "answer": 0,
+              "explain": "gonna는 going to를 말할 때 줄여 쓰는 말이에요. 글로 쓸 때는 going to가 좋아요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I'm not gonna ___ anything.",
+              "ko": "아무것도 안 할 거예요.",
+              "options": [
+                "do",
+                "doing",
+                "does",
+                "did"
+              ],
+              "answer": 0,
+              "explain": "gonna 뒤에는 동사원형 do가 와요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I'm not gonna do ___.",
+              "ko": "아무것도 안 할 거예요.",
+              "options": [
+                "anything",
+                "something",
+                "nothing",
+                "any"
+              ],
+              "answer": 0,
+              "explain": "not이 있으니 '아무것도'는 anything이에요. nothing을 또 쓰지 않아요."
+            },
+            {
+              "type": "type",
+              "prompt": "'아무것도 안 할 거예요.'를 직접 써 보세요. going to를 gonna로 줄여도 정답이에요.",
+              "ko": "아무것도 안 할 거예요.",
+              "answer": "I'm not gonna do anything.",
+              "hint": "I'm not gonna do anything · 6단어",
+              "tts": "I'm not gonna do anything.",
+              "tip": "gonna는 going to의 줄임말. gonna 뒤에는 동사원형 do, anything은 한 단어예요.",
+              "accept": [
+                "I'm not going to do anything."
+              ]
+            },
+            {
+              "type": "shadow",
+              "en": "I'm not gonna do anything.",
+              "ko": "아무것도 안 할 거예요.",
+              "pron": "I'm not gonna는 '아임 낫 거너', anything은 '애니띵'."
+            },
+            {
+              "type": "listen",
+              "en": "I'm not gonna do anything.",
+              "ko": "아무것도 안 할 거예요.",
+              "options": [
+                "I'm not gonna do anything.",
+                "I'm not gonna doing anything.",
+                "I don't do anything.",
+                "I'm not going do anything."
+              ],
+              "answer": 0,
+              "explain": "gonna('거너')와 anything('애니띵')을 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'I'm not gonna do anything.'의 뜻은?",
+              "options": [
+                "아무것도 안 할 거예요.",
+                "뭔가 할 거예요.",
+                "아무것도 안 했어요.",
+                "아무것도 안 해요."
+              ],
+              "answer": 0,
+              "explain": "gonna = going to라서 앞으로의 계획이에요. not이 있으니 '아무것도 안 할 거예요'예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'일할 필요 없어요.'에 맞는 문장은?",
+              "options": [
+                "I don't have to work.",
+                "I don't have work.",
+                "I don't have to working.",
+                "I don't have working."
+              ],
+              "answer": 0,
+              "explain": "have to는 '~해야 한다', 그 부정 don't have to는 '~할 필요 없다'예요. 통화에서 말한 I don't have to work.가 정답이에요!"
+            },
+            {
+              "type": "choice",
+              "prompt": "'I don't have to work.'의 뜻은?",
+              "options": [
+                "일할 필요 없어요.",
+                "일하면 안 돼요.",
+                "일을 다 했어요.",
+                "일하러 가야 해요."
+              ],
+              "answer": 0,
+              "explain": "don't have to는 '~할 필요 없다'예요. '~하면 안 된다'는 mustn't예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I don't have ___ work.",
+              "ko": "일할 필요 없어요.",
+              "options": [
+                "to",
+                "for",
+                "a",
+                "the"
+              ],
+              "answer": 0,
+              "explain": "have to('~해야 한다')의 to가 꼭 필요해요. don't have to예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I don't have to ___.",
+              "ko": "일할 필요 없어요.",
+              "options": [
+                "work",
+                "working",
+                "worked",
+                "works"
+              ],
+              "answer": 0,
+              "explain": "have to 뒤에는 동사원형 work가 와요."
+            },
+            {
+              "type": "type",
+              "prompt": "'일할 필요 없어요.'를 직접 써 보세요.",
+              "ko": "일할 필요 없어요.",
+              "answer": "I don't have to work.",
+              "hint": "I don't have to work · 5단어",
+              "tts": "I don't have to work.",
+              "tip": "don't have to는 '돈트 해프 투'. to를 꼭 넣어요."
+            },
+            {
+              "type": "shadow",
+              "en": "I don't have to work.",
+              "ko": "일할 필요 없어요.",
+              "pron": "don't have to는 '돈트 해프 투', work는 '워크'."
+            },
+            {
+              "type": "listen",
+              "en": "I don't have to work.",
+              "ko": "일할 필요 없어요.",
+              "options": [
+                "I don't have to work.",
+                "I don't have work.",
+                "I don't have to working.",
+                "I don't have to walk."
+              ],
+              "answer": 0,
+              "explain": "have to('해프 투')와 work('워크')를 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'I don't have to work.'의 발음으로 가장 가까운 것은?",
+              "options": [
+                "'아이 돈트 해프 투 워크'",
+                "'아이 돈 해브 투 워크'",
+                "'아이 돈트 해브 투 웍'",
+                "'아이 노트 해프 투 워크'"
+              ],
+              "answer": 0,
+              "explain": "have to는 '해프 투', work는 '워크'예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "통화에서 \"I find flower.\"라고 하셨어요. '꽃 한 송이를 찾았어요.'라고 하려면?",
+              "options": [
+                "I found a flower.",
+                "I find flower.",
+                "I found flower.",
+                "I find a flower."
+              ],
+              "answer": 0,
+              "explain": "찾은 건 지난 일이라 과거형 found예요. 한 송이를 처음 말하니 a flower예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'꽃 한 송이를 찾았어요.'에 맞는 문장은?",
+              "options": [
+                "I found a flower.",
+                "I found a flowers.",
+                "I founded a flower.",
+                "I found an flower."
+              ],
+              "answer": 0,
+              "explain": "find의 과거는 found(ed 없음)예요. flower는 자음 소리로 시작해 a flower예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I ___ a flower.",
+              "ko": "꽃 한 송이를 찾았어요.",
+              "options": [
+                "found",
+                "find",
+                "founded",
+                "finding"
+              ],
+              "answer": 0,
+              "explain": "find('찾다')의 과거는 found예요. founded는 '설립했다'예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I found ___ flower.",
+              "ko": "꽃 한 송이를 찾았어요.",
+              "options": [
+                "a",
+                "an",
+                "the",
+                "some"
+              ],
+              "answer": 0,
+              "explain": "flower는 자음 소리로 시작해 a를 써요. an은 모음 소리 앞에만 와요."
+            },
+            {
+              "type": "type",
+              "prompt": "'꽃 한 송이를 찾았어요.'를 직접 써 보세요.",
+              "ko": "꽃 한 송이를 찾았어요.",
+              "answer": "I found a flower.",
+              "hint": "I found a flower · 4단어",
+              "tts": "I found a flower.",
+              "tip": "found는 '파운드', a flower는 '어 플라워'."
+            },
+            {
+              "type": "shadow",
+              "en": "I found a flower.",
+              "ko": "꽃 한 송이를 찾았어요.",
+              "pron": "found는 '파운드', a flower는 '어 플라워'."
+            },
+            {
+              "type": "listen",
+              "en": "I found a flower.",
+              "ko": "꽃 한 송이를 찾았어요.",
+              "options": [
+                "I found a flower.",
+                "I find a flower.",
+                "I found flower.",
+                "I found a flowers."
+              ],
+              "answer": 0,
+              "explain": "found('파운드')와 a flower('어 플라워')를 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "통화에서 꽃 색을 물었을 때 \"It was green.\"이라고 답하셨어요. '초록색이었어요.'에 맞는 문장은?",
+              "options": [
+                "It was green.",
+                "It is green.",
+                "It was a green.",
+                "It were green."
+              ],
+              "answer": 0,
+              "explain": "지난 일이라 과거 was예요. It was green. = 초록색이었어요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'flower'의 발음으로 가장 가까운 것은?",
+              "options": [
+                "'플라워'",
+                "'플라우어'",
+                "'플로어'",
+                "'플라루'"
+              ],
+              "answer": 0,
+              "explain": "flower는 '플라워'예요. floor('플로어')와 다르게 r 소리를 살려요."
+            },
+            {
+              "type": "choice",
+              "prompt": "일본어로 '좋은 아침이에요(정중하게)'는?",
+              "options": [
+                "Ohayō gozaimasu. (おはようございます)",
+                "Konnichiwa. (こんにちは)",
+                "Arigatou. (ありがとう)",
+                "Sumimasen. (すみません)"
+              ],
+              "answer": 0,
+              "explain": "おはようございます(오하요오 고자이마스)는 '좋은 아침이에요'의 정중한 인사예요. こんにちは는 낮 인사, ありがとう는 고마워요, すみません은 실례합니다예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'Ohayō gozaimasu.'의 뜻은?",
+              "options": [
+                "좋은 아침이에요",
+                "좋은 밤이에요",
+                "고마워요",
+                "안녕히 계세요"
+              ],
+              "answer": 0,
+              "explain": "おはようございます는 아침 인사 '좋은 아침이에요'예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'こんにちは'의 뜻은?",
+              "options": [
+                "안녕하세요 (낮 인사)",
+                "좋은 아침",
+                "고마워요",
+                "미안해요"
+              ],
+              "answer": 0,
+              "explain": "こんにちは(곤니치와)는 낮에 쓰는 '안녕하세요'예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "___ gozaimasu.",
+              "ko": "일본어로 '좋은 아침이에요' (おはようございます).",
+              "options": [
+                "Ohayō",
+                "Konnichiwa",
+                "Arigatou",
+                "Sumimasen"
+              ],
+              "answer": 0,
+              "explain": "おはようございます = Ohayō gozaimasu.예요."
+            },
+            {
+              "type": "shadow",
+              "en": "Ohayō gozaimasu.",
+              "ko": "일본어로 '좋은 아침이에요' (おはようございます).",
+              "pron": "일본어 '오하요오 고자이마스'. おはようございます."
+            },
+            {
+              "type": "listen",
+              "en": "Ohayō gozaimasu.",
+              "ko": "일본어로 '좋은 아침이에요' (おはようございます).",
+              "options": [
+                "Ohayō gozaimasu.",
+                "Konnichiwa.",
+                "Arigatou.",
+                "Sumimasen."
+              ],
+              "answer": 0,
+              "explain": "오하요오 고자이마스를 잘 들어 보세요."
+            },
+            {
+              "type": "type",
+              "prompt": "일본어로 '좋은 아침이에요'를 로마자로 직접 써 보세요.",
+              "ko": "좋은 아침이에요. (일본어 おはようございます)",
+              "answer": "Ohayō gozaimasu.",
+              "hint": "Ohayō gozaimasu · 2단어",
+              "tts": "Ohayō gozaimasu.",
+              "tip": "お하요오 고자이마스. Ohayō는 길게 '오하요오', 뒤에 gozaimasu를 붙여요.",
+              "accept": [
+                "Ohayo gozaimasu.",
+                "Ohayou gozaimasu."
+              ]
+            },
+            {
+              "type": "assemble",
+              "en": "I think I can hear you.",
+              "ko": "들리는 것 같아요.",
+              "tip": "I · think · I · can · hear · you 순서예요. can 뒤에는 동사원형 hear예요.",
+              "pron": "hear는 '히어', heal('힐')이 아니에요."
+            },
+            {
+              "type": "assemble",
+              "en": "I'm not gonna do anything.",
+              "ko": "아무것도 안 할 거예요.",
+              "tip": "I'm · not · gonna · do · anything 순서예요. gonna 뒤에는 동사원형 do예요.",
+              "pron": "I'm not gonna는 '아임 낫 거너'로 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'lunch' 앞에 a를 쓰지 않는 식사 표현 묶음은?",
+              "options": [
+                "breakfast, lunch, dinner",
+                "breakfast, lunch, snack",
+                "lunch, dinner, coffee",
+                "breakfast, dinner, water"
+              ],
+              "answer": 0,
+              "explain": "세 끼 식사 이름 breakfast·lunch·dinner에는 a를 붙이지 않아요."
+            },
+            {
+              "type": "choice",
+              "prompt": "다음 중 '~할 필요 없어요'의 뜻인 문장은?",
+              "options": [
+                "I don't have to work.",
+                "I don't have work.",
+                "I have to work.",
+                "I don't work."
+              ],
+              "answer": 0,
+              "explain": "don't have to + 동사원형 = '~할 필요 없어요'예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'대만 음식'을 바르게 말한 것은?",
+              "options": [
+                "Taiwanese food",
+                "Taiwan food",
+                "Taiwanish food",
+                "Taiwan's foods"
+              ],
+              "answer": 0,
+              "explain": "Taiwan(나라) → Taiwanese(대만의). Korea → Korean처럼 나라 이름이 형용사로 바뀌어요."
+            },
+            {
+              "type": "choice",
+              "prompt": "다음 중 과거형이 바르게 쓰인 문장은?",
+              "options": [
+                "I found a flower.",
+                "I find a flower yesterday.",
+                "I founded a flower.",
+                "I founds a flower."
+              ],
+              "answer": 0,
+              "explain": "find의 과거는 found예요. founded는 '설립했다'예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'아무것도 안 할 거예요.'를 gonna로 줄여 쓴 문장은?",
+              "options": [
+                "I'm not gonna do anything.",
+                "I'm not gonna doing anything.",
+                "I'm not gonna to do anything.",
+                "I don't gonna do anything."
+              ],
+              "answer": 0,
+              "explain": "gonna = going to예요. gonna 뒤에는 동사원형 do가 와요."
             }
           ]
         },
