@@ -9191,8 +9191,8 @@
     {
       id: 'ai-1225',
       date: '2026-12-25',
-      title: "12월 25일 · a dog I rescued·prefer sad movies·gloomy music",
-      subtitle: "I rescued a dog. · I'm going to meet Boksoon, a dog I rescued. · Do you want to meditate today, or rest? · I didn't understand that sentence. · I didn't do anything yesterday. · I had breakfast. · I always have apples, bread, peanut butter, and coffee. · I like snow, and my dog likes it too. · Por favor. · I watched two episodes so far. · I prefer sad movies. · Sad movies make me cry. · What is the movie about? · When I feel happy, I listen to gloomy music. · I don't remember the title. · I like a peaceful place. · Can you use easier sentences? · But I did so badly, right? · Sumimasen.",
+      title: "12월 25일 · a dog I rescued·prefer sad movies·what you recommended",
+      subtitle: "I rescued a dog. · I'm going to meet Boksoon, a dog I rescued. · Do you want to meditate today, or rest? · I didn't understand that sentence. · I didn't do anything yesterday. · I had breakfast. · I always have apples, bread, peanut butter, and coffee. · I like snow, and my dog likes it too. · Por favor. · I watched two episodes so far. · I prefer sad movies. · Sad movies make me cry. · What is the movie about? · When I feel happy, I listen to gloomy music. · I don't remember the title. · I like a peaceful place. · Can you use easier sentences? · But I did so badly, right? · Sumimasen. · I know what I like. · So-so. · I had what you recommended. · I ate what you recommended. · I ordered what you recommended. · I got it right! · I was right! · I guessed right!",
       emoji: '🎄',
       color: 'green',
       custom: true,
@@ -9941,6 +9941,795 @@
               explain: "《첨밀밀》의 영어 제목은 Comrades: Almost a Love Story예요. Almost a love story는 '거의 사랑 이야기지만 꼭 그렇지는 않은'이라는 뜻이에요.",
             },
           ],
+        },
+        {
+          "id": "ai-1225-l3",
+          "title": "🍜 what you recommended · I got it right",
+          "emoji": "🍜",
+          "intro": "12월 25일 점심 영어 채팅에서 나눈 표현을 모았어요. 점심에 간 식당 이야기를 하며 I know what I like.('난 내가 뭘 좋아하는지 알아')라고 하시고, 맛은 So-so.('그저 그래')라고 답하셨어요. 채팅에서 i had what you recommand라고 쓰셔서 철자는 c 하나·m 두 개인 recommend, '네가 추천해 준'은 과거형 recommended로 다듬었어요. I had what you recommended. / I ate what you recommended. / I ordered what you recommended. 모두 돼요. 핵심은 what you + 과거동사! what you made(네가 만든 것)·what you bought(네가 산 것)·what you said(네가 말한 것)처럼 내 말을 끼워 넣어 보세요. '내가 맞췄네'는 I got it right!('내가 답을 맞혔어'), I was right!('내 생각이 맞았어'), I guessed right!('내 짐작이 맞았어')예요. 오늘도 채팅으로 영어를 정말 잘하셨어요!",
+          "phrases": [
+            {
+              "en": "I know what I like.",
+              "ko": "난 내가 뭘 좋아하는지 알아.",
+              "pron": "I know what I like는 '아이 노 와릿 아이 라잇'처럼 what I를 붙여요. like는 '라잇'."
+            },
+            {
+              "en": "So-so.",
+              "ko": "그저 그래. / 보통이야.",
+              "pron": "So-so는 '소-소'. 첫 소를 살짝 길게 두 번 말해요."
+            },
+            {
+              "en": "I had what you recommended.",
+              "ko": "네가 추천해 준 걸 먹었어.",
+              "pron": "recommended는 '레커멘디드'로 끝에 -디드가 붙어요. what you는 '와츄'처럼 붙여요."
+            },
+            {
+              "en": "I ate what you recommended.",
+              "ko": "네가 추천해 준 걸 먹었어.",
+              "pron": "ate는 '에이트'(먹었다). recommended는 '레커멘디드'."
+            },
+            {
+              "en": "I ordered what you recommended.",
+              "ko": "네가 추천해 준 걸 시켰어.",
+              "pron": "ordered는 '오더드'(주문했다). recommended는 '레커멘디드'."
+            },
+            {
+              "en": "what you made",
+              "ko": "네가 만든 것",
+              "pron": "what you는 '와츄', made는 '메이드'."
+            },
+            {
+              "en": "what you bought",
+              "ko": "네가 산 것",
+              "pron": "what you는 '와츄', bought는 '보트'(buy의 과거)."
+            },
+            {
+              "en": "what you said",
+              "ko": "네가 말한 것",
+              "pron": "what you는 '와츄', said는 '세드'(say의 과거)."
+            },
+            {
+              "en": "I got it right!",
+              "ko": "내가 맞췄어!",
+              "pron": "got it은 '가릿'처럼 붙여요. I got it right는 '아이 가릿 라이트'."
+            },
+            {
+              "en": "I was right!",
+              "ko": "내 생각이 맞았어!",
+              "pron": "was right는 '워즈 라이트'로 붙여요. right는 '라이트'."
+            },
+            {
+              "en": "I guessed right!",
+              "ko": "내 예상이 맞았어!",
+              "pron": "guessed는 '게스트', right는 '라이트'. guessed right는 '게스트 라이트'."
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "prompt": "채팅에서 \"i know what i like\"라고 쓰셨어요. 뜻은?",
+              "options": [
+                "난 내가 뭘 좋아하는지 알아.",
+                "난 네가 뭘 좋아하는지 알아.",
+                "난 내가 뭘 좋아할지 모르겠어.",
+                "난 내가 뭘 싫어하는지 알아."
+              ],
+              "answer": 0,
+              "explain": "I know what I like.는 '난 내가 뭘 좋아하는지 알아'예요. what I like = 내가 좋아하는 것."
+            },
+            {
+              "type": "choice",
+              "prompt": "문장 'I know what I like.'에서 what I like의 뜻은?",
+              "options": [
+                "내가 좋아하는 것",
+                "내가 만든 것",
+                "내가 말한 것",
+                "내가 산 것"
+              ],
+              "answer": 0,
+              "explain": "what I like는 '내가 좋아하는 것'이에요. what 뒤에는 평서문 순서(주어 I + 동사 like)가 와요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I know ___ I like.",
+              "ko": "난 내가 뭘 좋아하는지 알아.",
+              "options": [
+                "what",
+                "that",
+                "who",
+                "which"
+              ],
+              "answer": 0,
+              "explain": "what I like가 '내가 좋아하는 것'이라는 덩어리예요. that I like라고 하면 '내가 좋아한다는 것'이라 어색해요."
+            },
+            {
+              "type": "type",
+              "prompt": "'난 내가 뭘 좋아하는지 알아.'를 직접 써 보세요.",
+              "ko": "난 내가 뭘 좋아하는지 알아.",
+              "answer": "I know what I like.",
+              "hint": "I know what I like · 5단어",
+              "tts": "I know what I like.",
+              "tip": "what I like는 '와릿 아이 라잇'처럼 붙여요. what 뒤는 주어+동사 순서예요."
+            },
+            {
+              "type": "shadow",
+              "en": "I know what I like.",
+              "ko": "난 내가 뭘 좋아하는지 알아.",
+              "pron": "I know what I like는 '아이 노 와릿 아이 라잇'처럼 what I를 붙여요."
+            },
+            {
+              "type": "listen",
+              "en": "I know what I like.",
+              "ko": "난 내가 뭘 좋아하는지 알아.",
+              "options": [
+                "I know what I like.",
+                "I know what you like.",
+                "I know that I like.",
+                "I know what I likes."
+              ],
+              "answer": 0,
+              "explain": "what I like('와릿 아이 라잇')를 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "채팅에서 'so so'라고 답하셨어요. '그저 그래, 보통이야'를 영어로 바르게 쓴 것은?",
+              "options": [
+                "So-so.",
+                "So so so.",
+                "So good.",
+                "So much."
+              ],
+              "answer": 0,
+              "explain": "So-so.는 '그저 그래, 보통이야'예요. 보통은 hyphen을 넣어 So-so.라고 써요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'So-so.'의 뜻으로 알맞은 것은?",
+              "options": [
+                "그저 그래, 보통이야",
+                "아주 좋아",
+                "안 먹었어",
+                "배고파"
+              ],
+              "answer": 0,
+              "explain": "So-so.는 음식이나 기분이 '그저 그래'일 때 쓰는 말이에요."
+            },
+            {
+              "type": "type",
+              "prompt": "'그저 그래, 보통이야.'를 직접 써 보세요. hyphen을 넣어요.",
+              "ko": "그저 그래. / 보통이야.",
+              "answer": "So-so.",
+              "hint": "So-so · hyphen 넣기 · 6글자",
+              "tts": "So-so.",
+              "tip": "S-o-s-o 말고 So-so.처럼 사이에 hyphen(-)을 넣어요.",
+              "accept": [
+                "So so."
+              ]
+            },
+            {
+              "type": "shadow",
+              "en": "So-so.",
+              "ko": "그저 그래. / 보통이야.",
+              "pron": "So-so는 '소-소'. 첫 소를 살짝 길게 두 번 말해요."
+            },
+            {
+              "type": "listen",
+              "en": "So-so.",
+              "ko": "그저 그래. / 보통이야.",
+              "options": [
+                "So-so.",
+                "So good.",
+                "So slow.",
+                "So-so-so."
+              ],
+              "answer": 0,
+              "explain": "소-소 두 번을 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "채팅에서 \"i had what you recommand\"라고 쓰셨어요. 바르게 고친 문장은?",
+              "options": [
+                "I had what you recommended.",
+                "I had what you recommand.",
+                "I had what you recommend.",
+                "I had what you recommending."
+              ],
+              "answer": 0,
+              "explain": "recommend 철자는 c 하나, m 두 개! 게다가 '네가 추천해 준'은 이미 한 일이라 과거형 recommended예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "recommend의 철자로 맞는 것은?",
+              "options": [
+                "recommend",
+                "recommand",
+                "recomend",
+                "reccommend"
+              ],
+              "answer": 0,
+              "explain": "re-com-mend! c 하나, m 두 개예요. 끝은 -mend('멘드')예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "recommend를 세 덩어리로 바르게 나눈 것은?",
+              "options": [
+                "re-com-mend",
+                "re-com-end",
+                "re-comm-end",
+                "re-co-mend"
+              ],
+              "answer": 0,
+              "explain": "re-com-mend! c가 하나, m이 두 개예요. '레커멘드'로 읽어요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I had what you ___.",
+              "ko": "네가 추천해 준 걸 먹었어.",
+              "options": [
+                "recommended",
+                "recommend",
+                "recommending",
+                "recommand"
+              ],
+              "answer": 0,
+              "explain": "'네가 추천해 준'은 과거 일이라 과거형 recommended예요. recommend에 -ed를 붙여요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I had ___ you recommended.",
+              "ko": "네가 추천해 준 걸 먹었어.",
+              "options": [
+                "what",
+                "that",
+                "who",
+                "which"
+              ],
+              "answer": 0,
+              "explain": "'네가 추천해 준 것'은 what you recommended예요. what이 '것' 역할을 해요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'recommended'의 발음으로 가장 가까운 것은?",
+              "options": [
+                "'레커멘디드'",
+                "'레커맨드'",
+                "'리코멘디드'",
+                "'레커멘디'"
+              ],
+              "answer": 0,
+              "explain": "recommended는 '레커멘디드'예요. -ed가 '디드'로 한 음절 더 붙어요."
+            },
+            {
+              "type": "type",
+              "prompt": "'네가 추천해 준 걸 먹었어.'를 직접 써 보세요. recommended 철자에 주의해요.",
+              "ko": "네가 추천해 준 걸 먹었어.",
+              "answer": "I had what you recommended.",
+              "hint": "I had what you recommended · 6단어",
+              "tts": "I had what you recommended.",
+              "tip": "r-e-c-o-m-m-e-n-d-e-d. c 하나, m 두 개! 과거형이니 끝에 -ed를 꼭 붙여요."
+            },
+            {
+              "type": "shadow",
+              "en": "I had what you recommended.",
+              "ko": "네가 추천해 준 걸 먹었어.",
+              "pron": "recommended는 '레커멘디드'로 끝에 -디드가 붙어요. what you는 '와츄'처럼 붙여요."
+            },
+            {
+              "type": "listen",
+              "en": "I had what you recommended.",
+              "ko": "네가 추천해 준 걸 먹었어.",
+              "options": [
+                "I had what you recommended.",
+                "I had what you recommend.",
+                "I have what you recommended.",
+                "I had what you recommand."
+              ],
+              "answer": 0,
+              "explain": "recommended('레커멘디드') 끝의 -디드를 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'먹었어'를 had 대신 쓴 자연스러운 문장은?",
+              "options": [
+                "I ate what you recommended.",
+                "I eat what you recommended.",
+                "I ate what you recommend.",
+                "I eated what you recommended."
+              ],
+              "answer": 0,
+              "explain": "eat의 과거형은 ate('에이트')예요. eated가 아니에요!"
+            },
+            {
+              "type": "blank",
+              "sentence": "I ___ what you recommended.",
+              "ko": "네가 추천해 준 걸 먹었어.",
+              "options": [
+                "ate",
+                "eat",
+                "eated",
+                "eating"
+              ],
+              "answer": 0,
+              "explain": "먹은 과거 일이라 eat의 과거형 ate를 써요."
+            },
+            {
+              "type": "type",
+              "prompt": "'네가 추천해 준 걸 먹었어.'를 ate를 써서 직접 써 보세요.",
+              "ko": "네가 추천해 준 걸 먹었어.",
+              "answer": "I ate what you recommended.",
+              "hint": "I ate what you recommended · 6단어",
+              "tts": "I ate what you recommended.",
+              "tip": "a-t-e. eat의 과거형은 ate('에이트')예요. recommended의 c 하나·m 두 개도 기억해요."
+            },
+            {
+              "type": "shadow",
+              "en": "I ate what you recommended.",
+              "ko": "네가 추천해 준 걸 먹었어.",
+              "pron": "ate는 '에이트'(먹었다). recommended는 '레커멘디드'."
+            },
+            {
+              "type": "listen",
+              "en": "I ate what you recommended.",
+              "ko": "네가 추천해 준 걸 먹었어.",
+              "options": [
+                "I ate what you recommended.",
+                "I ate what you recommend.",
+                "I eat what you recommended.",
+                "I ate what you made."
+              ],
+              "answer": 0,
+              "explain": "ate('에이트')와 recommended('레커멘디드')를 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'네가 추천해 준 걸 시켰어'에 맞는 문장은?",
+              "options": [
+                "I ordered what you recommended.",
+                "I ordered what you recommend.",
+                "I order what you recommended.",
+                "I ordering what you recommended."
+              ],
+              "answer": 0,
+              "explain": "주문한 과거 일이라 order의 과거형 ordered('오더드')를 써요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'주문하다'의 과거형은?",
+              "options": [
+                "ordered",
+                "order",
+                "orderd",
+                "ordering"
+              ],
+              "answer": 0,
+              "explain": "order + ed = ordered('오더드')예요."
+            },
+            {
+              "type": "type",
+              "prompt": "'네가 추천해 준 걸 시켰어.'를 직접 써 보세요.",
+              "ko": "네가 추천해 준 걸 시켰어.",
+              "answer": "I ordered what you recommended.",
+              "hint": "I ordered what you recommended · 6단어",
+              "tts": "I ordered what you recommended.",
+              "tip": "o-r-d-e-r-e-d. order에 -ed를 붙여 ordered예요."
+            },
+            {
+              "type": "shadow",
+              "en": "I ordered what you recommended.",
+              "ko": "네가 추천해 준 걸 시켰어.",
+              "pron": "ordered는 '오더드'(주문했다). recommended는 '레커멘디드'."
+            },
+            {
+              "type": "listen",
+              "en": "I ordered what you recommended.",
+              "ko": "네가 추천해 준 걸 시켰어.",
+              "options": [
+                "I ordered what you recommended.",
+                "I ordered what you recommend.",
+                "I order what you recommended.",
+                "I ordered what you bought."
+              ],
+              "answer": 0,
+              "explain": "ordered('오더드')와 recommended('레커멘디드')를 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'네가 만든 것'을 영어로?",
+              "options": [
+                "what you made",
+                "what you make",
+                "what you making",
+                "what you made it"
+              ],
+              "answer": 0,
+              "explain": "what you + 과거동사! make의 과거형 made('메이드')를 써요. what you made = 네가 만든 것."
+            },
+            {
+              "type": "blank",
+              "sentence": "I ate what you ___.",
+              "ko": "나는 네가 만든 걸 먹었어.",
+              "options": [
+                "made",
+                "make",
+                "making",
+                "maked"
+              ],
+              "answer": 0,
+              "explain": "make의 과거형은 made예요. maked가 아니에요!"
+            },
+            {
+              "type": "type",
+              "prompt": "'네가 만든 것'을 직접 써 보세요. what you를 먼저 써요.",
+              "ko": "네가 만든 것",
+              "answer": "what you made",
+              "hint": "what you made · 3단어",
+              "tts": "what you made",
+              "tip": "m-a-d-e. make의 과거형은 made('메이드')예요."
+            },
+            {
+              "type": "shadow",
+              "en": "what you made",
+              "ko": "네가 만든 것",
+              "pron": "what you는 '와츄', made는 '메이드'."
+            },
+            {
+              "type": "listen",
+              "en": "what you made",
+              "ko": "네가 만든 것",
+              "options": [
+                "what you made",
+                "what you make",
+                "what you said",
+                "what you bought"
+              ],
+              "answer": 0,
+              "explain": "made('메이드')를 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'네가 산 것'에 맞는 말은?",
+              "options": [
+                "what you bought",
+                "what you buyed",
+                "what you buy",
+                "what you brought"
+              ],
+              "answer": 0,
+              "explain": "buy의 과거형은 bought('보트')예요. buyed가 아니에요! brought는 bring(가져오다)의 과거예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I ate what you ___.",
+              "ko": "나는 네가 산 걸 먹었어.",
+              "options": [
+                "bought",
+                "buy",
+                "buyed",
+                "brought"
+              ],
+              "answer": 0,
+              "explain": "buy의 과거형은 bought('보트')예요."
+            },
+            {
+              "type": "type",
+              "prompt": "'네가 산 것'을 직접 써 보세요.",
+              "ko": "네가 산 것",
+              "answer": "what you bought",
+              "hint": "what you bought · 3단어",
+              "tts": "what you bought",
+              "tip": "b-o-u-g-h-t. buy의 과거형은 bought('보트')예요. gh는 소리 나지 않아요."
+            },
+            {
+              "type": "shadow",
+              "en": "what you bought",
+              "ko": "네가 산 것",
+              "pron": "bought는 '보트'. buy의 과거형이에요."
+            },
+            {
+              "type": "listen",
+              "en": "what you bought",
+              "ko": "네가 산 것",
+              "options": [
+                "what you bought",
+                "what you buy",
+                "what you brought",
+                "what you buyed"
+              ],
+              "answer": 0,
+              "explain": "bought('보트')와 brought('브로트')를 구별해서 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'네가 말한 것'에 맞는 말은?",
+              "options": [
+                "what you said",
+                "what you say",
+                "what you sayed",
+                "what you says"
+              ],
+              "answer": 0,
+              "explain": "say의 과거형은 said('세드')예요. sayed가 아니에요!"
+            },
+            {
+              "type": "blank",
+              "sentence": "I did what you ___.",
+              "ko": "나는 네가 말한 대로 했어.",
+              "options": [
+                "said",
+                "say",
+                "sayed",
+                "saying"
+              ],
+              "answer": 0,
+              "explain": "say의 과거형 said를 써요. '네가 말한 대로'는 what you said예요."
+            },
+            {
+              "type": "type",
+              "prompt": "'네가 말한 것'을 직접 써 보세요.",
+              "ko": "네가 말한 것",
+              "answer": "what you said",
+              "hint": "what you said · 3단어",
+              "tts": "what you said",
+              "tip": "s-a-i-d. say의 과거형은 said('세드')예요."
+            },
+            {
+              "type": "shadow",
+              "en": "what you said",
+              "ko": "네가 말한 것",
+              "pron": "said는 '세드'. say의 과거형이에요."
+            },
+            {
+              "type": "listen",
+              "en": "what you said",
+              "ko": "네가 말한 것",
+              "options": [
+                "what you said",
+                "what you say",
+                "what you sayed",
+                "what you says"
+              ],
+              "answer": 0,
+              "explain": "said('세드')를 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "채팅에서 '내가 맞췄네'라고 물으셨어요. 가장 자연스러운 문장은?",
+              "options": [
+                "I got it right!",
+                "I get it right!",
+                "I got right it!",
+                "I got it light!"
+              ],
+              "answer": 0,
+              "explain": "get의 과거는 got. '내가 맞췄어!'는 I got it right!예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "친구랑 내기해서 내 생각이 맞았을 때 '내 말이 맞았지!'에 가장 자연스러운 말은?",
+              "options": [
+                "I was right!",
+                "I got it right!",
+                "I guessed right!",
+                "I was right it!"
+              ],
+              "answer": 0,
+              "explain": "내 생각·말이 맞았을 때는 be동사 과거형 was를 써서 I was right!예요. 답·문제를 맞혔을 때는 I got it right!, 짐작이 맞았을 때는 I guessed right!예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I ___ it right!",
+              "ko": "내가 맞췄어!",
+              "options": [
+                "got",
+                "get",
+                "getted",
+                "getting"
+              ],
+              "answer": 0,
+              "explain": "get의 과거형은 got이에요. getted가 아니에요!"
+            },
+            {
+              "type": "type",
+              "prompt": "'내가 맞췄어!'를 직접 써 보세요.",
+              "ko": "내가 맞췄어!",
+              "answer": "I got it right!",
+              "hint": "I got it right · 4단어",
+              "tts": "I got it right!",
+              "tip": "g-o-t. get의 과거형은 got('갓')이에요. got it은 '가릿'처럼 붙여요."
+            },
+            {
+              "type": "shadow",
+              "en": "I got it right!",
+              "ko": "내가 맞췄어!",
+              "pron": "got it은 '가릿'처럼 붙여요. I got it right는 '아이 가릿 라이트'."
+            },
+            {
+              "type": "listen",
+              "en": "I got it right!",
+              "ko": "내가 맞췄어!",
+              "options": [
+                "I got it right!",
+                "I got it light!",
+                "I get it right!",
+                "I got it left!"
+              ],
+              "answer": 0,
+              "explain": "right('라이트')의 r 소리를 잘 들어 보세요. light는 첫소리가 l이에요."
+            },
+            {
+              "type": "assemble",
+              "ko": "내가 맞췄어!",
+              "en": "I got it right!",
+              "tip": "I · got · it · right 순서로 써요. get의 과거는 got이에요.",
+              "pron": "got it은 '가릿'처럼 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'내 생각이 맞았어!'에 맞는 문장은?",
+              "options": [
+                "I was right!",
+                "I was rightly!",
+                "I did right!",
+                "I am right it!"
+              ],
+              "answer": 0,
+              "explain": "지난 일을 말하니 be동사 과거형 was를 써요. I was right! = 내 생각(말)이 맞았어!"
+            },
+            {
+              "type": "choice",
+              "prompt": "찍어서 맞혔을 때 '내 예상이 맞았어!'에 맞는 문장은?",
+              "options": [
+                "I guessed right!",
+                "I guessed rightly!",
+                "I guess right it!",
+                "I was guessed right!"
+              ],
+              "answer": 0,
+              "explain": "guess는 '짐작하다', 과거형은 guessed('게스트')예요. I guessed right! = 내 예상이 맞았어!"
+            },
+            {
+              "type": "blank",
+              "sentence": "I ___ right!",
+              "ko": "내 생각이 맞았어!",
+              "options": [
+                "was",
+                "were",
+                "did",
+                "am"
+              ],
+              "answer": 0,
+              "explain": "주어 I는 be동사 과거형 was를 써요. I was right!"
+            },
+            {
+              "type": "type",
+              "prompt": "'내 생각이 맞았어!'를 직접 써 보세요.",
+              "ko": "내 생각이 맞았어!",
+              "answer": "I was right!",
+              "hint": "I was right · 3단어",
+              "tts": "I was right!",
+              "tip": "w-a-s. I 다음에는 was예요. right는 '라이트'."
+            },
+            {
+              "type": "shadow",
+              "en": "I was right!",
+              "ko": "내 생각이 맞았어!",
+              "pron": "was right는 '워즈 라이트'로 붙여요. right는 '라이트'."
+            },
+            {
+              "type": "listen",
+              "en": "I was right!",
+              "ko": "내 생각이 맞았어!",
+              "options": [
+                "I was right!",
+                "I was light!",
+                "I were right!",
+                "I was write!"
+              ],
+              "answer": 0,
+              "explain": "was('워즈')와 right('라이트')를 잘 들어 보세요. write도 '라이트'처럼 들려요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'guessed'의 발음으로 가장 가까운 것은?",
+              "options": [
+                "'게스트'",
+                "'게스드'",
+                "'기스트'",
+                "'구에스트'"
+              ],
+              "answer": 0,
+              "explain": "guess는 '게스', 과거형 guessed는 '게스트'예요. -ed가 '트' 소리로 나요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I ___ right!",
+              "ko": "내 예상이 맞았어!",
+              "options": [
+                "guessed",
+                "guess",
+                "guested",
+                "guessing"
+              ],
+              "answer": 0,
+              "explain": "짐작이 맞은 과거 일이라 guess의 과거형 guessed를 써요."
+            },
+            {
+              "type": "type",
+              "prompt": "'내 예상이 맞았어!'를 직접 써 보세요.",
+              "ko": "내 예상이 맞았어!",
+              "answer": "I guessed right!",
+              "hint": "I guessed right · 3단어",
+              "tts": "I guessed right!",
+              "tip": "g-u-e-s-s-e-d. guessed는 '게스트'로 읽어요."
+            },
+            {
+              "type": "shadow",
+              "en": "I guessed right!",
+              "ko": "내 예상이 맞았어!",
+              "pron": "guessed는 '게스트', right는 '라이트'. guessed right는 '게스트 라이트'."
+            },
+            {
+              "type": "listen",
+              "en": "I guessed right!",
+              "ko": "내 예상이 맞았어!",
+              "options": [
+                "I guessed right!",
+                "I guess right!",
+                "I guessed light!",
+                "I guested right!"
+              ],
+              "answer": 0,
+              "explain": "guessed('게스트') 끝의 -ed 소리를 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "`what you + 과거동사` 틀로 '네가 말한 것'은?",
+              "options": [
+                "what you said",
+                "what you say",
+                "what you saying",
+                "what you said it"
+              ],
+              "answer": 0,
+              "explain": "what you 뒤에는 과거동사가 와요. say의 과거 said → what you said."
+            },
+            {
+              "type": "choice",
+              "prompt": "다음 중 '네가 산 것'을 뜻하는 것은?",
+              "options": [
+                "what you bought",
+                "what you buy",
+                "what you brought",
+                "what you buying"
+              ],
+              "answer": 0,
+              "explain": "buy의 과거형 bought → what you bought. brought는 bring(가져오다)의 과거예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "`what you ___` 뒤에 오는 동사는 어떤 형태일까요?",
+              "options": [
+                "과거동사 (네가 한 일)",
+                "항상 현재형",
+                "항상 -ing",
+                "항상 동사원형"
+              ],
+              "answer": 0,
+              "explain": "'네가 ~한 것'은 이미 한 일이라 과거동사가 와요: what you recommended / made / bought / said."
+            },
+            {
+              "type": "choice",
+              "prompt": "'내가 맞췄어'와 뜻이 다른 표현은?",
+              "options": [
+                "I got it left!",
+                "I got it right!",
+                "I was right!",
+                "I guessed right!"
+              ],
+              "answer": 0,
+              "explain": "'내가 맞췄어'는 I got it right!이고, I was right!(내 생각이 맞았어), I guessed right!(내 예상이 맞았어)도 비슷한 가족이에요. left는 '왼쪽'이라 뜻이 달라요."
+            }
+          ]
         },
       ],
     },
