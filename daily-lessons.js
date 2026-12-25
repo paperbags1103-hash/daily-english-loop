@@ -9191,8 +9191,8 @@
     {
       id: 'ai-1225',
       date: '2026-12-25',
-      title: "12월 25일 · a dog I rescued·prefer sad movies·what you recommended",
-      subtitle: "I rescued a dog. · I'm going to meet Boksoon, a dog I rescued. · Do you want to meditate today, or rest? · I didn't understand that sentence. · I didn't do anything yesterday. · I had breakfast. · I always have apples, bread, peanut butter, and coffee. · I like snow, and my dog likes it too. · Por favor. · I watched two episodes so far. · I prefer sad movies. · Sad movies make me cry. · What is the movie about? · When I feel happy, I listen to gloomy music. · I don't remember the title. · I like a peaceful place. · Can you use easier sentences? · But I did so badly, right? · Sumimasen. · I know what I like. · So-so. · I had what you recommended. · I ate what you recommended. · I ordered what you recommended. · I got it right! · I was right! · I guessed right!",
+      title: "12월 25일 · a dog I rescued·prefer sad movies·what you recommended·I had to vacuum·Buenas noches",
+      subtitle: "I rescued a dog. · I'm going to meet Boksoon, a dog I rescued. · Do you want to meditate today, or rest? · I didn't understand that sentence. · I didn't do anything yesterday. · I had breakfast. · I always have apples, bread, peanut butter, and coffee. · I like snow, and my dog likes it too. · Por favor. · I watched two episodes so far. · I prefer sad movies. · Sad movies make me cry. · What is the movie about? · When I feel happy, I listen to gloomy music. · I don't remember the title. · I like a peaceful place. · Can you use easier sentences? · But I did so badly, right? · Sumimasen. · I know what I like. · So-so. · I had what you recommended. · I ate what you recommended. · I ordered what you recommended. · I got it right! · I was right! · I guessed right! · Sorry, I didn't hear that. · Slowly, please. · I found a cat on the street. · I didn't clean my room yesterday. · I had to vacuum. · I liked what you said. · I drank coffee. · I prefer peaceful places. · Two or three cups so far. · Buenas noches.",
       emoji: '🎄',
       color: 'green',
       custom: true,
@@ -10728,6 +10728,946 @@
               ],
               "answer": 0,
               "explain": "'내가 맞췄어'는 I got it right!이고, I was right!(내 생각이 맞았어), I guessed right!(내 예상이 맞았어)도 비슷한 가족이에요. left는 '왼쪽'이라 뜻이 달라요."
+            }
+          ]
+        },
+        {
+          "id": "ai-1225-l4",
+          "title": "☕ I had to vacuum · I drank coffee · Buenas noches",
+          "emoji": "☕",
+          "intro": "12월 25일 성탄절 오후 2시 영어 통화에서 나눈 표현을 모았어요. 못 알아들었을 때는 Sorry, I didn't hear that. Slowly, please.('죄송해요, 못 들었어요. 천천히 말씀해 주세요')라고 정중하게 다시 부탁해요. 통화에서 I don't hear that.이라고 하신 건 과거형 didn't hear로 다듬었어요. 길에서 모르는 고양이 한 마리를 찾았을 때는 내 고양이 my cat이 아니라 a cat! I found a cat on the street.이에요. 어제 방 청소는 I didn't clean my room yesterday.처럼 didn't + 동사원형으로 말해요. 통화에서 스스로 말한 I had to vacuum.('청소기를 돌려야 했어요')은 have to의 과거 had to를 정말 잘 쓰셨어요! 네가 말한 게 좋았어는 I liked what you said.(liked는 '라이크트'), 커피는 I drank coffee.(drink → drank), 조용한 곳을 좋아한다면 I prefer peaceful places., 커피 두세 잔은 Two or three cups so far.예요. 마지막 스페인어 퀴즈 '잘 자요'는 Buenas noches.('부에나스 노체스')! Buenas의 a를 꼭 기억해요. Great job today!",
+          "phrases": [
+            {
+              "en": "Sorry, I didn't hear that.",
+              "ko": "죄송해요, 못 들었어요.",
+              "pron": "Sorry는 '써리', didn't hear는 '디든트 히어', that은 '댓'. hear는 '히어'예요."
+            },
+            {
+              "en": "Slowly, please.",
+              "ko": "천천히 말씀해 주세요.",
+              "pron": "Slowly는 '슬로울리', please는 '플리즈'. Slowly를 길게 천천히 말해요."
+            },
+            {
+              "en": "I found a cat on the street.",
+              "ko": "길에서 고양이 한 마리를 찾았어요.",
+              "pron": "found는 '파운드'(find의 과거), a cat은 '어 캣', on the street은 '온 더 스트리트'로 붙여요."
+            },
+            {
+              "en": "I didn't clean my room yesterday.",
+              "ko": "어제 방 청소를 안 했어요.",
+              "pron": "didn't는 '디든트', clean은 '클린', yesterday는 '예스터데이'."
+            },
+            {
+              "en": "I had to vacuum.",
+              "ko": "청소기를 돌려야 했어요.",
+              "pron": "had to는 '해드 투'(빠르면 '해투'), vacuum은 '배큐엄'이에요."
+            },
+            {
+              "en": "I liked what you said.",
+              "ko": "네가 말한 게 좋았어.",
+              "pron": "liked는 '라이크트'(끝이 '트' 소리), what you said는 '와츄 세드'."
+            },
+            {
+              "en": "I drank coffee.",
+              "ko": "커피 마셨어요.",
+              "pron": "drank는 '드랭크'(drink의 과거), coffee는 '커피'."
+            },
+            {
+              "en": "I prefer peaceful places.",
+              "ko": "저는 조용하고 평화로운 곳을 더 좋아해요.",
+              "pron": "prefer는 '프리퍼', peaceful은 '피스풀', places는 '플레이시스'."
+            },
+            {
+              "en": "Two or three cups so far.",
+              "ko": "지금까지 두세 잔이요.",
+              "pron": "two or three는 '투 오어 쓰리', cups는 '컵스', so far는 '소 파'로 붙여요."
+            },
+            {
+              "en": "Buenas noches.",
+              "ko": "스페인어로 '잘 자요 / 좋은 밤이에요'.",
+              "pron": "스페인어로 '부에나스 노체스'. Buenas의 a를 꼭! '부에노스'가 아니에요."
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "prompt": "통화에서 \"I don't hear that. Slowly, please.\"라고 하셨어요. 자연스럽게 고치면?",
+              "options": [
+                "Sorry, I didn't hear that. Slowly, please.",
+                "Sorry, I don't hear that. Slowly, please.",
+                "Sorry, I didn't heard that. Slowly, please.",
+                "Sorry, I didn't hear that. Slow, please."
+              ],
+              "answer": 0,
+              "explain": "방금 못 들은 건 이미 지난 일이라 과거형 didn't hear예요. don't hear는 '지금 안 들려요'가 돼요. heard는 과거분사라 didn't 뒤에 오면 안 돼요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'Sorry, I didn't hear that.'의 뜻은?",
+              "options": [
+                "죄송해요, 못 들었어요.",
+                "죄송해요, 안 들려요.",
+                "죄송해요, 들었어요.",
+                "죄송해요, 못 봤어요."
+              ],
+              "answer": 0,
+              "explain": "didn't hear는 '못 들었다(과거)'예요. hear는 '듣다'예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "Sorry, I ___ hear that.",
+              "ko": "죄송해요, 못 들었어요.",
+              "options": [
+                "didn't",
+                "don't",
+                "wasn't",
+                "doesn't"
+              ],
+              "answer": 0,
+              "explain": "못 들은 과거 일이라 didn't + 동사원형 hear예요. don't는 현재예요."
+            },
+            {
+              "type": "type",
+              "prompt": "'죄송해요, 못 들었어요.'를 직접 써 보세요.",
+              "ko": "죄송해요, 못 들었어요.",
+              "answer": "Sorry, I didn't hear that.",
+              "hint": "Sorry, I didn't hear that · 5단어",
+              "tts": "Sorry, I didn't hear that.",
+              "tip": "didn't는 '디든트', hear는 '히어'. 과거니까 didn't를 꼭 써요."
+            },
+            {
+              "type": "shadow",
+              "en": "Sorry, I didn't hear that.",
+              "ko": "죄송해요, 못 들었어요.",
+              "pron": "Sorry는 '써리', didn't hear는 '디든트 히어', that은 '댓'."
+            },
+            {
+              "type": "listen",
+              "en": "Sorry, I didn't hear that.",
+              "ko": "죄송해요, 못 들었어요.",
+              "options": [
+                "Sorry, I didn't hear that.",
+                "Sorry, I don't hear that.",
+                "Sorry, I didn't here that.",
+                "Sorry, I didn't heard that."
+              ],
+              "answer": 0,
+              "explain": "didn't('디든트')와 hear('히어')를 잘 들어 보세요."
+            },
+            {
+              "type": "type",
+              "prompt": "'천천히 말씀해 주세요.'를 직접 써 보세요.",
+              "ko": "천천히 말씀해 주세요.",
+              "answer": "Slowly, please.",
+              "hint": "Slowly, please · 2단어",
+              "tts": "Slowly, please.",
+              "tip": "Slowly는 '슬로울리'. slow에 -ly를 붙여 '천천히'예요."
+            },
+            {
+              "type": "shadow",
+              "en": "Slowly, please.",
+              "ko": "천천히 말씀해 주세요.",
+              "pron": "Slowly는 '슬로울리', please는 '플리즈'."
+            },
+            {
+              "type": "listen",
+              "en": "Slowly, please.",
+              "ko": "천천히 말씀해 주세요.",
+              "options": [
+                "Slowly, please.",
+                "Slow, please.",
+                "Slowing, please.",
+                "Slimly, please."
+              ],
+              "answer": 0,
+              "explain": "Slowly('슬로울리')는 slow와 다르게 끝에 -ly가 붙어요."
+            },
+            {
+              "type": "blank",
+              "sentence": "Slowly, ___.",
+              "ko": "천천히 말씀해 주세요.",
+              "options": [
+                "please",
+                "pleased",
+                "pleasing",
+                "pleasant"
+              ],
+              "answer": 0,
+              "explain": "부탁할 때 문장 끝에 please('플리즈')를 붙여요."
+            },
+            {
+              "type": "assemble",
+              "en": "Sorry, I didn't hear that.",
+              "ko": "죄송해요, 못 들었어요.",
+              "tip": "Sorry · I · didn't · hear · that 순서예요. didn't 뒤에는 동사원형 hear예요.",
+              "pron": "didn't hear는 '디든트 히어'로 이어서."
+            },
+            {
+              "type": "choice",
+              "prompt": "통화에서 못 알아들었을 때 가장 알맞은 말은?",
+              "options": [
+                "Sorry, I didn't hear that. Slowly, please.",
+                "Sorry, I don't hear that. Slowly, please.",
+                "Sorry, I didn't heard that. Slowly, please.",
+                "Sorry, I didn't hear that. Please slowly."
+              ],
+              "answer": 0,
+              "explain": "못 들은 과거 일은 didn't hear, 천천히 부탁할 때는 Slowly, please.예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "통화에서 \"I found my cat. On the street.\"라고 하셨어요. 모르는 고양이 한 마리를 길에서 찾았을 때는?",
+              "options": [
+                "I found a cat on the street.",
+                "I found my cat on the street.",
+                "I found cat on the street.",
+                "I found a cat in the street."
+              ],
+              "answer": 0,
+              "explain": "처음 말하는 고양이 한 마리는 a cat이에요. my cat은 '내 고양이'라 이미 아는 고양이를 가리켜요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'my cat'과 'a cat'의 차이로 맞는 것은?",
+              "options": [
+                "my cat은 내 고양이, a cat은 어떤 고양이 한 마리",
+                "my cat은 어떤 고양이, a cat은 내 고양이",
+                "둘 다 똑같은 뜻이다",
+                "a cat은 여러 마리 고양이"
+              ],
+              "answer": 0,
+              "explain": "내 고양이는 my cat, 처음 말하는 한 마리 고양이는 a cat이에요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I found ___ cat on the street.",
+              "ko": "길에서 고양이 한 마리를 찾았어요.",
+              "options": [
+                "a",
+                "my",
+                "the",
+                "an"
+              ],
+              "answer": 0,
+              "explain": "cat은 셀 수 있는 명사라 처음 말하는 한 마리는 a cat이에요. an은 모음 소리 앞에만 와요."
+            },
+            {
+              "type": "type",
+              "prompt": "'길에서 고양이 한 마리를 찾았어요.'를 직접 써 보세요.",
+              "ko": "길에서 고양이 한 마리를 찾았어요.",
+              "answer": "I found a cat on the street.",
+              "hint": "I found a cat on the street · 7단어",
+              "tts": "I found a cat on the street.",
+              "tip": "find의 과거형은 found('파운드')예요. 모르는 한 마리는 a cat!"
+            },
+            {
+              "type": "shadow",
+              "en": "I found a cat on the street.",
+              "ko": "길에서 고양이 한 마리를 찾았어요.",
+              "pron": "found는 '파운드', a cat은 '어 캣', on the street은 '온 더 스트리트'로 붙여요."
+            },
+            {
+              "type": "listen",
+              "en": "I found a cat on the street.",
+              "ko": "길에서 고양이 한 마리를 찾았어요.",
+              "options": [
+                "I found a cat on the street.",
+                "I found my cat on the street.",
+                "I find a cat on the street.",
+                "I found a cat in the street."
+              ],
+              "answer": 0,
+              "explain": "a cat('어 캣')과 on the street('온 더 스트리트')를 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "find의 과거형으로 맞는 것은?",
+              "options": [
+                "found",
+                "finded",
+                "finding",
+                "find"
+              ],
+              "answer": 0,
+              "explain": "find의 과거형은 found('파운드')예요. finded가 아니에요!"
+            },
+            {
+              "type": "blank",
+              "sentence": "I ___ a cat on the street.",
+              "ko": "길에서 고양이 한 마리를 찾았어요.",
+              "options": [
+                "found",
+                "find",
+                "finded",
+                "finding"
+              ],
+              "answer": 0,
+              "explain": "찾은 건 과거 일이라 find의 과거형 found를 써요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I found a cat ___ the street.",
+              "ko": "길에서 고양이 한 마리를 찾았어요.",
+              "options": [
+                "on",
+                "in",
+                "at",
+                "to"
+              ],
+              "answer": 0,
+              "explain": "'길 위에서'는 on the street이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'on the street'의 발음으로 가장 가까운 것은?",
+              "options": [
+                "'온 더 스트리트'",
+                "'온 더 스트릿'",
+                "'온 더 스트라이트'",
+                "'인 더 스트리트'"
+              ],
+              "answer": 0,
+              "explain": "on the street은 '온 더 스트리트'예요. on을 '인'으로 읽지 않아요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'이미 아는 그 고양이'를 가리킬 때 알맞은 말은?",
+              "options": [
+                "the cat",
+                "a cat",
+                "cat",
+                "an cat"
+              ],
+              "answer": 0,
+              "explain": "이미 아는 고양이는 the cat, 처음 말하는 한 마리는 a cat이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'어제 방 청소를 안 했어요.'에 맞는 문장은?",
+              "options": [
+                "I didn't clean my room yesterday.",
+                "I didn't cleaned my room yesterday.",
+                "I don't clean my room yesterday.",
+                "I didn't cleaning my room yesterday."
+              ],
+              "answer": 0,
+              "explain": "어제 안 한 일이라 didn't + 동사원형 clean이에요. cleaned를 쓰면 틀려요."
+            },
+            {
+              "type": "choice",
+              "prompt": "didn't 뒤에 오는 동사는 어떤 형태일까요?",
+              "options": [
+                "동사원형",
+                "과거형",
+                "-ing",
+                "-s 붙은 형태"
+              ],
+              "answer": 0,
+              "explain": "didn't는 이미 과거라 뒤에는 동사원형이 와요: didn't clean / didn't go / didn't watch."
+            },
+            {
+              "type": "blank",
+              "sentence": "I didn't ___ my room yesterday.",
+              "ko": "어제 방 청소를 안 했어요.",
+              "options": [
+                "clean",
+                "cleaned",
+                "cleaning",
+                "cleans"
+              ],
+              "answer": 0,
+              "explain": "didn't 뒤에는 동사원형 clean이에요."
+            },
+            {
+              "type": "type",
+              "prompt": "'어제 방 청소를 안 했어요.'를 직접 써 보세요.",
+              "ko": "어제 방 청소를 안 했어요.",
+              "answer": "I didn't clean my room yesterday.",
+              "hint": "I didn't clean my room yesterday · 7단어",
+              "tts": "I didn't clean my room yesterday.",
+              "tip": "didn't + 동사원형 clean! yesterday는 문장 끝에 와요."
+            },
+            {
+              "type": "shadow",
+              "en": "I didn't clean my room yesterday.",
+              "ko": "어제 방 청소를 안 했어요.",
+              "pron": "didn't는 '디든트', clean은 '클린', yesterday는 '예스터데이'."
+            },
+            {
+              "type": "listen",
+              "en": "I didn't clean my room yesterday.",
+              "ko": "어제 방 청소를 안 했어요.",
+              "options": [
+                "I didn't clean my room yesterday.",
+                "I didn't cleaned my room yesterday.",
+                "I don't clean my room yesterday.",
+                "I didn't clean my room today."
+              ],
+              "answer": 0,
+              "explain": "didn't clean('디든트 클린')과 yesterday('예스터데이')를 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'yesterday'의 뜻은?",
+              "options": [
+                "어제",
+                "오늘",
+                "내일",
+                "아까"
+              ],
+              "answer": 0,
+              "explain": "yesterday는 '어제'예요. 과거 일을 말할 때 자주 써요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I didn't clean my room ___.",
+              "ko": "어제 방 청소를 안 했어요.",
+              "options": [
+                "yesterday",
+                "today",
+                "tomorrow",
+                "now"
+              ],
+              "answer": 0,
+              "explain": "'어제'는 yesterday예요. 문장 끝에 와요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'어제 방 청소를 안 했어요.'에서 '안'을 나타내는 부분은?",
+              "options": [
+                "didn't",
+                "clean",
+                "my room",
+                "yesterday"
+              ],
+              "answer": 0,
+              "explain": "didn't가 '안 ~했다'라는 부정 과거를 만들어요."
+            },
+            {
+              "type": "choice",
+              "prompt": "통화에서 스스로 \"I had to vacuum.\"이라고 말하셨어요. 뜻은?",
+              "options": [
+                "청소기를 돌려야 했어요.",
+                "청소기를 돌려야 해요.",
+                "청소기를 돌렸어요.",
+                "청소기를 돌리고 싶어요."
+              ],
+              "answer": 0,
+              "explain": "had to는 have to의 과거형이라 '해야 했다'예요. 통화에서 정말 잘 말하셨어요!"
+            },
+            {
+              "type": "choice",
+              "prompt": "'have to'의 과거형은?",
+              "options": [
+                "had to",
+                "have to",
+                "has to",
+                "having to"
+              ],
+              "answer": 0,
+              "explain": "have to → had to. 과거에 '해야 했다'를 말할 때 써요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I ___ to vacuum.",
+              "ko": "청소기를 돌려야 했어요.",
+              "options": [
+                "had",
+                "have",
+                "has",
+                "having"
+              ],
+              "answer": 0,
+              "explain": "과거 의무는 had to예요. have to → had to!"
+            },
+            {
+              "type": "type",
+              "prompt": "'청소기를 돌려야 했어요.'를 직접 써 보세요.",
+              "ko": "청소기를 돌려야 했어요.",
+              "answer": "I had to vacuum.",
+              "hint": "I had to vacuum · 4단어",
+              "tts": "I had to vacuum.",
+              "tip": "have to의 과거는 had to! vacuum은 '배큐엄'이에요."
+            },
+            {
+              "type": "shadow",
+              "en": "I had to vacuum.",
+              "ko": "청소기를 돌려야 했어요.",
+              "pron": "had to는 '해드 투'(빠르면 '해투'), vacuum은 '배큐엄'이에요."
+            },
+            {
+              "type": "listen",
+              "en": "I had to vacuum.",
+              "ko": "청소기를 돌려야 했어요.",
+              "options": [
+                "I had to vacuum.",
+                "I have to vacuum.",
+                "I had to vacuumed.",
+                "I had vacuum."
+              ],
+              "answer": 0,
+              "explain": "had to('해드 투')와 vacuum('배큐엄')을 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'어제 청소기를 돌려야 했어요.'에 맞는 문장은?",
+              "options": [
+                "I had to vacuum.",
+                "I have to vacuum.",
+                "I had to vacuumed.",
+                "I had vacuum."
+              ],
+              "answer": 0,
+              "explain": "과거에는 had to + 동사원형 vacuum이에요. have to는 지금 해야 할 일이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'vacuum'의 발음으로 가장 가까운 것은?",
+              "options": [
+                "'배큐엄'",
+                "'바큠'",
+                "'배큐움'",
+                "'버큐엄'"
+              ],
+              "answer": 0,
+              "explain": "vacuum은 '배큐엄'이라고 읽어요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I had ___ vacuum.",
+              "ko": "청소기를 돌려야 했어요.",
+              "options": [
+                "to",
+                "too",
+                "two",
+                "for"
+              ],
+              "answer": 0,
+              "explain": "had to + 동사원형이에요. to를 꼭 넣어요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'네가 말한 게 좋았어.'에 맞는 문장은?",
+              "options": [
+                "I liked what you said.",
+                "I like what you said.",
+                "I liked what you say.",
+                "I liked what you sayed."
+              ],
+              "answer": 0,
+              "explain": "지난 일이라 like의 과거형 liked를 써요. say의 과거는 said예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'liked'의 발음으로 가장 가까운 것은?",
+              "options": [
+                "'라이크트'",
+                "'라이크드'",
+                "'리크트'",
+                "'라이키드'"
+              ],
+              "answer": 0,
+              "explain": "liked는 '라이크트'예요. -ed가 '트' 소리로 나요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I ___ what you said.",
+              "ko": "네가 말한 게 좋았어.",
+              "options": [
+                "liked",
+                "like",
+                "liking",
+                "liket"
+              ],
+              "answer": 0,
+              "explain": "지난 일이라 like의 과거형 liked('라이크트')를 써요."
+            },
+            {
+              "type": "type",
+              "prompt": "'네가 말한 게 좋았어.'를 직접 써 보세요.",
+              "ko": "네가 말한 게 좋았어.",
+              "answer": "I liked what you said.",
+              "hint": "I liked what you said · 5단어",
+              "tts": "I liked what you said.",
+              "tip": "l-i-k-e-d. liked는 '라이크트'로 읽어요. what you said는 '와츄 세드'."
+            },
+            {
+              "type": "shadow",
+              "en": "I liked what you said.",
+              "ko": "네가 말한 게 좋았어.",
+              "pron": "liked는 '라이크트', what you said는 '와츄 세드'로 붙여요."
+            },
+            {
+              "type": "listen",
+              "en": "I liked what you said.",
+              "ko": "네가 말한 게 좋았어.",
+              "options": [
+                "I liked what you said.",
+                "I like what you said.",
+                "I liked what you say.",
+                "I liked what you sayed."
+              ],
+              "answer": 0,
+              "explain": "liked('라이크트') 끝의 '트' 소리와 said('세드')를 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "어제 들은 말이 좋았을 때 과거형으로 바르게 말한 것은?",
+              "options": [
+                "I liked it.",
+                "I like it.",
+                "I liking it.",
+                "I did liked it."
+              ],
+              "answer": 0,
+              "explain": "과거에는 I liked it.이에요. liked는 '라이크트'로 읽어요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I liked what you ___.",
+              "ko": "네가 말한 게 좋았어.",
+              "options": [
+                "said",
+                "say",
+                "sayed",
+                "saying"
+              ],
+              "answer": 0,
+              "explain": "say의 과거형은 said('세드')예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'what you said'의 뜻은?",
+              "options": [
+                "네가 말한 것",
+                "내가 말한 것",
+                "네가 한 일",
+                "네가 먹은 것"
+              ],
+              "answer": 0,
+              "explain": "what you said는 '네가 말한 것'이에요. what you + 과거동사!"
+            },
+            {
+              "type": "choice",
+              "prompt": "drink의 과거형으로 맞는 것은?",
+              "options": [
+                "drank",
+                "drinked",
+                "drunk",
+                "drinking"
+              ],
+              "answer": 0,
+              "explain": "drink → drank('드랭크')예요. drinked가 아니에요! drunk는 과거분사예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I ___ coffee this morning.",
+              "ko": "오늘 아침 커피 마셨어요.",
+              "options": [
+                "drank",
+                "drink",
+                "drinked",
+                "drinking"
+              ],
+              "answer": 0,
+              "explain": "마신 건 과거 일이라 drink의 과거형 drank를 써요."
+            },
+            {
+              "type": "type",
+              "prompt": "'커피 마셨어요.'를 직접 써 보세요.",
+              "ko": "커피 마셨어요.",
+              "answer": "I drank coffee.",
+              "hint": "I drank coffee · 3단어",
+              "tts": "I drank coffee.",
+              "tip": "d-r-a-n-k. drink의 과거형은 drank('드랭크')예요."
+            },
+            {
+              "type": "shadow",
+              "en": "I drank coffee.",
+              "ko": "커피 마셨어요.",
+              "pron": "drank는 '드랭크'(drink의 과거), coffee는 '커피'."
+            },
+            {
+              "type": "listen",
+              "en": "I drank coffee.",
+              "ko": "커피 마셨어요.",
+              "options": [
+                "I drank coffee.",
+                "I drink coffee.",
+                "I drinked coffee.",
+                "I drunk coffee."
+              ],
+              "answer": 0,
+              "explain": "drank('드랭크')를 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'I drank coffee.'의 발음으로 가장 가까운 것은?",
+              "options": [
+                "'아이 드랭크 커피'",
+                "'아이 드링크 커피'",
+                "'아이 드링크드 커피'",
+                "'아이 드링커 커피'"
+              ],
+              "answer": 0,
+              "explain": "drank는 '드랭크'예요. drink('드링크')와 구별해요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'저는 조용하고 평화로운 곳을 더 좋아해요.'에 맞는 문장은?",
+              "options": [
+                "I prefer peaceful places.",
+                "I prefer peace places.",
+                "I prefer peaceful place.",
+                "I prefer to peaceful places."
+              ],
+              "answer": 0,
+              "explain": "prefer 뒤에 명사 peaceful places를 바로 써요. '평화로운 곳'은 peaceful places예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I prefer ___ places.",
+              "ko": "저는 조용하고 평화로운 곳을 더 좋아해요.",
+              "options": [
+                "peaceful",
+                "peace",
+                "peacefully",
+                "peaceing"
+              ],
+              "answer": 0,
+              "explain": "place를 꾸미는 형용사 peaceful('피스풀')을 써요."
+            },
+            {
+              "type": "type",
+              "prompt": "'저는 조용하고 평화로운 곳을 더 좋아해요.'를 직접 써 보세요.",
+              "ko": "저는 조용하고 평화로운 곳을 더 좋아해요.",
+              "answer": "I prefer peaceful places.",
+              "hint": "I prefer peaceful places · 4단어",
+              "tts": "I prefer peaceful places.",
+              "tip": "prefer는 '프리퍼', peaceful은 '피스풀', places는 '플레이시스'."
+            },
+            {
+              "type": "shadow",
+              "en": "I prefer peaceful places.",
+              "ko": "저는 조용하고 평화로운 곳을 더 좋아해요.",
+              "pron": "prefer는 '프리퍼', peaceful은 '피스풀', places는 '플레이시스'."
+            },
+            {
+              "type": "listen",
+              "en": "I prefer peaceful places.",
+              "ko": "저는 조용하고 평화로운 곳을 더 좋아해요.",
+              "options": [
+                "I prefer peaceful places.",
+                "I prefer peace places.",
+                "I prefer peaceful place.",
+                "I prefer peacefully places."
+              ],
+              "answer": 0,
+              "explain": "prefer('프리퍼')와 peaceful places('피스풀 플레이시스')를 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'prefer'의 뜻은?",
+              "options": [
+                "더 좋아하다",
+                "싫어하다",
+                "필요하다",
+                "준비하다"
+              ],
+              "answer": 0,
+              "explain": "prefer는 '더 좋아하다'예요. I prefer coffee. = 커피를 더 좋아해요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I prefer peaceful ___.",
+              "ko": "저는 조용하고 평화로운 곳을 더 좋아해요.",
+              "options": [
+                "places",
+                "place",
+                "placing",
+                "placed"
+              ],
+              "answer": 0,
+              "explain": "'곳들'이라는 복수라 places예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'지금까지 두세 잔이요.'에 맞는 말은?",
+              "options": [
+                "Two or three cups so far.",
+                "Two or three cup so far.",
+                "Two and three cups so far.",
+                "Two or three cups far so."
+              ],
+              "answer": 0,
+              "explain": "'두세'는 two or three, '지금까지'는 so far예요. cups는 복수라 -s를 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'so far'의 뜻은?",
+              "options": [
+                "지금까지",
+                "아까",
+                "내일",
+                "가끔"
+              ],
+              "answer": 0,
+              "explain": "so far는 '지금까지'예요. How many cups so far? = 지금까지 몇 잔?"
+            },
+            {
+              "type": "blank",
+              "sentence": "Two or three ___ so far.",
+              "ko": "지금까지 두세 잔이요.",
+              "options": [
+                "cups",
+                "cup",
+                "cupses",
+                "cupping"
+              ],
+              "answer": 0,
+              "explain": "두세 잔이라 복수 cups예요."
+            },
+            {
+              "type": "type",
+              "prompt": "'지금까지 두세 잔이요.'를 직접 써 보세요.",
+              "ko": "지금까지 두세 잔이요.",
+              "answer": "Two or three cups so far.",
+              "hint": "Two or three cups so far · 6단어",
+              "tts": "Two or three cups so far.",
+              "tip": "two or three는 '투 오어 쓰리', so far는 '소 파'로 붙여요."
+            },
+            {
+              "type": "shadow",
+              "en": "Two or three cups so far.",
+              "ko": "지금까지 두세 잔이요.",
+              "pron": "two or three는 '투 오어 쓰리', cups는 '컵스', so far는 '소 파'."
+            },
+            {
+              "type": "listen",
+              "en": "Two or three cups so far.",
+              "ko": "지금까지 두세 잔이요.",
+              "options": [
+                "Two or three cups so far.",
+                "Two or three cup so far.",
+                "Two and three cups so far.",
+                "Two or three cups so far ago."
+              ],
+              "answer": 0,
+              "explain": "cups('컵스')와 so far('소 파')를 잘 들어 보세요."
+            },
+            {
+              "type": "blank",
+              "sentence": "Two ___ three cups so far.",
+              "ko": "지금까지 두세 잔이요.",
+              "options": [
+                "or",
+                "and",
+                "but",
+                "so"
+              ],
+              "answer": 0,
+              "explain": "숫자 사이 '두세'는 two or three예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'How many cups of coffee so far today?'의 대답으로 알맞은 것은?",
+              "options": [
+                "Two or three cups so far.",
+                "Yes, I drank coffee.",
+                "Two or three cup.",
+                "I am two or three."
+              ],
+              "answer": 0,
+              "explain": "How many로 물으면 '두세 잔'처럼 수를 답해요: Two or three cups so far."
+            },
+            {
+              "type": "choice",
+              "prompt": "스페인어로 '잘 자요 / 좋은 밤이에요'는?",
+              "options": [
+                "Buenas noches.",
+                "Buenos días.",
+                "Buenos noches.",
+                "Buenas días."
+              ],
+              "answer": 0,
+              "explain": "good night은 Buenas noches예요. noches(밤)는 여성형이라 Buenas를 써요!"
+            },
+            {
+              "type": "choice",
+              "prompt": "'좋은 아침' Buenos días와 '좋은 밤' Buenas noches, 바르게 짝지어진 것은?",
+              "options": [
+                "Buenos días = 좋은 아침, Buenas noches = 좋은 밤",
+                "Buenas días = 좋은 아침, Buenos noches = 좋은 밤",
+                "Buenos días = 좋은 밤, Buenas noches = 좋은 아침",
+                "둘 다 '안녕히 가세요'라는 뜻이다"
+              ],
+              "answer": 0,
+              "explain": "días는 남성형 Buenos, noches는 여성형 Buenas예요. días=아침, noches=밤!"
+            },
+            {
+              "type": "choice",
+              "prompt": "'Buenas noches.'의 발음으로 가장 가까운 것은?",
+              "options": [
+                "'부에나스 노체스'",
+                "'부에노스 노체스'",
+                "'부에나스 디아스'",
+                "'부에노스 디아스'"
+              ],
+              "answer": 0,
+              "explain": "Buenas는 '부에나스', noches는 '노체스'예요. '부에노스'가 아니에요!"
+            },
+            {
+              "type": "blank",
+              "sentence": "___ noches.",
+              "ko": "스페인어로 '잘 자요 / 좋은 밤이에요'.",
+              "options": [
+                "Buenas",
+                "Buenos",
+                "Bueno",
+                "Buen"
+              ],
+              "answer": 0,
+              "explain": "noches는 여성형이라 Buenas noches예요."
+            },
+            {
+              "type": "type",
+              "prompt": "스페인어로 '잘 자요.'를 직접 써 보세요.",
+              "ko": "잘 자요 / 좋은 밤이에요. (스페인어)",
+              "answer": "Buenas noches.",
+              "hint": "Buenas noches · 2단어",
+              "tts": "Buenas noches.",
+              "tip": "B-u-e-n-a-s! Buenas의 a를 꼭 써요. noches는 c-h가 'ㅊ' 소리예요."
+            },
+            {
+              "type": "shadow",
+              "en": "Buenas noches.",
+              "ko": "스페인어로 '잘 자요 / 좋은 밤이에요'.",
+              "pron": "스페인어로 '부에나스 노체스'. Buenas의 a를 꼭! '부에노스'가 아니에요."
+            },
+            {
+              "type": "listen",
+              "en": "Buenas noches.",
+              "ko": "스페인어로 '잘 자요 / 좋은 밤이에요'.",
+              "options": [
+                "Buenas noches.",
+                "Buenos noches.",
+                "Buenas días.",
+                "Buenos días."
+              ],
+              "answer": 0,
+              "explain": "Buenas('부에나스')와 noches('노체스')를 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'Buenos días.'의 뜻은?",
+              "options": [
+                "좋은 아침",
+                "좋은 밤",
+                "고마워요",
+                "미안해요"
+              ],
+              "answer": 0,
+              "explain": "Buenos días는 '좋은 아침'이에요. '좋은 밤'은 Buenas noches예요."
             }
           ]
         },
