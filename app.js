@@ -8,7 +8,7 @@
 (function () {
   'use strict';
 
-  var APP_VERSION = '3.4.20';
+  var APP_VERSION = '3.4.21';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -67,10 +67,30 @@
     t = t.replace(/\s+/g, ' ').trim();
     return t.toLowerCase();
   }
+  /* 말할 때 자주 쓰는 구어 줄임말 — 같은 뜻이면 정답으로 인정한다
+     I'm going to ~ ↔ I'm gonna ~ · want to ↔ wanna · have to ↔ gotta
+     'Going to bed makes me feel relaxed.'(잠자리에 드는 것)처럼 be동사 없이 쓰인 going to는
+     줄임말로 바꿀 수 없으니 바꾸지 않는다. 문항에 noCasual: true를 주면 줄임말을 인정하지 않는다. */
+  function casualForms(s) {
+    var out = [];
+    var x = String(s == null ? '' : s);
+    var g = x.replace(/\b(am|is|are|was|were|'m|'re|'s|im)\s+(not\s+)?going to\b/gi, '$1 $2gonna');
+    if (g !== x) out.push(g);
+    var w = x.replace(/\bwant to\b/gi, 'wanna');
+    if (w !== x) out.push(w);
+    var h = x.replace(/\bhave to\b/gi, 'gotta');
+    if (h !== x) out.push(h);
+    return out;
+  }
   function typeCandidates(q) {
     var list = [];
     if (nonEmpty(q && q.answer)) list.push(String(q.answer));
     ((q && q.accept) || []).forEach(function (a) { if (nonEmpty(a)) list.push(String(a)); });
+    if (!(q && q.noCasual)) {
+      list.slice().forEach(function (a) {
+        casualForms(a).forEach(function (v) { if (list.indexOf(v) < 0) list.push(v); });
+      });
+    }
     return list;
   }
   /* 'ok' 정답 · 'apos' 어퍼스트로피만 빠짐(dont → don't) · 'no' 오답 */

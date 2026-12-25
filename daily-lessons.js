@@ -8939,12 +8939,12 @@
             },
             {
               type: 'type',
-              prompt: "'그렇게 하려고 해.'를 직접 써 보세요. be going to를 써요.",
+              prompt: "'그렇게 하려고 해.'를 직접 써 보세요. be going to를 써요. gonna처럼 줄여 써도 정답이에요.",
               ko: '그렇게 하려고 해.',
               answer: "I'm going to do that.",
-              hint: "I'm going to do that · 5단어",
+              hint: "I'm going to do that · 5단어 (gonna로 줄여도 정답)",
               tts: "I'm going to do that.",
-              tip: "am을 줄인 I'm을 잊지 마세요. going to 다음에는 동사원형 do가 와요. 빠르게 말할 때는 I'm gonna do that.이라고도 해요.",
+              tip: "am을 줄인 I'm을 잊지 마세요. going to 다음에는 동사원형 do가 와요. 정식 형태는 I'm going to do that.이고, 말할 때 쓰는 I'm gonna do that.도 정답으로 인정돼요.",
             },
             { type: 'shadow', en: "I'm going to do that.", ko: '그렇게 하려고 해.', pron: "I'm going to는 '아임 고잉 투', 빠르게 말하면 '아임 거너'(gonna). do that은 '두 댓'." },
             {
