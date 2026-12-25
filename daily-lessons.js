@@ -12699,5 +12699,1420 @@
         },
       ],
     },
+    {
+      "id": "ai-1226",
+      "date": "2026-12-26",
+      "title": "12월 26일 · portrait·what my friend recommended·so far·snowing a lot·cozy·peaceful·Why are you so fast·De nada",
+      "subtitle": "A portrait of my family is in my picture frame. · I bought what my friend recommended. · I watched three movies so far. · It's snowing a lot. · I'm gonna walk my dog. · What does \"cozy\" mean? · Resting on the sofa feels cozy. · Quiet sounds make me feel peaceful. · Why are you so fast? · De nada. · Can you speak more slowly? · I don't understand your dialogue.",
+      "emoji": "❄️",
+      "color": "sky",
+      "custom": true,
+      "lessons": [
+        {
+          "id": "ai-1226-l1",
+          "title": "❄️ portrait · snowing a lot · De nada",
+          "emoji": "❄️",
+          "intro": "12월 26일 토요일 오전 8시 영어 통화에서 나눈 표현을 모았어요. 12월 23일에 배운 picture frame(액자)을 떠올리며 가족 초상화 이야기를 했어요. '가족 초상화'는 a portrait of my family, '내 액자 안에'는 in my picture frame이에요. '친구가 추천한 걸 샀어요'는 I bought what my friend recommended. — what my friend recommended를 한 덩어리로 보고 I bought / what my friend recommended처럼 끊어 읽으면 쉬워요. '지금까지 영화 세 편을 봤어요'는 I watched three movies so far.(watch → watched) '눈이 많이 와요'는 It's snowing a lot.(snowing well이 아니라 a lot!) '강아지 산책시킬 거예요'는 I'm gonna walk my dog.(= I'm going to walk my dog.)예요. 'cozy가 무슨 뜻이에요?'는 What does \"cozy\" mean? — mean은 일반동사라 does를 써요. 소파에서 쉬는 건 Resting on the sofa feels cozy., '조용한 소리가 나를 평온하게 해줘요'는 Quiet sounds make me feel peaceful.예요. 통화 끝에 직접 Why are you so fast?라고 물어보셨는데 정말 잘 만든 실전 문장이에요! 천천히 말해 달라고 할 때는 Can you speak more slowly?, 못 알아들었을 때는 I don't understand your dialogue.예요. 마지막 스페인어 퀴즈 '천만에요'는 De nada.('데 나다')! 정답을 맞히셨어요. Great job today!",
+          "phrases": [
+            {
+              "en": "A portrait of my family is in my picture frame.",
+              "ko": "가족 초상화가 내 액자 안에 있어요.",
+              "pron": "portrait는 '포-트릿'(POR-tret), picture frame은 '픽처 프레임'. of my family는 '어브 마이 패밀리'로 이어서."
+            },
+            {
+              "en": "I bought what my friend recommended.",
+              "ko": "친구가 추천한 걸 샀어요.",
+              "pron": "bought는 '봇'(buy의 과거), recommended는 '레커멘디드'. I bought / what my friend recommended 두 덩어리로."
+            },
+            {
+              "en": "I watched three movies so far.",
+              "ko": "지금까지 영화 세 편을 봤어요.",
+              "pron": "watched는 '워치트', three movies는 '쓰리 무비즈', so far는 '소 파'."
+            },
+            {
+              "en": "It's snowing a lot.",
+              "ko": "눈이 많이 와요.",
+              "pron": "It's snowing은 '잇츠 스노잉', a lot은 '어 랏'으로 붙여요. well이 아니에요."
+            },
+            {
+              "en": "I'm gonna walk my dog.",
+              "ko": "강아지 산책시킬 거예요.",
+              "pron": "I'm gonna는 '아임 거너'(= I'm going to), walk my dog는 '워크 마이 도그'."
+            },
+            {
+              "en": "What does \"cozy\" mean?",
+              "ko": "\"cozy\"가 무슨 뜻이에요?",
+              "pron": "cozy는 '코우지', mean은 '민'. does는 '더즈'로 가볍게."
+            },
+            {
+              "en": "Resting on the sofa feels cozy.",
+              "ko": "소파에서 쉬는 게 포근하게 느껴져요.",
+              "pron": "resting은 '레스팅'(r 소리: 혀끝을 위로 살짝), feels cozy는 '필즈 코우지'."
+            },
+            {
+              "en": "Quiet sounds make me feel peaceful.",
+              "ko": "조용한 소리가 나를 평온하게 해줘요.",
+              "pron": "quiet는 '콰이엇', peaceful은 '피스풀'. make me feel은 '메이크 미 필'로 붙여요."
+            },
+            {
+              "en": "Why are you so fast?",
+              "ko": "왜 이렇게 빨라요?",
+              "pron": "Why are you는 '와이 아 유', so fast는 '소 패스트'."
+            },
+            {
+              "en": "De nada.",
+              "ko": "스페인어로 '천만에요' (De nada · '데 나다')",
+              "pron": "스페인어로 '데 나다'. 영어 You're welcome과 같은 뜻이에요."
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "prompt": "통화에서 \"Portrait of my family is my favorite frame.\"이라고 하셨어요. '가족 초상화가 내 액자 안에 있어요.'에 맞게 고치면?",
+              "options": [
+                "A portrait of my family is in my picture frame.",
+                "Portrait of my family is my favorite frame.",
+                "A portrait of my family is on my picture frame.",
+                "A portrait my family is in my picture frame."
+              ],
+              "answer": 0,
+              "explain": "'가족 초상화'는 a portrait of my family, '내 액자 안에'는 in my picture frame이에요. portrait 앞에 a를 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'가족 초상화가 내 액자 안에 있어요.'에 맞는 문장은?",
+              "options": [
+                "A portrait of my family is in my picture frame.",
+                "A portrait of my family is at my picture frame.",
+                "A portrait of my family are in my picture frame.",
+                "A portrait of my family is in my picture frames."
+              ],
+              "answer": 0,
+              "explain": "액자 안에 들어 있으니 in, 한 액자라 picture frame이에요. 주어 A portrait가 하나라 is예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'portrait'의 발음으로 가장 가까운 것은?",
+              "options": [
+                "'포-트릿' (POR-tret)",
+                "'포-트레이트' (por-TRAIT)",
+                "'프리-트릿' (PREE-trit)",
+                "'포-투-릿' (POR-too-rit)"
+              ],
+              "answer": 0,
+              "explain": "portrait는 '포-트릿'에 가깝게 읽어요. 앞쪽에 강세를 두고 뒤의 ai는 짧게 '릿'으로 들려요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'portrait'의 뜻은?",
+              "options": [
+                "초상화",
+                "액자",
+                "사진관",
+                "풍경화"
+              ],
+              "answer": 0,
+              "explain": "portrait는 사람 얼굴을 그린 '초상화'예요. 사진·그림은 picture, 액자는 picture frame이에요."
+            },
+            {
+              "type": "blank",
+              "sentence": "A portrait ___ my family is in my picture frame.",
+              "ko": "가족 초상화가 내 액자 안에 있어요.",
+              "options": [
+                "of",
+                "for",
+                "to",
+                "in"
+              ],
+              "answer": 0,
+              "explain": "'~의 초상화'는 a portrait of ~처럼 of를 써요."
+            },
+            {
+              "type": "blank",
+              "sentence": "A portrait of my family is ___ my picture frame.",
+              "ko": "가족 초상화가 내 액자 안에 있어요.",
+              "options": [
+                "in",
+                "on",
+                "at",
+                "to"
+              ],
+              "answer": 0,
+              "explain": "액자 안에 들어 있으니 in이에요. 벽에 걸면 on the wall이라고 해요."
+            },
+            {
+              "type": "type",
+              "prompt": "'가족 초상화가 내 액자 안에 있어요.'를 직접 써 보세요.",
+              "ko": "가족 초상화가 내 액자 안에 있어요.",
+              "answer": "A portrait of my family is in my picture frame.",
+              "hint": "A portrait로 시작 · 10단어",
+              "tts": "A portrait of my family is in my picture frame.",
+              "tip": "portrait는 '포-트릿', picture frame은 '픽처 프레임'. a portrait of my family를 한 덩어리로 기억해요."
+            },
+            {
+              "type": "shadow",
+              "en": "A portrait of my family is in my picture frame.",
+              "ko": "가족 초상화가 내 액자 안에 있어요.",
+              "pron": "portrait는 '포-트릿', a portrait of는 '어 포트릿 어브'로 붙여서. picture frame은 '픽처 프레임'."
+            },
+            {
+              "type": "listen",
+              "en": "A portrait of my family is in my picture frame.",
+              "ko": "가족 초상화가 내 액자 안에 있어요.",
+              "options": [
+                "A portrait of my family is in my picture frame.",
+                "A portrait of my family is in my picture frames.",
+                "A portrait of my family is in a picture frame.",
+                "Portrait of my family is in my picture frame."
+              ],
+              "answer": 0,
+              "explain": "portrait('포-트릿')와 my picture frame('마이 픽처 프레임')을 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "12월 23일에 배운 '액자'를 영어로 하면?",
+              "options": [
+                "picture frame",
+                "portrait",
+                "painting frame",
+                "picture wall"
+              ],
+              "answer": 0,
+              "explain": "'액자'는 picture frame(또는 photo frame)이에요. frame은 '틀', picture는 '사진, 그림'이에요."
+            },
+            {
+              "type": "assemble",
+              "en": "A portrait of my family is in my picture frame.",
+              "ko": "가족 초상화가 내 액자 안에 있어요.",
+              "tip": "A · portrait · of · my · family · is · in · my · picture · frame 순서예요.",
+              "pron": "portrait는 '포-트릿'."
+            },
+            {
+              "type": "choice",
+              "prompt": "통화에서 질문이 길어서 헷갈렸던 문장이에요. '친구가 추천한 걸 샀어요.'에 맞는 문장은?",
+              "options": [
+                "I bought what my friend recommended.",
+                "I bought what my friend recommend.",
+                "I bought what my friend recommends.",
+                "I bought what my friend recommending."
+              ],
+              "answer": 0,
+              "explain": "이미 산 건 지난 일이라 recommended처럼 과거형을 써요. what + 주어(my friend) + 과거동사(recommended) 순서예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "빈칸에 알맞은 말은? \"I bought ___ my friend recommended.\"",
+              "options": [
+                "what",
+                "who",
+                "where",
+                "when"
+              ],
+              "answer": 0,
+              "explain": "'~한 것'은 what으로 시작해요. what my friend recommended = 친구가 추천한 것이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "길게 느껴졌던 문장을 짧게 끊어 읽는 방법으로 가장 좋은 것은?",
+              "options": [
+                "I bought / what my friend recommended.",
+                "I bought what my / friend recommended it.",
+                "I / bought what my / friend recommended.",
+                "I bought what my friend / recommended / to."
+              ],
+              "answer": 0,
+              "explain": "I bought(샀어요) / what my friend recommended(친구가 추천한 것) 두 덩어리로 끊어 읽으면 쉬워요. what you said(네가 말한 것)도 같은 틀이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'recommend'의 뜻은?",
+              "options": [
+                "추천하다",
+                "기억하다",
+                "주문하다",
+                "설명하다"
+              ],
+              "answer": 0,
+              "explain": "recommend는 '추천하다'예요. 과거형은 recommended예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I bought what my friend ___.",
+              "ko": "친구가 추천한 걸 샀어요.",
+              "options": [
+                "recommended",
+                "recommend",
+                "recommends",
+                "recommending"
+              ],
+              "answer": 0,
+              "explain": "친구가 이미 추천한 일이라 과거형 recommended를 써요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I ___ what my friend recommended.",
+              "ko": "친구가 추천한 걸 샀어요.",
+              "options": [
+                "bought",
+                "buy",
+                "buying",
+                "buys"
+              ],
+              "answer": 0,
+              "explain": "산 건 지난 일이라 buy의 과거형 bought('봇')를 써요."
+            },
+            {
+              "type": "type",
+              "prompt": "'친구가 추천한 걸 샀어요.'를 직접 써 보세요.",
+              "ko": "친구가 추천한 걸 샀어요.",
+              "answer": "I bought what my friend recommended.",
+              "hint": "I bought로 시작 · 6단어",
+              "tts": "I bought what my friend recommended.",
+              "tip": "buy → bought('봇')! what my friend recommended를 한 덩어리로 써요."
+            },
+            {
+              "type": "shadow",
+              "en": "I bought what my friend recommended.",
+              "ko": "친구가 추천한 걸 샀어요.",
+              "pron": "bought는 '봇', recommended는 '레커멘디드'. I bought / what my friend recommended 두 덩어리로."
+            },
+            {
+              "type": "listen",
+              "en": "I bought what my friend recommended.",
+              "ko": "친구가 추천한 걸 샀어요.",
+              "options": [
+                "I bought what my friend recommended.",
+                "I bought what my friend recommend.",
+                "I buy what my friend recommended.",
+                "I bought what my friend recommends."
+              ],
+              "answer": 0,
+              "explain": "bought('봇')와 recommended('레커멘디드')의 끝 -ed 소리를 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "12월 25일에 배운 '네가 말한 것'은?",
+              "options": [
+                "what you said",
+                "what you say it",
+                "you said what",
+                "what did you said"
+              ],
+              "answer": 0,
+              "explain": "what + 주어 + 동사: what you said예요. 오늘 문장도 what my friend recommended예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'내가 산 것'을 what을 써서 표현하면?",
+              "options": [
+                "what I bought",
+                "what I buy",
+                "what bought I",
+                "what did I bought"
+              ],
+              "answer": 0,
+              "explain": "what + 주어(I) + 과거동사(bought) 순서예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "통화에서 \"I watch it 3 movies\"라고 하셨어요. '지금까지 영화 세 편을 봤어요.'라고 하려면?",
+              "options": [
+                "I watched three movies so far.",
+                "I watch three movies so far.",
+                "I watched three movie so far.",
+                "I watched three movies so fast."
+              ],
+              "answer": 0,
+              "explain": "이미 본 일이라 watch의 과거형 watched를 쓰고, 세 편이라 movies로 복수예요. '지금까지'는 so far예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'지금까지'를 영어로 하면?",
+              "options": [
+                "so far",
+                "so long",
+                "far so",
+                "so fast"
+              ],
+              "answer": 0,
+              "explain": "so far가 '지금까지'예요. 12월 25일에 배운 표현이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'watch'의 과거형으로 알맞은 것은?",
+              "options": [
+                "watched",
+                "watchd",
+                "watchied",
+                "watching"
+              ],
+              "answer": 0,
+              "explain": "watch + ed = watched('워치트')예요. 끝이 t 소리로 나요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I ___ three movies so far.",
+              "ko": "지금까지 영화 세 편을 봤어요.",
+              "options": [
+                "watched",
+                "watch",
+                "watching",
+                "watches"
+              ],
+              "answer": 0,
+              "explain": "이미 본 영화니까 과거형 watched를 써요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I watched three ___ so far.",
+              "ko": "지금까지 영화 세 편을 봤어요.",
+              "options": [
+                "movies",
+                "movie",
+                "movie's",
+                "movy"
+              ],
+              "answer": 0,
+              "explain": "세 편이라 movie에 s를 붙여 movies예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I watched three movies ___ far.",
+              "ko": "지금까지 영화 세 편을 봤어요.",
+              "options": [
+                "so",
+                "too",
+                "very",
+                "such"
+              ],
+              "answer": 0,
+              "explain": "'지금까지'는 so far예요."
+            },
+            {
+              "type": "type",
+              "prompt": "'지금까지 영화 세 편을 봤어요.'를 직접 써 보세요.",
+              "ko": "지금까지 영화 세 편을 봤어요.",
+              "answer": "I watched three movies so far.",
+              "hint": "I watched로 시작 · 6단어",
+              "tts": "I watched three movies so far.",
+              "tip": "watch → watched('워치트'), three movies(세 편), so far(지금까지)."
+            },
+            {
+              "type": "shadow",
+              "en": "I watched three movies so far.",
+              "ko": "지금까지 영화 세 편을 봤어요.",
+              "pron": "watched는 '워치트', three movies는 '쓰리 무비즈', so far는 '소 파'."
+            },
+            {
+              "type": "listen",
+              "en": "I watched three movies so far.",
+              "ko": "지금까지 영화 세 편을 봤어요.",
+              "options": [
+                "I watched three movies so far.",
+                "I watch three movies so far.",
+                "I watched three movie so far.",
+                "I watched three movies so fast."
+              ],
+              "answer": 0,
+              "explain": "watched('워치트')와 so far('소 파')를 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "통화에서 \"I watched it.\"을 여러 번 따라 말하셨어요. 바른 문장은?",
+              "options": [
+                "I watched it.",
+                "I watch it yesterday.",
+                "I watching it.",
+                "I watches it."
+              ],
+              "answer": 0,
+              "explain": "이미 본 일은 I watched it.이에요. 지금 보는 중이면 I'm watching it.이라고 해요."
+            },
+            {
+              "type": "choice",
+              "prompt": "지난 일을 말할 때 과거형 watched가 필요한 이유는?",
+              "options": [
+                "이미 본 지난 일이라서",
+                "아직 안 본 일이라서",
+                "매일 하는 습관이라서",
+                "미래 계획이라서"
+              ],
+              "answer": 0,
+              "explain": "이미 지난 일은 과거형 watched로 말해요. 매주 보는 습관이면 I watch movies every week.처럼 현재형을 써요."
+            },
+            {
+              "type": "choice",
+              "prompt": "통화에서 \"Snowing well.\"이라고 하셨어요. '눈이 많이 와요.'에 맞는 문장은?",
+              "options": [
+                "It's snowing a lot.",
+                "It's snowing well.",
+                "It's snowing many.",
+                "It's snow a lot."
+              ],
+              "answer": 0,
+              "explain": "'많이'는 well이 아니라 a lot을 써요. 지금 오고 있으니 It's snowing a lot.이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'snowing well'을 바르게 고치면?",
+              "options": [
+                "snowing a lot",
+                "snowing many",
+                "snowing very",
+                "snowing much lot"
+              ],
+              "answer": 0,
+              "explain": "눈·비가 '많이' 온다고 할 때는 a lot을 써요. snowing a lot이 자연스러워요."
+            },
+            {
+              "type": "blank",
+              "sentence": "It's snowing ___ lot.",
+              "ko": "눈이 많이 와요.",
+              "options": [
+                "a",
+                "the",
+                "an",
+                "some"
+              ],
+              "answer": 0,
+              "explain": "'많이'는 a lot이라는 굳어진 표현이에요."
+            },
+            {
+              "type": "blank",
+              "sentence": "It's ___ a lot.",
+              "ko": "눈이 많이 와요.",
+              "options": [
+                "snowing",
+                "snow",
+                "snows",
+                "snowed"
+              ],
+              "answer": 0,
+              "explain": "지금 내리고 있는 일은 be동사 + -ing: It's snowing이에요."
+            },
+            {
+              "type": "type",
+              "prompt": "'눈이 많이 와요.'를 직접 써 보세요.",
+              "ko": "눈이 많이 와요.",
+              "answer": "It's snowing a lot.",
+              "hint": "It's snowing으로 시작 · 4단어",
+              "tts": "It's snowing a lot.",
+              "tip": "well이 아니라 a lot이에요! It's는 It is의 줄임말이에요."
+            },
+            {
+              "type": "shadow",
+              "en": "It's snowing a lot.",
+              "ko": "눈이 많이 와요.",
+              "pron": "It's snowing은 '잇츠 스노잉', a lot은 '어 랏'으로 붙여요."
+            },
+            {
+              "type": "listen",
+              "en": "It's snowing a lot.",
+              "ko": "눈이 많이 와요.",
+              "options": [
+                "It's snowing a lot.",
+                "It's snowing well.",
+                "It's snowing a lot of.",
+                "It snowing a lot."
+              ],
+              "answer": 0,
+              "explain": "snowing('스노잉')과 a lot('어 랏')을 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'snow'의 뜻은?",
+              "options": [
+                "눈 (눈이 내리다)",
+                "비",
+                "바람",
+                "얼음"
+              ],
+              "answer": 0,
+              "explain": "snow는 '눈, 눈이 내리다'예요. snowing은 '눈이 오는 중'이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'지금 눈이 오고 있어요.'를 영어로 하면?",
+              "options": [
+                "It's snowing now.",
+                "It's snow now.",
+                "It snowing now.",
+                "It's a snow now."
+              ],
+              "answer": 0,
+              "explain": "지금 하고 있는 일은 be동사 + -ing: It's snowing now.예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "통화에서 \"I'm gonna walk my...\"라고 시작하셨어요. '강아지 산책시킬 거예요.'에 맞는 문장은?",
+              "options": [
+                "I'm gonna walk my dog.",
+                "I'm gonna walking my dog.",
+                "I'm gonna to walk my dog.",
+                "I'm gonna walk my dogs it."
+              ],
+              "answer": 0,
+              "explain": "gonna 뒤에는 동사원형 walk가 와요. '내 강아지'는 my dog이에요."
+            },
+            {
+              "type": "type",
+              "prompt": "'강아지 산책시킬 거예요.'를 직접 써 보세요. gonna로 줄여 써도 되고, I'm going to로 써도 정답이에요.",
+              "ko": "강아지 산책시킬 거예요.",
+              "answer": "I'm going to walk my dog.",
+              "hint": "I'm going to walk my dog · 6단어 (gonna로 줄여도 정답)",
+              "tts": "I'm going to walk my dog.",
+              "tip": "am을 줄인 I'm을 잊지 마세요. 정식 형태는 I'm going to walk my dog.이고, 말할 때 쓰는 I'm gonna walk my dog.도 정답으로 인정돼요."
+            },
+            {
+              "type": "choice",
+              "prompt": "gonna는 무엇의 줄임말인가요?",
+              "options": [
+                "going to",
+                "go to",
+                "want to",
+                "have to"
+              ],
+              "answer": 0,
+              "explain": "gonna = going to예요. 말할 때 자주 쓰고, 글로 쓸 때는 going to가 좋아요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'I'm gonna'를 풀어 쓴 정식 표현은?",
+              "options": [
+                "I'm going to",
+                "I'm go to",
+                "I gonna am",
+                "I'm gonna to"
+              ],
+              "answer": 0,
+              "explain": "I'm gonna = I'm going to예요. am을 줄여 I'm으로 써요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I'm gonna ___ my dog.",
+              "ko": "강아지 산책시킬 거예요.",
+              "options": [
+                "walk",
+                "walking",
+                "to walk",
+                "walked"
+              ],
+              "answer": 0,
+              "explain": "gonna 뒤에는 동사원형 walk가 와요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I'm gonna walk ___ dog.",
+              "ko": "강아지 산책시킬 거예요.",
+              "options": [
+                "my",
+                "me",
+                "mine",
+                "I"
+              ],
+              "answer": 0,
+              "explain": "명사 dog 앞에는 소유격 my를 써요."
+            },
+            {
+              "type": "shadow",
+              "en": "I'm gonna walk my dog.",
+              "ko": "강아지 산책시킬 거예요.",
+              "pron": "I'm gonna는 '아임 거너', walk my dog는 '워크 마이 도그'."
+            },
+            {
+              "type": "listen",
+              "en": "I'm gonna walk my dog.",
+              "ko": "강아지 산책시킬 거예요.",
+              "options": [
+                "I'm gonna walk my dog.",
+                "I'm gonna walk my dogs.",
+                "I'm gonna walking my dog.",
+                "I'm go to walk my dog."
+              ],
+              "answer": 0,
+              "explain": "gonna('거너')와 walk('워크')를 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'I'm gonna walk my dog.'의 뜻은?",
+              "options": [
+                "강아지 산책시킬 거예요.",
+                "강아지랑 산책했어요.",
+                "강아지가 산책하고 있어요.",
+                "강아지에게 밥을 줄 거예요."
+              ],
+              "answer": 0,
+              "explain": "gonna = going to, '~할 거예요'예요. walk my dog는 '강아지를 산책시키다'예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "12월 24일에 배운 \"I'm going to do that.\"을 말할 때 줄여서 쓰면?",
+              "options": [
+                "I'm gonna do that.",
+                "I'm go to do that.",
+                "I gonna to do that.",
+                "I'm going do that."
+              ],
+              "answer": 0,
+              "explain": "going to는 말할 때 gonna('거너')로 줄어요. 글로 쓸 때는 I'm going to do that.처럼 원래대로 써요."
+            },
+            {
+              "type": "choice",
+              "prompt": "통화에서 \"What does coaching mean?\"이라고 하셨어요. 'cozy'가 무슨 뜻인지 묻는 문장은?",
+              "options": [
+                "What does \"cozy\" mean?",
+                "What do \"cozy\" mean?",
+                "What is \"cozy\" mean?",
+                "What \"cozy\" does mean?"
+              ],
+              "answer": 0,
+              "explain": "mean은 일반동사라서 it 하나일 때 does를 써요. What does \"cozy\" mean?이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'mean'은 일반동사예요. '그게 무슨 뜻이에요?'를 묻는 바른 문장은?",
+              "options": [
+                "What does it mean?",
+                "What do it mean?",
+                "What is it mean?",
+                "What mean it?"
+              ],
+              "answer": 0,
+              "explain": "mean은 일반동사라 do/does로 질문해요. it 하나라서 does예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'cozy'의 발음으로 가장 가까운 것은?",
+              "options": [
+                "'코우지'",
+                "'코우칭'",
+                "'코지 치'",
+                "'코우치'"
+              ],
+              "answer": 0,
+              "explain": "cozy는 '코우지'예요. coaching은 '코우칭'이라서 비슷하게 들려요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'coaching'의 뜻은?",
+              "options": [
+                "지도, 코칭",
+                "포근한, 아늑한",
+                "소파",
+                "조용한"
+              ],
+              "answer": 0,
+              "explain": "coaching은 '코칭, 지도'예요. cozy('코우지')와 발음이 비슷해요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'cozy'의 뜻은?",
+              "options": [
+                "포근한, 아늑한",
+                "빠른, 재빠른",
+                "조용한, 고요한",
+                "추천한"
+              ],
+              "answer": 0,
+              "explain": "cozy는 '포근한, 아늑한'이라는 뜻이에요. warm and comfortable과 비슷해요."
+            },
+            {
+              "type": "blank",
+              "sentence": "What ___ \"cozy\" mean?",
+              "ko": "\"cozy\"가 무슨 뜻이에요?",
+              "options": [
+                "does",
+                "do",
+                "is",
+                "are"
+              ],
+              "answer": 0,
+              "explain": "mean은 일반동사라서 does로 질문해요."
+            },
+            {
+              "type": "blank",
+              "sentence": "What does \"cozy\" ___?",
+              "ko": "\"cozy\"가 무슨 뜻이에요?",
+              "options": [
+                "mean",
+                "means",
+                "meaning",
+                "meant"
+              ],
+              "answer": 0,
+              "explain": "does 뒤에는 동사원형 mean을 써요."
+            },
+            {
+              "type": "type",
+              "prompt": "'\"cozy\"가 무슨 뜻이에요?'를 직접 써 보세요.",
+              "ko": "\"cozy\"가 무슨 뜻이에요?",
+              "answer": "What does \"cozy\" mean?",
+              "hint": "What does로 시작 · 4단어",
+              "tts": "What does \"cozy\" mean?",
+              "tip": "mean은 일반동사! does + 동사원형 mean이에요. cozy의 따옴표는 잊어도 돼요."
+            },
+            {
+              "type": "shadow",
+              "en": "What does \"cozy\" mean?",
+              "ko": "\"cozy\"가 무슨 뜻이에요?",
+              "pron": "cozy는 '코우지', does는 '더즈'로 가볍게. What does는 '왓 더즈'."
+            },
+            {
+              "type": "listen",
+              "en": "What does \"cozy\" mean?",
+              "ko": "\"cozy\"가 무슨 뜻이에요?",
+              "options": [
+                "What does \"cozy\" mean?",
+                "What do \"cozy\" mean?",
+                "What is \"cozy\" mean?",
+                "What does \"coaching\" mean?"
+              ],
+              "answer": 0,
+              "explain": "cozy('코우지')와 does('더즈')를 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "12월 22일에 배운 틀로, 이번엔 'rest'의 뜻을 물으면?",
+              "options": [
+                "What does \"rest\" mean?",
+                "What do \"rest\" mean?",
+                "What is \"rest\" mean?",
+                "What \"rest\" does mean?"
+              ],
+              "answer": 0,
+              "explain": "What does + 단어 + mean? 틀 그대로예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "통화에서 \"Less on the sofa\"로 들렸어요. '소파에서 쉬는 게 포근하게 느껴져요.'에 맞는 문장은?",
+              "options": [
+                "Resting on the sofa feels cozy.",
+                "Less on the sofa feels cozy.",
+                "Resting in the sofa feels cozy.",
+                "Resting on the sofa feel cozy."
+              ],
+              "answer": 0,
+              "explain": "'쉬는 것'은 resting이에요. less는 '더 적은'이라는 다른 단어예요. 주어 Resting이 하나라 feels예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'rest'의 발음과 뜻을 바르게 짝지은 것은?",
+              "options": [
+                "rest = 쉬다 ('레스트', r 소리)",
+                "rest = 더 적은 ('레스트', l 소리)",
+                "rest = 시험 ('레스트')",
+                "rest = 빠른 ('레스트')"
+              ],
+              "answer": 0,
+              "explain": "rest('레스트')는 r 소리로 혀끝을 살짝 말아요. less('레스')는 l 소리로 혀끝을 윗니 뒤에 대요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'rest'의 r 소리와 'less'의 l 소리를 바르게 설명한 것은?",
+              "options": [
+                "rest는 혀끝을 입천장 쪽으로 살짝 말고, less는 혀끝을 윗니 뒤에 댄다",
+                "rest는 l 소리, less는 r 소리",
+                "둘 다 발음이 똑같다",
+                "rest는 혀를 아예 쓰지 않는다"
+              ],
+              "answer": 0,
+              "explain": "r은 혀끝을 위로 살짝 말고, l은 혀끝을 윗니 뒤에 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'소파에서 쉬는 게 포근하게 느껴져요.'에 맞는 문장은?",
+              "options": [
+                "Resting on the sofa feels cozy.",
+                "Rest on the sofa feels cozy.",
+                "Resting on the sofa feel cozy.",
+                "Resting at the sofa is cozy feel."
+              ],
+              "answer": 0,
+              "explain": "'~하는 것'은 동사 + ing: Resting이 주어예요. 주어가 하나라 feels예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "Resting ___ the sofa feels cozy.",
+              "ko": "소파에서 쉬는 게 포근하게 느껴져요.",
+              "options": [
+                "on",
+                "in",
+                "at",
+                "to"
+              ],
+              "answer": 0,
+              "explain": "소파 위에 앉아 쉬니 on the sofa예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "Resting on the sofa ___ cozy.",
+              "ko": "소파에서 쉬는 게 포근하게 느껴져요.",
+              "options": [
+                "feels",
+                "feel",
+                "feeling",
+                "felt"
+              ],
+              "answer": 0,
+              "explain": "주어 Resting이 하나라 3인칭 단수 feels를 써요."
+            },
+            {
+              "type": "blank",
+              "sentence": "___ on the sofa feels cozy.",
+              "ko": "소파에서 쉬는 게 포근하게 느껴져요.",
+              "options": [
+                "Resting",
+                "Rest",
+                "Rests",
+                "Rested"
+              ],
+              "answer": 0,
+              "explain": "'쉬는 것'이 주어라서 동사에 -ing를 붙인 Resting이에요."
+            },
+            {
+              "type": "type",
+              "prompt": "'소파에서 쉬는 게 포근하게 느껴져요.'를 직접 써 보세요.",
+              "ko": "소파에서 쉬는 게 포근하게 느껴져요.",
+              "answer": "Resting on the sofa feels cozy.",
+              "hint": "Resting으로 시작 · 6단어",
+              "tts": "Resting on the sofa feels cozy.",
+              "tip": "rest('레스트', r 소리)예요. less('레스', l 소리)가 아니에요! Resting 주어 다음은 feels예요."
+            },
+            {
+              "type": "shadow",
+              "en": "Resting on the sofa feels cozy.",
+              "ko": "소파에서 쉬는 게 포근하게 느껴져요.",
+              "pron": "resting은 '레스팅'(r 소리), on the sofa는 '온 더 소파', feels cozy는 '필즈 코우지'."
+            },
+            {
+              "type": "listen",
+              "en": "Resting on the sofa feels cozy.",
+              "ko": "소파에서 쉬는 게 포근하게 느껴져요.",
+              "options": [
+                "Resting on the sofa feels cozy.",
+                "Less on the sofa feels cozy.",
+                "Resting on the sofa feel cozy.",
+                "Resting in the sofa feels cozy."
+              ],
+              "answer": 0,
+              "explain": "Resting('레스팅')의 r 소리와 feels cozy('필즈 코우지')를 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'cozy'와 뜻이 가장 가까운 말은?",
+              "options": [
+                "warm and comfortable",
+                "fast and loud",
+                "cold and hard",
+                "quiet and sad"
+              ],
+              "answer": 0,
+              "explain": "cozy는 '따뜻하고 편안한, 포근한'이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "통화에서 '고요한'을 영어로 물으셨어요. '고요한, 조용한'에 맞는 말은?",
+              "options": [
+                "quiet",
+                "quite",
+                "quick",
+                "quit"
+              ],
+              "answer": 0,
+              "explain": "고요한, 조용한은 quiet('콰이엇')예요. quite('콰이트')는 '꽤'라는 다른 단어예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'조용한 소리가 나를 평온하게 해줘요.'에 맞는 문장은?",
+              "options": [
+                "Quiet sounds make me feel peaceful.",
+                "Quiet sounds make me feel peace.",
+                "Quiet sound make me feel peaceful.",
+                "Quiet sounds makes me feel peaceful."
+              ],
+              "answer": 0,
+              "explain": "make me feel + 형용사(peaceful) 틀이에요. sounds가 복수라 make예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'make me feel' 뒤에 오는 말로 알맞은 것은?",
+              "options": [
+                "형용사 (peaceful, happy, cozy)",
+                "명사만 (peace, happiness)",
+                "동사원형 (feel)",
+                "부사만 (peacefully always)"
+              ],
+              "answer": 0,
+              "explain": "make me feel + 형용사: make me feel peaceful, make me feel happy, make me feel cozy예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'평온한'에 가장 가까운 말은?",
+              "options": [
+                "peaceful",
+                "fast",
+                "noisy",
+                "salty"
+              ],
+              "answer": 0,
+              "explain": "peaceful은 '평온한, 평화로운'이에요. peace(평화)에서 나온 말이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "12월 25일에 배운 \"Sad movies make me cry.\"와 비슷한 틀은?",
+              "options": [
+                "make me + 동사원형 / make me feel + 형용사",
+                "make to me + 명사만",
+                "making me + 부사만",
+                "make me + 과거형만"
+              ],
+              "answer": 0,
+              "explain": "make me cry(울려요)처럼 make me + 동사원형도 되고, make me feel peaceful처럼 make me feel + 형용사도 돼요."
+            },
+            {
+              "type": "blank",
+              "sentence": "Quiet sounds ___ me feel peaceful.",
+              "ko": "조용한 소리가 나를 평온하게 해줘요.",
+              "options": [
+                "make",
+                "makes",
+                "making",
+                "made"
+              ],
+              "answer": 0,
+              "explain": "sounds가 복수라서 make를 써요."
+            },
+            {
+              "type": "blank",
+              "sentence": "Quiet sounds make me ___ peaceful.",
+              "ko": "조용한 소리가 나를 평온하게 해줘요.",
+              "options": [
+                "feel",
+                "feels",
+                "feeling",
+                "felt"
+              ],
+              "answer": 0,
+              "explain": "make me 다음에는 동사원형 feel이에요."
+            },
+            {
+              "type": "blank",
+              "sentence": "Quiet sounds make me feel ___.",
+              "ko": "조용한 소리가 나를 평온하게 해줘요.",
+              "options": [
+                "peaceful",
+                "peace",
+                "peacefully",
+                "fast"
+              ],
+              "answer": 0,
+              "explain": "'평온하게 느껴져요'는 feel peaceful예요. feel 뒤에 형용사가 와요."
+            },
+            {
+              "type": "type",
+              "prompt": "'조용한 소리가 나를 평온하게 해줘요.'를 직접 써 보세요.",
+              "ko": "조용한 소리가 나를 평온하게 해줘요.",
+              "answer": "Quiet sounds make me feel peaceful.",
+              "hint": "Quiet으로 시작 · 6단어",
+              "tts": "Quiet sounds make me feel peaceful.",
+              "tip": "quiet('콰이엇')는 '조용한'. make me feel + 형용사 peaceful예요."
+            },
+            {
+              "type": "shadow",
+              "en": "Quiet sounds make me feel peaceful.",
+              "ko": "조용한 소리가 나를 평온하게 해줘요.",
+              "pron": "quiet는 '콰이엇', peaceful은 '피스풀'. make me feel은 '메이크 미 필'로 붙여요."
+            },
+            {
+              "type": "listen",
+              "en": "Quiet sounds make me feel peaceful.",
+              "ko": "조용한 소리가 나를 평온하게 해줘요.",
+              "options": [
+                "Quiet sounds make me feel peaceful.",
+                "Quiet sounds make me feel peace.",
+                "Quiet sound make me feel peaceful.",
+                "Quite sounds make me feel peaceful."
+              ],
+              "answer": 0,
+              "explain": "quiet('콰이엇')와 peaceful('피스풀')을 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'quiet'의 발음으로 가장 가까운 것은?",
+              "options": [
+                "'콰이엇'",
+                "'콰이트'",
+                "'퀵'",
+                "'큐트'"
+              ],
+              "answer": 0,
+              "explain": "quiet는 '콰이엇'이에요. quite는 '콰이트'로 다르게 읽어요."
+            },
+            {
+              "type": "choice",
+              "prompt": "통화 끝에 직접 만들어 물어보신 문장이에요! '왜 이렇게 빨라요?'에 맞는 문장은?",
+              "options": [
+                "Why are you so fast?",
+                "Why you are so fast?",
+                "Why do you so fast?",
+                "Why are you so fastly?"
+              ],
+              "answer": 0,
+              "explain": "Why 뒤에는 are you 순서예요. so fast는 '이렇게 빨리'예요. 정말 필요한 말을 영어로 잘 만드셨어요!"
+            },
+            {
+              "type": "choice",
+              "prompt": "'Why are you so fast?'의 뜻은?",
+              "options": [
+                "왜 이렇게 빨라요?",
+                "왜 이렇게 느려요?",
+                "언제 와요?",
+                "어디로 가요?"
+              ],
+              "answer": 0,
+              "explain": "Why는 '왜', so fast는 '이렇게 빠른'이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'천천히 말해 줄래요?'에 맞는 표현은?",
+              "options": [
+                "Can you speak more slowly?",
+                "Can you speak more fast?",
+                "Can you speaking slowly?",
+                "Do you speak slowly can?"
+              ],
+              "answer": 0,
+              "explain": "'더 천천히'는 more slowly예요. Can you + 동사원형 speak 순서예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'네 말이 이해가 안 돼요.'에 맞는 표현은?",
+              "options": [
+                "I don't understand your dialogue.",
+                "I don't understand your dialogue it.",
+                "I am not understand your dialogue.",
+                "I don't understanding your dialogue."
+              ],
+              "answer": 0,
+              "explain": "understand는 동사라서 don't 뒤에 동사원형으로 써요. dialogue는 '대화, 말'이에요. I don't understand that.처럼 짧게 말해도 좋아요."
+            },
+            {
+              "type": "blank",
+              "sentence": "Why ___ you so fast?",
+              "ko": "왜 이렇게 빨라요?",
+              "options": [
+                "are",
+                "do",
+                "is",
+                "does"
+              ],
+              "answer": 0,
+              "explain": "'너는 빠르다'는 be동사 are를 써요. fast는 형용사예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "Can you speak more ___?",
+              "ko": "천천히 말해 줄래요?",
+              "options": [
+                "slowly",
+                "slow",
+                "slowing",
+                "slows"
+              ],
+              "answer": 0,
+              "explain": "speak(말하다)를 꾸며 주는 부사 slowly가 와요."
+            },
+            {
+              "type": "type",
+              "prompt": "'왜 이렇게 빨라요?'를 직접 써 보세요. 통화에서 직접 만드신 문장이에요.",
+              "ko": "왜 이렇게 빨라요?",
+              "answer": "Why are you so fast?",
+              "hint": "Why are you로 시작 · 5단어",
+              "tts": "Why are you so fast?",
+              "tip": "Why + are + you + so + fast 순서예요."
+            },
+            {
+              "type": "shadow",
+              "en": "Why are you so fast?",
+              "ko": "왜 이렇게 빨라요?",
+              "pron": "Why are you는 '와이 아 유', so fast는 '소 패스트'."
+            },
+            {
+              "type": "listen",
+              "en": "Why are you so fast?",
+              "ko": "왜 이렇게 빨라요?",
+              "options": [
+                "Why are you so fast?",
+                "Why you are so fast?",
+                "Why are you so fastly?",
+                "Why do you so fast?"
+              ],
+              "answer": 0,
+              "explain": "so fast('소 패스트')를 잘 들어 보세요."
+            },
+            {
+              "type": "type",
+              "prompt": "'천천히 말해 줄래요?'를 직접 써 보세요.",
+              "ko": "천천히 말해 줄래요?",
+              "answer": "Can you speak more slowly?",
+              "hint": "Can you로 시작 · 5단어",
+              "tts": "Can you speak more slowly?",
+              "tip": "Can you + 동사원형 speak. '더 천천히'는 more slowly예요."
+            },
+            {
+              "type": "shadow",
+              "en": "Can you speak more slowly?",
+              "ko": "천천히 말해 줄래요?",
+              "pron": "more slowly는 '모어 슬로울리'."
+            },
+            {
+              "type": "listen",
+              "en": "Can you speak more slowly?",
+              "ko": "천천히 말해 줄래요?",
+              "options": [
+                "Can you speak more slowly?",
+                "Can you speak more fast?",
+                "Can you speaking more slowly?",
+                "Can you speak slowly more?"
+              ],
+              "answer": 0,
+              "explain": "more slowly('모어 슬로울리')를 잘 들어 보세요."
+            },
+            {
+              "type": "shadow",
+              "en": "I don't understand your dialogue.",
+              "ko": "네 말이 이해가 안 돼요.",
+              "pron": "understand는 '언더스탠드', dialogue는 '다이얼로그'. don't는 '돈트'."
+            },
+            {
+              "type": "listen",
+              "en": "I don't understand your dialogue.",
+              "ko": "네 말이 이해가 안 돼요.",
+              "options": [
+                "I don't understand your dialogue.",
+                "I don't understand your dialog it.",
+                "I am not understand your dialogue.",
+                "I don't understanding your dialogue."
+              ],
+              "answer": 0,
+              "explain": "dialogue('다이얼로그')와 understand('언더스탠드')를 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'천천히'를 영어로 하면?",
+              "options": [
+                "slowly",
+                "slow",
+                "slower",
+                "fast"
+              ],
+              "answer": 0,
+              "explain": "동사를 꾸며 줄 때는 부사 slowly('슬로울리')를 써요. Please speak slowly.처럼 말해요."
+            },
+            {
+              "type": "assemble",
+              "en": "Why are you so fast?",
+              "ko": "왜 이렇게 빨라요?",
+              "tip": "Why · are · you · so · fast 순서예요. Why 뒤에는 are you예요.",
+              "pron": "so fast는 '소 패스트'."
+            },
+            {
+              "type": "assemble",
+              "en": "Can you speak more slowly?",
+              "ko": "천천히 말해 줄래요?",
+              "tip": "Can · you · speak · more · slowly 순서예요.",
+              "pron": "more slowly는 '모어 슬로울리'."
+            },
+            {
+              "type": "choice",
+              "prompt": "스페인어 퀴즈에서 정답을 맞히셨어요! 스페인어로 '천만에요'는?",
+              "options": [
+                "De nada.",
+                "Gracias.",
+                "Por favor.",
+                "Buenos días."
+              ],
+              "answer": 0,
+              "explain": "De nada.는 '데 나다'라고 읽고 '천만에요'라는 뜻이에요. You're welcome과 같아요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'De nada.'의 뜻은?",
+              "options": [
+                "천만에요 (You're welcome)",
+                "고마워요 (Thank you)",
+                "부탁합니다 (Please)",
+                "안녕하세요 (Hello)"
+              ],
+              "answer": 0,
+              "explain": "De nada.는 '천만에요'예요. 영어 You're welcome과 같아요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'De nada.'의 발음으로 가장 가까운 것은?",
+              "options": [
+                "'데 나다'",
+                "'디 나다'",
+                "'더 나다'",
+                "'데 네이더'"
+              ],
+              "answer": 0,
+              "explain": "De nada.는 '데 나다'라고 읽어요."
+            },
+            {
+              "type": "choice",
+              "prompt": "스페인어 '고마워요'는?",
+              "options": [
+                "Gracias.",
+                "De nada.",
+                "Por favor.",
+                "Buenas noches."
+              ],
+              "answer": 0,
+              "explain": "Gracias('그라시아스')는 '고마워요', De nada('데 나다')는 '천만에요'예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "스페인어 '부탁합니다'는?",
+              "options": [
+                "Por favor.",
+                "De nada.",
+                "Gracias.",
+                "Buenos días."
+              ],
+              "answer": 0,
+              "explain": "Por favor('뽀르 파보르')는 '부탁합니다, 제발'이에요."
+            },
+            {
+              "type": "blank",
+              "sentence": "___ nada.",
+              "ko": "천만에요. (스페인어)",
+              "options": [
+                "De",
+                "Del",
+                "Da",
+                "Do"
+              ],
+              "answer": 0,
+              "explain": "De nada.예요. '데 나다'라고 읽어요."
+            },
+            {
+              "type": "type",
+              "prompt": "스페인어로 '천만에요'를 로마자로 직접 써 보세요.",
+              "ko": "천만에요. (스페인어)",
+              "answer": "De nada.",
+              "hint": "De로 시작 · 2단어",
+              "tts": "De nada.",
+              "tip": "De nada.는 '데 나다'라고 읽어요. You're welcome과 같은 뜻이에요."
+            },
+            {
+              "type": "shadow",
+              "en": "De nada.",
+              "ko": "천만에요. (스페인어)",
+              "pron": "스페인어로 '데 나다'. 영어 You're welcome과 같은 뜻이에요."
+            },
+            {
+              "type": "listen",
+              "en": "De nada.",
+              "ko": "천만에요. (스페인어)",
+              "options": [
+                "De nada.",
+                "De nata.",
+                "De nada no.",
+                "D nada."
+              ],
+              "answer": 0,
+              "explain": "De nada('데 나다')를 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "영어 'You're welcome.'과 같은 뜻의 스페인어는?",
+              "options": [
+                "De nada.",
+                "Gracias.",
+                "Por favor.",
+                "Buenas noches."
+              ],
+              "answer": 0,
+              "explain": "You're welcome = De nada.예요. 스페인어 '천만에요'예요."
+            },
+            {
+              "type": "assemble",
+              "en": "I bought what my friend recommended.",
+              "ko": "친구가 추천한 걸 샀어요.",
+              "tip": "I · bought · what · my · friend · recommended 순서예요.",
+              "pron": "recommended는 '레커멘디드'."
+            },
+            {
+              "type": "assemble",
+              "en": "Quiet sounds make me feel peaceful.",
+              "ko": "조용한 소리가 나를 평온하게 해줘요.",
+              "tip": "Quiet · sounds · make · me · feel · peaceful 순서예요.",
+              "pron": "make me feel은 '메이크 미 필'."
+            },
+            {
+              "type": "choice",
+              "prompt": "통화에서 배운 '많이' 표현으로, '비가 많이 와요.'를 바르게 쓴 것은?",
+              "options": [
+                "It's raining a lot.",
+                "It's raining well.",
+                "It's raining many.",
+                "It's rain a lot."
+              ],
+              "answer": 0,
+              "explain": "snowing a lot처럼 raining a lot이라고 해요."
+            },
+            {
+              "type": "choice",
+              "prompt": "다음 중 과거형이 바르게 쓰인 문장은?",
+              "options": [
+                "I watched three movies so far.",
+                "I watch three movies so far.",
+                "I watched three movie so far.",
+                "I watching three movies so far."
+              ],
+              "answer": 0,
+              "explain": "지난 일이라 watched, 세 편이라 movies예요. I watched three movies so far."
+            },
+            {
+              "type": "choice",
+              "prompt": "12월 23일에 배운 '액자에 사진을 넣어요.'는?",
+              "options": [
+                "Put the photo in the frame.",
+                "Put the photo on the frame.",
+                "Hang the photo in the frame.",
+                "Put the photo into frame it."
+              ],
+              "answer": 0,
+              "explain": "12월 23일에 배운 문장이에요. 액자 안은 in the frame이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'~한 것'을 what으로 이어 말한 문장은?",
+              "options": [
+                "I bought what my friend recommended.",
+                "I bought that my friend recommended it.",
+                "I bought what did my friend recommended.",
+                "I bought my friend recommended what."
+              ],
+              "answer": 0,
+              "explain": "what + 주어 + 동사: what my friend recommended예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "스페인어 표현을 바르게 짝지은 것은?",
+              "options": [
+                "Gracias = 고마워요, De nada = 천만에요, Por favor = 부탁합니다",
+                "Gracias = 천만에요, De nada = 고마워요, Por favor = 부탁합니다",
+                "Gracias = 부탁합니다, De nada = 고마워요, Por favor = 천만에요",
+                "Gracias = 안녕, De nada = 고마워요, Por favor = 잘 가"
+              ],
+              "answer": 0,
+              "explain": "Gracias('그라시아스') = 고마워요, De nada('데 나다') = 천만에요, Por favor('뽀르 파보르') = 부탁합니다예요."
+            }
+          ]
+        }
+      ]
+    },
   ];
 })(window);
