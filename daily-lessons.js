@@ -12702,8 +12702,8 @@
     {
       "id": "ai-1226",
       "date": "2026-12-26",
-      "title": "12월 26일 · portrait·what my friend recommended·so far·snowing a lot·cozy·peaceful·Why are you so fast·De nada",
-      "subtitle": "A portrait of my family is in my picture frame. · I bought what my friend recommended. · I watched three movies so far. · It's snowing a lot. · I'm gonna walk my dog. · What does \"cozy\" mean? · Resting on the sofa feels cozy. · Quiet sounds make me feel peaceful. · Why are you so fast? · De nada. · Can you speak more slowly? · I don't understand your dialogue.",
+      "title": "12월 26일 · portrait·snowing a lot·De nada·when I was young·smell of bread·I want to fly·Konbanwa",
+      "subtitle": "A portrait of my family is in my picture frame. · I bought what my friend recommended. · I watched three movies so far. · It's snowing a lot. · I'm gonna walk my dog. · What does \"cozy\" mean? · Resting on the sofa feels cozy. · Quiet sounds make me feel peaceful. · Why are you so fast? · De nada. · Can you speak more slowly? · I don't understand your dialogue. · When I was young, I played the keyboard. · What did you like to play as a child? · I played music when I was young. · I like the smell of bread and coffee. · I want to fly. · Every single day and every moment. · She always sleeps. · I sleep a lot at home, too. · Konbanwa.",
       "emoji": "❄️",
       "color": "sky",
       "custom": true,
@@ -14109,6 +14109,1371 @@
               ],
               "answer": 0,
               "explain": "Gracias('그라시아스') = 고마워요, De nada('데 나다') = 천만에요, Por favor('뽀르 파보르') = 부탁합니다예요."
+            }
+          ]
+        },
+        {
+          "id": "ai-1226-l2",
+          "title": "🎹 when I was young · smell of bread · Konbanwa",
+          "emoji": "🎹",
+          "intro": "12월 26일 토요일 오전 11시 자유주제 영어 통화에서 나눈 표현을 모았어요. 통화 첫 질문 What did you like to play as a child?에서 '어릴 때'는 as a child('애즈 어 차일드')예요. have a child(아이가 있다)와 헷갈리지 마세요! '어렸을 때 키보드를 쳤어요'는 When I was young, I played the keyboard. — 악기 앞에는 the를 꼭 붙여요(play the keyboard, play the piano). '어릴 때 음악을 했어요'는 I played music when I was young.이에요. '빵 냄새와 커피 냄새를 좋아해요'는 I like the smell of bread and coffee.(the smell of ~ = ~의 냄새) 초능력(superpower) 이야기에서 '하늘을 날고 싶어요'는 I want to fly.(fly = 날다, read minds = 마음을 읽다, be invisible = 투명인간이 되다)예요. 우리 강아지가 귀엽다고 말하며 직접 Every single day and every moment.(매일매일, 그리고 모든 순간!)라고 아주 멋진 문장을 말하셨어요. '걔는 항상 자요'는 She always sleeps. — She는 3인칭 단수라 sleeps예요.(sleepy는 '졸린' 형용사, sleep은 '자다' 동사) '저도 집에서 많이 자요'는 I sleep a lot at home, too.(a lot = 많이, too = 나도)예요. 마지막 일본어 퀴즈 '안녕하세요(저녁 인사)'는 こんばんは, Konbanwa.('곤방와')! 정답을 따라 말하셨어요. Great job today!",
+          "phrases": [
+            {
+              "en": "When I was young, I played the keyboard.",
+              "ko": "어렸을 때 키보드를 쳤어요.",
+              "pron": "When I was young은 '웬 아이 워즈 영', played the keyboard는 '플레이드 더 키보드'. 악기 앞에는 the를 붙여요."
+            },
+            {
+              "en": "What did you like to play as a child?",
+              "ko": "어릴 때 뭘 하고 노는 걸 좋아했어요?",
+              "pron": "What did you는 '와 디쥬', like to는 '라익 투', as a child는 '애즈 어 차일드'로 이어서."
+            },
+            {
+              "en": "I played music when I was young.",
+              "ko": "어릴 때 음악을 했어요.",
+              "pron": "played는 '플레이드', music은 '뮤직'. when I was young은 '웬 아이 워즈 영'."
+            },
+            {
+              "en": "I like the smell of bread and coffee.",
+              "ko": "빵 냄새와 커피 냄새를 좋아해요.",
+              "pron": "the smell of는 '더 스멜 어브'로 붙여요. bread는 '브레드', coffee는 '커피'."
+            },
+            {
+              "en": "I want to fly.",
+              "ko": "하늘을 날고 싶어요.",
+              "pron": "I want to는 '아 원 투'(빠르면 '아 워너'), fly는 '플라이'."
+            },
+            {
+              "en": "Every single day and every moment.",
+              "ko": "매일매일, 그리고 모든 순간에요.",
+              "pron": "Every single day는 '에브리 싱글 데이', every moment는 '에브리 모먼트'."
+            },
+            {
+              "en": "She always sleeps.",
+              "ko": "걔는 항상 자요.",
+              "pron": "always는 '올웨이즈', sleeps는 '슬립스'로 끝에 s를 꼭 붙여요."
+            },
+            {
+              "en": "I sleep a lot at home, too.",
+              "ko": "저도 집에서 많이 자요.",
+              "pron": "sleep a lot은 '슬립 어 랏', at home은 '앳 홈', too는 '투'."
+            },
+            {
+              "en": "Konbanwa.",
+              "ko": "일본어로 '안녕하세요' (저녁 인사 · こんばんは)",
+              "pron": "일본어 '곤방와'. こんばんは. Good evening에 해당해요."
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "prompt": "통화에서 \"What did you like to play as a child?\"를 \"I have no child.\"로 알아들으셨어요. '어릴 때'라는 뜻의 표현은?",
+              "options": [
+                "as a child",
+                "have a child",
+                "a child play",
+                "with child"
+              ],
+              "answer": 0,
+              "explain": "as a child = 어릴 때, when I was young = 내가 어렸을 때예요. have a child는 '아이가 있다'라는 뜻이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'어렸을 때 키보드를 쳤어요.'에 맞는 문장은?",
+              "options": [
+                "When I was young, I played the keyboard.",
+                "When I was young, I played keyboard.",
+                "When I am young, I played the keyboard.",
+                "When I was young, I play the keyboard."
+              ],
+              "answer": 0,
+              "explain": "지난 일이라 was·played를 쓰고, 악기 앞에는 the를 붙여요. When I was young, I played the keyboard."
+            },
+            {
+              "type": "choice",
+              "prompt": "악기 이름 앞에 꼭 붙이는 말은?",
+              "options": [
+                "the",
+                "a",
+                "an",
+                "없이 쓴다"
+              ],
+              "answer": 0,
+              "explain": "악기 앞에는 the를 붙여요. play the keyboard, play the piano, play the guitar."
+            },
+            {
+              "type": "choice",
+              "prompt": "'피아노를 쳤어요.'를 바르게 쓴 것은?",
+              "options": [
+                "I played the piano.",
+                "I played piano.",
+                "I played a piano.",
+                "I play the piano yesterday."
+              ],
+              "answer": 0,
+              "explain": "악기 piano 앞에도 the를 붙여요. 지난 일이라 played예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'play'의 과거형으로 알맞은 것은?",
+              "options": [
+                "played",
+                "plaied",
+                "playd",
+                "playing"
+              ],
+              "answer": 0,
+              "explain": "play + ed = played('플레이드')예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "When I ___ young, I played the keyboard.",
+              "ko": "어렸을 때 키보드를 쳤어요.",
+              "options": [
+                "was",
+                "were",
+                "am",
+                "is"
+              ],
+              "answer": 0,
+              "explain": "I 뒤에는 was를 써요. 지난 일이라 과거 was예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I played ___ keyboard.",
+              "ko": "키보드를 쳤어요.",
+              "options": [
+                "the",
+                "a",
+                "an",
+                "some"
+              ],
+              "answer": 0,
+              "explain": "악기 앞에는 the를 붙여요. played the keyboard."
+            },
+            {
+              "type": "blank",
+              "sentence": "When I was young, I ___ the keyboard.",
+              "ko": "어렸을 때 키보드를 쳤어요.",
+              "options": [
+                "played",
+                "play",
+                "plays",
+                "playing"
+              ],
+              "answer": 0,
+              "explain": "지난 일이라 play의 과거형 played예요."
+            },
+            {
+              "type": "type",
+              "prompt": "'어렸을 때 키보드를 쳤어요.'를 직접 써 보세요.",
+              "ko": "어렸을 때 키보드를 쳤어요.",
+              "answer": "When I was young, I played the keyboard.",
+              "hint": "When I was young, 로 시작 · 8단어",
+              "tts": "When I was young, I played the keyboard.",
+              "tip": "played는 '플레이드', the keyboard는 '더 키보드'. 악기 앞의 the를 잊지 마세요."
+            },
+            {
+              "type": "shadow",
+              "en": "When I was young, I played the keyboard.",
+              "ko": "어렸을 때 키보드를 쳤어요.",
+              "pron": "When I was young은 '웬 아이 워즈 영', played the keyboard는 '플레이드 더 키보드'."
+            },
+            {
+              "type": "listen",
+              "en": "When I was young, I played the keyboard.",
+              "ko": "어렸을 때 키보드를 쳤어요.",
+              "options": [
+                "When I was young, I played the keyboard.",
+                "When I was young, I played keyboard.",
+                "When I was young, I play the keyboard.",
+                "When I were young, I played the keyboard."
+              ],
+              "answer": 0,
+              "explain": "When I was young('웬 아이 워즈 영')과 played the keyboard를 잘 들어 보세요."
+            },
+            {
+              "type": "assemble",
+              "en": "When I was young, I played the keyboard.",
+              "ko": "어렸을 때 키보드를 쳤어요.",
+              "tip": "When · I · was · young · I · played · the · keyboard 순서예요. 악기 앞에 the를 꼭 넣어요.",
+              "pron": "When I was young은 '웬 아이 워즈 영'."
+            },
+            {
+              "type": "choice",
+              "prompt": "'아이가 있어요.'를 영어로 하면?",
+              "options": [
+                "I have a child.",
+                "I am a child.",
+                "I as a child.",
+                "I have childs."
+              ],
+              "answer": 0,
+              "explain": "have a child = 아이가 있어요. as a child = 어릴 때와 헷갈리지 마세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'어릴 때 뭘 하고 노는 걸 좋아했어요?'에 맞는 문장은?",
+              "options": [
+                "What did you like to play as a child?",
+                "What do you like to play as a child?",
+                "What did you liked to play as a child?",
+                "What you did like to play as a child?"
+              ],
+              "answer": 0,
+              "explain": "지난 일을 물으니 did, did 뒤에는 동사원형 like예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'as a child'의 뜻은?",
+              "options": [
+                "어릴 때",
+                "아이가 있어서",
+                "아이처럼",
+                "아이와 함께"
+              ],
+              "answer": 0,
+              "explain": "as a child = 어린 시절에, 어릴 때예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'did' 뒤에 오는 동사는 어떤 모양일까요?",
+              "options": [
+                "동사원형 (like)",
+                "과거형 (liked)",
+                "ing형 (liking)",
+                "-s형 (likes)"
+              ],
+              "answer": 0,
+              "explain": "did가 이미 과거를 나타내서 뒤에는 동사원형 like를 써요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'어릴 때'를 뜻하는 표현 두 가지를 바르게 짝지은 것은?",
+              "options": [
+                "as a child / when I was young",
+                "have a child / when I was young",
+                "as a child / have a child",
+                "a child / was young"
+              ],
+              "answer": 0,
+              "explain": "as a child와 when I was young이 둘 다 '어릴 때'예요. have a child는 '아이가 있다'예요!"
+            },
+            {
+              "type": "blank",
+              "sentence": "What ___ you like to play as a child?",
+              "ko": "어릴 때 뭘 하고 노는 걸 좋아했어요?",
+              "options": [
+                "did",
+                "do",
+                "was",
+                "were"
+              ],
+              "answer": 0,
+              "explain": "지난 일을 물으니 did를 써요."
+            },
+            {
+              "type": "blank",
+              "sentence": "What did you ___ to play as a child?",
+              "ko": "어릴 때 뭘 하고 노는 걸 좋아했어요?",
+              "options": [
+                "like",
+                "liked",
+                "likes",
+                "liking"
+              ],
+              "answer": 0,
+              "explain": "did 뒤에는 동사원형 like예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "What did you like to play ___ a child?",
+              "ko": "어릴 때 뭘 하고 노는 걸 좋아했어요?",
+              "options": [
+                "as",
+                "at",
+                "like",
+                "for"
+              ],
+              "answer": 0,
+              "explain": "as a child = 어릴 때예요."
+            },
+            {
+              "type": "type",
+              "prompt": "'어릴 때 뭘 하고 노는 걸 좋아했어요?'를 직접 써 보세요.",
+              "ko": "어릴 때 뭘 하고 노는 걸 좋아했어요?",
+              "answer": "What did you like to play as a child?",
+              "hint": "What did you로 시작 · 9단어",
+              "tts": "What did you like to play as a child?",
+              "tip": "did 뒤에는 like, '어릴 때'는 as a child예요."
+            },
+            {
+              "type": "shadow",
+              "en": "What did you like to play as a child?",
+              "ko": "어릴 때 뭘 하고 노는 걸 좋아했어요?",
+              "pron": "What did you는 '와 디쥬', as a child는 '애즈 어 차일드'."
+            },
+            {
+              "type": "listen",
+              "en": "What did you like to play as a child?",
+              "ko": "어릴 때 뭘 하고 노는 걸 좋아했어요?",
+              "options": [
+                "What did you like to play as a child?",
+                "What do you like to play as a child?",
+                "What did you like play as a child?",
+                "What did you like to play a child?"
+              ],
+              "answer": 0,
+              "explain": "did you like to play('디쥬 라익 투 플레이')와 as a child('애즈 어 차일드')를 잘 들어 보세요."
+            },
+            {
+              "type": "assemble",
+              "en": "What did you like to play as a child?",
+              "ko": "어릴 때 뭘 하고 노는 걸 좋아했어요?",
+              "tip": "What · did · you · like · to · play · as · a · child 순서예요.",
+              "pron": "as a child는 '애즈 어 차일드'."
+            },
+            {
+              "type": "choice",
+              "prompt": "'어릴 때 음악을 했어요.'에 맞는 문장은?",
+              "options": [
+                "I played music when I was young.",
+                "I played music when I am young.",
+                "I play music when I was young.",
+                "I played a music when I was young."
+              ],
+              "answer": 0,
+              "explain": "지난 일이라 played·was, music은 셀 수 없는 명사라 a를 붙이지 않아요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'음악을 하다, 연주하다'를 영어로 하면?",
+              "options": [
+                "play music",
+                "do music",
+                "make a music",
+                "play a music"
+              ],
+              "answer": 0,
+              "explain": "악기나 음악을 연주할 때는 play를 써요. play music."
+            },
+            {
+              "type": "choice",
+              "prompt": "music 앞에 붙는 말로 맞는 것은?",
+              "options": [
+                "아무것도 붙이지 않는다",
+                "a",
+                "an",
+                "the"
+              ],
+              "answer": 0,
+              "explain": "music은 셀 수 없는 명사라 a나 an을 붙이지 않아요. I played music."
+            },
+            {
+              "type": "blank",
+              "sentence": "I played ___ when I was young.",
+              "ko": "어릴 때 음악을 했어요.",
+              "options": [
+                "music",
+                "a music",
+                "musics",
+                "the musics"
+              ],
+              "answer": 0,
+              "explain": "music은 셀 수 없는 명사라 그대로 music이에요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I ___ music when I was young.",
+              "ko": "어릴 때 음악을 했어요.",
+              "options": [
+                "played",
+                "play",
+                "plays",
+                "playing"
+              ],
+              "answer": 0,
+              "explain": "지난 일이라 played예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I played music when I ___ young.",
+              "ko": "어릴 때 음악을 했어요.",
+              "options": [
+                "was",
+                "were",
+                "am",
+                "is"
+              ],
+              "answer": 0,
+              "explain": "I 뒤에는 was예요."
+            },
+            {
+              "type": "type",
+              "prompt": "'어릴 때 음악을 했어요.'를 직접 써 보세요.",
+              "ko": "어릴 때 음악을 했어요.",
+              "answer": "I played music when I was young.",
+              "hint": "I played music로 시작 · 7단어",
+              "tts": "I played music when I was young.",
+              "tip": "played는 '플레이드', music은 '뮤직'. 악기·음악 앞에는 a를 붙이지 않아요."
+            },
+            {
+              "type": "shadow",
+              "en": "I played music when I was young.",
+              "ko": "어릴 때 음악을 했어요.",
+              "pron": "played는 '플레이드', when I was young은 '웬 아이 워즈 영'."
+            },
+            {
+              "type": "listen",
+              "en": "I played music when I was young.",
+              "ko": "어릴 때 음악을 했어요.",
+              "options": [
+                "I played music when I was young.",
+                "I play music when I was young.",
+                "I played music when I am young.",
+                "I played a music when I was young."
+              ],
+              "answer": 0,
+              "explain": "played('플레이드')와 music('뮤직')을 잘 들어 보세요."
+            },
+            {
+              "type": "assemble",
+              "en": "I played music when I was young.",
+              "ko": "어릴 때 음악을 했어요.",
+              "tip": "I · played · music · when · I · was · young 순서예요.",
+              "pron": "music은 '뮤직', played는 '플레이드'."
+            },
+            {
+              "type": "choice",
+              "prompt": "'빵 냄새와 커피 냄새를 좋아해요.'에 맞는 문장은?",
+              "options": [
+                "I like the smell of bread and coffee.",
+                "I like smell of bread and coffee.",
+                "I like the smell for bread and coffee.",
+                "I like the smells of bread and coffee."
+              ],
+              "answer": 0,
+              "explain": "'~의 냄새'는 the smell of ~예요. the를 꼭 넣어요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'~의 냄새'를 영어로 하면?",
+              "options": [
+                "the smell of ~",
+                "the smell for ~",
+                "the smell to ~",
+                "the smell at ~"
+              ],
+              "answer": 0,
+              "explain": "the smell of ~ = ~의 냄새예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'smell'의 발음으로 가장 가까운 것은?",
+              "options": [
+                "'스멜'",
+                "'스마일'",
+                "'스메일'",
+                "'스멜스'"
+              ],
+              "answer": 0,
+              "explain": "smell은 '스멜'이에요. smile('스마일')과 헷갈리지 마세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'smell'의 뜻은?",
+              "options": [
+                "냄새, 냄새가 나다",
+                "맛, 맛보다",
+                "소리, 들리다",
+                "모양, 보이다"
+              ],
+              "answer": 0,
+              "explain": "smell은 '냄새'(냄새가 나다)예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I like the smell ___ bread and coffee.",
+              "ko": "빵 냄새와 커피 냄새를 좋아해요.",
+              "options": [
+                "of",
+                "for",
+                "to",
+                "in"
+              ],
+              "answer": 0,
+              "explain": "the smell of ~ = ~의 냄새예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I like the ___ of bread and coffee.",
+              "ko": "빵 냄새와 커피 냄새를 좋아해요.",
+              "options": [
+                "smell",
+                "smells",
+                "smelling",
+                "smelled"
+              ],
+              "answer": 0,
+              "explain": "the 뒤에는 명사 smell이에요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I like the smell of bread ___ coffee.",
+              "ko": "빵 냄새와 커피 냄새를 좋아해요.",
+              "options": [
+                "and",
+                "or",
+                "but",
+                "with"
+              ],
+              "answer": 0,
+              "explain": "'A와 B'는 and로 이어요. bread and coffee."
+            },
+            {
+              "type": "type",
+              "prompt": "'빵 냄새와 커피 냄새를 좋아해요.'를 직접 써 보세요.",
+              "ko": "빵 냄새와 커피 냄새를 좋아해요.",
+              "answer": "I like the smell of bread and coffee.",
+              "hint": "I like the smell로 시작 · 8단어",
+              "tts": "I like the smell of bread and coffee.",
+              "tip": "the smell of는 '더 스멜 어브'로 붙여요. bread는 '브레드', coffee는 '커피'."
+            },
+            {
+              "type": "shadow",
+              "en": "I like the smell of bread and coffee.",
+              "ko": "빵 냄새와 커피 냄새를 좋아해요.",
+              "pron": "the smell of는 '더 스멜 어브'로 붙여요. bread는 '브레드', coffee는 '커피'."
+            },
+            {
+              "type": "listen",
+              "en": "I like the smell of bread and coffee.",
+              "ko": "빵 냄새와 커피 냄새를 좋아해요.",
+              "options": [
+                "I like the smell of bread and coffee.",
+                "I like smell of bread and coffee.",
+                "I like the smell for bread and coffee.",
+                "I like the smells of bread and coffee."
+              ],
+              "answer": 0,
+              "explain": "the smell of('더 스멜 어브')와 bread and coffee를 잘 들어 보세요."
+            },
+            {
+              "type": "assemble",
+              "en": "I like the smell of bread and coffee.",
+              "ko": "빵 냄새와 커피 냄새를 좋아해요.",
+              "tip": "I · like · the · smell · of · bread · and · coffee 순서예요.",
+              "pron": "the smell of는 '더 스멜 어브'."
+            },
+            {
+              "type": "choice",
+              "prompt": "통화에서 \"I like smells.\"라고 하셨어요. 어떤 냄새인지 말하려면?",
+              "options": [
+                "I like the smell of bread and coffee.",
+                "I like smells bread.",
+                "I like a smell of bread.",
+                "I like smells of bread and coffee."
+              ],
+              "answer": 0,
+              "explain": "'~의 냄새'는 the smell of ~로 말해요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'bread'의 뜻은?",
+              "options": [
+                "빵",
+                "커피",
+                "우유",
+                "차"
+              ],
+              "answer": 0,
+              "explain": "bread는 '브레드', 뜻은 '빵'이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'하늘을 날고 싶어요.'에 맞는 문장은?",
+              "options": [
+                "I want to fly.",
+                "I want fly.",
+                "I want to flying.",
+                "I want flying."
+              ],
+              "answer": 0,
+              "explain": "want to 뒤에는 동사원형 fly를 써요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'초능력'을 영어로 하면?",
+              "options": [
+                "superpower",
+                "superman",
+                "powerful",
+                "super power man"
+              ],
+              "answer": 0,
+              "explain": "superpower = 초능력이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'마음을 읽다'를 영어로 하면?",
+              "options": [
+                "read minds",
+                "read mind",
+                "read the mind",
+                "mind read"
+              ],
+              "answer": 0,
+              "explain": "read minds = 마음을 읽다예요. 여러 사람 마음이라 minds로 복수예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'투명인간이 되다'를 영어로 하면?",
+              "options": [
+                "be invisible",
+                "be visible",
+                "be invisibility",
+                "be invisibly"
+              ],
+              "answer": 0,
+              "explain": "invisible = 눈에 안 보이는(투명한)이에요. visible은 '보이는'이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'fly'의 발음으로 가장 가까운 것은?",
+              "options": [
+                "'플라이'",
+                "'프라이'",
+                "'플레이'",
+                "'플리'"
+              ],
+              "answer": 0,
+              "explain": "fly는 '플라이'예요. f는 윗니로 아랫입술을 스치듯이 소리 내요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I want ___ fly.",
+              "ko": "하늘을 날고 싶어요.",
+              "options": [
+                "to",
+                "for",
+                "a",
+                "at"
+              ],
+              "answer": 0,
+              "explain": "want to + 동사원형이에요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I ___ to fly.",
+              "ko": "하늘을 날고 싶어요.",
+              "options": [
+                "want",
+                "wants",
+                "wanting",
+                "wanted"
+              ],
+              "answer": 0,
+              "explain": "I 뒤에는 want를 써요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I want to ___.",
+              "ko": "하늘을 날고 싶어요.",
+              "options": [
+                "fly",
+                "flying",
+                "flies",
+                "flew"
+              ],
+              "answer": 0,
+              "explain": "to 뒤에는 동사원형 fly예요."
+            },
+            {
+              "type": "type",
+              "prompt": "'하늘을 날고 싶어요.'를 직접 써 보세요.",
+              "ko": "하늘을 날고 싶어요.",
+              "answer": "I want to fly.",
+              "hint": "I want to로 시작 · 4단어",
+              "tts": "I want to fly.",
+              "tip": "want to는 '원 투', fly는 '플라이'."
+            },
+            {
+              "type": "shadow",
+              "en": "I want to fly.",
+              "ko": "하늘을 날고 싶어요.",
+              "pron": "I want to는 '아 원 투', fly는 '플라이'."
+            },
+            {
+              "type": "listen",
+              "en": "I want to fly.",
+              "ko": "하늘을 날고 싶어요.",
+              "options": [
+                "I want to fly.",
+                "I want fly.",
+                "I want to flying.",
+                "I wants to fly."
+              ],
+              "answer": 0,
+              "explain": "want to('원 투')와 fly('플라이')를 잘 들어 보세요."
+            },
+            {
+              "type": "assemble",
+              "en": "I want to fly.",
+              "ko": "하늘을 날고 싶어요.",
+              "tip": "I · want · to · fly 순서예요. want to 뒤에는 동사원형 fly예요.",
+              "pron": "want to는 '원 투'로 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'달리고 싶어요.'를 바르게 쓴 것은?",
+              "options": [
+                "I want to run.",
+                "I want to running.",
+                "I want run.",
+                "I want to ran."
+              ],
+              "answer": 0,
+              "explain": "want to 뒤에는 동사원형이에요. run('런')이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'매일매일, 그리고 모든 순간에요.'에 맞는 문장은?",
+              "options": [
+                "Every single day and every moment.",
+                "Every day and every moments.",
+                "Every single day and all moment.",
+                "Each single day and every moment."
+              ],
+              "answer": 0,
+              "explain": "every 뒤에는 단수 명사가 와요. every day, every moment."
+            },
+            {
+              "type": "choice",
+              "prompt": "'매일매일'을 강조해서 말할 때는?",
+              "options": [
+                "every single day",
+                "every one day",
+                "every days",
+                "one every day"
+              ],
+              "answer": 0,
+              "explain": "every single day = 매일매일(강조)이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'every' 뒤에 오는 명사 모양은?",
+              "options": [
+                "단수 (day, moment)",
+                "복수 (days, moments)",
+                "항상 -ing",
+                "아무거나"
+              ],
+              "answer": 0,
+              "explain": "every 뒤에는 단수 명사가 와요. every day, every moment."
+            },
+            {
+              "type": "choice",
+              "prompt": "'moment'의 뜻은?",
+              "options": [
+                "순간",
+                "날",
+                "아침",
+                "주말"
+              ],
+              "answer": 0,
+              "explain": "moment = 순간('모먼트')이에요."
+            },
+            {
+              "type": "blank",
+              "sentence": "Every single ___ and every moment.",
+              "ko": "매일매일, 그리고 모든 순간에요.",
+              "options": [
+                "day",
+                "days",
+                "daily",
+                "daytime"
+              ],
+              "answer": 0,
+              "explain": "every 뒤에는 단수 day예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "Every single day and every ___.",
+              "ko": "매일매일, 그리고 모든 순간에요.",
+              "options": [
+                "moment",
+                "moments",
+                "minute",
+                "time"
+              ],
+              "answer": 0,
+              "explain": "every moment = 모든 순간이에요."
+            },
+            {
+              "type": "blank",
+              "sentence": "Every single day ___ every moment.",
+              "ko": "매일매일, 그리고 모든 순간에요.",
+              "options": [
+                "and",
+                "or",
+                "but",
+                "with"
+              ],
+              "answer": 0,
+              "explain": "'그리고'는 and예요."
+            },
+            {
+              "type": "type",
+              "prompt": "'매일매일, 그리고 모든 순간에요.'를 직접 써 보세요.",
+              "ko": "매일매일, 그리고 모든 순간에요.",
+              "answer": "Every single day and every moment.",
+              "hint": "Every single day로 시작 · 6단어",
+              "tts": "Every single day and every moment.",
+              "tip": "Every single day는 '에브리 싱글 데이', every moment는 '에브리 모먼트'."
+            },
+            {
+              "type": "shadow",
+              "en": "Every single day and every moment.",
+              "ko": "매일매일, 그리고 모든 순간에요.",
+              "pron": "Every single day는 '에브리 싱글 데이', moment는 '모먼트'."
+            },
+            {
+              "type": "listen",
+              "en": "Every single day and every moment.",
+              "ko": "매일매일, 그리고 모든 순간에요.",
+              "options": [
+                "Every single day and every moment.",
+                "Every single day and every moments.",
+                "Every day and every single moment.",
+                "Every single day or every moment."
+              ],
+              "answer": 0,
+              "explain": "Every single day('에브리 싱글 데이')와 every moment를 잘 들어 보세요."
+            },
+            {
+              "type": "assemble",
+              "en": "Every single day and every moment.",
+              "ko": "매일매일, 그리고 모든 순간에요.",
+              "tip": "Every · single · day · and · every · moment 순서예요.",
+              "pron": "single은 '싱글', moment는 '모먼트'."
+            },
+            {
+              "type": "choice",
+              "prompt": "이 멋진 문장은 통화에서 직접 말하신 거예요! '모든 순간'에 맞는 말은?",
+              "options": [
+                "every moment",
+                "every moments",
+                "all moment",
+                "every a moment"
+              ],
+              "answer": 0,
+              "explain": "every moment = 모든 순간이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "통화에서 \"Sleepy. Yeah.\"라고 하셨어요. '걔는 항상 자요.'에 맞는 문장은?",
+              "options": [
+                "She always sleeps.",
+                "She always sleepy.",
+                "She always sleep.",
+                "She is always sleep."
+              ],
+              "answer": 0,
+              "explain": "She는 3인칭 단수라 현재 동사에 -s를 붙여 sleeps예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'sleepy'의 뜻은?",
+              "options": [
+                "졸린",
+                "자다",
+                "잠깐",
+                "침대"
+              ],
+              "answer": 0,
+              "explain": "sleepy는 '졸린' 형용사예요. sleep은 '자다' 동사고요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'자다'라는 동사를 영어로 하면?",
+              "options": [
+                "sleep",
+                "sleepy",
+                "asleep",
+                "sleepily"
+              ],
+              "answer": 0,
+              "explain": "sleep = 자다(동사), sleepy = 졸린(형용사)이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'always(항상)'가 들어가는 자리로 알맞은 것은?",
+              "options": [
+                "She always sleeps.",
+                "She sleeps always.",
+                "Always she sleeps.",
+                "She always sleeping."
+              ],
+              "answer": 0,
+              "explain": "always는 일반동사 앞에 와요. She always sleeps."
+            },
+            {
+              "type": "blank",
+              "sentence": "She always ___.",
+              "ko": "걔는 항상 자요.",
+              "options": [
+                "sleeps",
+                "sleep",
+                "sleepy",
+                "sleeping"
+              ],
+              "answer": 0,
+              "explain": "3인칭 단수 She 뒤 현재 동사에는 -s! sleeps예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "___ always sleeps.",
+              "ko": "걔는 항상 자요.",
+              "options": [
+                "She",
+                "Her",
+                "Hers",
+                "She is"
+              ],
+              "answer": 0,
+              "explain": "주어 자리에는 She를 써요."
+            },
+            {
+              "type": "blank",
+              "sentence": "She ___ sleeps.",
+              "ko": "걔는 항상 자요.",
+              "options": [
+                "always",
+                "very",
+                "much",
+                "every"
+              ],
+              "answer": 0,
+              "explain": "always = 항상이에요."
+            },
+            {
+              "type": "type",
+              "prompt": "'걔는 항상 자요.'를 직접 써 보세요.",
+              "ko": "걔는 항상 자요.",
+              "answer": "She always sleeps.",
+              "hint": "She always로 시작 · 3단어",
+              "tts": "She always sleeps.",
+              "tip": "always는 '올웨이즈', sleeps는 '슬립스'로 끝에 s를 꼭 붙여요."
+            },
+            {
+              "type": "shadow",
+              "en": "She always sleeps.",
+              "ko": "걔는 항상 자요.",
+              "pron": "always는 '올웨이즈', sleeps는 '슬립스'."
+            },
+            {
+              "type": "listen",
+              "en": "She always sleeps.",
+              "ko": "걔는 항상 자요.",
+              "options": [
+                "She always sleeps.",
+                "She always sleep.",
+                "She always sleepy.",
+                "She is always sleep."
+              ],
+              "answer": 0,
+              "explain": "She('쉬')와 sleeps('슬립스') 끝의 s 소리를 잘 들어 보세요."
+            },
+            {
+              "type": "assemble",
+              "en": "She always sleeps.",
+              "ko": "걔는 항상 자요.",
+              "tip": "She · always · sleeps 순서예요. She 뒤 동사에는 -s를 붙여요.",
+              "pron": "sleeps는 '슬립스'."
+            },
+            {
+              "type": "choice",
+              "prompt": "3인칭 단수(he, she, it) 현재 동사에 붙는 것은?",
+              "options": [
+                "-s (sleeps)",
+                "-ed (sleeped)",
+                "-ing (sleeping)",
+                "아무것도 안 붙인다"
+              ],
+              "answer": 0,
+              "explain": "he, she, it 뒤 현재 습관 동사에는 -s를 붙여요. She sleeps."
+            },
+            {
+              "type": "choice",
+              "prompt": "'그는 항상 자요.'를 바르게 쓴 것은?",
+              "options": [
+                "He always sleeps.",
+                "He always sleep.",
+                "He always sleepy.",
+                "He always sleeping."
+              ],
+              "answer": 0,
+              "explain": "He도 3인칭 단수라 sleeps예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'저도 집에서 많이 자요.'에 맞는 문장은?",
+              "options": [
+                "I sleep a lot at home, too.",
+                "I sleep a lot in home, too.",
+                "I sleep many at home, too.",
+                "I sleep a lot at home, two."
+              ],
+              "answer": 0,
+              "explain": "'집에서'는 at home, '나도'는 문장 끝에 too예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'많이'를 sleep과 함께 쓰는 표현은?",
+              "options": [
+                "a lot",
+                "a many",
+                "lots a",
+                "much a"
+              ],
+              "answer": 0,
+              "explain": "sleep a lot = 많이 자요. a lot이 '많이'예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "문장 끝에 '나도'를 붙이려면?",
+              "options": [
+                "too",
+                "also",
+                "either",
+                "two"
+              ],
+              "answer": 0,
+              "explain": "'나도/또한'은 문장 끝에 too를 써요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'집에서'를 바르게 쓴 것은?",
+              "options": [
+                "at home",
+                "in home",
+                "on home",
+                "at the house"
+              ],
+              "answer": 0,
+              "explain": "'집에서'는 at home이에요. home 앞에 the를 붙이지 않아요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I sleep ___ lot at home, too.",
+              "ko": "저도 집에서 많이 자요.",
+              "options": [
+                "a",
+                "the",
+                "an",
+                "some"
+              ],
+              "answer": 0,
+              "explain": "a lot이 '많이'예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I sleep a lot ___ home, too.",
+              "ko": "저도 집에서 많이 자요.",
+              "options": [
+                "at",
+                "in",
+                "on",
+                "to"
+              ],
+              "answer": 0,
+              "explain": "at home = 집에서예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I sleep a lot at home, ___.",
+              "ko": "저도 집에서 많이 자요.",
+              "options": [
+                "too",
+                "two",
+                "to",
+                "also"
+              ],
+              "answer": 0,
+              "explain": "'나도'는 문장 끝에 too예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I ___ a lot at home, too.",
+              "ko": "저도 집에서 많이 자요.",
+              "options": [
+                "sleep",
+                "sleeps",
+                "sleeping",
+                "slept"
+              ],
+              "answer": 0,
+              "explain": "I 뒤에는 동사원형 sleep이에요."
+            },
+            {
+              "type": "type",
+              "prompt": "'저도 집에서 많이 자요.'를 직접 써 보세요.",
+              "ko": "저도 집에서 많이 자요.",
+              "answer": "I sleep a lot at home, too.",
+              "hint": "I sleep a lot으로 시작 · 7단어",
+              "tts": "I sleep a lot at home, too.",
+              "tip": "sleep a lot은 '슬립 어 랏', at home은 '앳 홈', too는 '투'."
+            },
+            {
+              "type": "shadow",
+              "en": "I sleep a lot at home, too.",
+              "ko": "저도 집에서 많이 자요.",
+              "pron": "sleep a lot은 '슬립 어 랏', at home은 '앳 홈', too는 '투'."
+            },
+            {
+              "type": "listen",
+              "en": "I sleep a lot at home, too.",
+              "ko": "저도 집에서 많이 자요.",
+              "options": [
+                "I sleep a lot at home, too.",
+                "I sleep a lot in home, too.",
+                "I sleep many at home, too.",
+                "I sleeps a lot at home, too."
+              ],
+              "answer": 0,
+              "explain": "sleep a lot('슬립 어 랏')과 at home, too를 잘 들어 보세요."
+            },
+            {
+              "type": "assemble",
+              "en": "I sleep a lot at home, too.",
+              "ko": "저도 집에서 많이 자요.",
+              "tip": "I · sleep · a · lot · at · home · too 순서예요. too는 맨 끝에 와요.",
+              "pron": "a lot은 '어 랏'으로 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "일본어로 '안녕하세요(저녁 인사)'는?",
+              "options": [
+                "Konbanwa. (こんばんは)",
+                "Konnichiwa. (こんにちは)",
+                "Ohayō gozaimasu. (おはようございます)",
+                "Arigatou. (ありがとう)"
+              ],
+              "answer": 0,
+              "explain": "こんばんは(곤방와)는 저녁 인사예요. こんにちは는 낮 인사, おはようございます는 아침 인사예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'Konbanwa.'의 뜻은?",
+              "options": [
+                "안녕하세요 (저녁 인사)",
+                "좋은 아침이에요",
+                "고마워요",
+                "잘 자요"
+              ],
+              "answer": 0,
+              "explain": "こんばんは는 저녁에 하는 '안녕하세요'예요. Good evening."
+            },
+            {
+              "type": "choice",
+              "prompt": "'Konbanwa.'의 발음으로 가장 가까운 것은?",
+              "options": [
+                "'곤방와'",
+                "'곤니치와'",
+                "'고방와'",
+                "'콘반와'"
+              ],
+              "answer": 0,
+              "explain": "こんばんは는 '곤방와'로 읽어요."
+            },
+            {
+              "type": "choice",
+              "prompt": "영어 'Good evening'과 같은 뜻의 일본어는?",
+              "options": [
+                "Konbanwa.",
+                "Konnichiwa.",
+                "Ohayō gozaimasu.",
+                "Sumimasen."
+              ],
+              "answer": 0,
+              "explain": "Good evening = こんばんは, Konbanwa.예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'낮에 하는 안녕하세요'는 일본어로?",
+              "options": [
+                "Konnichiwa.",
+                "Konbanwa.",
+                "Ohayō gozaimasu.",
+                "Arigatou."
+              ],
+              "answer": 0,
+              "explain": "こんにちは(곤니치와)는 낮 인사, こんばんは(곤방와)는 저녁 인사예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "___ (저녁 인사 · 안녕하세요)",
+              "ko": "일본어로 저녁 인사",
+              "options": [
+                "Konbanwa",
+                "Konnichiwa",
+                "Arigatou",
+                "Sumimasen"
+              ],
+              "answer": 0,
+              "explain": "저녁 인사는 Konbanwa.(こんばんは)예요."
+            },
+            {
+              "type": "type",
+              "prompt": "일본어로 '안녕하세요(저녁 인사)'를 로마자로 직접 써 보세요.",
+              "ko": "안녕하세요 (저녁 인사 · こんばんは)",
+              "answer": "Konbanwa.",
+              "hint": "K로 시작 · 8글자 · 1단어",
+              "tts": "Konbanwa.",
+              "tip": "こんばんは는 '곤방와'. Good evening과 같은 뜻이에요.",
+              "accept": [
+                "こんばんは",
+                "곤방와"
+              ]
+            },
+            {
+              "type": "shadow",
+              "en": "Konbanwa.",
+              "ko": "일본어로 '안녕하세요' (저녁 인사 · こんばんは)",
+              "pron": "일본어 '곤방와'. こんばんは."
+            },
+            {
+              "type": "listen",
+              "en": "Konbanwa.",
+              "ko": "일본어로 '안녕하세요' (저녁 인사 · こんばんは)",
+              "options": [
+                "Konbanwa.",
+                "Konnichiwa.",
+                "Ohayō gozaimasu.",
+                "Arigatou."
+              ],
+              "answer": 0,
+              "explain": "こんばんは('곤방와')를 잘 들어 보세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'고마워요'를 일본어로 하면?",
+              "options": [
+                "Arigatou.",
+                "Konbanwa.",
+                "Konnichiwa.",
+                "Sumimasen."
+              ],
+              "answer": 0,
+              "explain": "ありがとう(아리가또) = 고마워요예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "12월 26일 8시 통화에서 배운 틀로, 'superpower'가 무슨 뜻인지 물으면?",
+              "options": [
+                "What does \"superpower\" mean?",
+                "What do \"superpower\" mean?",
+                "What is \"superpower\" mean?",
+                "What does \"superpower\" means?"
+              ],
+              "answer": 0,
+              "explain": "mean은 일반동사라 does를 쓰고, does 뒤에는 동사원형 mean이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'나도 집에서 많이 자요'와 '걔는 항상 자요'를 바르게 짝지은 것은?",
+              "options": [
+                "I sleep a lot at home, too. / She always sleeps.",
+                "I sleep a lot at home, too. / She always sleep.",
+                "I sleeps a lot at home, too. / She always sleeps.",
+                "I sleep a lot at home, too. / She always sleepy."
+              ],
+              "answer": 0,
+              "explain": "I 뒤 sleep은 원형, She 뒤에는 -s를 붙여 sleeps예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'어릴 때'와 '아이가 있다'를 바르게 짝지은 것은?",
+              "options": [
+                "as a child / have a child",
+                "have a child / as a child",
+                "as a child / have child",
+                "when I was young / as a child"
+              ],
+              "answer": 0,
+              "explain": "as a child = 어릴 때, have a child = 아이가 있다예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "다음 중 과거형이 바르게 쓰인 문장은?",
+              "options": [
+                "When I was young, I played the keyboard.",
+                "When I was young, I play the keyboard.",
+                "When I am young, I played the keyboard.",
+                "When I was young, I playing the keyboard."
+              ],
+              "answer": 0,
+              "explain": "지난 일이라 was·played예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "악기와 함께 쓰는 문장으로 바른 것은?",
+              "options": [
+                "I played the keyboard.",
+                "I played a keyboard.",
+                "I played keyboard.",
+                "I played the keyboards."
+              ],
+              "answer": 0,
+              "explain": "악기 앞에는 the! play the keyboard, play the piano."
+            },
+            {
+              "type": "choice",
+              "prompt": "'~의 냄새'와 '~하고 싶다'를 바르게 짝지은 것은?",
+              "options": [
+                "the smell of ~ / want to ~",
+                "the smell for ~ / want to ~",
+                "the smell of ~ / want for ~",
+                "the smell to ~ / want to ~"
+              ],
+              "answer": 0,
+              "explain": "the smell of ~ = ~의 냄새, want to + 동사원형 = ~하고 싶다예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "일본어 인사 세 가지를 바르게 짝지은 것은?",
+              "options": [
+                "Ohayō gozaimasu = 좋은 아침 / Konnichiwa = 낮 인사 / Konbanwa = 저녁 인사",
+                "Ohayō gozaimasu = 저녁 인사 / Konnichiwa = 낮 인사 / Konbanwa = 좋은 아침",
+                "Ohayō gozaimasu = 좋은 아침 / Konnichiwa = 저녁 인사 / Konbanwa = 낮 인사",
+                "Ohayō gozaimasu = 고마워요 / Konnichiwa = 낮 인사 / Konbanwa = 저녁 인사"
+              ],
+              "answer": 0,
+              "explain": "おはようございます(아침) · こんにちは(낮) · こんばんは(저녁)예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "통화에서 \"Every single day and every— moment.\"라고 직접 말하셨어요. '매일매일, 그리고 모든 순간'에 맞는 말은?",
+              "options": [
+                "Every single day and every moment.",
+                "Every day and every moments.",
+                "Every single days and every moment.",
+                "Every single day and all moments."
+              ],
+              "answer": 0,
+              "explain": "every 뒤에는 단수 명사가 와요. Every single day and every moment."
+            },
+            {
+              "type": "choice",
+              "prompt": "'많이'를 바르게 쓴 문장은?",
+              "options": [
+                "I sleep a lot at home.",
+                "I sleep many at home.",
+                "I sleep a lots at home.",
+                "I sleep lot at home."
+              ],
+              "answer": 0,
+              "explain": "sleep a lot = 많이 자요예요."
             }
           ]
         }
