@@ -8,25 +8,8 @@ a93180aa54	What is your favorite color?
 44c03ac285	I slept.
 81d12e4dea	I ate.
 9bc2cd262e	I did eat!
-7694bd6238	Yes, I do.
-a7a4c3540e	slept
-189b7ea01f	ate
-75017a36ec	favorite
-0478605d3a	My favorite song is this one.
-5e2ea3170e	My favorite color is blue.
-a8e20189ba	favorite color
-2f16995ce2	did not
-6f62400770	I slept last night.
-0cecf387dc	I ate pizza yesterday.
-2be571f004	I ate yesterday.
-205a72fdc9	Did you slept yesterday?
-44b9bbd533	I slept. or I ate.
-f343a75029	Yes, I did.
-88f5079a52	No, I didn't.
-e268089021	Do you like music? or Do you like coffee?
-9adfd912b9	Did you sleep yesterday? or Did you eat?
-60874e08e7	What is your favorite song? or What is your favorite color?
-79dc786081	I didn't eat. or I did eat!
+acd2ec4d62	What is your POV?
+d245aa564d	POV, you are my dog.
 68430afa81	A portrait of my family is in my picture frame.
 5a9312fd73	I bought what my friend recommended.
 82798c8128	I watched three movies so far.
@@ -37,32 +20,9 @@ d128ea4dfe	Resting on the sofa feels cozy.
 c278e28a68	Quiet sounds make me feel peaceful.
 298f964aac	Why are you so fast?
 c310b65511	De nada.
-2630648ef2	picture frame
-a110e6b9a3	what
-9d50435375	I bought or what my friend recommended.
-414a9fccc2	what you said
-828544200d	what I bought
-fa03c6b80d	so far
-2e04e93cf9	watched
-22b6bea0b6	I watched it.
-73772c70c7	snowing a lot
-0355cb9df7	It's snowing now.
 d19d1d4d4c	I'm going to walk my dog.
-553cabd4ac	going to
-4ffbc77210	I'm going to
-3af355521a	I'm gonna do that.
-a5ed464308	What does it mean?
-972a458d44	What does "rest" mean?
-c9503bc431	warm and comfortable
-58bdb05d89	quiet
-bab4c3dbad	peaceful
 bda2629f32	Can you speak more slowly?
 afde3ea0bc	I don't understand your dialogue.
-b972c8ef2b	slowly
-3eec18fc97	Gracias.
-0cb4dc0070	Por favor.
-360a2e003a	It's raining a lot.
-6749d10593	Put the photo in the frame.
 a3a589dfa1	When I was young, I played the keyboard.
 3702688726	What did you like to play as a child?
 1437039bae	I played music when I was young.
@@ -72,35 +32,7 @@ b55ce8f51d	Every single day and every moment.
 c1713f0e14	She always sleeps.
 e7885fcafe	I sleep a lot at home, too.
 eb441ac0c5	Konbanwa.
-2716b89243	as a child
-bbccdf2efb	the
-ee162311ec	I played the piano.
-c1f3e1901b	played
 7860a22f1c	I played the keyboard.
-bdb1b81e6f	I have a child.
-50bff6733c	as a child or when I was young
-4f6097a545	play music
-13228b4e8d	the smell of ~
-76fc34f393	superpower
-7da3435bee	read minds
-ee067a9fba	be invisible
-17eb34d6da	I want to run.
-4c523dccb1	every single day
-3bc4398f99	every moment
-c3ca5f7873	sleep
-b9a5771927	-s (sleeps)
-36723ee7ff	He always sleeps.
-761ff6c1d0	a lot
-164a5c24f5	too
-775c9eb98b	at home
-2159a4f933	Konbanwa. (こんばんは)
-4a6cc0283a	Konnichiwa.
-7e77e5d490	Arigatou.
-12650931dc	What does "superpower" mean?
-3a3b6e4935	I sleep a lot at home, too. or She always sleeps.
-ac4a223954	as a child or have a child
-4389c239f2	the smell of ~ or want to ~
-6f9e4d07a8	I sleep a lot at home.
 6439f135e9	Ask me a question.
 b5b382f1fa	I didn't hear you.
 a5388b5073	I didn't do anything yesterday.
@@ -110,40 +42,7 @@ ddc44419ae	I tried what you said.
 815c005ac5	What did you watch so far?
 33c8a29996	I'm gonna do nothing tonight.
 2ff71fa9c5	Agua.
-b1c1d8736f	me
-e778846849	Answer my question.
-ca607cf696	hear
-0d19b4a6d5	heal
-0ac8937a5f	I can't hear you.
-964c0511e6	Can you repeat, please?
-8867c88b56	anything
-1aa96b8f44	yesterday
-8b33b7c6bc	I didn't do anything.
-09b19edf49	What did you do yesterday?
-86f7e437fa	a
-2739bb260c	found
-000e793db7	cloud
-9879824174	leaf
-61128e1e86	a dog
-36884dc442	when I was young
-b960bfb443	I played the guitar.
-840c8c1b08	-s
-0effba4bd9	plays
-516626bf8a	play
-c4832b3644	tried
-54fe60e6a6	I'm gonna try what you said.
-e7a8605c10	I watched.
-1624871c40	I watched a movie.
-7a21d4f040	I'm not gonna do anything.
-4ce0cba1df	tonight
-95de888be8	What are you gonna do tonight?
-e5ad5e5626	I'm not gonna do anything tonight.
-644abaa725	Aqua
-54fd171120	g
 c1962c232b	agua
-0fdd7066c5	I didn't do anything yesterday. or I found a flower and another dog.
-39ad44a5bf	I tried what you said. or What did you watch so far?
-4ed0718005	She always plays at home. or I played the keyboard.
 067e83c885	I rescued a dog.
 ca7717f75c	I'm going to meet Boksoon, a dog I rescued.
 f1f351b287	Do you want to meditate today, or rest?
@@ -151,9 +50,9 @@ f1f351b287	Do you want to meditate today, or rest?
 670bc7646e	I had breakfast.
 6dfa6b23c2	I always have apples, bread, peanut butter, and coffee.
 d749fbb013	I like snow, and my dog likes it too.
-cdf2062d58	a dog I rescued
+0cb4dc0070	Por favor.
 3d541536a8	meditate
-b535c28695	I want to meditate today.
+164a5c24f5	too
 c412adc682	I feel better. Thank you.
 e31a3361bf	I watched two episodes so far.
 85bf6c7844	I prefer sad movies.
@@ -165,12 +64,6 @@ f49d1a6c92	I like a peaceful place.
 a79146ddf4	Can you use easier sentences?
 9e4b1f121c	But I did so badly, right?
 142544241f	Sumimasen.
-8e99e325a5	Can you repeat that, please?
-3c6de1b7dd	title
-61bd7e6e3a	easier
-a87af9b246	I didn't do well, right?
-45853b4f79	Sumimasen. (すみません)
-293a1592bb	Comrades, Almost a Love Story
 3102dc272a	I know what I like.
 e57b66854e	So so.
 8a0e291a3a	I had what you recommended.
@@ -178,16 +71,13 @@ e57b66854e	So so.
 2f57b61153	I ordered what you recommended.
 81c6ea81cd	what you made
 df83e21e30	what you bought
+414a9fccc2	what you said
 dbe231caa8	I got it right!
 b93d14151c	I was right!
 3e1c26e6a0	I guessed right!
-1fe94581df	recommend
-7d126df32d	re com mend
-2f6d3eca5a	ordered
 bf43307cc0	I ate what you made.
 8e92b3228c	I ate what you bought.
 96db3c294f	I did what you said.
-a26d4d3e6e	I got it left!
 1b2ade1dd9	Sorry, I didn't hear that.
 f5b142246c	Slowly, please.
 ece520ee68	I found a cat on the street.
@@ -199,11 +89,6 @@ f62fe3f650	I drank coffee.
 69b6960707	Two or three cups so far.
 69011223f6	Buenas noches.
 af1ca49c5b	Sorry, I didn't hear that. Slowly, please.
-f8e303aa5b	the cat
-07ee715226	didn't
-f8de057f51	had to
-b1ad3ca506	I liked it.
-6aaa16a7a7	drank
 776c03ad70	I drank coffee this morning.
 91ec591fde	I think I can hear you.
 a1f0551975	I had lunch outside.
@@ -211,17 +96,13 @@ a1f0551975	I had lunch outside.
 bbf79f1408	I prefer Korean food.
 3b489409e4	I don't have one.
 ca35c6a49b	I like salty snacks.
+7a21d4f040	I'm not gonna do anything.
 22b7b6e689	I don't have to work.
 a9ac8dd3f8	I found a flower.
 be9da20fb6	Ohayō gozaimasu.
-a25736a35a	I had breakfast. or I had dinner.
-51d52e7b79	Taiwanese food
 d56b3cfe4a	I'm not going to do anything.
-f396fe77a4	It was green.
-cd6f080a92	Ohayō gozaimasu. (おはようございます)
 d056306971	Ohayo gozaimasu.
 48b282a00a	Ohayou gozaimasu.
-18a2e5a6e2	breakfast, lunch, dinner
 4ddb4fce4f	Yes, I have to.
 716290971d	I have to rest.
 c9344de9a3	I'm going to do that.
@@ -230,13 +111,14 @@ e9891eadcc	I need to rest.
 f686870247	Let's start tomorrow.
 69faead0a3	I'll take it easy today.
 1b1a674aeb	My stomach hurts.
+2630648ef2	picture frame
 953796cba9	photo frame
 39d88b573c	frame
 0e66b49d04	picture
 30fd3068d8	I bought a picture frame.
 f2943ca64b	Hang it on the wall.
+6749d10593	Put the photo in the frame.
 d09ab46be0	I hung it on the wall.
-0d6cccbe01	a picture frame
 9ba97332d1	rural
 ba7a82a981	urban
 8f2c1dfe17	I live in a rural area.
@@ -250,7 +132,6 @@ eaffe6e0bc	What does rural mean?
 c0ce14ad7f	What do you mean?
 f54742ad92	What do these words mean?
 7013f91eca	He is mean.
-0282eee17a	Do not call me today.
 37f4033927	I'm tired this morning.
 abcf716f89	It's a gloomy day.
 8d53597d68	I got up at 2, 30.
@@ -279,6 +160,7 @@ c5d586013d	My friend appeared in my dream.
 2258fa1473	I'm glad my friend appeared in my dream.
 1f84ea9f41	My cats make me happy.
 aae0f0dc71	I need to learn English, Spanish, and Japanese.
+8b33b7c6bc	I didn't do anything.
 241e4b13a4	Buenos días.
 1d4210d073	I went to bed at 8.
 c1926751cb	I got up at 6.
@@ -310,6 +192,7 @@ c85e23d72f	I'm getting ready to meet a friend.
 dfeab01318	My husband is studying.
 006d9f34d4	I will eat gimbap for lunch.
 c09a0ca954	It's very windy.
+3eec18fc97	Gracias.
 d31618d9e0	I am getting ready to meet a friend.
 991de7af40	What do you have to do later today?
 71eff566ed	I had lunch with my friend.
@@ -332,6 +215,7 @@ a57d36dd75	What does that mean?
 6369bfb911	Thank you so much.
 9d9b4703bf	I am back home.
 252f60a7c1	I will not have dinner.
+a5ed464308	What does it mean?
 492ec6be70	I slept well.
 2c461a7f04	I'm still talking.
 8c8ce485cf	One cat is black, another is white, and another is gray.
@@ -440,6 +324,7 @@ de7ef94aaf	I had lunch.
 3c0e5d688f	I like online shopping because it is convenient.
 4fbdfdd1ea	Online shopping is very convenient.
 040216affd	I walked Sue in the morning.
+964c0511e6	Can you repeat, please?
 09f1ea2fbb	I want to play football.
 5ae2b4dee8	If you have two free hours, what do you want to do?
 51d56bba5d	I had lunch at noon.
@@ -565,9 +450,6 @@ a9b65fa36e	I think I'll study.
 44e7ea8290	Jeju is always humid.
 a9eec0fa2d	Do you like humid weather?
 701852615d	I never like it!
-de31af58da	learned
-58112deccf	learnt
-bdb0ca128d	I learned the word on Duolingo today.
 f98975039e	humid
 d6d042a43d	I have to walk Sue.
 462678142d	I have to take Sue for a walk.
@@ -579,7 +461,6 @@ d349e1f2da	I'm back home safely!
 2eb8d8c0a9	It's a rainy day, so it is humid.
 04efcab00d	safely
 30d778266f	It is a rainy day, so it is humid.
-14beca199c	rainy
 02dd28f04c	What is the difference between "are you like" and "do you like"?
 ce32846bb1	I like dogs.
 2b19bc96ae	I'm like a cat.

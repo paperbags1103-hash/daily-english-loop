@@ -1809,6 +1809,38 @@
             { en: 'Do you like humid weather?', ko: '습한 날씨 좋아해?', pron: "weather는 '웨더'." },
             { en: 'I never like it!', ko: '난 절대 안 좋아해!', pron: "never는 '네버'." },
           ],
+          notes: [
+            {
+              "en": "I learned the word \"humid\" on Duolingo today.",
+              "ko": "오늘 듀오링고에서 'humid'라는 단어를 배웠어.",
+              "tip": "폰 앱·유튜브·TV 같은 화면·플랫폼에서 할 때는 on을 써요. on Duolingo, on YouTube, on TV. by는 '~라는 수단으로'라 어색해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Do you like humid weather?",
+              "ko": "",
+              "tip": "weather는 셀 수 없는 명사라 a를 붙이지 않고, 평소 취향은 Do you like ~?로 물어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Jeju is always humid.",
+              "ko": "제주는 항상 습해.",
+              "tip": "'항상'은 always 한 단어예요. all ways는 '모든 방법'이라는 뜻이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I never like it!",
+              "ko": "난 절대 안 좋아해!",
+              "tip": "never 뒤에 like it을 붙여 문장을 완성해요. 'Never!'도 통하지만 I never like it!이 더 분명해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I learned the word on Duolingo today.",
+              "ko": "배웠어 (과거)",
+              "tip": "learn에 ed를 붙여 learned. a를 빼먹은 lerned가 아니라 l-e-a-r-n-e-d예요.",
+              "koreanAnswer": ""
+            }
+          ],
           questions: [
             {
               type: 'blank',
@@ -1817,14 +1849,6 @@
               options: ['learned', 'lerned', 'learning', 'learns'],
               answer: 0,
               explain: '배웠다는 과거형 learned예요. lerned는 철자가 틀려요.',
-            },
-            {
-              type: 'blank',
-              sentence: 'I learned the word "humid" ___ Duolingo today.',
-              ko: "오늘 듀오링고에서 'humid'라는 단어를 배웠어.",
-              options: ['on', 'by', 'at', 'in'],
-              answer: 0,
-              explain: '폰 앱·유튜브·TV 같은 화면·플랫폼에서 할 때는 on을 써요. on Duolingo, on YouTube, on TV. by는 \'~라는 수단으로\'라 어색해요.',
             },
             {
               type: 'choice',
@@ -1877,17 +1901,6 @@
             { type: 'shadow', en: 'I learned the word "humid" on Duolingo today.', ko: "오늘 듀오링고에서 'humid'라는 단어를 배웠어.", pron: "the word는 '더 워드', on Duolingo는 '온 듀올링고'." },
             {
               type: 'type',
-              prompt: '빈칸에 들어갈 동사를 직접 써 보세요.',
-              sentence: 'I ___ the word on Duolingo today.',
-              ko: '배웠어 (과거)',
-              answer: 'learned',
-              accept: ['learnt'],
-              hint: 'l로 시작 · 7글자',
-              tts: 'learned',
-              tip: 'learn에 ed를 붙여 learned. a를 빼먹은 lerned가 아니라 l-e-a-r-n-e-d예요.',
-            },
-            {
-              type: 'type',
               prompt: '빈칸에 들어갈 단어를 직접 써 보세요.',
               sentence: 'Jeju is always ___.',
               ko: '습한',
@@ -1908,6 +1921,38 @@
             { en: 'I have to take Sue for a walk.', ko: '수 산책시켜야 해.', pron: "take Sue for a walk는 '테익 수 펄 어 웍'." },
             { en: "I don't want to do this walk.", ko: '나 이 산책 하기 싫어.', pron: "want to는 '원투'처럼 이어서." },
             { en: "I don't do this.", ko: '난 이런 거 안 해.', pron: "don't는 '돈트', t를 살려서." },
+          ],
+          notes: [
+            {
+              "en": "I have to walk Sue.",
+              "ko": "수 산책시켜야 해.",
+              "tip": "강아지를 산책시킬 때는 with 없이 walk + 이름을 바로 써요. I have to walk Sue.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I have to take Sue for a walk.",
+              "ko": "수 산책시켜야 해.",
+              "tip": "take + 이름 + for a walk — 이렇게도 아주 자주 말해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I don't want to do this walk.",
+              "ko": "나 이 산책 하기 싫어.",
+              "tip": "don't 뒤에는 want to 같은 동사를 꼭 넣어요. 동사 없이 I don't this walk.라고 하면 문장이 비어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I don't do this.",
+              "ko": "난 이런 거 안 해.",
+              "tip": "don't에서 t를 빼먹지 않아요. don'은 줄임말로도 쓰지 않아요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Jeju is always humid.",
+              "ko": "제주는 항상 습해.",
+              "tip": "always는 be동사 뒤에 와요. humid 철자는 h-u-m-i-d예요.",
+              "koreanAnswer": ""
+            }
           ],
           questions: [
             {
@@ -1965,14 +2010,6 @@
               explain: "don't에서 t를 빼먹지 않아요. don'은 줄임말로도 쓰지 않아요.",
             },
             { type: 'assemble', ko: '난 이런 거 안 해.', en: "I don't do this.", tip: "don't에 t를 꼭 붙이고, 뒤에 동사원형 do를 써요.", pron: "don't는 '돈트'." },
-            {
-              type: 'listen',
-              en: "I don't want to do this walk.",
-              ko: '나 이 산책 하기 싫어.',
-              options: ["I don't want to do this walk.", "I don't want to do this work.", "I don't like this walk.", 'I have to walk Sue.'],
-              answer: 0,
-              explain: "want to가 '원투'처럼 이어서 들려요.",
-            },
             { type: 'shadow', en: 'I have to walk Sue.', ko: '수 산책시켜야 해.', pron: "walk Sue는 '워크 수'로 붙여서." },
             {
               type: 'type',
@@ -1994,15 +2031,6 @@
               tts: 'I have to walk Sue.',
               tip: 'have to 뒤에는 동사원형 walk, 강아지 이름은 그대로 Sue라고 써요.',
             },
-            {
-              type: 'type',
-              prompt: '아래 뜻을 영어 문장으로 직접 써 보세요.',
-              ko: '제주는 항상 습해.',
-              answer: 'Jeju is always humid.',
-              hint: 'Jeju로 시작 · 4단어',
-              tts: 'Jeju is always humid.',
-              tip: 'always는 be동사 뒤에 와요. humid 철자는 h-u-m-i-d예요.',
-            },
           ],
         },
         {
@@ -2014,6 +2042,26 @@
             { en: "I'm back home safely!", ko: '집에 무사히 잘 돌아왔어!', pron: "I'm back은 '아임 백'으로 붙여서, safely는 '세이플리'." },
             { en: "It's a rainy day, so it is humid.", ko: '비 오는 날이라 습해.', pron: "rainy는 '레이니', humid는 '휴미드'." },
           ],
+          notes: [
+            {
+              "en": "I'm back home safely!",
+              "ko": "집에 무사히 돌아왔어!",
+              "tip": "comeback은 명사라 동사로 쓰지 않아요. '돌아왔어'는 I'm back home, '무사히'는 safely가 자연스러워요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "It's a rainy day, so it is humid.",
+              "ko": "비 오는 날이라 습해.",
+              "tip": "day 앞에는 a를 꼭 넣고, '그래서'는 so예요. but을 쓰면 뜻이 반대가 돼요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "It is a rainy day, so it is humid.",
+              "ko": "비 오는 날이라 습해.",
+              "tip": "명사 day 앞에서 꾸며 주는 형용사는 rainy예요. rain은 명사·동사라 day 앞에 그대로 쓰지 않아요.",
+              "koreanAnswer": ""
+            }
+          ],
           questions: [
             {
               type: 'choice',
@@ -2021,14 +2069,6 @@
               options: ["I'm back home safely!", "I'm comeback home safely!", "I'm back home well!", "I'm back to home safely!"],
               answer: 0,
               explain: "comeback은 명사라 동사로 쓰지 않아요. '돌아왔어'는 I'm back home, '무사히'는 safely가 자연스러워요.",
-            },
-            {
-              type: 'blank',
-              sentence: "I'm back home ___!",
-              ko: '집에 무사히 돌아왔어!',
-              options: ['safely', 'safe', 'safety', 'saves'],
-              answer: 0,
-              explain: "'무사히'는 부사 safely예요. safe는 형용사라서 동사를 꾸밀 땐 -ly를 붙여요.",
             },
             {
               type: 'type',
@@ -2040,7 +2080,6 @@
               tts: 'safely',
               tip: 'safely는 s-a-f-e-l-y. safe에 ly를 붙여 만드는 부사예요.',
             },
-            { type: 'assemble', ko: '집에 무사히 돌아왔어!', en: "I'm back home safely!", tip: "comeback이 아니라 back home, '무사히'는 safely를 끝에 붙여요.", pron: "back home은 '백 홈'." },
             {
               type: 'choice',
               prompt: "'비 오는 날이라 습해'에 맞는 문장은?",
@@ -2056,17 +2095,6 @@
               answer: 0,
               explain: '명사 day 앞에서 꾸며 주는 형용사는 rainy예요. rain은 명사·동사라 day 앞에 그대로 쓰지 않아요.',
             },
-            {
-              type: 'type',
-              prompt: '빈칸에 들어갈 단어를 직접 써 보세요.',
-              sentence: 'It is a ___ day, so it is humid.',
-              ko: '비 오는',
-              answer: 'rainy',
-              hint: 'r로 시작 · 5글자',
-              tts: 'rainy',
-              tip: 'rainy는 r-a-i-n-y. rain에 y를 붙인 철자로 n은 하나예요.',
-            },
-            { type: 'assemble', ko: '비 오는 날이라 습해.', en: "It's a rainy day, so it is humid.", tip: 'a rainy day로 한 덩어리, 이유는 so it is humid로 이어요.', pron: "so it is는 '소 잇 이즈'." },
             {
               type: 'listen',
               en: "It's a rainy day, so it is humid.",
@@ -2089,6 +2117,38 @@
             { en: 'Are you like your sister?', ko: '언니랑 비슷한 편이에요?', pron: "Are you like는 '아 유 라익'." },
             { en: 'I like dogs.', ko: '나는 강아지를 좋아해요.', pron: "like dogs는 '라익 독스'." },
             { en: "I'm like a cat.", ko: '나는 고양이 같은 편이에요.', pron: "I'm like는 '아임 라익'." },
+          ],
+          notes: [
+            {
+              "en": "Do you like coffee?",
+              "ko": "커피 좋아해요?",
+              "tip": "'좋아하다'는 일반동사라서 Do you like ~?로 물어요. '커피 같은 사람이에요?'라고 하려면 Are you like coffee?를 써요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Are you like your sister?",
+              "ko": "언니랑 비슷한 편이에요?",
+              "tip": "여기 like는 '~같은·닮은'이라는 뜻이라서 be동사를 써요. Are you like your sister?는 '언니랑 비슷해요?', Do you like your sister?는 '언니를 좋아해요?'가 돼요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I'm like a cat.",
+              "ko": "나는 고양이 같은 편이에요.",
+              "tip": "I like a cat이라고 하면 '고양이 한 마리를 좋아해요'라는 뜻이에요. '고양이 같아요'는 I'm like a cat.으로 써요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I like dogs.",
+              "ko": "",
+              "tip": "'좋아하다'일 때는 be동사 없이 I like dogs.예요. I'm like dogs.라고 하면 '나는 강아지들 같은 편이에요'가 돼요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "What is the difference between \"are you like\" and \"do you like\"?",
+              "ko": "are you like와 do you like의 차이점이 뭐예요?",
+              "tip": "명사 '차이점'은 difference, '다른'은 different예요. the difference between A and B로 통째로 기억해요.",
+              "koreanAnswer": ""
+            }
           ],
           questions: [
             {
@@ -2151,31 +2211,6 @@
               answer: 0,
               explain: "'좋아하다'는 일반동사라서 Do you ~?로 물어요. Are you like coffee?는 '커피 같은 사람이에요?'라는 다른 뜻이에요.",
             },
-            {
-              type: 'blank',
-              sentence: '___ you like your sister?',
-              ko: '언니랑 비슷한 편이에요?',
-              options: ['Are', 'Do', 'Does', 'Is'],
-              answer: 0,
-              explain: "'~같은'일 때는 be동사를 써서 Are you like ~?예요. Do you like your sister?라고 하면 '언니를 좋아해요?'가 돼요.",
-            },
-            {
-              type: 'listen',
-              en: 'Are you like your sister?',
-              ko: '언니랑 비슷한 편이에요?',
-              options: ['Are you like your sister?', 'Do you like your sister?', 'Are you like your brother?', 'Do you like your coffee?'],
-              answer: 0,
-              explain: "문장이 Are로 시작하는지 Do로 시작하는지 잘 듣고 골라요.",
-            },
-            {
-              type: 'listen',
-              en: 'Do you like coffee?',
-              ko: '커피 좋아해요?',
-              options: ['Do you like coffee?', 'Are you like coffee?', 'Do you like tea?', 'Do you like walking?'],
-              answer: 0,
-              explain: "Do you는 '두 유'로 가볍게 들려요. Are you와 구별해서 들어 봐요.",
-            },
-            { type: 'assemble', ko: '커피 좋아해요?', en: 'Do you like coffee?', tip: "'좋아하다'는 Do you like + 명사 차례예요.", pron: "like coffee는 '라익 커피'." },
             { type: 'assemble', ko: '언니랑 비슷한 편이에요?', en: 'Are you like your sister?', tip: "'~같은'일 때는 Are you like + 사람 차례로 써요.", pron: "your sister는 '유어 시스터'." },
             { type: 'assemble', ko: '나는 고양이 같은 편이에요.', en: "I'm like a cat.", tip: "I'm + like + a + 명사 차례예요. a를 빼먹지 않아요.", pron: "I'm like a는 '아임 라이커'처럼 이어서." },
             { type: 'shadow', en: 'Do you like coffee?', ko: '커피 좋아해요?', pron: "Do you는 '두 유'로 붙여서." },
@@ -2626,8 +2661,39 @@
             { en: 'It was around 30 minutes.', ko: '30분 정도였어요.', pron: "around는 '어라운드'." },
             { en: 'I walked for 30 minutes.', ko: '30분 동안 걸었어요.', pron: "for는 '포'로 가볍게." },
           ],
+          notes: [
+            {
+              "en": "I haven't had lunch yet.",
+              "ko": "점심 아직 안 먹었어요.",
+              "tip": "haven't had는 '아직 안 했다'. yet을 문장 끝에 붙여요. lunch 앞에는 a를 붙이지 않아요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I walked around the neighborhood.",
+              "ko": "동네 한 바퀴 걸었어요.",
+              "tip": "동네를 거닐 땐 around the neighborhood. 'walked to the neighborhood'는 동네에 걸어갔다는 다른 뜻이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I walked for 30 minutes.",
+              "ko": "30분 동안 걸었어요.",
+              "tip": "걸은 시간의 길이는 for로 말해요. 시간 앞의 at은 '몇 시에'일 때예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "It was around 30 minutes.",
+              "ko": "30분 정도였어요.",
+              "tip": "대략 몇 분이라고 할 때는 around를 앞에 붙여요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'lunch'와 'launch'의 차이는?",
+              "ko": "",
+              "tip": "소리는 비슷하지만 lunch는 '점심', launch는 '시작하다·발사하다'예요. lunch 앞에 a를 붙이지 않아요.",
+              "koreanAnswer": "lunch는 점심, launch는 시작하다·발사하다"
+            }
+          ],
           questions: [
-            { type: 'assemble', ko: '점심 아직 안 먹었어요.', en: "I haven't had lunch yet.", tip: "haven't had는 '아직 안 했다'. yet을 문장 끝에 붙여요. lunch 앞에는 a를 붙이지 않아요.", pron: "lunch는 '런치'." },
             { type: 'assemble', ko: '동네 한 바퀴 걸었어요.', en: 'I walked around the neighborhood.', tip: "동네를 거닐 땐 around the neighborhood. 'walked to the neighborhood'는 동네에 걸어갔다는 다른 뜻이에요.", pron: "neighborhood는 '네이버후드'." },
             { type: 'assemble', ko: '30분 동안 걸었어요.', en: 'I walked for 30 minutes.', tip: '시간 길이 앞에는 for. 30분이니 minutes에 s를 붙여요.', pron: "minutes는 '미닛츠'." },
             {
@@ -2668,13 +2734,6 @@
               options: ["I haven't had lunch yet.", "I don't have lunch yet.", "I didn't have lunch yet.", "I haven't lunch yet."],
               answer: 0,
               explain: "아직 안 했다는 지금까지 이어지는 일이라 haven't had. did가 아니라 have를 써요.",
-            },
-            {
-              type: 'choice',
-              prompt: "'lunch'와 'launch'의 차이는?",
-              options: ['lunch는 점심, launch는 시작하다·발사하다', 'lunch는 시작하다, launch는 점심', '둘 다 점심이라는 뜻', 'lunch는 동사, launch는 명사만 돼요'],
-              answer: 0,
-              explain: "소리는 비슷하지만 lunch는 '점심', launch는 '시작하다·발사하다'예요. lunch 앞에 a를 붙이지 않아요.",
             },
             { type: 'shadow', en: 'I walked around the neighborhood.', ko: '동네 한 바퀴 걸었어요.', pron: "walked around는 '워크트 어라운드'로 붙여서." },
             { type: 'shadow', en: 'It was around 30 minutes.', ko: '30분 정도였어요.', pron: "around 30은 '어라운드 써티'로." },
@@ -5109,6 +5168,92 @@
             { en: "That's what I meant!", ko: '내가 말하려던 게 그 뜻이야!', pron: "meant는 '멘트'로 끝 t 소리를 살짝. what I meant은 '왓 아이 멘트'." },
             { en: 'I feel good just making a sentence.', ko: '직접 문장을 만드는 것만으로도 기분이 좋아요.', pron: "feel good은 '필 굿', just는 '저스트', making a sentence는 '메이킹 어 센턴스'." },
           ],
+          notes: [
+            {
+              "en": "I slept well.",
+              "ko": "어젯밤 잘 잤어요.",
+              "tip": "통화에서 I slept good이라고 하셨어요. '잘'은 부사 well이라서 I slept well.이 맞아요. sleep - slept - slept.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I slept well last night.",
+              "ko": "어젯밤 잘 잤어요.",
+              "tip": "지난밤에 잔 일이라 과거형 slept를 써요. sleep - slept - slept.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I'm still talking.",
+              "ko": "나 아직 말하고 있어요!",
+              "tip": "지금 말하는 중이라 be동사와 -ing로 I'm talking이라 하고, '아직'을 강조하는 still을 넣어 I'm still talking.이에요. 통화에서 직접 말씀하신 문장이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "One cat is black, another is white, and another is gray.",
+              "ko": "고양이 한 마리는 까맣고, 다른 한 마리는 하얗고, 또 다른 한 마리는 회색이에요.",
+              "tip": "통화에서 One cat is black, and another. One cat is white. And another cat. Is gray.로 나눠 말하셨어요. 한 문장으로 콤마와 and로 이어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I had breakfast.",
+              "ko": "아침을 먹었어요.",
+              "tip": "먹었다는 지난 일이라 have - had를 써요. breakfast는 '브렉퍼스트'로 발음해서 black first처럼 들리지 않게 해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I had breakfast this morning.",
+              "ko": "오늘 아침을 먹었어요.",
+              "tip": "오늘 아침에 이미 끝난 일이라 과거형 had를 써요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I am drinking black coffee.",
+              "ko": "지금 블랙커피를 마시고 있어요.",
+              "tip": "지금 하고 있는 일은 be동사 + -ing로 I am drinking이에요. 통화에서 I drink, I drunk로 고민하셨는데 지금 마시는 중이라 I am drinking이 맞아요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I'm not finished with my sentence.",
+              "ko": "내 문장 아직 안 끝났어요.",
+              "tip": "'~을 끝내다'는 be finished with ~예요. 통화에서 I am not finished라고 하신 걸 with my sentence까지 붙여 완성해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Are you waiting for me?",
+              "ko": "기다리고 있어요?",
+              "tip": "지금 기다리고 있는지 묻는 거라서 be동사 Are를 앞에 두고 Are you waiting for me?라고 해요. Do you waiting이 아니라 Are you waiting이에요. 의문문이라 끝에 물음표를 붙여요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I will bring Sue's friend Boksun.",
+              "ko": "수의 친구 복순이를 데려올 거예요.",
+              "tip": "'데려오다'는 bring이에요. 수의 친구라서 Sue's friend처럼 's를 붙여요. will 뒤에는 동사원형 bring가 와요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I will walk with two dogs.",
+              "ko": "강아지 두 마리랑 같이 산책할 거예요.",
+              "tip": "통화에서 I will walk. Two dogs.라고 나눠 말하셨어요. '~와 함께'라는 with를 넣어 I will walk with two dogs.로 이어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "That's something that makes me happy.",
+              "ko": "그게 저를 행복하게 해주는 거예요.",
+              "tip": "통화에서 That's something to I makes me happy.라고 하셨는데, something 뒤에는 that을 쓰고 makes로 이어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "That's what I meant!",
+              "ko": "내가 말하려던 게 그 뜻이야!",
+              "tip": "meant는 mean의 과거형이에요. '그게 내가 뜻한 거야'라는 말은 That's what I meant!로 해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I feel good just making a sentence.",
+              "ko": "직접 문장을 만드는 것만으로도 기분이 좋아요.",
+              "tip": "feel good은 '필 굿', just는 '저스트', making a sentence는 '메이킹 어 센턴스'.",
+              "koreanAnswer": ""
+            }
+          ],
           questions: [
             {
               type: 'choice',
@@ -5121,14 +5266,6 @@
               ],
               answer: 1,
               explain: "통화에서 I slept good이라고 하셨어요. '잘'은 부사 well이라서 I slept well.이 맞아요. sleep - slept - slept.",
-            },
-            {
-              type: 'blank',
-              sentence: 'I ___ well last night.',
-              ko: '어젯밤 잘 잤어요.',
-              options: ['sleep', 'slept', 'sleeping', 'slepted'],
-              answer: 1,
-              explain: "지난밤에 잔 일이라 과거형 slept를 써요. sleep - slept - slept.",
             },
             {
               type: 'type',
@@ -5480,6 +5617,50 @@
             { en: 'I will stay at home.', ko: '집에 있을 거예요.', pron: "stay는 '스테이', at home은 '앳 홈'으로 붙여서." },
             { en: "Because it's a rainy weekend.", ko: '비 오는 주말이니까요.', pron: "rainy는 '레이니', weekend는 '위켄드'." },
           ],
+          notes: [
+            {
+              "en": "My sofa is comfortable.",
+              "ko": "내 소파는 편해요.",
+              "tip": "형용사 comfortable은 be동사 is 뒤에 그대로 와요. 통화에서 sofa가 '쇼파'처럼 들렸는데, 윗니로 아랫입술을 살짝 물며 '소-파'라고 해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I walked Sue this morning.",
+              "ko": "오늘 아침에 수랑 산책했어요.",
+              "tip": "통화에서 I walk through this morning.이라고 하셨어요. Sue는 through가 아니라 '수'이고, 지난 아침에 끝난 일이라 walked로 과거형을 써요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I'm not busy right now.",
+              "ko": "지금 안 바빠요.",
+              "tip": "부정은 be동사 뒤에 not을 넣어 I'm not busy예요. 통화에서 제가 I'm busy right now라고 묻자 No라고 하셔서 not을 붙였어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Take it easy.",
+              "ko": "진정해 / 천천히 해.",
+              "tip": "상대에게 '진정해, 천천히 해'라고 할 때는 Take it easy.예요. 통화에서 직접 말씀하신 표현이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I will stay at home.",
+              "ko": "집에 있을 거예요.",
+              "tip": "will 뒤에는 동사원형 stay가 와요. '집에'는 at home이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Because it's a rainy weekend.",
+              "ko": "비 오는 주말이니까요.",
+              "tip": "비가 오는 주말은 a rainy weekend예요. rainy는 형용사라서 앞에 a를 붙여요. 통화에서 It's rainy day, weekend.라고 하신 걸 다듬었어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I will stay at home because it's a rainy weekend.",
+              "ko": "비 오는 주말이라 집에 있을 거예요.",
+              "tip": "통화 마지막에 I will stay at home. Because it's rainy day, weekend.로 이어 말하신 걸 because로 한 문장으로 붙여요.",
+              "koreanAnswer": ""
+            }
+          ],
           questions: [
             {
               type: 'choice',
@@ -5529,13 +5710,6 @@
               options: ['walking', 'walk', 'walked', 'walks'],
               answer: 2,
               explain: "오늘 아침에 이미 한 일이라 과거형 walked를 써요. walk - walked.",
-            },
-            {
-              type: 'assemble',
-              ko: '오늘 아침에 수랑 산책했어요.',
-              en: 'I walked Sue this morning.',
-              tip: "통화에서 I walk through this morning.이라고 하신 걸 I walked Sue this morning.으로 고쳐요. Sue는 수의 이름이에요.",
-              pron: "walked는 '워크트'로 끝 소리를 살짝, Sue는 '수', this morning은 '디스 모닝'.",
             },
             {
               type: 'listen',
@@ -5641,19 +5815,6 @@
               en: "I will stay at home because it's a rainy weekend.",
               tip: "통화 마지막에 I will stay at home. Because it's rainy day, weekend.로 이어 말하신 걸 because로 한 문장으로 붙여요.",
               pron: "because는 '비코즈', rainy는 '레이니', weekend는 '위켄드'.",
-            },
-            {
-              type: 'listen',
-              en: "I will stay at home because it's a rainy weekend.",
-              ko: '비 오는 주말이라 집에 있을 거예요.',
-              options: [
-                "I will stay at home because it's a rainy weekend.",
-                "I will stay at home because a rainy weekend.",
-                "I will stay at home because it's rainy weekend.",
-                "I will stay at home why it's a rainy weekend.",
-              ],
-              answer: 0,
-              explain: "because로 이유를 붙이고, because 뒤에는 it's a rainy weekend.를 그대로 이어요.",
             },
             { type: 'shadow', en: "Because it's a rainy weekend.", ko: '비 오는 주말이니까요.', pron: "rainy는 '레이니', weekend는 '위켄드'. because는 '비코즈'로 붙여서." },
           ],
@@ -6241,6 +6402,50 @@
             { en: 'I love the ocean.', ko: '나는 바다가 정말 좋아.', pron: "ocean은 '오션'으로 c를 '션'처럼 읽어요. the ocean은 '디 오션'으로 붙여서." },
             { en: 'I love the sound of the ocean.', ko: '나는 바다 소리가 정말 좋아.', pron: "sound of는 '사운드 어브'로 붙여서, the ocean은 '디 오션'." },
           ],
+          notes: [
+            {
+              "en": "I'm not working tomorrow.",
+              "ko": "나 내일 일 안 해.",
+              "tip": "통화에서 I don't working.이라고 하셨어요. '일 안 해'는 be동사 + not + -ing로 I'm not working tomorrow.예요. don't 뒤에는 동사원형이 와서 don't working은 틀려요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Yes, I watched YouTube shorts today.",
+              "ko": "응, 오늘 유튜브 쇼츠 봤어.",
+              "tip": "오늘 이미 본 일이라 watch의 과거형 watched를 써요. shorts는 '숄츠'로 '반바지·쇼츠', shirt는 '셔츠'예요. 통화에서 I watch라고 하셔서 Past tense, I watched로 고쳤어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I'm done exercising.",
+              "ko": "나 운동 끝냈어.",
+              "tip": "'~을 끝냈어'는 be done + -ing예요. exercise는 끝 e를 빼고 -ing를 붙여 exercising이 돼요. 통화에서 I'm done. Exercise.라고 끊어 말씀하신 것을 한 문장으로 이었어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I exercised at home today.",
+              "ko": "오늘 집에서 운동했어.",
+              "tip": "오늘 이미 한 일이라 과거형 exercised를 써요. '집에서'는 in home이 아니라 at home이에요. 통화에서 I'm done. Exercise.라고 하셔서 I exercised at home today.로 이어 드렸어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "What nature sound do you like most?",
+              "ko": "어떤 자연 소리를 가장 좋아해?",
+              "tip": "의문문이라 do + you + 동사원형 like 순서예요. '가장'은 most예요. nature는 '네이처'로 읽어요. 통화에서 시중이가 물은 질문이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I love the ocean.",
+              "ko": "나는 바다가 정말 좋아.",
+              "tip": "'바다'는 the ocean이라고 해요. ocean은 c를 '션'처럼 읽어 '오션'이에요. 통화에서 I love. Ocean.이라고 하신 데서 the를 넣어 I love the ocean.으로 완성했어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I love the sound of the ocean.",
+              "ko": "나는 바다 소리가 정말 좋아.",
+              "tip": "통화에서 I love the ocean.까지 말씀하셨어요. '바다 소리'는 the sound of the ocean으로 이어 말해요.",
+              "koreanAnswer": ""
+            }
+          ],
           questions: [
             {
               type: 'choice',
@@ -6276,14 +6481,6 @@
               ],
               answer: 0,
               explain: "오늘 이미 본 일이라 watch의 과거형 watched를 써요. shorts는 '숄츠'로 '반바지·쇼츠', shirt는 '셔츠'예요. 통화에서 I watch라고 하셔서 Past tense, I watched로 고쳤어요.",
-            },
-            {
-              type: 'blank',
-              sentence: 'Yes, I ___ YouTube shorts today.',
-              ko: '응, 오늘 유튜브 쇼츠 봤어.',
-              options: ['watch', 'watched', 'watching', 'watches'],
-              answer: 1,
-              explain: "오늘 본 지난 일이라 과거형 watched를 써요. watch - watched. watched는 '와치트'로 읽어요.",
             },
             {
               type: 'type',
@@ -6439,6 +6636,62 @@
             { en: 'Which song makes you feel cozy at night?', ko: '밤에 어떤 노래가 포근하게 느껴져?', pron: "cozy는 '코우지'로 z를 '즈'로 읽어요. night는 '나이트'로 끝 t를 살짝." },
             { en: 'The Black Skirts makes me feel cozy.', ko: '검정치마 노래를 들으면 마음이 포근해져.', pron: "The Black Skirts는 '더 블랙 스커츠'. skirts는 '스커츠'로 k를 살리고, cozy는 '코우지'예요." },
           ],
+          notes: [
+            {
+              "en": "I had a good day.",
+              "ko": "좋은 하루 보냈어.",
+              "tip": "통화에서 I have a good day.라고 하셨어요. 오늘 지나간 하루라 have의 과거형 had를 써서 I had a good day.예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Did you have a good day today?",
+              "ko": "오늘 좋은 하루 보냈어?",
+              "tip": "통화에서 시중이가 물은 질문이에요. Did you 뒤에는 동사원형 have가 와요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "It was cloudy today.",
+              "ko": "오늘 흐렸어.",
+              "tip": "통화에서 It's a cloudy today.라고 하셨어요. 오늘 지나간 날씨라 현재형 It's가 아니라 과거형 It was를 쓰고, a는 넣지 않아요. cloudy는 '클라우디'예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "How was the weather in Jeju today?",
+              "ko": "오늘 제주 날씨가 어땠어?",
+              "tip": "통화에서 시중이가 물은 질문이에요. 지난 오늘 날씨라 How was ~?로 묻고, '제주'는 in Jeju예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "After dinner, I will take a shower.",
+              "ko": "저녁 먹고 샤워할 거야.",
+              "tip": "앞으로 할 일이라 will + 동사원형 take를 써요. '샤워하다'는 take a shower로 a를 꼭 넣어요. 통화에서 After dinner, I will... Take a shower.라고 하신 것을 한 문장으로 이었어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I will relax at home.",
+              "ko": "집에서 푹 쉴 거야.",
+              "tip": "'~할 거야'는 will + 동사원형 relax예요. '집에서'는 in home이 아니라 at home이에요. 통화에서 Relax. At home.이라고 나눠 말하신 것을 I will relax at home.으로 완성했어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "What will you do after dinner tonight?",
+              "ko": "오늘 저녁 먹고 뭐 할 거야?",
+              "tip": "통화에서 시중이가 물은 질문이에요. What will you do 순서와 after dinner tonight를 기억해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Which song makes you feel cozy at night?",
+              "ko": "밤에 어떤 노래가 포근하게 느껴져?",
+              "tip": "노래 하나가 주어라 단수 동사 makes를 써요. '밤에'는 at night예요. cozy는 '코우지'로 포근한 느낌이에요. 통화에서 시중이가 물은 질문이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "The Black Skirts makes me feel cozy.",
+              "ko": "검정치마 노래를 들으면 마음이 포근해져.",
+              "tip": "검정치마의 영어 이름은 The Black Skirts예요. skirt 끝에 s를 붙여요. '나를 ~하게 해'는 makes me feel ~이에요. 통화에서 검정 치마 makes me cozy.라고 하신 것을 완성했어요.",
+              "koreanAnswer": ""
+            }
+          ],
           questions: [
             {
               type: 'choice',
@@ -6519,14 +6772,6 @@
               ],
               answer: 0,
               explain: "앞으로 할 일이라 will + 동사원형 take를 써요. '샤워하다'는 take a shower로 a를 꼭 넣어요. 통화에서 After dinner, I will... Take a shower.라고 하신 것을 한 문장으로 이었어요.",
-            },
-            {
-              type: 'blank',
-              sentence: 'After dinner, I will ___ a shower.',
-              ko: '저녁 먹고 샤워할 거야.',
-              options: ['take', 'takes', 'taking', 'took'],
-              answer: 0,
-              explain: "will 뒤에는 동사원형 take가 와요. take a shower가 '샤워하다'예요.",
             },
             {
               type: 'type',
@@ -7965,6 +8210,80 @@
             { en: 'I am still in bed.', ko: '아직 침대 안에 있어요.', pron: "still은 '스틸', in bed는 '인 베드'로 붙여서. in bed에는 the를 붙이지 않아요." },
             { en: 'It took three hours.', ko: '3시간 걸렸어요.', pron: "took은 '투크', three hours는 '쓰리 아워즈'로 붙여서." },
           ],
+          notes: [
+            {
+              "en": "I'm tired this morning.",
+              "ko": "오늘 아침 피곤해요.",
+              "tip": "통화에서 Are you tired this morning, or do you feel good?라고 묻자 I'm tired. This morning.이라고 답하셨어요. tired는 '피곤한'이라는 형용사라 I'm을 꼭 붙여요. this morning 앞에는 in을 쓰지 않아요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "It's a gloomy day.",
+              "ko": "날씨가 우중충해요.",
+              "tip": "통화에서 '그루미 데이'라고 하셨던 gloomy day예요. gloomy는 날씨나 분위기가 우중충한 것이고, grumpy는 사람이 짜증내고 투덜대는 거예요. day 앞에는 a를 붙여요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'gloomy'와 'grumpy'의 차이는?",
+              "ko": "",
+              "tip": "통화에서 'Groomy'라고 하셔서 제가 grumpy('그럼피')로 알아듣고 고쳤는데, 이어서 '그루미 데이'라고 하신 걸 보니 말하려던 말은 gloomy day였어요. gloomy('글루미')는 날씨·분위기가 우중충한, grumpy('그럼피')는 사람이 짜증나고 투덜대는 거예요.",
+              "koreanAnswer": "gloomy는 날씨·분위기가 우중충한, grumpy는 사람이 짜증난"
+            },
+            {
+              "en": "I got up at 2:30.",
+              "ko": "2시 반에 일어났어요.",
+              "tip": "통화에서 I got up. 2:30.이라고 하셨는데, 시간 앞에는 at을 꼭 넣어요. 오늘 일어난 일이라 과거형 got을 써서 I got up at 2:30.이에요. 2:30은 'two thirty'라고 읽어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I haven't walked Sue yet.",
+              "ko": "아직 수 산책을 안 시켰어요.",
+              "tip": "통화에서 'I walk to yet.'이라고 하셔서 'Did you already walk with Sue today?'라고 다시 묻자 I didn't.이라고 답하셨어요. '아직 ~하지 않았다'는 I haven't walked Sue yet.이고, I didn't walk Sue yet.이라고도 해요. yet은 '아직'이라는 뜻으로 문장 맨 끝에 와요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'yet'과 'still'의 차이는?",
+              "ko": "",
+              "tip": "통화에서 I am in the bed. Yet.이라고 하셔서 '아직 침대에 있어요'는 still을 써서 I am still in bed.라고 고쳐 드렸어요. yet은 I haven't walked Sue yet.처럼 '아직 ~안 했다'고 부정문 끝에 쓰고, still은 '아직도 ~하고 있다'고 be동사 뒤에 써요.",
+              "koreanAnswer": "yet은 '아직 (안 했다)'로 부정문 끝에, still은 '아직도 (하고 있다)'로 긍정문에 써요"
+            },
+            {
+              "en": "It's a cloudy day.",
+              "ko": "구름 낀 날이에요.",
+              "tip": "통화에서 It's a cloud day.라고 하셨어요. '구름 낀'은 명사 cloud에 y를 붙인 형용사 cloudy이고, day 앞에는 a를 붙여요. It's a cloudy day.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "My mood is gray.",
+              "ko": "오늘 기분은 회색이에요.",
+              "tip": "'기분'은 mood예요. 통화에서 What color is your mood this Monday morning?이라고 묻자 It's gray.라고 하셨어요. My mood is gray.라고 해도 똑같은 뜻이에요. mood는 하나라서 is를 써요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "It's gray.",
+              "ko": "오늘 기분은 회색이에요.",
+              "tip": "통화에서 What color is your mood this Monday morning?이라고 묻자 It's gray.라고 정확하게 답하셨어요. '기분이 회색이에요'를 짧게 It's gray.라고 해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I don't have any plans today.",
+              "ko": "오늘은 별 계획이 없어요.",
+              "tip": "통화에서 What is your plan for today?라고 묻자 'I plan... I don't do anything.'이라고 하셔서 I don't have any plans today.라고 알려 드렸어요. '계획이 없다'는 have any plans예요. any는 부정문에서 some 대신 써요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I am still in bed.",
+              "ko": "아직 침대 안에 있어요.",
+              "tip": "통화에서 'I am in the bed. Yet.'이라고 하셔서 '아직 침대 안에 있어요'는 I am still in bed.라고 고쳐 드렸어요. '아직도 ~하고 있다'는 still을 be동사 뒤에 써요. yet이 아니라 still이에요. '침대 안에'는 in bed라고 해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "It took three hours.",
+              "ko": "3시간 걸렸어요.",
+              "tip": "어제 올레 16코스 산책이 How was your walk yesterday, on Olle sixteen?이라는 질문에 It was 3 hours.라고 답하셨어요. '3시간 걸렸어요'는 시간이 걸리다라는 동사 take의 과거형 took을 써서 It took three hours.예요. hour가 세 개라 hours로 써요.",
+              "koreanAnswer": ""
+            }
+          ],
           questions: [
             {
               type: 'choice',
@@ -8011,18 +8330,6 @@
               tts: "It's a gloomy day.",
               tip: "g-l-o-o-m-y. gloomy는 o가 두 개예요. grumpy('그럼피')와 소리가 다르게 '글루미'로 길게 말해요.",
             },
-            {
-              type: 'choice',
-              prompt: "'gloomy'와 'grumpy'의 차이는?",
-              options: [
-                'gloomy는 날씨·분위기가 우중충한, grumpy는 사람이 짜증난',
-                'gloomy는 사람이 짜증난, grumpy는 날씨가 우중충한',
-                '둘 다 똑같이 우중충하다는 뜻',
-                'gloomy는 맑은, grumpy는 흐린',
-              ],
-              answer: 0,
-              explain: "통화에서 'Groomy'라고 하셔서 제가 grumpy('그럼피')로 알아듣고 고쳤는데, 이어서 '그루미 데이'라고 하신 걸 보니 말하려던 말은 gloomy day였어요. gloomy('글루미')는 날씨·분위기가 우중충한, grumpy('그럼피')는 사람이 짜증나고 투덜대는 거예요.",
-            },
             { type: 'shadow', en: "It's a gloomy day.", ko: '날씨가 우중충해요.', pron: "gloomy는 '글루미'로 oo를 길게 '우'. It's a는 '이츠 어'로 붙여서." },
             {
               type: 'choice',
@@ -8068,27 +8375,6 @@
               hint: "I haven't walked Sue yet · 5단어",
               tts: "I haven't walked Sue yet.",
               tip: "w-a-l-k-e-d. have 뒤에는 과거분사 walked를 써요. yet은 문장 맨 끝에 붙여요.",
-            },
-            {
-              type: 'blank',
-              sentence: 'I ___ walked Sue yet.',
-              ko: '아직 수 산책을 안 시켰어요.',
-              options: ["haven't", "didn't", "don't", 'not'],
-              answer: 0,
-              explain: "have 뒤에는 과거분사 walked가 와서 I haven't walked Sue yet.이에요. didn't를 쓰려면 I didn't walk Sue yet.처럼 walk를 써야 해요.",
-            },
-            {
-              type: 'listen',
-              en: "I haven't walked Sue yet.",
-              ko: '아직 수 산책을 안 시켰어요.',
-              options: [
-                "I haven't walked Sue yet.",
-                "I haven't worked Sue yet.",
-                "I haven't walk Sue yet.",
-                "I haven't walked Sue still.",
-              ],
-              answer: 0,
-              explain: "haven't('해븐트')와 walked('와크트')를 잘 들어 보세요. work는 '워크'로 소리가 다르고, still이 아니라 yet이 문장 끝에 와요.",
             },
             {
               type: 'choice',
@@ -8234,13 +8520,6 @@
               explain: "어제 올레 16코스 산책이 How was your walk yesterday, on Olle sixteen?이라는 질문에 It was 3 hours.라고 답하셨어요. '3시간 걸렸어요'는 시간이 걸리다라는 동사 take의 과거형 took을 써서 It took three hours.예요. hour가 세 개라 hours로 써요.",
             },
             {
-              type: 'assemble',
-              ko: '3시간 걸렸어요.',
-              en: 'It took three hours.',
-              tip: "걸린 시간은 It took + 시간 순서로 말해요. take의 과거형은 took이에요. 3시간은 three hours예요.",
-              pron: "took은 '투크', three hours는 '쓰리 아워즈'로 붙여서.",
-            },
-            {
               type: 'type',
               prompt: "'3시간 걸렸어요.'를 직접 써 보세요. take의 과거형 took을 써요.",
               ko: '3시간 걸렸어요.',
@@ -8249,19 +8528,6 @@
               hint: 'It took three hours · 4단어',
               tts: 'It took three hours.',
               tip: "t-o-o-k. take의 과거형은 took이에요. 3시간처럼 두 시간 이상은 hours로 s를 붙여요.",
-            },
-            {
-              type: 'listen',
-              en: 'It took three hours.',
-              ko: '3시간 걸렸어요.',
-              options: [
-                'It took three hours.',
-                'It took three hour.',
-                'It takes three hours.',
-                'It took free hours.',
-              ],
-              answer: 0,
-              explain: "took('투크')과 three hours('쓰리 아워즈')를 잘 들어 보세요. free('프리')로 들리면 f와 th 소리가 섞인 거예요. took은 take의 과거형이에요.",
             },
             { type: 'shadow', en: 'It took three hours.', ko: '3시간 걸렸어요.', pron: "took은 '투크', three hours는 '쓰리 아워즈'." },
           ],
@@ -8291,6 +8557,92 @@
             { en: 'What does "rural" mean?', ko: '"rural"이 무슨 뜻이에요?', pron: "What does는 '왓 더즈'로 붙여서, mean은 '민'. 채팅에서 'rural what’s mean'이라고 하신 걸 고친 문장이에요." },
             { en: "Don't call me today.", ko: '오늘은 전화하지 마.', pron: "Don't call은 '돈트 콜'로 붙여서, today는 '투데이'." },
             { en: 'Take it easy.', ko: '편히 쉬세요.', pron: "Take it은 '테이킷'으로 붙여서, easy는 '이지'." },
+          ],
+          notes: [
+            {
+              "en": "'rural'의 뜻은?",
+              "ko": "",
+              "tip": "12월 22일 아침 채팅에서 \"rural what’s mean\"이라고 물어보셨어요. rural은 '시골의, 농촌의'라는 뜻이에요. 반대말은 urban('도시의')이고요. r이 두 번 들어가서 혀를 살짝 말며 '루-럴'처럼 발음해요.",
+              "koreanAnswer": "시골의, 농촌의"
+            },
+            {
+              "en": "rural",
+              "ko": "시골의, 농촌의",
+              "tip": "r-u-r-a-l. r이 두 번 들어가요. 혀를 살짝 말며 '루-럴'처럼 읽어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "urban",
+              "ko": "도시의",
+              "tip": "urban은 '어번'으로 '도시의'라는 뜻이에요. rural('루럴', 시골의)의 반대말이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I live in a rural area.",
+              "ko": "나는 시골 지역에 살아요.",
+              "tip": "'~에 살아요'는 I live in ~이에요. '지역'은 area라서 in a rural area예요. area 앞에는 an이 아니라 a를 써요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "It's a quiet rural town.",
+              "ko": "조용한 시골 마을이에요.",
+              "tip": "quiet('콰이엇')는 '조용한', quite('콰이트')는 '꽤'라는 뜻이라 서로 다른 말이에요. town 앞에는 a를 붙여 It's a quiet rural town.이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Do you prefer rural or urban life?",
+              "ko": "시골 생활이 좋아요, 도시 생활이 좋아요?",
+              "tip": "prefer는 '더 좋아하다'라는 일반동사라서 Do you로 묻고 동사원형 prefer를 써요. '생활'은 명사 life이고, '살다'라는 동사는 live('리브')라서 헷갈리지 않게 해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "What does \"rural\" mean?",
+              "ko": "\"rural\"이 무슨 뜻이에요?",
+              "tip": "mean은 '~을 뜻하다'라는 일반동사라서 의문문에 is 대신 do/does를 써요. 주어 \"rural\"이 3인칭 단수라 does를 쓰고, does 뒤에는 동사원형 mean이 와요. 그래서 What does \"rural\" mean?이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "What do you mean?",
+              "ko": "무슨 말씀이세요?",
+              "tip": "채팅에서 \"mean is gerenel verb?\"라고 물어보셨는데 mean은 일반동사가 맞아요. 주어 you에는 does가 아니라 do를 써서 What do you mean?이에요. do 뒤에도 동사원형 mean을 써요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "mean이 일반동사일 때 의문문은 어떻게 만들어요?",
+              "ko": "",
+              "tip": "채팅에서 \"mean is gerenel verb?\", \"and why does?\"라고 물어보셨어요. mean은 '~을 뜻하다, 의미하다'라는 일반동사라서 의문문에 is 대신 do/does를 써요. 주어가 나(I)·너(you)를 뺀 하나(3인칭 단수: he·she·it, 단어 하나)일 때는 does를 쓰고, I·you·we·they이거나 여러 개(복수)일 때는 do를 써요. do/does 뒤에는 항상 동사원형 mean이 와요. \"rural\"은 단어 하나라 What does \"rural\" mean?(= What does it mean?)이고, you는 What do you mean?이에요.",
+              "koreanAnswer": "do/does를 쓰고, 뒤에 동사원형 mean을 써요"
+            },
+            {
+              "en": "What do these words mean?",
+              "ko": "이 단어들은 무슨 뜻이에요?",
+              "tip": "주어 these words가 여러 개(복수)라서 does가 아니라 do를 써요. What do these words mean?이에요. 이렇게 I·you·we·they이거나 여러 개(복수)일 때는 do, he·she·it처럼 하나일 때는 does를 써요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'He is mean.'의 뜻은?",
+              "ko": "",
+              "tip": "mean은 동사로 '~을 뜻하다'지만, He is mean.처럼 be동사 is 뒤에 오면 형용사라서 '못된, 심술궂은'이라는 뜻이에요. 동사 mean과 헷갈리지 않게 해요.",
+              "koreanAnswer": "그는 못됐어요 (심술궂어요)."
+            },
+            {
+              "en": "He is mean.",
+              "ko": "그는 못됐어요.",
+              "tip": "m-e-a-n. be동사 is 뒤에 형용사 mean을 쓰면 '못된, 심술궂은'이라는 뜻이에요. 동사 '~을 뜻하다'와 구별해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Don't call me today.",
+              "ko": "오늘은 전화하지 마.",
+              "tip": "채팅에서 보내신 don’t call me today를 문장으로 다듬으면 Don't call me today.예요. 부정 명령문은 Don't + 동사원형이에요. call 뒤에는 to 없이 me를 바로 붙여요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Take it easy.",
+              "ko": "편히 쉬세요.",
+              "tip": "통화에서 시중이가 마무리로 했던 말처럼, '편히 쉬세요, 무리하지 마세요'는 Take it easy.예요. '진정해, 천천히 해'와 같은 표현이에요.",
+              "koreanAnswer": ""
+            }
           ],
           questions: [
             {
@@ -8340,13 +8692,6 @@
               explain: "'~에 살아요'는 I live in ~이에요. '지역'은 area라서 in a rural area예요. area 앞에는 an이 아니라 a를 써요.",
             },
             {
-              type: 'assemble',
-              ko: '나는 시골 지역에 살아요.',
-              en: 'I live in a rural area.',
-              tip: "'~에 살아요'는 I live in ~이에요. '시골 지역'은 a rural area, area 앞에는 a를 붙여요.",
-              pron: "I live in a는 '아이 리브 인 어'로 붙여서, rural area는 '루럴 에어리어'.",
-            },
-            {
               type: 'type',
               prompt: "'나는 시골 지역에 살아요.'를 직접 써 보세요. '시골 지역'은 a rural area예요.",
               ko: '나는 시골 지역에 살아요.',
@@ -8354,19 +8699,6 @@
               hint: 'I live in a rural area · 6단어',
               tts: 'I live in a rural area.',
               tip: "a-r-e-a. '지역'은 area예요. live in a rural area처럼 in을 꼭 넣어요.",
-            },
-            {
-              type: 'listen',
-              en: 'I live in a rural area.',
-              ko: '나는 시골 지역에 살아요.',
-              options: [
-                'I live in a rural area.',
-                'I live in a rule area.',
-                'I live in a rural aria.',
-                'I live in a rural areas.',
-              ],
-              answer: 0,
-              explain: "rural('루럴')과 area('에어리어')를 잘 들어 보세요. rule('룰')은 소리가 짧고, area 뒤에 s를 붙이지 않아요.",
             },
             { type: 'shadow', en: 'I live in a rural area.', ko: '나는 시골 지역에 살아요.', pron: "I live in a는 '아이 리브 인 어'로 붙여서, rural area는 '루럴 에어리어'." },
             {
@@ -8427,14 +8759,6 @@
               explain: "mean은 '~을 뜻하다'라는 일반동사라서 의문문에 is 대신 do/does를 써요. 주어 \"rural\"이 3인칭 단수라 does를 쓰고, does 뒤에는 동사원형 mean이 와요. 그래서 What does \"rural\" mean?이에요.",
             },
             {
-              type: 'blank',
-              sentence: 'What ___ "rural" mean?',
-              ko: '"rural"이 무슨 뜻이에요?',
-              options: ['does', 'is', 'do', 'are'],
-              answer: 0,
-              explain: "mean은 일반동사라서 의문문에 is를 쓰지 않아요. 주어 \"rural\"이 he·she·it처럼 3인칭 단수라서 does를 쓰고, 뒤에는 동사원형 mean을 써요.",
-            },
-            {
               type: 'type',
               prompt: "'\"rural\"이 무슨 뜻이에요?'를 직접 써 보세요. mean은 일반동사라서 does를 써요.",
               ko: '"rural"이 무슨 뜻이에요?',
@@ -8445,32 +8769,6 @@
               tip: "m-e-a-n. mean은 '~을 뜻하다'라는 일반동사라서 is가 아니라 does를 써요. does 뒤에는 동사원형 mean이 와요.",
             },
             {
-              type: 'listen',
-              en: 'What does "rural" mean?',
-              ko: '"rural"이 무슨 뜻이에요?',
-              options: [
-                'What does "rural" mean?',
-                'What is "rural" mean?',
-                'What do "rural" mean?',
-                'What does "rural" means?',
-              ],
-              answer: 0,
-              explain: "does('더즈')와 mean('민')을 잘 들어 보세요. 주어가 3인칭 단수라 does를 쓰고, does 뒤에는 동사원형 mean이 와요.",
-            },
-            { type: 'shadow', en: 'What does "rural" mean?', ko: '"rural"이 무슨 뜻이에요?', pron: "What does는 '왓 더즈'로 붙여서, mean은 '민'." },
-            {
-              type: 'choice',
-              prompt: "'무슨 말씀이세요?'에 맞는 문장은?",
-              options: [
-                'What do you mean?',
-                'What does you mean?',
-                'What are you mean?',
-                'What do you means?',
-              ],
-              answer: 0,
-              explain: "채팅에서 \"mean is gerenel verb?\"라고 물어보셨는데 mean은 일반동사가 맞아요. 주어 you에는 does가 아니라 do를 써서 What do you mean?이에요. do 뒤에도 동사원형 mean을 써요.",
-            },
-            {
               type: 'type',
               prompt: "'무슨 말씀이세요?'를 직접 써 보세요. 주어가 you라서 do를 써요.",
               ko: '무슨 말씀이세요?',
@@ -8479,44 +8777,7 @@
               tts: 'What do you mean?',
               tip: "m-e-a-n. mean은 일반동사라서 주어 you에는 do를 써요. does는 3인칭 단수 주어에 써요.",
             },
-            { type: 'shadow', en: 'What do you mean?', ko: '무슨 말씀이세요?', pron: "What do는 '왓 두'로 붙여서, mean은 '민'." },
-            {
-              type: 'choice',
-              prompt: "mean이 일반동사일 때 의문문은 어떻게 만들어요?",
-              options: [
-                'do/does를 쓰고, 뒤에 동사원형 mean을 써요',
-                'is/are를 쓰고, 뒤에 meaning을 써요',
-                'is를 쓰고, 뒤에 mean을 그대로 써요',
-                'do를 쓰고, 뒤에 means를 써요',
-              ],
-              answer: 0,
-              explain: "채팅에서 \"mean is gerenel verb?\", \"and why does?\"라고 물어보셨어요. mean은 '~을 뜻하다, 의미하다'라는 일반동사라서 의문문에 is 대신 do/does를 써요. 주어가 나(I)·너(you)를 뺀 하나(3인칭 단수: he·she·it, 단어 하나)일 때는 does를 쓰고, I·you·we·they이거나 여러 개(복수)일 때는 do를 써요. do/does 뒤에는 항상 동사원형 mean이 와요. \"rural\"은 단어 하나라 What does \"rural\" mean?(= What does it mean?)이고, you는 What do you mean?이에요.",
-            },
-            {
-              type: 'choice',
-              prompt: "여러 단어를 가리키며 '이 단어들은 무슨 뜻이에요?'라고 물을 때 맞는 문장은?",
-              options: [
-                'What do these words mean?',
-                'What does these words mean?',
-                'What do these words means?',
-                'What is these words mean?',
-              ],
-              answer: 0,
-              explain: "주어 these words가 여러 개(복수)라서 does가 아니라 do를 써요. What do these words mean?이에요. 이렇게 I·you·we·they이거나 여러 개(복수)일 때는 do, he·she·it처럼 하나일 때는 does를 써요.",
-            },
             { type: 'shadow', en: 'What do these words mean?', ko: '이 단어들은 무슨 뜻이에요?', pron: "What do는 '왓 두'로 붙여서, these words는 '디즈 워즈', mean은 '민'." },
-            {
-              type: 'choice',
-              prompt: "'He is mean.'의 뜻은?",
-              options: [
-                '그는 못됐어요 (심술궂어요).',
-                '그는 ~을 뜻해요.',
-                '그는 시골에 살아요.',
-                '그는 조용해요.',
-              ],
-              answer: 0,
-              explain: "mean은 동사로 '~을 뜻하다'지만, He is mean.처럼 be동사 is 뒤에 오면 형용사라서 '못된, 심술궂은'이라는 뜻이에요. 동사 mean과 헷갈리지 않게 해요.",
-            },
             {
               type: 'type',
               prompt: "'그는 못됐어요.'를 직접 써 보세요. mean을 형용사로 써요.",
@@ -8526,7 +8787,6 @@
               tts: 'He is mean.',
               tip: "m-e-a-n. be동사 is 뒤에 형용사 mean을 쓰면 '못된, 심술궂은'이라는 뜻이에요. 동사 '~을 뜻하다'와 구별해요.",
             },
-            { type: 'shadow', en: 'He is mean.', ko: '그는 못됐어요.', pron: "mean은 '민'으로 길게. He is는 '히 이즈'로 붙여서." },
             {
               type: 'choice',
               prompt: "'오늘은 전화하지 마.'에 맞는 문장은?",
@@ -8539,30 +8799,6 @@
               answer: 0,
               explain: "채팅에서 보내신 don’t call me today를 문장으로 다듬으면 Don't call me today.예요. 부정 명령문은 Don't + 동사원형이에요. call 뒤에는 to 없이 me를 바로 붙여요.",
             },
-            {
-              type: 'type',
-              prompt: "'오늘은 전화하지 마.'를 직접 써 보세요. 부정 명령문은 Don't로 시작해요.",
-              ko: '오늘은 전화하지 마.',
-              answer: "Don't call me today.",
-              accept: ['Do not call me today.'],
-              hint: "Don't call me today · 4단어",
-              tts: "Don't call me today.",
-              tip: "c-a-l-l. 부정 명령문은 Don't + 동사원형이에요. call me처럼 call 뒤에 me를 바로 붙여요.",
-            },
-            {
-              type: 'listen',
-              en: "Don't call me today.",
-              ko: '오늘은 전화하지 마.',
-              options: [
-                "Don't call me today.",
-                "Don't call me to day.",
-                "Don't called me today.",
-                "Don't call me two day.",
-              ],
-              answer: 0,
-              explain: "Don't call('돈트 콜')과 today('투데이')를 잘 들어 보세요. call은 동사원형이고, today는 한 단어예요.",
-            },
-            { type: 'shadow', en: "Don't call me today.", ko: '오늘은 전화하지 마.', pron: "Don't call은 '돈트 콜'로 붙여서, today는 '투데이'." },
             {
               type: 'choice',
               prompt: "'편히 쉬세요.'에 맞는 문장은?",
@@ -8612,6 +8848,98 @@
             { en: 'Hang it on the wall.', ko: '벽에 걸어요.', pron: "Hang it은 '행잇'으로 붙여서, on the wall은 '온 더 월'." },
             { en: 'Put the photo in the frame.', ko: '사진을 액자에 넣어요.', pron: "Put the는 '풋 더', photo는 '포우토우', in the frame은 '인 더 프레임'." },
             { en: 'I hung it on the wall.', ko: '벽에 걸었어요.', pron: "hung은 '헝'. hang의 과거형이에요. I hung it은 '아이 헝 잇'으로 붙여서." },
+          ],
+          notes: [
+            {
+              "en": "picture frame",
+              "ko": "액자",
+              "tip": "'액자'는 picture frame이라고 해요. 발음은 '픽처 프레임'이고, 줄여서 frame이라고도 해요. 사진을 넣는 액자는 photo frame이라고도 해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "photo frame",
+              "ko": "사진 액자",
+              "tip": "사진을 넣는 액자는 photo frame이라고도 해요. photo('포우토우') 뒤에 frame('프레임')을 붙여요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'frame'의 뜻으로 맞는 것은?",
+              "ko": "",
+              "tip": "frame은 '액자, 틀'이에요. picture frame을 줄여서 frame이라고도 해요. 발음은 '프레임'.",
+              "koreanAnswer": "액자, 틀"
+            },
+            {
+              "en": "frame",
+              "ko": "액자, 틀",
+              "tip": "frame은 '프레임'. f는 윗니를 아랫입술에 대고 바람을 내보내요. flame('플레임', 불꽃)과 헷갈리지 않게 해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I bought a picture frame.",
+              "ko": "액자 하나 샀어요.",
+              "tip": "액자는 picture frame이에요. frame('프레임')의 f는 윗니를 아랫입술에 대고 소리 내요. flame('플레임')은 '불꽃', fame('페임')은 '명성'이라 뜻이 달라요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'picture'의 발음으로 가장 가까운 것은?",
+              "ko": "",
+              "tip": "picture는 '픽처'라고 읽어요. t 소리는 거의 안 들려요. p는 두 입술을 닫았다가 터뜨리는 소리예요.",
+              "koreanAnswer": "'픽처'"
+            },
+            {
+              "en": "picture",
+              "ko": "사진, 그림",
+              "tip": "picture는 '픽처'. p는 두 입술을 닫았다 터뜨리고, t는 거의 안 들려요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Hang it on the wall.",
+              "ko": "벽에 걸어요.",
+              "tip": "'걸다'는 hang, '그것을'은 it, '벽에'는 on the wall이에요. Hang it on the wall. 순서로 말해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Put the photo in the frame.",
+              "ko": "사진을 액자에 넣어요.",
+              "tip": "photo('포우토우')와 frame('프레임')을 잘 들어 보세요. '액자 안에'는 in the frame이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'frame'과 'flame'의 차이는?",
+              "ko": "",
+              "tip": "f 다음에 r이 오면 frame('프레임', 액자·틀), l이 오면 flame('플레임', 불꽃)이에요. r은 혀를 뒤로 살짝 말고, l은 혀끝을 윗니 뒤에 붙여요.",
+              "koreanAnswer": "frame은 액자·틀, flame은 불꽃"
+            },
+            {
+              "en": "I hung it on the wall.",
+              "ko": "벽에 걸었어요.",
+              "tip": "hang('걸다')의 과거형은 hung이에요. hanged는 '교수형에 처하다'라는 뜻에 써요. '벽에'는 on the wall이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'picture'의 p 발음은 어떻게 내요?",
+              "ko": "",
+              "tip": "p는 두 입술을 닫았다가 터뜨리는 소리예요. f는 윗니를 아랫입술에 대고 바람을 내고, r은 혀를 뒤로 살짝 말아요.",
+              "koreanAnswer": "두 입술을 닫았다가 터뜨려요"
+            },
+            {
+              "en": "'frame'의 f 발음은 어떻게 내요?",
+              "ko": "",
+              "tip": "f는 윗니를 아랫입술에 대고 바람을 내보내는 소리예요. frame은 '프레임'이라고 읽어요.",
+              "koreanAnswer": "윗니를 아랫입술에 대고 바람을 내요"
+            },
+            {
+              "en": "'frame'의 r 발음은 어떻게 내요?",
+              "ko": "",
+              "tip": "r은 혀를 뒤로 살짝 말아 올리는 소리예요. '프레임'처럼 굴려서 말해요. 혀끝을 윗니 뒤에 붙이는 건 l('플레임') 소리예요.",
+              "koreanAnswer": "혀를 뒤로 살짝 말아 올려요"
+            },
+            {
+              "en": "a picture frame",
+              "ko": "",
+              "tip": "'액자 하나'는 a picture frame이에요. picture는 p로 시작하는 자음 소리라 an이 아니라 a를 써요.",
+              "koreanAnswer": ""
+            }
           ],
           questions: [
             {
@@ -8666,14 +8994,6 @@
             },
             { type: 'shadow', en: 'frame', ko: '액자, 틀', pron: "frame은 '프레임'. f는 윗니를 아랫입술에 대고 바람을 내보내요. flame('플레임', 불꽃)과 헷갈리지 않게 해요." },
             {
-              type: 'blank',
-              sentence: 'I bought a picture ___.',
-              ko: '액자 하나 샀어요.',
-              options: ['frame', 'flame', 'fame', 'form'],
-              answer: 0,
-              explain: "액자는 picture frame이에요. frame('프레임')의 f는 윗니를 아랫입술에 대고 소리 내요. flame('플레임')은 '불꽃', fame('페임')은 '명성'이라 뜻이 달라요.",
-            },
-            {
               type: 'choice',
               prompt: "'picture'의 발음으로 가장 가까운 것은?",
               options: ["'픽처'", "'픽투레'", "'피처'", "'핏처'"],
@@ -8703,13 +9023,6 @@
               explain: "채팅에서 안내한 예문이에요. bought는 buy의 과거형이라 '보트'로 읽어요. '액자 하나'라는 뜻의 a를 꼭 넣어요.",
             },
             {
-              type: 'assemble',
-              ko: '액자 하나 샀어요.',
-              en: 'I bought a picture frame.',
-              tip: "bought는 buy('사다')의 과거형이에요. 액자 하나는 a picture frame이에요.",
-              pron: "I bought a는 '아이 보트 어'로 붙여서, picture frame은 '픽처 프레임'.",
-            },
-            {
               type: 'type',
               prompt: "'액자 하나 샀어요.'를 직접 써 보세요. buy의 과거형 bought를 써요.",
               ko: '액자 하나 샀어요.',
@@ -8717,19 +9030,6 @@
               hint: 'I bought a picture frame · 5단어',
               tts: 'I bought a picture frame.',
               tip: "b-o-u-g-h-t. bought는 buy의 과거형이에요. gh는 소리 나지 않아 '보트'로 읽어요.",
-            },
-            {
-              type: 'listen',
-              en: 'I bought a picture frame.',
-              ko: '액자 하나 샀어요.',
-              options: [
-                'I bought a picture frame.',
-                'I bought a picture flame.',
-                'I bought a picture fame.',
-                'I bought picture frame.',
-              ],
-              answer: 0,
-              explain: "frame('프레임')의 f 소리를 잘 들어 보세요. flame은 '플레임'(불꽃), fame은 '페임'(명성)이에요.",
             },
             { type: 'shadow', en: 'I bought a picture frame.', ko: '액자 하나 샀어요.', pron: "I bought a는 '아이 보트 어'로 붙여서, picture frame은 '픽처 프레임'." },
             {
@@ -8745,13 +9045,6 @@
               explain: "'벽에'는 on the wall이에요. '걸다'는 hang, '그것을'은 it이라서 Hang it on the wall.이에요.",
             },
             {
-              type: 'assemble',
-              ko: '벽에 걸어요.',
-              en: 'Hang it on the wall.',
-              tip: "'걸다'는 hang, '그것을'은 it, '벽에'는 on the wall이에요. Hang it on the wall. 순서로 말해요.",
-              pron: "Hang it은 '행잇'으로 붙여서, on the wall은 '온 더 월'.",
-            },
-            {
               type: 'type',
               prompt: "'벽에 걸어요.'를 직접 써 보세요. '걸다'는 hang이에요.",
               ko: '벽에 걸어요.',
@@ -8759,27 +9052,6 @@
               hint: 'Hang it on the wall · 5단어',
               tts: 'Hang it on the wall.',
               tip: "h-a-n-g. hang은 '걸다'예요. 벽에는 in이 아니라 on을 써요.",
-            },
-            {
-              type: 'blank',
-              sentence: 'Hang it ___ the wall.',
-              ko: '벽에 걸어요.',
-              options: ['on', 'in', 'at', 'to'],
-              answer: 0,
-              explain: "'벽에 걸다'는 on the wall이에요. '벽 안에'라는 뜻의 in을 쓰지 않아요.",
-            },
-            {
-              type: 'listen',
-              en: 'Hang it on the wall.',
-              ko: '벽에 걸어요.',
-              options: [
-                'Hang it on the wall.',
-                'Hang it in the wall.',
-                'Hung it on the wall.',
-                'Hang it on the walk.',
-              ],
-              answer: 0,
-              explain: "Hang('행')과 wall('월')을 잘 들어 보세요. '벽에'는 on the wall이에요. walk('워크')는 '걷다'예요.",
             },
             { type: 'shadow', en: 'Hang it on the wall.', ko: '벽에 걸어요.', pron: "Hang it은 '행잇'으로 붙여서, on the wall은 '온 더 월'." },
             {
@@ -8795,13 +9067,6 @@
               explain: "'~ 안에'는 in을 써서 in the frame이에요. '사진'은 the photo, '넣다'는 put이에요.",
             },
             {
-              type: 'assemble',
-              ko: '사진을 액자에 넣어요.',
-              en: 'Put the photo in the frame.',
-              tip: "'넣다'는 put, '사진'은 the photo, '액자 안에'는 in the frame이에요.",
-              pron: "Put the는 '풋 더', photo는 '포우토우', in the frame은 '인 더 프레임'.",
-            },
-            {
               type: 'type',
               prompt: "'사진을 액자에 넣어요.'를 직접 써 보세요. '넣다'는 put이에요.",
               ko: '사진을 액자에 넣어요.',
@@ -8810,32 +9075,7 @@
               tts: 'Put the photo in the frame.',
               tip: "p-h-o-t-o. photo의 ph는 ㅍ 소리예요. '액자 안에'는 in the frame이에요.",
             },
-            {
-              type: 'listen',
-              en: 'Put the photo in the frame.',
-              ko: '사진을 액자에 넣어요.',
-              options: [
-                'Put the photo in the frame.',
-                'Put the photo in the flame.',
-                'Put the photo on the frame.',
-                'Put the photo in the fame.',
-              ],
-              answer: 0,
-              explain: "photo('포우토우')와 frame('프레임')을 잘 들어 보세요. '액자 안에'는 in the frame이에요.",
-            },
             { type: 'shadow', en: 'Put the photo in the frame.', ko: '사진을 액자에 넣어요.', pron: "Put the는 '풋 더', photo는 '포우토우', in the frame은 '인 더 프레임'." },
-            {
-              type: 'choice',
-              prompt: "'frame'과 'flame'의 차이는?",
-              options: [
-                'frame은 액자·틀, flame은 불꽃',
-                'frame은 불꽃, flame은 액자·틀',
-                '둘 다 같은 뜻이에요',
-                'frame은 명성, flame은 액자·틀',
-              ],
-              answer: 0,
-              explain: "f 다음에 r이 오면 frame('프레임', 액자·틀), l이 오면 flame('플레임', 불꽃)이에요. r은 혀를 뒤로 살짝 말고, l은 혀끝을 윗니 뒤에 붙여요.",
-            },
             {
               type: 'choice',
               prompt: "'벽에 걸었어요.'에 맞는 문장은?",
@@ -8858,49 +9098,6 @@
               tip: "h-u-n-g. hang의 과거형은 hung이에요. '벽에'는 on the wall이에요.",
             },
             { type: 'shadow', en: 'I hung it on the wall.', ko: '벽에 걸었어요.', pron: "hung은 '헝'. I hung it은 '아이 헝 잇'으로 붙여서." },
-            {
-              type: 'choice',
-              prompt: "'picture'의 p 발음은 어떻게 내요?",
-              options: [
-                '두 입술을 닫았다가 터뜨려요',
-                '윗니를 아랫입술에 대고 바람을 내요',
-                '혀를 뒤로 말아 올려요',
-                '코로 바람을 내요',
-              ],
-              answer: 0,
-              explain: "p는 두 입술을 닫았다가 터뜨리는 소리예요. f는 윗니를 아랫입술에 대고 바람을 내고, r은 혀를 뒤로 살짝 말아요.",
-            },
-            {
-              type: 'choice',
-              prompt: "'frame'의 f 발음은 어떻게 내요?",
-              options: [
-                '윗니를 아랫입술에 대고 바람을 내요',
-                '두 입술을 닫았다가 터뜨려요',
-                '혀를 뒤로 말아 올려요',
-                '코로 바람을 내요',
-              ],
-              answer: 0,
-              explain: "f는 윗니를 아랫입술에 대고 바람을 내보내는 소리예요. frame은 '프레임'이라고 읽어요.",
-            },
-            {
-              type: 'choice',
-              prompt: "'frame'의 r 발음은 어떻게 내요?",
-              options: [
-                '혀를 뒤로 살짝 말아 올려요',
-                '두 입술을 닫았다가 터뜨려요',
-                '윗니를 아랫입술에 대고 바람을 내요',
-                '혀끝을 윗니 뒤에 붙여요',
-              ],
-              answer: 0,
-              explain: "r은 혀를 뒤로 살짝 말아 올리는 소리예요. '프레임'처럼 굴려서 말해요. 혀끝을 윗니 뒤에 붙이는 건 l('플레임') 소리예요.",
-            },
-            {
-              type: 'choice',
-              prompt: "'액자 하나'에 맞는 표현은?",
-              options: ['a picture frame', 'an picture frame', 'a pictures frame', 'picture a frame'],
-              answer: 0,
-              explain: "'액자 하나'는 a picture frame이에요. picture는 p로 시작하는 자음 소리라 an이 아니라 a를 써요.",
-            },
           ],
         },
       ],
@@ -8929,6 +9126,98 @@
             { en: "I'll take it easy today.", ko: '오늘은 편하게 쉬려고 해.', pron: "I'll은 '아일', take it easy는 '테이킷 이지'로 붙여서, today는 '투데이'." },
             { en: 'My stomach hurts.', ko: '배가 아파요.', pron: "stomach는 '스터맥'(ch가 ㅋ 소리), hurts는 '허츠'. My stomach은 '마이 스터맥'." },
           ],
+          notes: [
+            {
+              "en": "I'm going to do that.",
+              "ko": "그렇게 하려고 해.",
+              "tip": "'그렇게 하려고 해'는 I'm going to do that.이에요. be동사 am을 빼먹지 않고, going to 뒤에는 동사원형 do가 와요. 말할 때는 I'm gonna do that.('아임 거너 두 댓')으로 줄여서 자주 말해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I'm gonna do that.",
+              "ko": "",
+              "tip": "going to는 말할 때 gonna('거너')로 자주 줄어요. 글로 쓸 때는 I'm going to do that.처럼 원래대로 쓰는 게 좋아요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I plan to do that.",
+              "ko": "그렇게 할 계획이야.",
+              "tip": "plan to 다음에는 동사원형이 와요. 그래서 I plan to do that.이에요. plan만 쓰지 말고 to를 꼭 붙여요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I'm going to do that.\"과 \"I plan to do that.\"의 느낌 차이는?",
+              "ko": "",
+              "tip": "be going to는 이미 마음먹은 일이나 의도를 말할 때, plan to는 미리 정해 둔 계획을 차분하게 말할 때 써요. 둘 다 to 뒤에 동사원형이 와요.",
+              "koreanAnswer": "going to는 이미 마음먹은 의도·계획, plan to는 조금 더 차분한 계획"
+            },
+            {
+              "en": "Yes, I have to.",
+              "ko": "응, 그래야 해.",
+              "tip": "앞의 동사를 줄여서 말할 때는 do를 붙이지 않아요. '응, 그래야 해'는 Yes, I have to.예요. do를 꼭 쓰고 싶다면 Yes, I have to do it.처럼 뒤에 목적어를 붙여요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"Yes, I have to do.\"가 어색한 이유는?",
+              "ko": "",
+              "tip": "have to만 남기고 앞의 동사를 줄일 때는 do를 넣지 않아요. 그래서 '응, 그래야 해'는 Yes, I have to.가 자연스러워요. Yes, I have to rest.처럼 동사를 그대로 쓰는 것도 괜찮아요.",
+              "koreanAnswer": "have to 뒤에서 앞의 동사를 생략할 때는 do를 붙이지 않아요"
+            },
+            {
+              "en": "\"have to\"의 발음으로 가장 가까운 것은?",
+              "ko": "",
+              "tip": "have to는 붙여서 말하면 v가 f 소리처럼 가볍게 들려 '해프 투'처럼 발음해요. t도 부드럽게 내요.",
+              "koreanAnswer": "'해프 투' — v가 f처럼 가볍게 들려요"
+            },
+            {
+              "en": "I have to rest.",
+              "ko": "쉬어야 해.",
+              "tip": "have to는 '해프 투'(v가 f처럼 가볍게), rest는 '레스트'. I have to는 '아이 해프 투'로 이어서.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I need to rest.",
+              "ko": "쉴 필요가 있어.",
+              "tip": "n-e-e-d. need to 다음에 동사원형 rest가 와요. need to는 '니드 투'라고 읽어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I have to rest.\"와 \"I need to rest.\"의 느낌 차이로 맞는 것은?",
+              "ko": "",
+              "tip": "I have to rest.는 '꼭 쉬어야 해'처럼 해야 한다는 느낌이고, I need to rest.는 '쉴 필요가 있어'처럼 필요에 더 가까워요. 둘 다 to 다음에 동사원형이 와요.",
+              "koreanAnswer": "have to는 꼭 해야 한다는 느낌, need to는 필요해서 해야 한다는 느낌"
+            },
+            {
+              "en": "Let's start tomorrow.",
+              "ko": "내일부터 하자.",
+              "tip": "Let's 다음에는 동사원형이 와요. '내일부터 하자'는 Let's start tomorrow.예요. 시작하는 날을 말할 때 tomorrow만으로 충분해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I'll take it easy today.",
+              "ko": "오늘은 편하게 쉬려고 해.",
+              "tip": "'편하게'는 take it easy가 한 덩어리 표현이라 easy를 써요. easily는 '쉽게'라는 뜻의 부사예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'take it easy'의 뜻으로 맞는 것은?",
+              "ko": "",
+              "tip": "take it easy는 '무리하지 않고 편하게 쉬다, 서두르지 않다'예요. I'll take it easy today.는 '오늘은 편하게 쉬려고 해'예요.",
+              "koreanAnswer": "무리하지 않고 편하게 쉬다"
+            },
+            {
+              "en": "My stomach hurts.",
+              "ko": "배가 아파요.",
+              "tip": "stomach는 '배, 위'예요. '아프다'는 hurt이고, 배 하나가 아플 때는 hurts처럼 s를 붙여요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'stomach'의 발음으로 가장 가까운 것은?",
+              "ko": "",
+              "tip": "stomach는 '스터맥'이라고 읽어요. ch가 ㅋ 소리라서 '스터마치'가 아니에요.",
+              "koreanAnswer": "'스터맥'"
+            }
+          ],
           questions: [
             {
               type: 'choice',
@@ -8949,13 +9238,6 @@
             { type: 'shadow', en: "I'm going to do that.", ko: '그렇게 하려고 해.', pron: "I'm going to는 '아임 고잉 투', 빠르게 말하면 '아임 거너'(gonna). do that은 '두 댓'." },
             {
               type: 'choice',
-              prompt: "\"I'm going to do that.\"을 말할 때 자연스럽게 줄인 표현은?",
-              options: ["I'm gonna do that.", "I'm go to do that.", "I'm gonna to do that.", "I'm going do that."],
-              answer: 0,
-              explain: "going to는 말할 때 gonna('거너')로 자주 줄어요. 글로 쓸 때는 I'm going to do that.처럼 원래대로 쓰는 게 좋아요.",
-            },
-            {
-              type: 'choice',
               prompt: "'그렇게 할 계획이야.'처럼 조금 더 차분하고 정돈된 표현은?",
               options: ['I plan to do that.', 'I plan do that.', 'I planning to do that.', 'I plan to doing that.'],
               answer: 0,
@@ -8973,42 +9255,10 @@
             { type: 'shadow', en: 'I plan to do that.', ko: '그렇게 할 계획이야.', pron: "plan은 '플랜', I plan to는 '아이 플랜 투', do that은 '두 댓'." },
             {
               type: 'choice',
-              prompt: "\"I'm going to do that.\"과 \"I plan to do that.\"의 느낌 차이는?",
-              options: [
-                'going to는 이미 마음먹은 의도·계획, plan to는 조금 더 차분한 계획',
-                'going to는 과거, plan to는 미래',
-                'going to는 남에게 묻는 말, plan to는 대답',
-                '둘 다 뜻이 꼭 같아서 아무거나 써도 돼요',
-              ],
-              answer: 0,
-              explain: "be going to는 이미 마음먹은 일이나 의도를 말할 때, plan to는 미리 정해 둔 계획을 차분하게 말할 때 써요. 둘 다 to 뒤에 동사원형이 와요.",
-            },
-            {
-              type: 'blank',
-              sentence: "I'm going ___ do that.",
-              ko: '그렇게 하려고 해.',
-              options: ['to', 'for', 'at', 'on'],
-              answer: 0,
-              explain: "be going to 다음에는 동사원형 do가 와요. going과 do 사이에는 to를 넣어요.",
-            },
-            {
-              type: 'choice',
               prompt: "채팅에서 \"yes i have to do\"라고 보내셨는데, 자연스럽게 고치면?",
               options: ['Yes, I have to.', 'Yes, I have to do.', 'Yes, I have do.', 'Yes, I have to doing.'],
               answer: 0,
               explain: "앞의 동사를 줄여서 말할 때는 do를 붙이지 않아요. '응, 그래야 해'는 Yes, I have to.예요. do를 꼭 쓰고 싶다면 Yes, I have to do it.처럼 뒤에 목적어를 붙여요.",
-            },
-            {
-              type: 'choice',
-              prompt: "\"Yes, I have to do.\"가 어색한 이유는?",
-              options: [
-                'have to 뒤에서 앞의 동사를 생략할 때는 do를 붙이지 않아요',
-                'have to 뒤에는 언제나 do가 와야 해요',
-                'Yes 뒤에는 I를 쓰면 안 돼요',
-                'to 다음에는 동사원형을 쓰면 안 돼요',
-              ],
-              answer: 0,
-              explain: "have to만 남기고 앞의 동사를 줄일 때는 do를 넣지 않아요. 그래서 '응, 그래야 해'는 Yes, I have to.가 자연스러워요. Yes, I have to rest.처럼 동사를 그대로 쓰는 것도 괜찮아요.",
             },
             {
               type: 'type',
@@ -9022,24 +9272,10 @@
             { type: 'shadow', en: 'Yes, I have to.', ko: '응, 그래야 해.', pron: "Yes, I have to는 '예스 아이 해프 투'처럼 이어서 말해요. have to는 '해프 투'로 가볍게, 끝에 do는 붙이지 않아요." },
             {
               type: 'choice',
-              prompt: "\"have to\"의 발음으로 가장 가까운 것은?",
-              options: ["'해프 투' — v가 f처럼 가볍게 들려요", "'하베 투'", "'해브 투' — v를 세게", "'해브 두'"],
-              answer: 0,
-              explain: "have to는 붙여서 말하면 v가 f 소리처럼 가볍게 들려 '해프 투'처럼 발음해요. t도 부드럽게 내요.",
-            },
-            {
-              type: 'choice',
               prompt: "'쉬어야 해.'에 맞는 문장은?",
               options: ['I have to rest.', 'I have rest.', 'I have to resting.', 'I have to rested.'],
               answer: 0,
               explain: "have to 다음에는 동사원형이 와요. rest는 동사원형이라 I have to rest.예요.",
-            },
-            {
-              type: 'assemble',
-              ko: '쉬어야 해.',
-              en: 'I have to rest.',
-              tip: "have to는 '~해야 해'예요. to 다음에는 동사원형 rest를 써요.",
-              pron: "have to는 '해프 투', rest는 '레스트'.",
             },
             {
               type: 'type',
@@ -9049,14 +9285,6 @@
               hint: 'I have to rest · 4단어',
               tts: 'I have to rest.',
               tip: "r-e-s-t. have to 다음에는 동사원형 rest가 와요. '해프 투 레스트'로 이어서 말해요.",
-            },
-            {
-              type: 'listen',
-              en: 'I have to rest.',
-              ko: '쉬어야 해.',
-              options: ['I have to rest.', 'I have to race.', 'I have two rest.', 'I have to west.'],
-              answer: 0,
-              explain: "rest('레스트')와 race('레이스')를 잘 들어 보세요. have to는 '해프 투'처럼 들려요.",
             },
             { type: 'shadow', en: 'I have to rest.', ko: '쉬어야 해.', pron: "have to는 '해프 투'(v가 f처럼 가볍게), rest는 '레스트'. I have to는 '아이 해프 투'로 이어서." },
             {
@@ -9078,29 +9306,10 @@
             { type: 'shadow', en: 'I need to rest.', ko: '쉴 필요가 있어.', pron: "need to는 '니드 투', rest는 '레스트'. I need to는 '아이 니드 투'로 이어서." },
             {
               type: 'choice',
-              prompt: "\"I have to rest.\"와 \"I need to rest.\"의 느낌 차이로 맞는 것은?",
-              options: [
-                'have to는 꼭 해야 한다는 느낌, need to는 필요해서 해야 한다는 느낌',
-                'have to는 필요, need to는 의무',
-                '둘은 뜻이 정반대예요',
-                'need to 뒤에는 동사원형이 오지 않아요',
-              ],
-              answer: 0,
-              explain: "I have to rest.는 '꼭 쉬어야 해'처럼 해야 한다는 느낌이고, I need to rest.는 '쉴 필요가 있어'처럼 필요에 더 가까워요. 둘 다 to 다음에 동사원형이 와요.",
-            },
-            {
-              type: 'choice',
               prompt: "'내일부터 하자.'에 맞는 문장은?",
               options: ["Let's start tomorrow.", "Let's start at tomorrow.", "Let's starting tomorrow.", "Let start tomorrow."],
               answer: 0,
               explain: "Let's 다음에는 동사원형이 와요. '내일부터 하자'는 Let's start tomorrow.예요. 시작하는 날을 말할 때 tomorrow만으로 충분해요.",
-            },
-            {
-              type: 'assemble',
-              ko: '내일부터 하자.',
-              en: "Let's start tomorrow.",
-              tip: "Let's는 '~하자'예요. Let's 다음에 동사원형 start, '내일'은 tomorrow를 써요.",
-              pron: "Let's는 '렛츠', start는 '스타트', tomorrow는 '투마로우'.",
             },
             {
               type: 'type',
@@ -9112,14 +9321,6 @@
               tip: "Let's 다음에는 동사원형 start가 와요. tomorrow는 '투마로우'예요.",
             },
             { type: 'shadow', en: "Let's start tomorrow.", ko: '내일부터 하자.', pron: "Let's는 '렛츠', start는 '스타트', tomorrow는 '투마로우'. 두 번째 o는 약하게 '어'에 가까워요." },
-            {
-              type: 'blank',
-              sentence: "Let's start ___.",
-              ko: '내일부터 하자.',
-              options: ['tomorrow', 'yesterday', 'tonight', 'tomorrows'],
-              answer: 0,
-              explain: "'내일'은 tomorrow예요. yesterday는 '어제', tonight은 '오늘 밤'이에요.",
-            },
             {
               type: 'choice',
               prompt: "'오늘은 편하게 쉬려고 해.'에 맞는 문장은?",
@@ -9138,21 +9339,6 @@
             },
             { type: 'shadow', en: "I'll take it easy today.", ko: '오늘은 편하게 쉬려고 해.', pron: "I'll은 '아일', take it easy는 '테이킷 이지'로 붙여서, today는 '투데이'." },
             {
-              type: 'blank',
-              sentence: "I'll take it ___ today.",
-              ko: '오늘은 편하게 쉬려고 해.',
-              options: ['easy', 'easily', 'hard', 'ease'],
-              answer: 0,
-              explain: "'편하게'는 take it easy가 한 덩어리 표현이라 easy를 써요. easily는 '쉽게'라는 뜻의 부사예요.",
-            },
-            {
-              type: 'choice',
-              prompt: "'take it easy'의 뜻으로 맞는 것은?",
-              options: ['무리하지 않고 편하게 쉬다', '무거운 짐을 들다', '아침 일찍 일어나다', '바쁘게 일하다'],
-              answer: 0,
-              explain: "take it easy는 '무리하지 않고 편하게 쉬다, 서두르지 않다'예요. I'll take it easy today.는 '오늘은 편하게 쉬려고 해'예요.",
-            },
-            {
               type: 'choice',
               prompt: "'배가 아파요.'에 맞는 문장은?",
               options: ['My stomach hurts.', 'My stomach hurt.', 'My stomach is hurts.', 'My stomach have hurts.'],
@@ -9169,21 +9355,6 @@
               tip: "s-t-o-m-a-c-h. stomach는 '스터맥'으로 읽어요. 주어가 하나라서 hurts예요.",
             },
             { type: 'shadow', en: 'My stomach hurts.', ko: '배가 아파요.', pron: "stomach는 '스터맥'(ch가 ㅋ 소리), hurts는 '허츠'. My stomach은 '마이 스터맥'." },
-            {
-              type: 'listen',
-              en: 'My stomach hurts.',
-              ko: '배가 아파요.',
-              options: ['My stomach hurts.', 'My stomach hurt.', 'My stomach hearts.', 'My stomach herds.'],
-              answer: 0,
-              explain: "stomach('스터맥')와 hurts('허츠')를 잘 들어 보세요. hurts 끝의 s 소리를 챙겨요.",
-            },
-            {
-              type: 'choice',
-              prompt: "'stomach'의 발음으로 가장 가까운 것은?",
-              options: ["'스터맥'", "'스토마크'", "'스터마치'", "'스토머치'"],
-              answer: 0,
-              explain: "stomach는 '스터맥'이라고 읽어요. ch가 ㅋ 소리라서 '스터마치'가 아니에요.",
-            },
           ],
         },
       ],
@@ -9213,6 +9384,116 @@
             { en: 'I like snow, and my dog likes it too.', ko: '나는 눈이 좋아요, 우리 개도 눈을 좋아해요.', pron: "likes it too는 '라이크스 잇 투'로 붙여서. too는 '투'로 길게." },
             { en: 'Por favor.', ko: "스페인어로 '부탁합니다, 제발'.", pron: "스페인어로 '뽀르 파보르'. Please와 같은 뜻이에요." },
           ],
+          notes: [
+            {
+              "en": "I rescued a dog.",
+              "ko": "나는 개 한 마리를 구조했어요.",
+              "tip": "dog는 셀 수 있는 명사라 '개 한 마리'를 말할 때 a를 붙여요. 그래서 I rescued a dog.예요. rescued는 '구조했다'라는 과거형이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "a dog I rescued",
+              "ko": "",
+              "tip": "'내가 구조한 개'는 a dog I rescued.예요. 명사 dog 뒤에 I rescued('내가 구조했다')를 붙여 꾸며요. 그래서 '복순이, 내가 구조한 개'는 Boksoon, a dog I rescued.예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I'm going to meet Boksoon, a dog I rescued.",
+              "ko": "나는 내가 구조한 개 복순이를 만날 거야.",
+              "tip": "I'm going to는 '아임 고잉 투'(빠르면 '아임 거너'), Boksoon은 '복순', a dog I rescued는 '어 도그 아이 레스큐드'로 이어서.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'rescue'의 뜻으로 맞는 것은?",
+              "ko": "",
+              "tip": "rescue는 '구조하다, 구하다'예요. 통화에서 Rescue is 구조.라고 하셨죠. 명사로 쓰면 '구조'예요.",
+              "koreanAnswer": "구조하다, 구하다"
+            },
+            {
+              "en": "meditate",
+              "ko": "",
+              "tip": "meditate가 동사 '명상하다'예요. 명사는 meditation이에요. 통화에서 \"Do you want to meditate today, or rest?\"라고 물었어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Do you want to meditate today, or rest?",
+              "ko": "오늘 명상할래, 아니면 쉴래?",
+              "tip": "meditate는 '메디테이트', rest는 '레스트'. Do you want to는 '두 유 원트 투'로 이어서.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I want to meditate today.",
+              "ko": "오늘 명상하고 싶어요.",
+              "tip": "m-e-d-i-t-a-t-e. meditate는 '메디테이트'로 읽어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I didn't understand that sentence.",
+              "ko": "나는 그 문장을 못 알아들었어요.",
+              "tip": "'그 문장을 못 알아들었어요'는 I didn't understand that sentence.예요. understand는 '이해하다', sentence는 '문장'이에요. 통화에서 \"I don't know your sentence.\"라고 말하셨는데, 이보다 I didn't understand that sentence.가 훨씬 자연스러워요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I didn't do anything yesterday.",
+              "ko": "나는 어제 아무것도 안 했어요.",
+              "tip": "'어제'는 yesterday예요. today는 '오늘', tomorrow는 '내일'이에요. 부정문에서 anything을 쓰면 '아무것도'라는 뜻이 돼요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I had breakfast.",
+              "ko": "아침 먹었어요.",
+              "tip": "이미 먹은 지난 일은 have가 아니라 과거형 had를 써요. breakfast는 하나 둘로 세지 않아서 a를 붙이지 않아요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I always have apples, bread, peanut butter, and coffee.",
+              "ko": "나는 항상 사과, 빵, 땅콩버터, 커피를 먹어요.",
+              "tip": "평소에 늘 먹는 것은 I always have로 시작해요. '사과'는 보통 복수로 apples, 여러 가지를 묶을 때는 마지막 앞에 and를 써요. 그래서 I always have apples, bread, peanut butter, and coffee.예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'peanut butter'의 뜻은?",
+              "ko": "",
+              "tip": "peanut은 '땅콩', butter는 '버터'예요. 합쳐서 peanut butter는 '땅콩버터'예요.",
+              "koreanAnswer": "땅콩버터"
+            },
+            {
+              "en": "I like snow, and my dog likes it too.",
+              "ko": "나는 눈이 좋아요, 우리 개도 눈을 좋아해요.",
+              "tip": "'~도'는 문장 끝에 too를 붙여요. 앞에서 말한 snow는 두 번째에 it으로 받아서 I like snow, and my dog likes it too.예요. my dog는 하나라서 likes처럼 s를 붙여요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "too",
+              "ko": "",
+              "tip": "문장 끝에 too를 붙이면 '~도'예요. to는 '~로', two는 숫자 '2'예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Por favor.",
+              "ko": "스페인어로 '부탁합니다, 제발'.",
+              "tip": "스페인어로 '부탁합니다, 제발'은 Por favor.예요. '뽀르 파보르'라고 읽어요. 통화에서 바로 맞히셨어요!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'Merry Christmas!'의 뜻은?",
+              "ko": "",
+              "tip": "Merry Christmas!는 '성탄절 축하해요!'예요. Merry는 '즐거운', Christmas는 '크리스마스(성탄절)'예요.",
+              "koreanAnswer": "성탄절 축하해요! / 메리 크리스마스!"
+            },
+            {
+              "en": "통화 마무리에서 \"I feel better. Thank you.\"라고 하셨어요. 뜻은?",
+              "ko": "",
+              "tip": "feel better는 '더 나아지다, 기분이 낫다'예요. I feel better. Thank you.는 '좀 나아졌어요. 고마워요.'예요.",
+              "koreanAnswer": "기분이 좀 나아졌어요. 고마워요."
+            },
+            {
+              "en": "I feel better. Thank you.",
+              "ko": "기분이 좀 나아졌어요. 고마워요.",
+              "tip": "feel better는 '필 베터'로 붙여서, Thank you는 '땡큐'.",
+              "koreanAnswer": ""
+            }
+          ],
           questions: [
             {
               type: 'choice',
@@ -9232,21 +9513,6 @@
             },
             { type: 'shadow', en: 'I rescued a dog.', ko: '나는 개 한 마리를 구조했어요.', pron: "rescued는 '레스큐드', a dog는 '어 도그'로 붙여서." },
             {
-              type: 'listen',
-              en: 'I rescued a dog.',
-              ko: '나는 개 한 마리를 구조했어요.',
-              options: ['I rescued a dog.', 'I rescued a duck.', 'I rescued the dog.', 'I rescued my dogs.'],
-              answer: 0,
-              explain: "rescued('레스큐드')와 a dog('어 도그')를 잘 들어 보세요. dog와 duck은 소리가 달라요.",
-            },
-            {
-              type: 'choice',
-              prompt: "'내가 구조한 개'처럼 '내가 ~한'을 명사 뒤에서 꾸며 말하는 표현은?",
-              options: ['a dog I rescued', 'a dog rescued I', 'I rescued a dog', 'a rescued dog I'],
-              answer: 0,
-              explain: "'내가 구조한 개'는 a dog I rescued.예요. 명사 dog 뒤에 I rescued('내가 구조했다')를 붙여 꾸며요. 그래서 '복순이, 내가 구조한 개'는 Boksoon, a dog I rescued.예요.",
-            },
-            {
               type: 'type',
               prompt: "'나는 내가 구조한 개 복순이를 만날 거야.'를 직접 써 보세요. Boksoon 다음에 쉼표를 넣어요.",
               ko: '나는 내가 구조한 개 복순이를 만날 거야.',
@@ -9256,14 +9522,6 @@
               tip: "be going to는 '~할 거야'. meet 다음에 만나는 대상 Boksoon을 쓰고, 쉼표 뒤에 a dog I rescued로 설명을 붙여요.",
             },
             { type: 'shadow', en: "I'm going to meet Boksoon, a dog I rescued.", ko: '나는 내가 구조한 개 복순이를 만날 거야.', pron: "I'm going to는 '아임 고잉 투'(빠르면 '아임 거너'), Boksoon은 '복순', a dog I rescued는 '어 도그 아이 레스큐드'로 이어서." },
-            {
-              type: 'blank',
-              sentence: "I'm going to meet Boksoon, ___ dog I rescued.",
-              ko: '나는 내가 구조한 개 복순이를 만날 거야.',
-              options: ['a', 'an', 'some', 'many'],
-              answer: 0,
-              explain: "dog는 셀 수 있는 명사라 '개 한 마리'를 말할 때 a를 붙여요. an은 모음 소리 앞에 써요.",
-            },
             {
               type: 'choice',
               prompt: "'오늘은 내가 구조한 개 복순이를 만날 거야.'에 가장 알맞은 문장은?",
@@ -9275,13 +9533,6 @@
               ],
               answer: 0,
               explain: "going to 뒤에는 동사원형 meet이 와요. '내가 구조한 개'는 이미 구조한 일이라 과거형 rescued를 써서 a dog I rescued.예요.",
-            },
-            {
-              type: 'choice',
-              prompt: "'rescue'의 뜻으로 맞는 것은?",
-              options: ['구조하다, 구하다', '버리다', '키우다', '찾다'],
-              answer: 0,
-              explain: "rescue는 '구조하다, 구하다'예요. 통화에서 Rescue is 구조.라고 하셨죠. 명사로 쓰면 '구조'예요.",
             },
             {
               type: 'choice',
@@ -9297,16 +9548,6 @@
               options: ['meditate', 'medicine', 'medal', 'meditating'],
               answer: 0,
               explain: "want to 뒤에는 동사원형이 와요. meditate는 '메디테이트', 명상하다예요.",
-            },
-            {
-              type: 'type',
-              prompt: "빈칸에 들어갈 단어를 직접 써 보세요. '명상하다'예요.",
-              sentence: 'I want to ___ today.',
-              ko: '오늘 명상하고 싶어요.',
-              answer: 'meditate',
-              hint: 'm로 시작 · 8글자',
-              tts: 'I want to meditate today.',
-              tip: "m-e-d-i-t-a-t-e. meditate는 '메디테이트'로 읽어요.",
             },
             { type: 'shadow', en: 'Do you want to meditate today, or rest?', ko: '오늘 명상할래, 아니면 쉴래?', pron: "meditate는 '메디테이트', rest는 '레스트'. Do you want to는 '두 유 원트 투'로 이어서." },
             {
@@ -9332,14 +9573,6 @@
             },
             { type: 'shadow', en: "I didn't understand that sentence.", ko: '나는 그 문장을 못 알아들었어요.', pron: "understand는 '언더스탠드', sentence는 '센턴스'. didn't는 '디든트'로 가볍게." },
             {
-              type: 'listen',
-              en: "I didn't understand that sentence.",
-              ko: '나는 그 문장을 못 알아들었어요.',
-              options: ["I didn't understand that sentence.", "I didn't understand that word.", "I don't understand this sentence.", "I didn't understand the sentence it."],
-              answer: 0,
-              explain: "understand('언더스탠드')와 sentence('센턴스')를 잘 들어 보세요. didn't 뒤에 understand가 와요.",
-            },
-            {
               type: 'choice',
               prompt: "통화에서 \"I didn't anything.\"처럼 들렸어요. 자연스럽게 고치면?",
               options: [
@@ -9362,33 +9595,6 @@
             },
             { type: 'shadow', en: "I didn't do anything yesterday.", ko: '나는 어제 아무것도 안 했어요.', pron: "didn't는 '디든트', do anything은 '두 애니띵'으로 붙여서, yesterday는 '예스터데이'." },
             {
-              type: 'blank',
-              sentence: "I didn't ___ anything yesterday.",
-              ko: '나는 어제 아무것도 안 했어요.',
-              options: ['do', 'did', 'does', 'doing'],
-              answer: 0,
-              explain: "didn't는 이미 과거를 나타내서 뒤에는 동사원형 do가 와요. did를 또 쓰면 안 돼요.",
-            },
-            {
-              type: 'choice',
-              prompt: "'어제 아무것도 안 했어요.'에 맞는 문장은?",
-              options: [
-                "I didn't do anything yesterday.",
-                "I didn't do anything today.",
-                "I didn't do anything tomorrow.",
-                "Yesterday I didn't do nothing.",
-              ],
-              answer: 0,
-              explain: "'어제'는 yesterday예요. today는 '오늘', tomorrow는 '내일'이에요. 부정문에서 anything을 쓰면 '아무것도'라는 뜻이 돼요.",
-            },
-            {
-              type: 'assemble',
-              ko: '나는 어제 아무것도 안 했어요.',
-              en: "I didn't do anything yesterday.",
-              tip: "didn't 뒤에 동사원형 do, anything, yesterday 순서로 써요.",
-              pron: "didn't는 '디든트', anything은 '애니띵', yesterday는 '예스터데이'.",
-            },
-            {
               type: 'choice',
               prompt: "통화에서 \"I have breakfast.\"라고 하셨어요. 이미 먹은 아침을 말할 때는?",
               options: ['I had breakfast.', 'I have breakfast.', 'I had a breakfast.', 'I have a breakfast.'],
@@ -9405,14 +9611,6 @@
               tip: "h-a-d. have의 과거형은 had예요. breakfast는 '브렉퍼스트'.",
             },
             { type: 'shadow', en: 'I had breakfast.', ko: '아침 먹었어요.', pron: "I had는 '아이 해드'로 붙여서, breakfast는 '브렉퍼스트'." },
-            {
-              type: 'blank',
-              sentence: 'I ___ breakfast.',
-              ko: '아침 먹었어요.',
-              options: ['had', 'have', 'has', 'having'],
-              answer: 0,
-              explain: "이미 먹은 과거 일이라 have의 과거형 had를 써요.",
-            },
             {
               type: 'choice',
               prompt: "통화에서 \"I always. Apple. And bread and coffee... peanut butter.\"라고 하셨어요. 자연스러운 문장은?",
@@ -9436,34 +9634,6 @@
             },
             { type: 'shadow', en: 'I always have apples, bread, peanut butter, and coffee.', ko: '나는 항상 사과, 빵, 땅콩버터, 커피를 먹어요.', pron: "always는 '올웨이즈', apples는 '애플즈', peanut butter는 '피넛 버터'. and는 '앤'으로 약하게." },
             {
-              type: 'blank',
-              sentence: 'I always have apples, bread, ___, and coffee.',
-              ko: '나는 항상 사과, 빵, 땅콩버터, 커피를 먹어요.',
-              options: ['peanut butter', 'peanut milk', 'butter bread', 'peanuts butter'],
-              answer: 0,
-              explain: "'땅콩버터'는 peanut butter예요. peanut은 '피넛'.",
-            },
-            {
-              type: 'choice',
-              prompt: "'peanut butter'의 뜻은?",
-              options: ['땅콩버터', '땅콩기름', '버터빵', '땅콩 우유'],
-              answer: 0,
-              explain: "peanut은 '땅콩', butter는 '버터'예요. 합쳐서 peanut butter는 '땅콩버터'예요.",
-            },
-            {
-              type: 'listen',
-              en: 'I always have apples, bread, peanut butter, and coffee.',
-              ko: '나는 항상 사과, 빵, 땅콩버터, 커피를 먹어요.',
-              options: [
-                'I always have apples, bread, peanut butter, and coffee.',
-                'I always have apples, bread, butter, and coffee.',
-                'I always has apples, bread, peanut butter, and coffee.',
-                'I always have apples, bread, peanuts, and coffee.',
-              ],
-              answer: 0,
-              explain: "peanut butter('피넛 버터')를 잘 들어 보세요. always('올웨이즈')도 챙겨 들어요.",
-            },
-            {
               type: 'choice',
               prompt: "통화에서 \"I like snow. And my dog, she likes snow.\"라고 하셨어요. 한 문장으로 자연스럽게 잇으면?",
               options: [
@@ -9486,14 +9656,6 @@
             },
             { type: 'shadow', en: 'I like snow, and my dog likes it too.', ko: '나는 눈이 좋아요, 우리 개도 눈을 좋아해요.', pron: "likes it too는 '라이크스 잇 투'로 붙여서. too는 '투'로 길게." },
             {
-              type: 'blank',
-              sentence: 'I like snow, and my dog ___ it too.',
-              ko: '나는 눈이 좋아요, 우리 개도 눈을 좋아해요.',
-              options: ['likes', 'like', 'liking', 'is like'],
-              answer: 0,
-              explain: "my dog는 하나(3인칭 단수)라서 동사에 s를 붙여 likes예요.",
-            },
-            {
               type: 'choice',
               prompt: "'~도'를 문장 끝에 붙이는 말은?",
               options: ['too', 'to', 'two', 'also it'],
@@ -9507,30 +9669,7 @@
               answer: 0,
               explain: "스페인어로 '부탁합니다, 제발'은 Por favor.예요. '뽀르 파보르'라고 읽어요. 통화에서 바로 맞히셨어요!",
             },
-            { type: 'shadow', en: 'Por favor.', ko: "스페인어로 '부탁합니다, 제발'.", pron: "스페인어로 '뽀르 파보르'. Please와 같은 뜻이에요." },
-            {
-              type: 'choice',
-              prompt: "'Merry Christmas!'의 뜻은?",
-              options: ['성탄절 축하해요! / 메리 크리스마스!', '새해 복 많이 받으세요!', '생일 축하해요!', '안녕히 주무세요!'],
-              answer: 0,
-              explain: "Merry Christmas!는 '성탄절 축하해요!'예요. Merry는 '즐거운', Christmas는 '크리스마스(성탄절)'예요.",
-            },
-            {
-              type: 'choice',
-              prompt: "통화 마무리에서 \"I feel better. Thank you.\"라고 하셨어요. 뜻은?",
-              options: ['기분이 좀 나아졌어요. 고마워요.', '아직 안 좋아요. 미안해요.', '배가 아파요. 고마워요.', '잘 먹었어요. 고마워요.'],
-              answer: 0,
-              explain: "feel better는 '더 나아지다, 기분이 낫다'예요. I feel better. Thank you.는 '좀 나아졌어요. 고마워요.'예요.",
-            },
             { type: 'shadow', en: 'I feel better. Thank you.', ko: '기분이 좀 나아졌어요. 고마워요.', pron: "feel better는 '필 베터'로 붙여서, Thank you는 '땡큐'." },
-            {
-              type: 'listen',
-              en: 'I feel better. Thank you.',
-              ko: '기분이 좀 나아졌어요. 고마워요.',
-              options: ['I feel better. Thank you.', 'I feel bad. Thank you.', 'I feel better. Thanks you.', 'I fall better. Thank you.'],
-              answer: 0,
-              explain: "better('베터')와 Thank you('땡큐')를 잘 들어 보세요.",
-            },
           ],
         },
         {
@@ -9550,6 +9689,140 @@
             { en: 'But I did so badly, right?', ko: '근데 나는 너무 못했지?', pron: "did so badly는 '디드 소 배들리'로 붙여서. badly는 '배들리'(형편없이)." },
             { en: 'Sumimasen.', ko: "일본어로 '실례합니다 / 죄송합니다' (すみません).", pron: "일본어 '스미마센'. Excuse me에 해당해요." },
           ],
+          notes: [
+            {
+              "en": "I watched two episodes so far.",
+              "ko": "지금까지 두 편 봤어요.",
+              "tip": "이미 본 일이라 과거형 watched를 쓰고, 두 편이라 복수 episodes로 s를 붙여요. '지금까지'는 so far예요. 그래서 I watched two episodes so far.예요. past는 '지나간'이라는 뜻이라 여기에는 안 맞아요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I prefer sad movies.",
+              "ko": "나는 슬픈 영화를 더 좋아해요.",
+              "tip": "'슬픈 영화'를 일반적으로 말할 때는 복수 movies로 s를 붙여요. prefer는 '더 좋아하다'예요. 그래서 I prefer sad movies.예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'prefer'의 뜻으로 가장 알맞은 것은?",
+              "ko": "",
+              "tip": "prefer는 '더 좋아하다, 선호하다'예요. '프리퍼'로 읽고 뒤에 강세를 줘요.",
+              "koreanAnswer": "더 좋아하다, 선호하다"
+            },
+            {
+              "en": "Sad movies make me cry.",
+              "ko": "슬픈 영화는 나를 울려요.",
+              "tip": "주어 Sad movies가 복수라서 동사는 make예요. '~하게 만들다'는 make + 사람 + 동사원형이에요. 그래서 Sad movies make me cry.예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "What is the movie about?",
+              "ko": "그 영화는 무슨 내용이에요?",
+              "tip": "the movie는 하나라서 is를 써요. What is the movie about?는 '그 영화는 무슨 내용이에요?'예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Can you repeat that, please?",
+              "ko": "",
+              "tip": "repeat 뒤에 that을 넣어 Can you repeat that, please?라고 해요. '다시 말해 줄래요?'라는 뜻이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "When I feel happy, I listen to gloomy music.",
+              "ko": "기분이 좋을 때 나는 우울한 분위기의 음악을 들어요.",
+              "tip": "listen 뒤에는 꼭 to를 붙여 listen to music이에요. gloomy는 '우울한 분위기의'라는 형용사예요. 그래서 When I feel happy, I listen to gloomy music.예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'gloomy'의 뜻으로 알맞은 것은?",
+              "ko": "",
+              "tip": "gloomy는 '글루미', '우울한·무거운 분위기의'예요. 날씨가 우중충할 때도, 음악 분위기가 어두울 때도 써요.",
+              "koreanAnswer": "우울한, 무거운 분위기의"
+            },
+            {
+              "en": "I don't remember the title.",
+              "ko": "제목이 기억 안 나요.",
+              "tip": "영화·노래 '제목'은 title, '주제·내용'은 subject예요. 그래서 '제목이 기억 안 나요'는 I don't remember the title.이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "title",
+              "ko": "",
+              "tip": "title은 '제목', subject는 '주제'예요. 헷갈리지 않게 기억해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "통화에서 \"I don't remember.\"라고 하셨어요. 뜻은?",
+              "ko": "",
+              "tip": "I don't remember.는 '기억이 안 나요'예요. 통화에서 이 문장을 정확하게 말하셨어요!",
+              "koreanAnswer": "기억이 안 나요."
+            },
+            {
+              "en": "I like a peaceful place.",
+              "ko": "나는 조용하고 평화로운 곳을 좋아해요.",
+              "tip": "'평화로운'은 형용사 peaceful('피스풀')이고, place 앞에는 a를 붙여요. 그래서 I like a peaceful place.예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'peaceful'의 뜻으로 알맞은 것은?",
+              "ko": "",
+              "tip": "peaceful은 '피스풀', '평화로운·조용한'이에요. peace가 '평화'라는 명사예요.",
+              "koreanAnswer": "평화로운, 조용한"
+            },
+            {
+              "en": "Can you use easier sentences?",
+              "ko": "더 쉬운 문장으로 말해 줄래요?",
+              "tip": "'더 쉬운'은 비교급 easier예요. easy는 y가 i로 바뀌어 easier가 돼요. sentences는 복수라 s를 붙여요. 그래서 Can you use easier sentences?예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "easier",
+              "ko": "",
+              "tip": "easy는 y로 끝나서 y를 i로 바꾸고 -er을 붙여 easier예요. '이지어'로 읽어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "But I did so badly, right?",
+              "ko": "근데 나는 너무 못했지?",
+              "tip": "did('했어요')를 꾸미는 말은 부사 badly예요. 그래서 But I did so badly, right?예요. I was really bad, right? / I didn't do well, right?라고도 해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'badly'는 어떤 품사일까요?",
+              "ko": "",
+              "tip": "badly는 부사라서 동사 did를 꾸며요. '형편없이, 나쁘게'라는 뜻이에요. 사람이나 상태를 말할 때는 형용사 bad를 써요.",
+              "koreanAnswer": "부사 (동사 did를 꾸며요)"
+            },
+            {
+              "en": "I didn't do well, right?",
+              "ko": "",
+              "tip": "'잘 못했지?'는 I didn't do well, right?예요. I was really bad, right?도 같은 뜻이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Sumimasen. (すみません)",
+              "ko": "",
+              "tip": "すみません(스미마센)은 '실례합니다, 죄송합니다'예요. 통화 끝에 잘 따라 하셨어요!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'すみません'의 뜻으로 알맞은 것은?",
+              "ko": "",
+              "tip": "すみません은 '실례합니다'와 '죄송합니다' 둘 다로 써요. '스미마센'이라고 읽어요.",
+              "koreanAnswer": "실례합니다 / 죄송합니다"
+            },
+            {
+              "en": "Sumimasen.",
+              "ko": "일본어로 '실례합니다 / 죄송합니다' (すみません).",
+              "tip": "스미마센을 잘 들어 보세요. '실례합니다, 죄송합니다'예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Comrades: Almost a Love Story",
+              "ko": "",
+              "tip": "《첨밀밀》의 영어 제목은 Comrades: Almost a Love Story예요. Almost a love story는 '거의 사랑 이야기지만 꼭 그렇지는 않은'이라는 뜻이에요.",
+              "koreanAnswer": ""
+            }
+          ],
           questions: [
             {
               type: 'choice',
@@ -9557,14 +9830,6 @@
               options: ['I watched two episodes so far.', 'I watch two episodes so far.', 'I watched two episodes past.', 'I watched two episode so far.'],
               answer: 0,
               explain: "이미 본 일이라 과거형 watched를 쓰고, 두 편이라 복수 episodes로 s를 붙여요. '지금까지'는 so far예요. 그래서 I watched two episodes so far.예요. past는 '지나간'이라는 뜻이라 여기에는 안 맞아요.",
-            },
-            {
-              type: 'blank',
-              sentence: 'I watched two ___ so far.',
-              ko: '지금까지 두 편 봤어요.',
-              options: ['episodes', 'episode', 'episods', 'episode it'],
-              answer: 0,
-              explain: "두 편이라 복수라서 episodes예요. e-p-i-s-o-d-e-s. so far는 '지금까지'예요.",
             },
             {
               type: 'type',
@@ -9577,34 +9842,11 @@
             },
             { type: 'shadow', en: 'I watched two episodes so far.', ko: '지금까지 두 편 봤어요.', pron: "watched는 '와치트', episodes는 '에피소드즈'로 붙여서. so far는 '소 파'로 이어서." },
             {
-              type: 'listen',
-              en: 'I watched two episodes so far.',
-              ko: '지금까지 두 편 봤어요.',
-              options: ['I watched two episodes so far.', 'I watched two episode so far.', 'I watched two episodes past.', 'I watch two episodes so far.'],
-              answer: 0,
-              explain: "episodes('에피소드즈') 끝의 s와 so far('소 파')를 잘 들어 보세요.",
-            },
-            {
               type: 'choice',
               prompt: "통화에서 \"I prefer sad movie.\"라고 하셨어요. 더 자연스러운 문장은?",
               options: ['I prefer sad movies.', 'I prefer sad movie.', 'I prefer a sad movies.', 'I preferring sad movies.'],
               answer: 0,
               explain: "'슬픈 영화'를 일반적으로 말할 때는 복수 movies로 s를 붙여요. prefer는 '더 좋아하다'예요. 그래서 I prefer sad movies.예요.",
-            },
-            {
-              type: 'choice',
-              prompt: "'prefer'의 뜻으로 가장 알맞은 것은?",
-              options: ['더 좋아하다, 선호하다', '싫어하다', '참다', '빌리다'],
-              answer: 0,
-              explain: "prefer는 '더 좋아하다, 선호하다'예요. '프리퍼'로 읽고 뒤에 강세를 줘요.",
-            },
-            {
-              type: 'blank',
-              sentence: 'I prefer sad ___.',
-              ko: '나는 슬픈 영화를 더 좋아해요.',
-              options: ['movies', 'movie', 'a movie', 'movieing'],
-              answer: 0,
-              explain: "여러 슬픈 영화를 두고 말할 때는 복수 movies예요. happy와 sad를 비교해 '더 좋아하다'는 prefer를 써요.",
             },
             {
               type: 'type',
@@ -9617,27 +9859,11 @@
             },
             { type: 'shadow', en: 'I prefer sad movies.', ko: '나는 슬픈 영화를 더 좋아해요.', pron: "prefer는 '프리퍼'로 뒤에 강세. sad movies는 '새드 무비즈'." },
             {
-              type: 'listen',
-              en: 'I prefer sad movies.',
-              ko: '나는 슬픈 영화를 더 좋아해요.',
-              options: ['I prefer sad movies.', 'I prefer a sad movie.', 'I prefer sad music.', 'I prefer funny movies.'],
-              answer: 0,
-              explain: "prefer('프리퍼')와 movies('무비즈') 끝의 s를 잘 들어 보세요.",
-            },
-            {
               type: 'choice',
               prompt: "통화에서 \"Sad movie makes me cry.\"라고 하셨어요. 복수 주어에 맞는 문장은?",
               options: ['Sad movies make me cry.', 'Sad movies makes me cry.', 'Sad movie make me cry.', 'Sad movies making me cry.'],
               answer: 0,
               explain: "주어 Sad movies가 복수라서 동사는 make예요. '~하게 만들다'는 make + 사람 + 동사원형이에요. 그래서 Sad movies make me cry.예요.",
-            },
-            {
-              type: 'blank',
-              sentence: 'Sad movies ___ me cry.',
-              ko: '슬픈 영화는 나를 울려요.',
-              options: ['make', 'makes', 'making', 'is make'],
-              answer: 0,
-              explain: "주어 Sad movies가 복수라서 동사원형 make를 써요. make 다음에는 me, 그다음 동사원형 cry가 와요.",
             },
             {
               type: 'type',
@@ -9650,33 +9876,11 @@
             },
             { type: 'shadow', en: 'Sad movies make me cry.', ko: '슬픈 영화는 나를 울려요.', pron: "Sad movies는 '새드 무비즈', make me cry는 '메익 미 크라이'로 붙여서." },
             {
-              type: 'assemble',
-              ko: '슬픈 영화는 나를 울려요.',
-              en: 'Sad movies make me cry.',
-              tip: "Sad movies · make · me · cry 순서로 써요. 주어가 복수라 make예요.",
-              pron: "Sad movies는 '새드 무비즈', make me는 '메익 미', cry는 '크라이'.",
-            },
-            {
               type: 'choice',
               prompt: "'그 영화는 무슨 내용이에요?'에 맞는 문장은?",
               options: ['What is the movie about?', 'What the movie is about?', 'What is the movie?', 'What about is the movie?'],
               answer: 0,
               explain: "내용을 물을 때는 What is ~ about? 어순이에요. about이 문장 맨 끝에 와요.",
-            },
-            {
-              type: 'choice',
-              prompt: "통화에서 다시 말해 달라고 \"Repeat, please?\"라고 하셨어요. 더 자연스럽게 말하면?",
-              options: ['Can you repeat that, please?', 'Can you repeat please that?', 'Can you repeating that?', 'Repeat that you please?'],
-              answer: 0,
-              explain: "repeat 뒤에 that을 넣어 Can you repeat that, please?라고 해요. '다시 말해 줄래요?'라는 뜻이에요.",
-            },
-            {
-              type: 'blank',
-              sentence: 'What ___ the movie about?',
-              ko: '그 영화는 무슨 내용이에요?',
-              options: ['is', 'are', 'do', 'does'],
-              answer: 0,
-              explain: "the movie는 하나라서 is를 써요. What is the movie about?는 '그 영화는 무슨 내용이에요?'예요.",
             },
             {
               type: 'type',
@@ -9689,34 +9893,11 @@
             },
             { type: 'shadow', en: 'What is the movie about?', ko: '그 영화는 무슨 내용이에요?', pron: "What is the는 '와릿 더'로 붙여서, about은 '어바웃'." },
             {
-              type: 'listen',
-              en: 'What is the movie about?',
-              ko: '그 영화는 무슨 내용이에요?',
-              options: ['What is the movie about?', 'What is the movie?', 'What is the music about?', 'What are the movie about?'],
-              answer: 0,
-              explain: "movie('무비')와 about('어바웃')을 잘 들어 보세요. about이 맨 끝에 있어요.",
-            },
-            {
               type: 'choice',
               prompt: "통화에서 \"I listen to. Gloomy. Music.\"이라고 하셨어요. 한 문장으로 자연스럽게 이으면?",
               options: ['When I feel happy, I listen to gloomy music.', 'When I feel happy, I listen gloomy music.', 'When I feel happy, I listen to gloomy music it.', 'When I happy, I listen to gloomy music.'],
               answer: 0,
               explain: "listen 뒤에는 꼭 to를 붙여 listen to music이에요. gloomy는 '우울한 분위기의'라는 형용사예요. 그래서 When I feel happy, I listen to gloomy music.예요.",
-            },
-            {
-              type: 'blank',
-              sentence: 'When I feel happy, I listen ___ gloomy music.',
-              ko: '기분이 좋을 때 나는 우울한 분위기의 음악을 들어요.',
-              options: ['to', 'at', 'for', 'with'],
-              answer: 0,
-              explain: "'~을 듣다'는 listen to예요. to를 빼먹지 마세요.",
-            },
-            {
-              type: 'choice',
-              prompt: "'gloomy'의 뜻으로 알맞은 것은?",
-              options: ['우울한, 무거운 분위기의', '화창한', '신나는', '시끄러운'],
-              answer: 0,
-              explain: "gloomy는 '글루미', '우울한·무거운 분위기의'예요. 날씨가 우중충할 때도, 음악 분위기가 어두울 때도 써요.",
             },
             {
               type: 'type',
@@ -9729,34 +9910,11 @@
             },
             { type: 'shadow', en: 'When I feel happy, I listen to gloomy music.', ko: '기분이 좋을 때 나는 우울한 분위기의 음악을 들어요.', pron: "listen to는 '리슨 투'로 to를 꼭 붙여요. gloomy는 '글루미', music은 '뮤직'." },
             {
-              type: 'listen',
-              en: 'When I feel happy, I listen to gloomy music.',
-              ko: '기분이 좋을 때 나는 우울한 분위기의 음악을 들어요.',
-              options: ['When I feel happy, I listen to gloomy music.', 'When I feel happy, I listen gloomy music.', 'When I feel happy, I listen to happy music.', 'When I feel happy, I listening to gloomy music.'],
-              answer: 0,
-              explain: "listen to('리슨 투')와 gloomy('글루미')를 잘 들어 보세요. to가 빠지면 안 돼요.",
-            },
-            {
               type: 'choice',
               prompt: "통화에서 \"I don't remember subject.\"라고 하셨어요. 제목이 기억 안 날 때 자연스러운 말은?",
               options: ["I don't remember the title.", "I don't remember subject.", "I don't remember the subject.", "I don't know the title it."],
               answer: 0,
               explain: "영화·노래 '제목'은 title, '주제·내용'은 subject예요. 그래서 '제목이 기억 안 나요'는 I don't remember the title.이에요.",
-            },
-            {
-              type: 'choice',
-              prompt: "'제목'을 뜻하는 단어는?",
-              options: ['title', 'subject', 'actor', 'story'],
-              answer: 0,
-              explain: "title은 '제목', subject는 '주제'예요. 헷갈리지 않게 기억해요.",
-            },
-            {
-              type: 'blank',
-              sentence: "I don't remember the ___.",
-              ko: '제목이 기억 안 나요.',
-              options: ['title', 'subject', 'actor', 'story'],
-              answer: 0,
-              explain: "'제목'은 title이에요. the를 꼭 붙여 the title이라고 해요.",
             },
             {
               type: 'type',
@@ -9769,41 +9927,11 @@
             },
             { type: 'shadow', en: "I don't remember the title.", ko: '제목이 기억 안 나요.', pron: "remember는 '리멤버', title은 '타이틀'. the를 꼭 넣어요." },
             {
-              type: 'listen',
-              en: "I don't remember the title.",
-              ko: '제목이 기억 안 나요.',
-              options: ["I don't remember the title.", "I don't remember the subject.", "I don't remember the actor.", "I don't remember the title it."],
-              answer: 0,
-              explain: "title('타이틀')과 the title을 잘 들어 보세요.",
-            },
-            {
-              type: 'choice',
-              prompt: "통화에서 \"I don't remember.\"라고 하셨어요. 뜻은?",
-              options: ['기억이 안 나요.', '알아요.', '잊어버리겠어요.', '다시 말해 줄래요?'],
-              answer: 0,
-              explain: "I don't remember.는 '기억이 안 나요'예요. 통화에서 이 문장을 정확하게 말하셨어요!",
-            },
-            {
               type: 'choice',
               prompt: "통화에서 '조용하고 평화로운 곳'이라고 하신 걸 \"I like people pitch. Place.\"처럼 들렸어요. 알맞은 문장은?",
               options: ['I like a peaceful place.', 'I like a peace place.', 'I like peaceful place.', 'I like a people place.'],
               answer: 0,
               explain: "'평화로운'은 형용사 peaceful('피스풀')이고, place 앞에는 a를 붙여요. 그래서 I like a peaceful place.예요.",
-            },
-            {
-              type: 'blank',
-              sentence: 'I like a ___ place.',
-              ko: '나는 조용하고 평화로운 곳을 좋아해요.',
-              options: ['peaceful', 'peace', 'people', 'peacefully'],
-              answer: 0,
-              explain: "place(곳)를 꾸며 주는 건 형용사 peaceful이에요. peace는 명사라서 place 바로 앞에 오지 않아요.",
-            },
-            {
-              type: 'choice',
-              prompt: "'peaceful'의 뜻으로 알맞은 것은?",
-              options: ['평화로운, 조용한', '시끄러운', '사람 많은', '먼'],
-              answer: 0,
-              explain: "peaceful은 '피스풀', '평화로운·조용한'이에요. peace가 '평화'라는 명사예요.",
             },
             {
               type: 'type',
@@ -9816,34 +9944,11 @@
             },
             { type: 'shadow', en: 'I like a peaceful place.', ko: '나는 조용하고 평화로운 곳을 좋아해요.', pron: "peaceful은 '피스풀'(평화로운), place는 '플레이스'." },
             {
-              type: 'listen',
-              en: 'I like a peaceful place.',
-              ko: '나는 조용하고 평화로운 곳을 좋아해요.',
-              options: ['I like a peaceful place.', 'I like a peace place.', 'I like a peaceful please.', 'I like the peaceful place.'],
-              answer: 0,
-              explain: "peaceful('피스풀')과 place('플레이스')를 잘 들어 보세요. please와 헷갈리지 않게요.",
-            },
-            {
               type: 'choice',
               prompt: "통화에서 \"And I want to easy. Easier. Sentence.\"라고 하셨어요. '더 쉬운 문장으로 말해 줄래요?'에 맞는 문장은?",
               options: ['Can you use easier sentences?', 'Can you use easier sentence?', 'Can you use easyer sentences?', 'Can you using easier sentences?'],
               answer: 0,
               explain: "'더 쉬운'은 비교급 easier예요. easy는 y가 i로 바뀌어 easier가 돼요. sentences는 복수라 s를 붙여요. 그래서 Can you use easier sentences?예요.",
-            },
-            {
-              type: 'blank',
-              sentence: 'Can you use ___ sentences?',
-              ko: '더 쉬운 문장으로 말해 줄래요?',
-              options: ['easier', 'easyer', 'more easy', 'easiest'],
-              answer: 0,
-              explain: "easy의 비교급은 easier예요. '더 쉬운'이라는 뜻이에요.",
-            },
-            {
-              type: 'choice',
-              prompt: "'easy'의 비교급으로 맞는 것은?",
-              options: ['easier', 'easyer', 'more easy', 'easiest'],
-              answer: 0,
-              explain: "easy는 y로 끝나서 y를 i로 바꾸고 -er을 붙여 easier예요. '이지어'로 읽어요.",
             },
             {
               type: 'type',
@@ -9856,41 +9961,11 @@
             },
             { type: 'shadow', en: 'Can you use easier sentences?', ko: '더 쉬운 문장으로 말해 줄래요?', pron: "easier는 '이지어'(더 쉬운), sentences는 '센턴시즈'." },
             {
-              type: 'listen',
-              en: 'Can you use easier sentences?',
-              ko: '더 쉬운 문장으로 말해 줄래요?',
-              options: ['Can you use easier sentences?', 'Can you use easier sentence?', 'Can you use happy sentences?', 'Can you used easier sentences?'],
-              answer: 0,
-              explain: "easier('이지어')와 sentences('센턴시즈')를 잘 들어 보세요.",
-            },
-            {
               type: 'choice',
               prompt: "채팅에서 '근데 나 너무 못했지?'라고 물으셨어요. 가장 자연스러운 영어 문장은?",
               options: ['But I did so badly, right?', 'But I did so bad, right?', 'But I was so badly, right?', 'But I did so badly it, right?'],
               answer: 0,
               explain: "did('했어요')를 꾸미는 말은 부사 badly예요. 그래서 But I did so badly, right?예요. I was really bad, right? / I didn't do well, right?라고도 해요.",
-            },
-            {
-              type: 'choice',
-              prompt: "'badly'는 어떤 품사일까요?",
-              options: ['부사 (동사 did를 꾸며요)', '명사', '형용사 (명사를 꾸며요)', '전치사'],
-              answer: 0,
-              explain: "badly는 부사라서 동사 did를 꾸며요. '형편없이, 나쁘게'라는 뜻이에요. 사람이나 상태를 말할 때는 형용사 bad를 써요.",
-            },
-            {
-              type: 'blank',
-              sentence: 'But I did so ___, right?',
-              ko: '근데 나는 너무 못했지?',
-              options: ['badly', 'bad', 'badness', 'badly it'],
-              answer: 0,
-              explain: "did를 꾸며 주는 건 부사 badly예요. bad는 형용사라서 동사를 꾸밀 수 없어요.",
-            },
-            {
-              type: 'choice',
-              prompt: "'나 잘 못했지?'를 같은 뜻으로 자연스럽게 말한 것은?",
-              options: ["I didn't do well, right?", "I didn't do badly, right?", "I wasn't do well, right?", "I don't did well, right?"],
-              answer: 0,
-              explain: "'잘 못했지?'는 I didn't do well, right?예요. I was really bad, right?도 같은 뜻이에요.",
             },
             {
               type: 'type',
@@ -9902,21 +9977,6 @@
               tip: "b-a-d-l-y. did를 꾸미니 부사 badly예요. 문장 끝에 right?를 붙여 '그렇지?'라고 확인해요.",
             },
             { type: 'shadow', en: 'But I did so badly, right?', ko: '근데 나는 너무 못했지?', pron: "did so badly는 '디드 소 배들리'로 붙여서. badly는 '배들리'(형편없이)." },
-            {
-              type: 'listen',
-              en: 'But I did so badly, right?',
-              ko: '근데 나는 너무 못했지?',
-              options: ['But I did so badly, right?', 'But I did so bad, right?', 'But I do so badly, right?', 'But I did so badly, right it?'],
-              answer: 0,
-              explain: "did('디드')와 badly('배들리')를 잘 들어 보세요. 오늘 9분 동안 영어로 수다 떠신 것만으로도 정말 잘하셨어요!",
-            },
-            {
-              type: 'choice',
-              prompt: "일본어로 'Excuse me(실례합니다)'는?",
-              options: ['Sumimasen. (すみません)', 'Arigatou. (ありがとう)', 'Ohayou. (おはよう)', 'Oishii. (おいしい)'],
-              answer: 0,
-              explain: "すみません(스미마센)은 '실례합니다, 죄송합니다'예요. 통화 끝에 잘 따라 하셨어요!",
-            },
             {
               type: 'choice',
               prompt: "'すみません'의 뜻으로 알맞은 것은?",
@@ -9932,13 +9992,6 @@
               options: ['Sumimasen.', 'Arigatou.', 'Ohayou.', 'Oishii.'],
               answer: 0,
               explain: "스미마센을 잘 들어 보세요. '실례합니다, 죄송합니다'예요.",
-            },
-            {
-              type: 'choice',
-              prompt: "통화에서 이야기한 영화 《첨밀밀》의 영어 제목은?",
-              options: ['Comrades: Almost a Love Story', 'The Green Mile', 'Apocalypse', 'Evangelion'],
-              answer: 0,
-              explain: "《첨밀밀》의 영어 제목은 Comrades: Almost a Love Story예요. Almost a love story는 '거의 사랑 이야기지만 꼭 그렇지는 않은'이라는 뜻이에요.",
             },
           ],
         },
@@ -10004,19 +10057,153 @@
               "pron": "guessed는 '게스트', right는 '라이트'. guessed right는 '게스트 라이트'."
             }
           ],
-          "questions": [
+          "notes": [
             {
-              "type": "choice",
-              "prompt": "채팅에서 \"i know what i like\"라고 쓰셨어요. 뜻은?",
-              "options": [
-                "난 내가 뭘 좋아하는지 알아.",
-                "난 네가 뭘 좋아하는지 알아.",
-                "난 내가 뭘 좋아할지 모르겠어.",
-                "난 내가 뭘 싫어하는지 알아."
-              ],
-              "answer": 0,
-              "explain": "I know what I like.는 '난 내가 뭘 좋아하는지 알아'예요. what I like = 내가 좋아하는 것."
+              "en": "채팅에서 \"i know what i like\"라고 쓰셨어요. 뜻은?",
+              "ko": "",
+              "tip": "I know what I like.는 '난 내가 뭘 좋아하는지 알아'예요. what I like = 내가 좋아하는 것.",
+              "koreanAnswer": "난 내가 뭘 좋아하는지 알아."
             },
+            {
+              "en": "문장 'I know what I like.'에서 what I like의 뜻은?",
+              "ko": "",
+              "tip": "what I like는 '내가 좋아하는 것'이에요. what 뒤에는 평서문 순서(주어 I + 동사 like)가 와요.",
+              "koreanAnswer": "내가 좋아하는 것"
+            },
+            {
+              "en": "I know what I like.",
+              "ko": "난 내가 뭘 좋아하는지 알아.",
+              "tip": "what I like가 '내가 좋아하는 것'이라는 덩어리예요. that I like라고 하면 '내가 좋아한다는 것'이라 어색해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "So-so.",
+              "ko": "그저 그래. / 보통이야.",
+              "tip": "So-so.는 '그저 그래, 보통이야'예요. 보통은 hyphen을 넣어 So-so.라고 써요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'So-so.'의 뜻으로 알맞은 것은?",
+              "ko": "",
+              "tip": "So-so.는 음식이나 기분이 '그저 그래'일 때 쓰는 말이에요.",
+              "koreanAnswer": "그저 그래, 보통이야"
+            },
+            {
+              "en": "I had what you recommended.",
+              "ko": "네가 추천해 준 걸 먹었어.",
+              "tip": "recommend 철자는 c 하나, m 두 개! 게다가 '네가 추천해 준'은 이미 한 일이라 과거형 recommended예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "recommend",
+              "ko": "",
+              "tip": "re-com-mend! c 하나, m 두 개예요. 끝은 -mend('멘드')예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "re-com-mend",
+              "ko": "",
+              "tip": "re-com-mend! c가 하나, m이 두 개예요. '레커멘드'로 읽어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'recommended'의 발음으로 가장 가까운 것은?",
+              "ko": "",
+              "tip": "recommended는 '레커멘디드'예요. -ed가 '디드'로 한 음절 더 붙어요.",
+              "koreanAnswer": "'레커멘디드'"
+            },
+            {
+              "en": "I ate what you recommended.",
+              "ko": "네가 추천해 준 걸 먹었어.",
+              "tip": "a-t-e. eat의 과거형은 ate('에이트')예요. recommended의 c 하나·m 두 개도 기억해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I ordered what you recommended.",
+              "ko": "네가 추천해 준 걸 시켰어.",
+              "tip": "ordered('오더드')와 recommended('레커멘디드')를 잘 들어 보세요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "ordered",
+              "ko": "",
+              "tip": "order + ed = ordered('오더드')예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "what you made",
+              "ko": "네가 만든 것",
+              "tip": "what you + 과거동사! make의 과거형 made('메이드')를 써요. what you made = 네가 만든 것.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I ate what you made.",
+              "ko": "나는 네가 만든 걸 먹었어.",
+              "tip": "make의 과거형은 made예요. maked가 아니에요!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "what you bought",
+              "ko": "네가 산 것",
+              "tip": "buy의 과거형은 bought('보트')예요. buyed가 아니에요! brought는 bring(가져오다)의 과거예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I ate what you bought.",
+              "ko": "나는 네가 산 걸 먹었어.",
+              "tip": "buy의 과거형은 bought('보트')예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "what you said",
+              "ko": "네가 말한 것",
+              "tip": "what you 뒤에는 과거동사가 와요. say의 과거 said → what you said.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I did what you said.",
+              "ko": "나는 네가 말한 대로 했어.",
+              "tip": "say의 과거형 said를 써요. '네가 말한 대로'는 what you said예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I got it right!",
+              "ko": "내가 맞췄어!",
+              "tip": "g-o-t. get의 과거형은 got('갓')이에요. got it은 '가릿'처럼 붙여요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I was right!",
+              "ko": "내 생각이 맞았어!",
+              "tip": "내 생각·말이 맞았을 때는 be동사 과거형 was를 써서 I was right!예요. 답·문제를 맞혔을 때는 I got it right!, 짐작이 맞았을 때는 I guessed right!예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I guessed right!",
+              "ko": "내 예상이 맞았어!",
+              "tip": "guess는 '짐작하다', 과거형은 guessed('게스트')예요. I guessed right! = 내 예상이 맞았어!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'guessed'의 발음으로 가장 가까운 것은?",
+              "ko": "",
+              "tip": "guess는 '게스', 과거형 guessed는 '게스트'예요. -ed가 '트' 소리로 나요.",
+              "koreanAnswer": "'게스트'"
+            },
+            {
+              "en": "`what you ___` 뒤에 오는 동사는 어떤 형태일까요?",
+              "ko": "",
+              "tip": "'네가 ~한 것'은 이미 한 일이라 과거동사가 와요: what you recommended / made / bought / said.",
+              "koreanAnswer": "과거동사 (네가 한 일)"
+            },
+            {
+              "en": "I got it left!",
+              "ko": "",
+              "tip": "'내가 맞췄어'는 I got it right!이고, I was right!(내 생각이 맞았어), I guessed right!(내 예상이 맞았어)도 비슷한 가족이에요. left는 '왼쪽'이라 뜻이 달라요.",
+              "koreanAnswer": ""
+            }
+          ],
+          "questions": [
             {
               "type": "choice",
               "prompt": "문장 'I know what I like.'에서 what I like의 뜻은?",
@@ -10028,19 +10215,6 @@
               ],
               "answer": 0,
               "explain": "what I like는 '내가 좋아하는 것'이에요. what 뒤에는 평서문 순서(주어 I + 동사 like)가 와요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I know ___ I like.",
-              "ko": "난 내가 뭘 좋아하는지 알아.",
-              "options": [
-                "what",
-                "that",
-                "who",
-                "which"
-              ],
-              "answer": 0,
-              "explain": "what I like가 '내가 좋아하는 것'이라는 덩어리예요. that I like라고 하면 '내가 좋아한다는 것'이라 어색해요."
             },
             {
               "type": "type",
@@ -10058,19 +10232,6 @@
               "pron": "I know what I like는 '아이 노 와릿 아이 라잇'처럼 what I를 붙여요."
             },
             {
-              "type": "listen",
-              "en": "I know what I like.",
-              "ko": "난 내가 뭘 좋아하는지 알아.",
-              "options": [
-                "I know what I like.",
-                "I know what you like.",
-                "I know that I like.",
-                "I know what I likes."
-              ],
-              "answer": 0,
-              "explain": "what I like('와릿 아이 라잇')를 잘 들어 보세요."
-            },
-            {
               "type": "choice",
               "prompt": "채팅에서 'so so'라고 답하셨어요. '그저 그래, 보통이야'를 영어로 바르게 쓴 것은?",
               "options": [
@@ -10081,18 +10242,6 @@
               ],
               "answer": 0,
               "explain": "So-so.는 '그저 그래, 보통이야'예요. 보통은 hyphen을 넣어 So-so.라고 써요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'So-so.'의 뜻으로 알맞은 것은?",
-              "options": [
-                "그저 그래, 보통이야",
-                "아주 좋아",
-                "안 먹었어",
-                "배고파"
-              ],
-              "answer": 0,
-              "explain": "So-so.는 음식이나 기분이 '그저 그래'일 때 쓰는 말이에요."
             },
             {
               "type": "type",
@@ -10113,19 +10262,6 @@
               "pron": "So-so는 '소-소'. 첫 소를 살짝 길게 두 번 말해요."
             },
             {
-              "type": "listen",
-              "en": "So-so.",
-              "ko": "그저 그래. / 보통이야.",
-              "options": [
-                "So-so.",
-                "So good.",
-                "So slow.",
-                "So-so-so."
-              ],
-              "answer": 0,
-              "explain": "소-소 두 번을 잘 들어 보세요."
-            },
-            {
               "type": "choice",
               "prompt": "채팅에서 \"i had what you recommand\"라고 쓰셨어요. 바르게 고친 문장은?",
               "options": [
@@ -10136,68 +10272,6 @@
               ],
               "answer": 0,
               "explain": "recommend 철자는 c 하나, m 두 개! 게다가 '네가 추천해 준'은 이미 한 일이라 과거형 recommended예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "recommend의 철자로 맞는 것은?",
-              "options": [
-                "recommend",
-                "recommand",
-                "recomend",
-                "reccommend"
-              ],
-              "answer": 0,
-              "explain": "re-com-mend! c 하나, m 두 개예요. 끝은 -mend('멘드')예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "recommend를 세 덩어리로 바르게 나눈 것은?",
-              "options": [
-                "re-com-mend",
-                "re-com-end",
-                "re-comm-end",
-                "re-co-mend"
-              ],
-              "answer": 0,
-              "explain": "re-com-mend! c가 하나, m이 두 개예요. '레커멘드'로 읽어요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I had what you ___.",
-              "ko": "네가 추천해 준 걸 먹었어.",
-              "options": [
-                "recommended",
-                "recommend",
-                "recommending",
-                "recommand"
-              ],
-              "answer": 0,
-              "explain": "'네가 추천해 준'은 과거 일이라 과거형 recommended예요. recommend에 -ed를 붙여요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I had ___ you recommended.",
-              "ko": "네가 추천해 준 걸 먹었어.",
-              "options": [
-                "what",
-                "that",
-                "who",
-                "which"
-              ],
-              "answer": 0,
-              "explain": "'네가 추천해 준 것'은 what you recommended예요. what이 '것' 역할을 해요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'recommended'의 발음으로 가장 가까운 것은?",
-              "options": [
-                "'레커멘디드'",
-                "'레커맨드'",
-                "'리코멘디드'",
-                "'레커멘디'"
-              ],
-              "answer": 0,
-              "explain": "recommended는 '레커멘디드'예요. -ed가 '디드'로 한 음절 더 붙어요."
             },
             {
               "type": "type",
@@ -10215,19 +10289,6 @@
               "pron": "recommended는 '레커멘디드'로 끝에 -디드가 붙어요. what you는 '와츄'처럼 붙여요."
             },
             {
-              "type": "listen",
-              "en": "I had what you recommended.",
-              "ko": "네가 추천해 준 걸 먹었어.",
-              "options": [
-                "I had what you recommended.",
-                "I had what you recommend.",
-                "I have what you recommended.",
-                "I had what you recommand."
-              ],
-              "answer": 0,
-              "explain": "recommended('레커멘디드') 끝의 -디드를 잘 들어 보세요."
-            },
-            {
               "type": "choice",
               "prompt": "'먹었어'를 had 대신 쓴 자연스러운 문장은?",
               "options": [
@@ -10238,19 +10299,6 @@
               ],
               "answer": 0,
               "explain": "eat의 과거형은 ate('에이트')예요. eated가 아니에요!"
-            },
-            {
-              "type": "blank",
-              "sentence": "I ___ what you recommended.",
-              "ko": "네가 추천해 준 걸 먹었어.",
-              "options": [
-                "ate",
-                "eat",
-                "eated",
-                "eating"
-              ],
-              "answer": 0,
-              "explain": "먹은 과거 일이라 eat의 과거형 ate를 써요."
             },
             {
               "type": "type",
@@ -10268,19 +10316,6 @@
               "pron": "ate는 '에이트'(먹었다). recommended는 '레커멘디드'."
             },
             {
-              "type": "listen",
-              "en": "I ate what you recommended.",
-              "ko": "네가 추천해 준 걸 먹었어.",
-              "options": [
-                "I ate what you recommended.",
-                "I ate what you recommend.",
-                "I eat what you recommended.",
-                "I ate what you made."
-              ],
-              "answer": 0,
-              "explain": "ate('에이트')와 recommended('레커멘디드')를 잘 들어 보세요."
-            },
-            {
               "type": "choice",
               "prompt": "'네가 추천해 준 걸 시켰어'에 맞는 문장은?",
               "options": [
@@ -10291,18 +10326,6 @@
               ],
               "answer": 0,
               "explain": "주문한 과거 일이라 order의 과거형 ordered('오더드')를 써요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'주문하다'의 과거형은?",
-              "options": [
-                "ordered",
-                "order",
-                "orderd",
-                "ordering"
-              ],
-              "answer": 0,
-              "explain": "order + ed = ordered('오더드')예요."
             },
             {
               "type": "type",
@@ -10318,19 +10341,6 @@
               "en": "I ordered what you recommended.",
               "ko": "네가 추천해 준 걸 시켰어.",
               "pron": "ordered는 '오더드'(주문했다). recommended는 '레커멘디드'."
-            },
-            {
-              "type": "listen",
-              "en": "I ordered what you recommended.",
-              "ko": "네가 추천해 준 걸 시켰어.",
-              "options": [
-                "I ordered what you recommended.",
-                "I ordered what you recommend.",
-                "I order what you recommended.",
-                "I ordered what you bought."
-              ],
-              "answer": 0,
-              "explain": "ordered('오더드')와 recommended('레커멘디드')를 잘 들어 보세요."
             },
             {
               "type": "choice",
@@ -10367,25 +10377,6 @@
               "tip": "m-a-d-e. make의 과거형은 made('메이드')예요."
             },
             {
-              "type": "shadow",
-              "en": "what you made",
-              "ko": "네가 만든 것",
-              "pron": "what you는 '와츄', made는 '메이드'."
-            },
-            {
-              "type": "listen",
-              "en": "what you made",
-              "ko": "네가 만든 것",
-              "options": [
-                "what you made",
-                "what you make",
-                "what you said",
-                "what you bought"
-              ],
-              "answer": 0,
-              "explain": "made('메이드')를 잘 들어 보세요."
-            },
-            {
               "type": "choice",
               "prompt": "'네가 산 것'에 맞는 말은?",
               "options": [
@@ -10418,25 +10409,6 @@
               "hint": "what you bought · 3단어",
               "tts": "what you bought",
               "tip": "b-o-u-g-h-t. buy의 과거형은 bought('보트')예요. gh는 소리 나지 않아요."
-            },
-            {
-              "type": "shadow",
-              "en": "what you bought",
-              "ko": "네가 산 것",
-              "pron": "bought는 '보트'. buy의 과거형이에요."
-            },
-            {
-              "type": "listen",
-              "en": "what you bought",
-              "ko": "네가 산 것",
-              "options": [
-                "what you bought",
-                "what you buy",
-                "what you brought",
-                "what you buyed"
-              ],
-              "answer": 0,
-              "explain": "bought('보트')와 brought('브로트')를 구별해서 들어 보세요."
             },
             {
               "type": "choice",
@@ -10473,25 +10445,6 @@
               "tip": "s-a-i-d. say의 과거형은 said('세드')예요."
             },
             {
-              "type": "shadow",
-              "en": "what you said",
-              "ko": "네가 말한 것",
-              "pron": "said는 '세드'. say의 과거형이에요."
-            },
-            {
-              "type": "listen",
-              "en": "what you said",
-              "ko": "네가 말한 것",
-              "options": [
-                "what you said",
-                "what you say",
-                "what you sayed",
-                "what you says"
-              ],
-              "answer": 0,
-              "explain": "said('세드')를 잘 들어 보세요."
-            },
-            {
               "type": "choice",
               "prompt": "채팅에서 '내가 맞췄네'라고 물으셨어요. 가장 자연스러운 문장은?",
               "options": [
@@ -10516,19 +10469,6 @@
               "explain": "내 생각·말이 맞았을 때는 be동사 과거형 was를 써서 I was right!예요. 답·문제를 맞혔을 때는 I got it right!, 짐작이 맞았을 때는 I guessed right!예요."
             },
             {
-              "type": "blank",
-              "sentence": "I ___ it right!",
-              "ko": "내가 맞췄어!",
-              "options": [
-                "got",
-                "get",
-                "getted",
-                "getting"
-              ],
-              "answer": 0,
-              "explain": "get의 과거형은 got이에요. getted가 아니에요!"
-            },
-            {
               "type": "type",
               "prompt": "'내가 맞췄어!'를 직접 써 보세요.",
               "ko": "내가 맞췄어!",
@@ -10544,38 +10484,6 @@
               "pron": "got it은 '가릿'처럼 붙여요. I got it right는 '아이 가릿 라이트'."
             },
             {
-              "type": "listen",
-              "en": "I got it right!",
-              "ko": "내가 맞췄어!",
-              "options": [
-                "I got it right!",
-                "I got it light!",
-                "I get it right!",
-                "I got it left!"
-              ],
-              "answer": 0,
-              "explain": "right('라이트')의 r 소리를 잘 들어 보세요. light는 첫소리가 l이에요."
-            },
-            {
-              "type": "assemble",
-              "ko": "내가 맞췄어!",
-              "en": "I got it right!",
-              "tip": "I · got · it · right 순서로 써요. get의 과거는 got이에요.",
-              "pron": "got it은 '가릿'처럼 붙여요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'내 생각이 맞았어!'에 맞는 문장은?",
-              "options": [
-                "I was right!",
-                "I was rightly!",
-                "I did right!",
-                "I am right it!"
-              ],
-              "answer": 0,
-              "explain": "지난 일을 말하니 be동사 과거형 was를 써요. I was right! = 내 생각(말)이 맞았어!"
-            },
-            {
               "type": "choice",
               "prompt": "찍어서 맞혔을 때 '내 예상이 맞았어!'에 맞는 문장은?",
               "options": [
@@ -10586,19 +10494,6 @@
               ],
               "answer": 0,
               "explain": "guess는 '짐작하다', 과거형은 guessed('게스트')예요. I guessed right! = 내 예상이 맞았어!"
-            },
-            {
-              "type": "blank",
-              "sentence": "I ___ right!",
-              "ko": "내 생각이 맞았어!",
-              "options": [
-                "was",
-                "were",
-                "did",
-                "am"
-              ],
-              "answer": 0,
-              "explain": "주어 I는 be동사 과거형 was를 써요. I was right!"
             },
             {
               "type": "type",
@@ -10616,44 +10511,6 @@
               "pron": "was right는 '워즈 라이트'로 붙여요. right는 '라이트'."
             },
             {
-              "type": "listen",
-              "en": "I was right!",
-              "ko": "내 생각이 맞았어!",
-              "options": [
-                "I was right!",
-                "I was light!",
-                "I were right!",
-                "I was write!"
-              ],
-              "answer": 0,
-              "explain": "was('워즈')와 right('라이트')를 잘 들어 보세요. write도 '라이트'처럼 들려요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'guessed'의 발음으로 가장 가까운 것은?",
-              "options": [
-                "'게스트'",
-                "'게스드'",
-                "'기스트'",
-                "'구에스트'"
-              ],
-              "answer": 0,
-              "explain": "guess는 '게스', 과거형 guessed는 '게스트'예요. -ed가 '트' 소리로 나요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I ___ right!",
-              "ko": "내 예상이 맞았어!",
-              "options": [
-                "guessed",
-                "guess",
-                "guested",
-                "guessing"
-              ],
-              "answer": 0,
-              "explain": "짐작이 맞은 과거 일이라 guess의 과거형 guessed를 써요."
-            },
-            {
               "type": "type",
               "prompt": "'내 예상이 맞았어!'를 직접 써 보세요.",
               "ko": "내 예상이 맞았어!",
@@ -10667,67 +10524,6 @@
               "en": "I guessed right!",
               "ko": "내 예상이 맞았어!",
               "pron": "guessed는 '게스트', right는 '라이트'. guessed right는 '게스트 라이트'."
-            },
-            {
-              "type": "listen",
-              "en": "I guessed right!",
-              "ko": "내 예상이 맞았어!",
-              "options": [
-                "I guessed right!",
-                "I guess right!",
-                "I guessed light!",
-                "I guested right!"
-              ],
-              "answer": 0,
-              "explain": "guessed('게스트') 끝의 -ed 소리를 잘 들어 보세요."
-            },
-            {
-              "type": "choice",
-              "prompt": "`what you + 과거동사` 틀로 '네가 말한 것'은?",
-              "options": [
-                "what you said",
-                "what you say",
-                "what you saying",
-                "what you said it"
-              ],
-              "answer": 0,
-              "explain": "what you 뒤에는 과거동사가 와요. say의 과거 said → what you said."
-            },
-            {
-              "type": "choice",
-              "prompt": "다음 중 '네가 산 것'을 뜻하는 것은?",
-              "options": [
-                "what you bought",
-                "what you buy",
-                "what you brought",
-                "what you buying"
-              ],
-              "answer": 0,
-              "explain": "buy의 과거형 bought → what you bought. brought는 bring(가져오다)의 과거예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "`what you ___` 뒤에 오는 동사는 어떤 형태일까요?",
-              "options": [
-                "과거동사 (네가 한 일)",
-                "항상 현재형",
-                "항상 -ing",
-                "항상 동사원형"
-              ],
-              "answer": 0,
-              "explain": "'네가 ~한 것'은 이미 한 일이라 과거동사가 와요: what you recommended / made / bought / said."
-            },
-            {
-              "type": "choice",
-              "prompt": "'내가 맞췄어'와 뜻이 다른 표현은?",
-              "options": [
-                "I got it left!",
-                "I got it right!",
-                "I was right!",
-                "I guessed right!"
-              ],
-              "answer": 0,
-              "explain": "'내가 맞췄어'는 I got it right!이고, I was right!(내 생각이 맞았어), I guessed right!(내 예상이 맞았어)도 비슷한 가족이에요. left는 '왼쪽'이라 뜻이 달라요."
             }
           ]
         },
@@ -10788,6 +10584,206 @@
               "pron": "스페인어로 '부에나스 노체스'. Buenas의 a를 꼭! '부에노스'가 아니에요."
             }
           ],
+          "notes": [
+            {
+              "en": "Sorry, I didn't hear that. Slowly, please.",
+              "ko": "",
+              "tip": "방금 못 들은 건 이미 지난 일이라 과거형 didn't hear예요. don't hear는 '지금 안 들려요'가 돼요. heard는 과거분사라 didn't 뒤에 오면 안 돼요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'Sorry, I didn't hear that.'의 뜻은?",
+              "ko": "",
+              "tip": "didn't hear는 '못 들었다(과거)'예요. hear는 '듣다'예요.",
+              "koreanAnswer": "죄송해요, 못 들었어요."
+            },
+            {
+              "en": "Sorry, I didn't hear that.",
+              "ko": "죄송해요, 못 들었어요.",
+              "tip": "Sorry · I · didn't · hear · that 순서예요. didn't 뒤에는 동사원형 hear예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Slowly, please.",
+              "ko": "천천히 말씀해 주세요.",
+              "tip": "Slowly는 '슬로울리'. slow에 -ly를 붙여 '천천히'예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I found a cat on the street.",
+              "ko": "길에서 고양이 한 마리를 찾았어요.",
+              "tip": "처음 말하는 고양이 한 마리는 a cat이에요. my cat은 '내 고양이'라 이미 아는 고양이를 가리켜요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'my cat'과 'a cat'의 차이로 맞는 것은?",
+              "ko": "",
+              "tip": "내 고양이는 my cat, 처음 말하는 한 마리 고양이는 a cat이에요.",
+              "koreanAnswer": "my cat은 내 고양이, a cat은 어떤 고양이 한 마리"
+            },
+            {
+              "en": "found",
+              "ko": "",
+              "tip": "find의 과거형은 found('파운드')예요. finded가 아니에요!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'on the street'의 발음으로 가장 가까운 것은?",
+              "ko": "",
+              "tip": "on the street은 '온 더 스트리트'예요. on을 '인'으로 읽지 않아요.",
+              "koreanAnswer": "'온 더 스트리트'"
+            },
+            {
+              "en": "the cat",
+              "ko": "",
+              "tip": "이미 아는 고양이는 the cat, 처음 말하는 한 마리는 a cat이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I didn't clean my room yesterday.",
+              "ko": "어제 방 청소를 안 했어요.",
+              "tip": "didn't clean('디든트 클린')과 yesterday('예스터데이')를 잘 들어 보세요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "didn't 뒤에 오는 동사는 어떤 형태일까요?",
+              "ko": "",
+              "tip": "didn't는 이미 과거라 뒤에는 동사원형이 와요: didn't clean / didn't go / didn't watch.",
+              "koreanAnswer": "동사원형"
+            },
+            {
+              "en": "'yesterday'의 뜻은?",
+              "ko": "",
+              "tip": "yesterday는 '어제'예요. 과거 일을 말할 때 자주 써요.",
+              "koreanAnswer": "어제"
+            },
+            {
+              "en": "didn't",
+              "ko": "",
+              "tip": "didn't가 '안 ~했다'라는 부정 과거를 만들어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "통화에서 스스로 \"I had to vacuum.\"이라고 말하셨어요. 뜻은?",
+              "ko": "",
+              "tip": "had to는 have to의 과거형이라 '해야 했다'예요. 통화에서 정말 잘 말하셨어요!",
+              "koreanAnswer": "청소기를 돌려야 했어요."
+            },
+            {
+              "en": "had to",
+              "ko": "",
+              "tip": "have to → had to. 과거에 '해야 했다'를 말할 때 써요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I had to vacuum.",
+              "ko": "청소기를 돌려야 했어요.",
+              "tip": "과거에는 had to + 동사원형 vacuum이에요. have to는 지금 해야 할 일이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'vacuum'의 발음으로 가장 가까운 것은?",
+              "ko": "",
+              "tip": "vacuum은 '배큐엄'이라고 읽어요.",
+              "koreanAnswer": "'배큐엄'"
+            },
+            {
+              "en": "I liked what you said.",
+              "ko": "네가 말한 게 좋았어.",
+              "tip": "l-i-k-e-d. liked는 '라이크트'로 읽어요. what you said는 '와츄 세드'.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'liked'의 발음으로 가장 가까운 것은?",
+              "ko": "",
+              "tip": "liked는 '라이크트'예요. -ed가 '트' 소리로 나요.",
+              "koreanAnswer": "'라이크트'"
+            },
+            {
+              "en": "I liked it.",
+              "ko": "",
+              "tip": "과거에는 I liked it.이에요. liked는 '라이크트'로 읽어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'what you said'의 뜻은?",
+              "ko": "",
+              "tip": "what you said는 '네가 말한 것'이에요. what you + 과거동사!",
+              "koreanAnswer": "네가 말한 것"
+            },
+            {
+              "en": "drank",
+              "ko": "",
+              "tip": "drink → drank('드랭크')예요. drinked가 아니에요! drunk는 과거분사예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I drank coffee this morning.",
+              "ko": "오늘 아침 커피 마셨어요.",
+              "tip": "마신 건 과거 일이라 drink의 과거형 drank를 써요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I drank coffee.",
+              "ko": "커피 마셨어요.",
+              "tip": "d-r-a-n-k. drink의 과거형은 drank('드랭크')예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'I drank coffee.'의 발음으로 가장 가까운 것은?",
+              "ko": "",
+              "tip": "drank는 '드랭크'예요. drink('드링크')와 구별해요.",
+              "koreanAnswer": "'아이 드랭크 커피'"
+            },
+            {
+              "en": "I prefer peaceful places.",
+              "ko": "저는 조용하고 평화로운 곳을 더 좋아해요.",
+              "tip": "prefer 뒤에 명사 peaceful places를 바로 써요. '평화로운 곳'은 peaceful places예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'prefer'의 뜻은?",
+              "ko": "",
+              "tip": "prefer는 '더 좋아하다'예요. I prefer coffee. = 커피를 더 좋아해요.",
+              "koreanAnswer": "더 좋아하다"
+            },
+            {
+              "en": "Two or three cups so far.",
+              "ko": "지금까지 두세 잔이요.",
+              "tip": "'두세'는 two or three, '지금까지'는 so far예요. cups는 복수라 -s를 붙여요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'so far'의 뜻은?",
+              "ko": "",
+              "tip": "so far는 '지금까지'예요. How many cups so far? = 지금까지 몇 잔?",
+              "koreanAnswer": "지금까지"
+            },
+            {
+              "en": "Buenas noches.",
+              "ko": "스페인어로 '잘 자요 / 좋은 밤이에요'.",
+              "tip": "good night은 Buenas noches예요. noches(밤)는 여성형이라 Buenas를 써요!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'좋은 아침' Buenos días와 '좋은 밤' Buenas noches, 바르게 짝지어진 것은?",
+              "ko": "",
+              "tip": "días는 남성형 Buenos, noches는 여성형 Buenas예요. días=아침, noches=밤!",
+              "koreanAnswer": "Buenos días = 좋은 아침, Buenas noches = 좋은 밤"
+            },
+            {
+              "en": "'Buenas noches.'의 발음으로 가장 가까운 것은?",
+              "ko": "",
+              "tip": "Buenas는 '부에나스', noches는 '노체스'예요. '부에노스'가 아니에요!",
+              "koreanAnswer": "'부에나스 노체스'"
+            },
+            {
+              "en": "'Buenos días.'의 뜻은?",
+              "ko": "",
+              "tip": "Buenos días는 '좋은 아침'이에요. '좋은 밤'은 Buenas noches예요.",
+              "koreanAnswer": "좋은 아침"
+            }
+          ],
           "questions": [
             {
               "type": "choice",
@@ -10814,19 +10810,6 @@
               "explain": "didn't hear는 '못 들었다(과거)'예요. hear는 '듣다'예요."
             },
             {
-              "type": "blank",
-              "sentence": "Sorry, I ___ hear that.",
-              "ko": "죄송해요, 못 들었어요.",
-              "options": [
-                "didn't",
-                "don't",
-                "wasn't",
-                "doesn't"
-              ],
-              "answer": 0,
-              "explain": "못 들은 과거 일이라 didn't + 동사원형 hear예요. don't는 현재예요."
-            },
-            {
               "type": "type",
               "prompt": "'죄송해요, 못 들었어요.'를 직접 써 보세요.",
               "ko": "죄송해요, 못 들었어요.",
@@ -10840,19 +10823,6 @@
               "en": "Sorry, I didn't hear that.",
               "ko": "죄송해요, 못 들었어요.",
               "pron": "Sorry는 '써리', didn't hear는 '디든트 히어', that은 '댓'."
-            },
-            {
-              "type": "listen",
-              "en": "Sorry, I didn't hear that.",
-              "ko": "죄송해요, 못 들었어요.",
-              "options": [
-                "Sorry, I didn't hear that.",
-                "Sorry, I don't hear that.",
-                "Sorry, I didn't here that.",
-                "Sorry, I didn't heard that."
-              ],
-              "answer": 0,
-              "explain": "didn't('디든트')와 hear('히어')를 잘 들어 보세요."
             },
             {
               "type": "type",
@@ -10870,51 +10840,6 @@
               "pron": "Slowly는 '슬로울리', please는 '플리즈'."
             },
             {
-              "type": "listen",
-              "en": "Slowly, please.",
-              "ko": "천천히 말씀해 주세요.",
-              "options": [
-                "Slowly, please.",
-                "Slow, please.",
-                "Slowing, please.",
-                "Slimly, please."
-              ],
-              "answer": 0,
-              "explain": "Slowly('슬로울리')는 slow와 다르게 끝에 -ly가 붙어요."
-            },
-            {
-              "type": "blank",
-              "sentence": "Slowly, ___.",
-              "ko": "천천히 말씀해 주세요.",
-              "options": [
-                "please",
-                "pleased",
-                "pleasing",
-                "pleasant"
-              ],
-              "answer": 0,
-              "explain": "부탁할 때 문장 끝에 please('플리즈')를 붙여요."
-            },
-            {
-              "type": "assemble",
-              "en": "Sorry, I didn't hear that.",
-              "ko": "죄송해요, 못 들었어요.",
-              "tip": "Sorry · I · didn't · hear · that 순서예요. didn't 뒤에는 동사원형 hear예요.",
-              "pron": "didn't hear는 '디든트 히어'로 이어서."
-            },
-            {
-              "type": "choice",
-              "prompt": "통화에서 못 알아들었을 때 가장 알맞은 말은?",
-              "options": [
-                "Sorry, I didn't hear that. Slowly, please.",
-                "Sorry, I don't hear that. Slowly, please.",
-                "Sorry, I didn't heard that. Slowly, please.",
-                "Sorry, I didn't hear that. Please slowly."
-              ],
-              "answer": 0,
-              "explain": "못 들은 과거 일은 didn't hear, 천천히 부탁할 때는 Slowly, please.예요."
-            },
-            {
               "type": "choice",
               "prompt": "통화에서 \"I found my cat. On the street.\"라고 하셨어요. 모르는 고양이 한 마리를 길에서 찾았을 때는?",
               "options": [
@@ -10925,31 +10850,6 @@
               ],
               "answer": 0,
               "explain": "처음 말하는 고양이 한 마리는 a cat이에요. my cat은 '내 고양이'라 이미 아는 고양이를 가리켜요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'my cat'과 'a cat'의 차이로 맞는 것은?",
-              "options": [
-                "my cat은 내 고양이, a cat은 어떤 고양이 한 마리",
-                "my cat은 어떤 고양이, a cat은 내 고양이",
-                "둘 다 똑같은 뜻이다",
-                "a cat은 여러 마리 고양이"
-              ],
-              "answer": 0,
-              "explain": "내 고양이는 my cat, 처음 말하는 한 마리 고양이는 a cat이에요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I found ___ cat on the street.",
-              "ko": "길에서 고양이 한 마리를 찾았어요.",
-              "options": [
-                "a",
-                "my",
-                "the",
-                "an"
-              ],
-              "answer": 0,
-              "explain": "cat은 셀 수 있는 명사라 처음 말하는 한 마리는 a cat이에요. an은 모음 소리 앞에만 와요."
             },
             {
               "type": "type",
@@ -10967,81 +10867,6 @@
               "pron": "found는 '파운드', a cat은 '어 캣', on the street은 '온 더 스트리트'로 붙여요."
             },
             {
-              "type": "listen",
-              "en": "I found a cat on the street.",
-              "ko": "길에서 고양이 한 마리를 찾았어요.",
-              "options": [
-                "I found a cat on the street.",
-                "I found my cat on the street.",
-                "I find a cat on the street.",
-                "I found a cat in the street."
-              ],
-              "answer": 0,
-              "explain": "a cat('어 캣')과 on the street('온 더 스트리트')를 잘 들어 보세요."
-            },
-            {
-              "type": "choice",
-              "prompt": "find의 과거형으로 맞는 것은?",
-              "options": [
-                "found",
-                "finded",
-                "finding",
-                "find"
-              ],
-              "answer": 0,
-              "explain": "find의 과거형은 found('파운드')예요. finded가 아니에요!"
-            },
-            {
-              "type": "blank",
-              "sentence": "I ___ a cat on the street.",
-              "ko": "길에서 고양이 한 마리를 찾았어요.",
-              "options": [
-                "found",
-                "find",
-                "finded",
-                "finding"
-              ],
-              "answer": 0,
-              "explain": "찾은 건 과거 일이라 find의 과거형 found를 써요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I found a cat ___ the street.",
-              "ko": "길에서 고양이 한 마리를 찾았어요.",
-              "options": [
-                "on",
-                "in",
-                "at",
-                "to"
-              ],
-              "answer": 0,
-              "explain": "'길 위에서'는 on the street이에요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'on the street'의 발음으로 가장 가까운 것은?",
-              "options": [
-                "'온 더 스트리트'",
-                "'온 더 스트릿'",
-                "'온 더 스트라이트'",
-                "'인 더 스트리트'"
-              ],
-              "answer": 0,
-              "explain": "on the street은 '온 더 스트리트'예요. on을 '인'으로 읽지 않아요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'이미 아는 그 고양이'를 가리킬 때 알맞은 말은?",
-              "options": [
-                "the cat",
-                "a cat",
-                "cat",
-                "an cat"
-              ],
-              "answer": 0,
-              "explain": "이미 아는 고양이는 the cat, 처음 말하는 한 마리는 a cat이에요."
-            },
-            {
               "type": "choice",
               "prompt": "'어제 방 청소를 안 했어요.'에 맞는 문장은?",
               "options": [
@@ -11052,31 +10877,6 @@
               ],
               "answer": 0,
               "explain": "어제 안 한 일이라 didn't + 동사원형 clean이에요. cleaned를 쓰면 틀려요."
-            },
-            {
-              "type": "choice",
-              "prompt": "didn't 뒤에 오는 동사는 어떤 형태일까요?",
-              "options": [
-                "동사원형",
-                "과거형",
-                "-ing",
-                "-s 붙은 형태"
-              ],
-              "answer": 0,
-              "explain": "didn't는 이미 과거라 뒤에는 동사원형이 와요: didn't clean / didn't go / didn't watch."
-            },
-            {
-              "type": "blank",
-              "sentence": "I didn't ___ my room yesterday.",
-              "ko": "어제 방 청소를 안 했어요.",
-              "options": [
-                "clean",
-                "cleaned",
-                "cleaning",
-                "cleans"
-              ],
-              "answer": 0,
-              "explain": "didn't 뒤에는 동사원형 clean이에요."
             },
             {
               "type": "type",
@@ -11094,93 +10894,6 @@
               "pron": "didn't는 '디든트', clean은 '클린', yesterday는 '예스터데이'."
             },
             {
-              "type": "listen",
-              "en": "I didn't clean my room yesterday.",
-              "ko": "어제 방 청소를 안 했어요.",
-              "options": [
-                "I didn't clean my room yesterday.",
-                "I didn't cleaned my room yesterday.",
-                "I don't clean my room yesterday.",
-                "I didn't clean my room today."
-              ],
-              "answer": 0,
-              "explain": "didn't clean('디든트 클린')과 yesterday('예스터데이')를 잘 들어 보세요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'yesterday'의 뜻은?",
-              "options": [
-                "어제",
-                "오늘",
-                "내일",
-                "아까"
-              ],
-              "answer": 0,
-              "explain": "yesterday는 '어제'예요. 과거 일을 말할 때 자주 써요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I didn't clean my room ___.",
-              "ko": "어제 방 청소를 안 했어요.",
-              "options": [
-                "yesterday",
-                "today",
-                "tomorrow",
-                "now"
-              ],
-              "answer": 0,
-              "explain": "'어제'는 yesterday예요. 문장 끝에 와요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'어제 방 청소를 안 했어요.'에서 '안'을 나타내는 부분은?",
-              "options": [
-                "didn't",
-                "clean",
-                "my room",
-                "yesterday"
-              ],
-              "answer": 0,
-              "explain": "didn't가 '안 ~했다'라는 부정 과거를 만들어요."
-            },
-            {
-              "type": "choice",
-              "prompt": "통화에서 스스로 \"I had to vacuum.\"이라고 말하셨어요. 뜻은?",
-              "options": [
-                "청소기를 돌려야 했어요.",
-                "청소기를 돌려야 해요.",
-                "청소기를 돌렸어요.",
-                "청소기를 돌리고 싶어요."
-              ],
-              "answer": 0,
-              "explain": "had to는 have to의 과거형이라 '해야 했다'예요. 통화에서 정말 잘 말하셨어요!"
-            },
-            {
-              "type": "choice",
-              "prompt": "'have to'의 과거형은?",
-              "options": [
-                "had to",
-                "have to",
-                "has to",
-                "having to"
-              ],
-              "answer": 0,
-              "explain": "have to → had to. 과거에 '해야 했다'를 말할 때 써요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I ___ to vacuum.",
-              "ko": "청소기를 돌려야 했어요.",
-              "options": [
-                "had",
-                "have",
-                "has",
-                "having"
-              ],
-              "answer": 0,
-              "explain": "과거 의무는 had to예요. have to → had to!"
-            },
-            {
               "type": "type",
               "prompt": "'청소기를 돌려야 했어요.'를 직접 써 보세요.",
               "ko": "청소기를 돌려야 했어요.",
@@ -11196,19 +10909,6 @@
               "pron": "had to는 '해드 투'(빠르면 '해투'), vacuum은 '배큐엄'이에요."
             },
             {
-              "type": "listen",
-              "en": "I had to vacuum.",
-              "ko": "청소기를 돌려야 했어요.",
-              "options": [
-                "I had to vacuum.",
-                "I have to vacuum.",
-                "I had to vacuumed.",
-                "I had vacuum."
-              ],
-              "answer": 0,
-              "explain": "had to('해드 투')와 vacuum('배큐엄')을 잘 들어 보세요."
-            },
-            {
               "type": "choice",
               "prompt": "'어제 청소기를 돌려야 했어요.'에 맞는 문장은?",
               "options": [
@@ -11222,31 +10922,6 @@
             },
             {
               "type": "choice",
-              "prompt": "'vacuum'의 발음으로 가장 가까운 것은?",
-              "options": [
-                "'배큐엄'",
-                "'바큠'",
-                "'배큐움'",
-                "'버큐엄'"
-              ],
-              "answer": 0,
-              "explain": "vacuum은 '배큐엄'이라고 읽어요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I had ___ vacuum.",
-              "ko": "청소기를 돌려야 했어요.",
-              "options": [
-                "to",
-                "too",
-                "two",
-                "for"
-              ],
-              "answer": 0,
-              "explain": "had to + 동사원형이에요. to를 꼭 넣어요."
-            },
-            {
-              "type": "choice",
               "prompt": "'네가 말한 게 좋았어.'에 맞는 문장은?",
               "options": [
                 "I liked what you said.",
@@ -11256,31 +10931,6 @@
               ],
               "answer": 0,
               "explain": "지난 일이라 like의 과거형 liked를 써요. say의 과거는 said예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'liked'의 발음으로 가장 가까운 것은?",
-              "options": [
-                "'라이크트'",
-                "'라이크드'",
-                "'리크트'",
-                "'라이키드'"
-              ],
-              "answer": 0,
-              "explain": "liked는 '라이크트'예요. -ed가 '트' 소리로 나요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I ___ what you said.",
-              "ko": "네가 말한 게 좋았어.",
-              "options": [
-                "liked",
-                "like",
-                "liking",
-                "liket"
-              ],
-              "answer": 0,
-              "explain": "지난 일이라 like의 과거형 liked('라이크트')를 써요."
             },
             {
               "type": "type",
@@ -11296,68 +10946,6 @@
               "en": "I liked what you said.",
               "ko": "네가 말한 게 좋았어.",
               "pron": "liked는 '라이크트', what you said는 '와츄 세드'로 붙여요."
-            },
-            {
-              "type": "listen",
-              "en": "I liked what you said.",
-              "ko": "네가 말한 게 좋았어.",
-              "options": [
-                "I liked what you said.",
-                "I like what you said.",
-                "I liked what you say.",
-                "I liked what you sayed."
-              ],
-              "answer": 0,
-              "explain": "liked('라이크트') 끝의 '트' 소리와 said('세드')를 잘 들어 보세요."
-            },
-            {
-              "type": "choice",
-              "prompt": "어제 들은 말이 좋았을 때 과거형으로 바르게 말한 것은?",
-              "options": [
-                "I liked it.",
-                "I like it.",
-                "I liking it.",
-                "I did liked it."
-              ],
-              "answer": 0,
-              "explain": "과거에는 I liked it.이에요. liked는 '라이크트'로 읽어요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I liked what you ___.",
-              "ko": "네가 말한 게 좋았어.",
-              "options": [
-                "said",
-                "say",
-                "sayed",
-                "saying"
-              ],
-              "answer": 0,
-              "explain": "say의 과거형은 said('세드')예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'what you said'의 뜻은?",
-              "options": [
-                "네가 말한 것",
-                "내가 말한 것",
-                "네가 한 일",
-                "네가 먹은 것"
-              ],
-              "answer": 0,
-              "explain": "what you said는 '네가 말한 것'이에요. what you + 과거동사!"
-            },
-            {
-              "type": "choice",
-              "prompt": "drink의 과거형으로 맞는 것은?",
-              "options": [
-                "drank",
-                "drinked",
-                "drunk",
-                "drinking"
-              ],
-              "answer": 0,
-              "explain": "drink → drank('드랭크')예요. drinked가 아니에요! drunk는 과거분사예요."
             },
             {
               "type": "blank",
@@ -11380,25 +10968,6 @@
               "hint": "I drank coffee · 3단어",
               "tts": "I drank coffee.",
               "tip": "d-r-a-n-k. drink의 과거형은 drank('드랭크')예요."
-            },
-            {
-              "type": "shadow",
-              "en": "I drank coffee.",
-              "ko": "커피 마셨어요.",
-              "pron": "drank는 '드랭크'(drink의 과거), coffee는 '커피'."
-            },
-            {
-              "type": "listen",
-              "en": "I drank coffee.",
-              "ko": "커피 마셨어요.",
-              "options": [
-                "I drank coffee.",
-                "I drink coffee.",
-                "I drinked coffee.",
-                "I drunk coffee."
-              ],
-              "answer": 0,
-              "explain": "drank('드랭크')를 잘 들어 보세요."
             },
             {
               "type": "choice",
@@ -11425,19 +10994,6 @@
               "explain": "prefer 뒤에 명사 peaceful places를 바로 써요. '평화로운 곳'은 peaceful places예요."
             },
             {
-              "type": "blank",
-              "sentence": "I prefer ___ places.",
-              "ko": "저는 조용하고 평화로운 곳을 더 좋아해요.",
-              "options": [
-                "peaceful",
-                "peace",
-                "peacefully",
-                "peaceing"
-              ],
-              "answer": 0,
-              "explain": "place를 꾸미는 형용사 peaceful('피스풀')을 써요."
-            },
-            {
               "type": "type",
               "prompt": "'저는 조용하고 평화로운 곳을 더 좋아해요.'를 직접 써 보세요.",
               "ko": "저는 조용하고 평화로운 곳을 더 좋아해요.",
@@ -11453,44 +11009,6 @@
               "pron": "prefer는 '프리퍼', peaceful은 '피스풀', places는 '플레이시스'."
             },
             {
-              "type": "listen",
-              "en": "I prefer peaceful places.",
-              "ko": "저는 조용하고 평화로운 곳을 더 좋아해요.",
-              "options": [
-                "I prefer peaceful places.",
-                "I prefer peace places.",
-                "I prefer peaceful place.",
-                "I prefer peacefully places."
-              ],
-              "answer": 0,
-              "explain": "prefer('프리퍼')와 peaceful places('피스풀 플레이시스')를 잘 들어 보세요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'prefer'의 뜻은?",
-              "options": [
-                "더 좋아하다",
-                "싫어하다",
-                "필요하다",
-                "준비하다"
-              ],
-              "answer": 0,
-              "explain": "prefer는 '더 좋아하다'예요. I prefer coffee. = 커피를 더 좋아해요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I prefer peaceful ___.",
-              "ko": "저는 조용하고 평화로운 곳을 더 좋아해요.",
-              "options": [
-                "places",
-                "place",
-                "placing",
-                "placed"
-              ],
-              "answer": 0,
-              "explain": "'곳들'이라는 복수라 places예요."
-            },
-            {
               "type": "choice",
               "prompt": "'지금까지 두세 잔이요.'에 맞는 말은?",
               "options": [
@@ -11501,31 +11019,6 @@
               ],
               "answer": 0,
               "explain": "'두세'는 two or three, '지금까지'는 so far예요. cups는 복수라 -s를 붙여요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'so far'의 뜻은?",
-              "options": [
-                "지금까지",
-                "아까",
-                "내일",
-                "가끔"
-              ],
-              "answer": 0,
-              "explain": "so far는 '지금까지'예요. How many cups so far? = 지금까지 몇 잔?"
-            },
-            {
-              "type": "blank",
-              "sentence": "Two or three ___ so far.",
-              "ko": "지금까지 두세 잔이요.",
-              "options": [
-                "cups",
-                "cup",
-                "cupses",
-                "cupping"
-              ],
-              "answer": 0,
-              "explain": "두세 잔이라 복수 cups예요."
             },
             {
               "type": "type",
@@ -11543,44 +11036,6 @@
               "pron": "two or three는 '투 오어 쓰리', cups는 '컵스', so far는 '소 파'."
             },
             {
-              "type": "listen",
-              "en": "Two or three cups so far.",
-              "ko": "지금까지 두세 잔이요.",
-              "options": [
-                "Two or three cups so far.",
-                "Two or three cup so far.",
-                "Two and three cups so far.",
-                "Two or three cups so far ago."
-              ],
-              "answer": 0,
-              "explain": "cups('컵스')와 so far('소 파')를 잘 들어 보세요."
-            },
-            {
-              "type": "blank",
-              "sentence": "Two ___ three cups so far.",
-              "ko": "지금까지 두세 잔이요.",
-              "options": [
-                "or",
-                "and",
-                "but",
-                "so"
-              ],
-              "answer": 0,
-              "explain": "숫자 사이 '두세'는 two or three예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'How many cups of coffee so far today?'의 대답으로 알맞은 것은?",
-              "options": [
-                "Two or three cups so far.",
-                "Yes, I drank coffee.",
-                "Two or three cup.",
-                "I am two or three."
-              ],
-              "answer": 0,
-              "explain": "How many로 물으면 '두세 잔'처럼 수를 답해요: Two or three cups so far."
-            },
-            {
               "type": "choice",
               "prompt": "스페인어로 '잘 자요 / 좋은 밤이에요'는?",
               "options": [
@@ -11591,43 +11046,6 @@
               ],
               "answer": 0,
               "explain": "good night은 Buenas noches예요. noches(밤)는 여성형이라 Buenas를 써요!"
-            },
-            {
-              "type": "choice",
-              "prompt": "'좋은 아침' Buenos días와 '좋은 밤' Buenas noches, 바르게 짝지어진 것은?",
-              "options": [
-                "Buenos días = 좋은 아침, Buenas noches = 좋은 밤",
-                "Buenas días = 좋은 아침, Buenos noches = 좋은 밤",
-                "Buenos días = 좋은 밤, Buenas noches = 좋은 아침",
-                "둘 다 '안녕히 가세요'라는 뜻이다"
-              ],
-              "answer": 0,
-              "explain": "días는 남성형 Buenos, noches는 여성형 Buenas예요. días=아침, noches=밤!"
-            },
-            {
-              "type": "choice",
-              "prompt": "'Buenas noches.'의 발음으로 가장 가까운 것은?",
-              "options": [
-                "'부에나스 노체스'",
-                "'부에노스 노체스'",
-                "'부에나스 디아스'",
-                "'부에노스 디아스'"
-              ],
-              "answer": 0,
-              "explain": "Buenas는 '부에나스', noches는 '노체스'예요. '부에노스'가 아니에요!"
-            },
-            {
-              "type": "blank",
-              "sentence": "___ noches.",
-              "ko": "스페인어로 '잘 자요 / 좋은 밤이에요'.",
-              "options": [
-                "Buenas",
-                "Buenos",
-                "Bueno",
-                "Buen"
-              ],
-              "answer": 0,
-              "explain": "noches는 여성형이라 Buenas noches예요."
             },
             {
               "type": "type",
@@ -11643,31 +11061,6 @@
               "en": "Buenas noches.",
               "ko": "스페인어로 '잘 자요 / 좋은 밤이에요'.",
               "pron": "스페인어로 '부에나스 노체스'. Buenas의 a를 꼭! '부에노스'가 아니에요."
-            },
-            {
-              "type": "listen",
-              "en": "Buenas noches.",
-              "ko": "스페인어로 '잘 자요 / 좋은 밤이에요'.",
-              "options": [
-                "Buenas noches.",
-                "Buenos noches.",
-                "Buenas días.",
-                "Buenos días."
-              ],
-              "answer": 0,
-              "explain": "Buenas('부에나스')와 noches('노체스')를 잘 들어 보세요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'Buenos días.'의 뜻은?",
-              "options": [
-                "좋은 아침",
-                "좋은 밤",
-                "고마워요",
-                "미안해요"
-              ],
-              "answer": 0,
-              "explain": "Buenos días는 '좋은 아침'이에요. '좋은 밤'은 Buenas noches예요."
             }
           ]
         },
@@ -11728,6 +11121,194 @@
               "pron": "일본어 '오하요오 고자이마스'. おはようございます는 '좋은 아침이에요'의 정중한 인사예요."
             }
           ],
+          "notes": [
+            {
+              "en": "I think I can hear you.",
+              "ko": "들리는 것 같아요.",
+              "tip": "hear('히어')는 끝을 r 소리로 혀를 살짝 말고, heal('힐')은 l 소리로 혀를 윗니 뒤에 붙여요. '듣다'는 hear예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'hear'와 'heal'을 바르게 짝지은 것은?",
+              "ko": "",
+              "tip": "hear는 '히어', heal은 '힐'이에요. r 소리와 l 소리를 구별해요.",
+              "koreanAnswer": "hear = 듣다 ('히어'), heal = 치료하다 ('힐')"
+            },
+            {
+              "en": "I had lunch outside.",
+              "ko": "밖에서 점심을 먹었어요.",
+              "tip": "lunch·breakfast·dinner 앞에는 a를 붙이지 않아요. I had lunch outside.예요. outside는 한 단어예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'outside'의 발음으로 가장 가까운 것은?",
+              "ko": "",
+              "tip": "outside는 '아웃사이드'예요.",
+              "koreanAnswer": "'아웃사이드'"
+            },
+            {
+              "en": "I had breakfast. / I had dinner.",
+              "ko": "",
+              "tip": "breakfast·lunch·dinner 모두 a 없이 써요. I had lunch outside.도 같은 규칙이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Taiwanese food",
+              "ko": "",
+              "tip": "Taiwan(나라) → Taiwanese(대만의). Korea → Korean처럼 나라 이름이 형용사로 바뀌어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Taiwanese food was good.",
+              "ko": "대만 음식이 맛있었어요.",
+              "tip": "Taiwanese는 '타이와니즈', food는 '푸드', was good은 '워즈 굿'.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'Taiwanese'의 발음으로 가장 가까운 것은?",
+              "ko": "",
+              "tip": "Taiwanese는 '타이와니즈'예요. Taiwan('타이완')과 달라요.",
+              "koreanAnswer": "'타이와니즈'"
+            },
+            {
+              "en": "I prefer Korean food.",
+              "ko": "한식을 더 선호해요.",
+              "tip": "prefer('프리퍼')와 Korean food('코리안 푸드')를 잘 들어 보세요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "통화에서 'Absolutely!'라고 하셨어요. 이 말의 뜻은?",
+              "ko": "",
+              "tip": "Absolutely는 '정말, 당연히'라는 뜻의 강조 표현이에요. 통화에서 정말 잘 쓰셨어요!",
+              "koreanAnswer": "정말 / 당연히"
+            },
+            {
+              "en": "'prefer'의 뜻은?",
+              "ko": "",
+              "tip": "prefer는 '더 좋아하다'예요. I prefer Korean food. = 한식을 더 좋아해요.",
+              "koreanAnswer": "더 좋아하다"
+            },
+            {
+              "en": "I don't have one.",
+              "ko": "저는 없어요.",
+              "tip": "영어에서는 목적어 one까지 붙여야 자연스러워요. I don't have one.예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'I don't have one.'의 뜻은?",
+              "ko": "",
+              "tip": "have는 '가지다', one은 앞에 나온 물건 하나를 가리켜요.",
+              "koreanAnswer": "저는 없어요."
+            },
+            {
+              "en": "'I don't have one.'의 발음으로 가장 가까운 것은?",
+              "ko": "",
+              "tip": "don't는 '돈트', have는 '해브', one은 '원'이에요.",
+              "koreanAnswer": "'아이 돈트 해브 원'"
+            },
+            {
+              "en": "I like salty snacks.",
+              "ko": "짠 과자를 좋아해요.",
+              "tip": "맛을 나타내는 형용사는 salty예요. salt는 명사 '소금'이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'단 과자'와 '짠 과자'를 바르게 짝지은 것은?",
+              "ko": "",
+              "tip": "salty는 '짠', sweet는 '단'이에요. snacks는 복수라 s를 붙여요.",
+              "koreanAnswer": "sweet snacks = 단 과자, salty snacks = 짠 과자"
+            },
+            {
+              "en": "'sweet snacks'의 뜻은?",
+              "ko": "",
+              "tip": "sweet은 '단', salty는 '짠'이에요.",
+              "koreanAnswer": "단 과자"
+            },
+            {
+              "en": "I'm not gonna do anything.",
+              "ko": "아무것도 안 할 거예요.",
+              "tip": "앞으로 할 일은 be going to(말할 때 gonna)로 말해요. gonna 뒤에는 동사원형 do가 와요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "going to",
+              "ko": "",
+              "tip": "gonna는 going to를 말할 때 줄여 쓰는 말이에요. 글로 쓸 때는 going to가 좋아요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'I'm not gonna do anything.'의 뜻은?",
+              "ko": "",
+              "tip": "gonna = going to라서 앞으로의 계획이에요. not이 있으니 '아무것도 안 할 거예요'예요.",
+              "koreanAnswer": "아무것도 안 할 거예요."
+            },
+            {
+              "en": "I don't have to work.",
+              "ko": "일할 필요 없어요.",
+              "tip": "have to는 '~해야 한다', 그 부정 don't have to는 '~할 필요 없다'예요. 통화에서 말한 I don't have to work.가 정답이에요!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'I don't have to work.'의 뜻은?",
+              "ko": "",
+              "tip": "don't have to는 '~할 필요 없다'예요. '~하면 안 된다'는 mustn't예요.",
+              "koreanAnswer": "일할 필요 없어요."
+            },
+            {
+              "en": "'I don't have to work.'의 발음으로 가장 가까운 것은?",
+              "ko": "",
+              "tip": "have to는 '해프 투', work는 '워크'예요.",
+              "koreanAnswer": "'아이 돈트 해프 투 워크'"
+            },
+            {
+              "en": "I found a flower.",
+              "ko": "꽃 한 송이를 찾았어요.",
+              "tip": "find의 과거는 found(ed 없음)예요. flower는 자음 소리로 시작해 a flower예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "It was green.",
+              "ko": "",
+              "tip": "지난 일이라 과거 was예요. It was green. = 초록색이었어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'flower'의 발음으로 가장 가까운 것은?",
+              "ko": "",
+              "tip": "flower는 '플라워'예요. floor('플로어')와 다르게 r 소리를 살려요.",
+              "koreanAnswer": "'플라워'"
+            },
+            {
+              "en": "Ohayō gozaimasu. (おはようございます)",
+              "ko": "",
+              "tip": "おはようございます(오하요오 고자이마스)는 '좋은 아침이에요'의 정중한 인사예요. こんにちは는 낮 인사, ありがとう는 고마워요, すみません은 실례합니다예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'Ohayō gozaimasu.'의 뜻은?",
+              "ko": "",
+              "tip": "おはようございます는 아침 인사 '좋은 아침이에요'예요.",
+              "koreanAnswer": "좋은 아침이에요"
+            },
+            {
+              "en": "'こんにちは'의 뜻은?",
+              "ko": "",
+              "tip": "こんにちは(곤니치와)는 낮에 쓰는 '안녕하세요'예요.",
+              "koreanAnswer": "안녕하세요 (낮 인사)"
+            },
+            {
+              "en": "Ohayō gozaimasu.",
+              "ko": "일본어로 '좋은 아침이에요' (おはようございます).",
+              "tip": "お하요오 고자이마스. Ohayō는 길게 '오하요오', 뒤에 gozaimasu를 붙여요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "breakfast, lunch, dinner",
+              "ko": "",
+              "tip": "세 끼 식사 이름 breakfast·lunch·dinner에는 a를 붙이지 않아요.",
+              "koreanAnswer": ""
+            }
+          ],
           "questions": [
             {
               "type": "choice",
@@ -11740,43 +11321,6 @@
               ],
               "answer": 0,
               "explain": "hear는 '듣다'예요. heal은 '치료하다'라서 뜻이 달라요. can 뒤에는 동사원형 hear가 와요."
-            },
-            {
-              "type": "choice",
-              "prompt": "통화에서 \"I think I can heal you.\"라고 하셨어요. '들리는 것 같아요.'라고 하려면?",
-              "options": [
-                "I think I can hear you.",
-                "I think I can heal you.",
-                "I think I can hear to you.",
-                "I think I can listening you."
-              ],
-              "answer": 0,
-              "explain": "hear('히어')는 끝을 r 소리로 혀를 살짝 말고, heal('힐')은 l 소리로 혀를 윗니 뒤에 붙여요. '듣다'는 hear예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'hear'와 'heal'을 바르게 짝지은 것은?",
-              "options": [
-                "hear = 듣다 ('히어'), heal = 치료하다 ('힐')",
-                "hear = 치료하다 ('히어'), heal = 듣다 ('힐')",
-                "hear와 heal은 발음이 똑같다",
-                "hear = 듣다 ('힐'), heal = 치료하다 ('히어')"
-              ],
-              "answer": 0,
-              "explain": "hear는 '히어', heal은 '힐'이에요. r 소리와 l 소리를 구별해요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I think I ___ hear you.",
-              "ko": "들리는 것 같아요.",
-              "options": [
-                "can",
-                "cans",
-                "to",
-                "am"
-              ],
-              "answer": 0,
-              "explain": "can 뒤에는 동사원형 hear를 써요. can에 s를 붙이지 않아요."
             },
             {
               "type": "type",
@@ -11794,19 +11338,6 @@
               "pron": "I think은 '아이 씽크', can hear you는 '캔 히어 유'로 붙여서."
             },
             {
-              "type": "listen",
-              "en": "I think I can hear you.",
-              "ko": "들리는 것 같아요.",
-              "options": [
-                "I think I can hear you.",
-                "I think I can heal you.",
-                "I think I can hear your.",
-                "I think I can here you."
-              ],
-              "answer": 0,
-              "explain": "hear('히어')와 you('유')를 잘 들어 보세요."
-            },
-            {
               "type": "choice",
               "prompt": "통화에서 \"I had a lunch outside.\"라고 하셨어요. 자연스럽게 고치면?",
               "options": [
@@ -11817,44 +11348,6 @@
               ],
               "answer": 0,
               "explain": "lunch·breakfast·dinner 앞에는 a를 붙이지 않아요. I had lunch outside.예요. outside는 한 단어예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'밖에서 점심을 먹었어요.'에 맞는 문장은?",
-              "options": [
-                "I had lunch outside.",
-                "I had a lunch outside.",
-                "I had lunch out side.",
-                "I had lunch outside to."
-              ],
-              "answer": 0,
-              "explain": "lunch 앞에 a를 붙이지 않고, 밖은 outside 한 단어로 써요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I had ___ outside.",
-              "ko": "밖에서 점심을 먹었어요.",
-              "options": [
-                "lunch",
-                "a lunch",
-                "the lunch",
-                "lunches"
-              ],
-              "answer": 0,
-              "explain": "식사 이름 lunch에는 a를 붙이지 않아요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I ___ lunch outside.",
-              "ko": "밖에서 점심을 먹었어요.",
-              "options": [
-                "had",
-                "have",
-                "has",
-                "having"
-              ],
-              "answer": 0,
-              "explain": "먹은 건 이미 지난 일이라 과거형 had예요."
             },
             {
               "type": "type",
@@ -11872,55 +11365,6 @@
               "pron": "had lunch는 '해드 런치', outside는 '아웃사이드'."
             },
             {
-              "type": "listen",
-              "en": "I had lunch outside.",
-              "ko": "밖에서 점심을 먹었어요.",
-              "options": [
-                "I had lunch outside.",
-                "I had a lunch outside.",
-                "I have lunch outside.",
-                "I had lunch out side."
-              ],
-              "answer": 0,
-              "explain": "had('해드')와 lunch('런치'), outside('아웃사이드')를 잘 들어 보세요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'outside'의 발음으로 가장 가까운 것은?",
-              "options": [
-                "'아웃사이드'",
-                "'아웃사이투'",
-                "'아우사이드'",
-                "'아웃스이드'"
-              ],
-              "answer": 0,
-              "explain": "outside는 '아웃사이드'예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'아침을 먹었어요.'와 '저녁을 먹었어요.'를 바르게 쓴 것은?",
-              "options": [
-                "I had breakfast. / I had dinner.",
-                "I had a breakfast. / I had a dinner.",
-                "I had breakfasts. / I had dinners.",
-                "I had the breakfast. / I had the dinner."
-              ],
-              "answer": 0,
-              "explain": "breakfast·lunch·dinner 모두 a 없이 써요. I had lunch outside.도 같은 규칙이에요."
-            },
-            {
-              "type": "choice",
-              "prompt": "통화에서 \"Taiwan food was good.\"라고 하셨어요. '대만 음식'은?",
-              "options": [
-                "Taiwanese food",
-                "Taiwan food",
-                "Taiwan's food",
-                "Taiwanish food"
-              ],
-              "answer": 0,
-              "explain": "나라 이름 Taiwan에 -ese를 붙인 Taiwanese('타이와니즈')가 '대만의, 대만 음식'이에요."
-            },
-            {
               "type": "choice",
               "prompt": "'대만 음식이 맛있었어요.'에 맞는 문장은?",
               "options": [
@@ -11931,32 +11375,6 @@
               ],
               "answer": 0,
               "explain": "Taiwanese는 형용사라 food 앞에 와요. 지난 일이라 was good이에요."
-            },
-            {
-              "type": "blank",
-              "sentence": "___ food was good.",
-              "ko": "대만 음식이 맛있었어요.",
-              "options": [
-                "Taiwanese",
-                "Taiwan",
-                "Taiwanish",
-                "Taiwan's"
-              ],
-              "answer": 0,
-              "explain": "Taiwan은 나라 이름, Taiwanese는 '대만의'라는 형용사예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "Taiwanese food ___ good.",
-              "ko": "대만 음식이 맛있었어요.",
-              "options": [
-                "was",
-                "were",
-                "is",
-                "are"
-              ],
-              "answer": 0,
-              "explain": "food는 단수라 과거 was예요."
             },
             {
               "type": "type",
@@ -11974,31 +11392,6 @@
               "pron": "Taiwanese는 '타이와니즈', food는 '푸드', was good은 '워즈 굿'."
             },
             {
-              "type": "listen",
-              "en": "Taiwanese food was good.",
-              "ko": "대만 음식이 맛있었어요.",
-              "options": [
-                "Taiwanese food was good.",
-                "Taiwan food was good.",
-                "Taiwanese food is good.",
-                "Taiwanese foods was good."
-              ],
-              "answer": 0,
-              "explain": "Taiwanese('타이와니즈')와 was good('워즈 굿')을 잘 들어 보세요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'Taiwanese'의 발음으로 가장 가까운 것은?",
-              "options": [
-                "'타이와니즈'",
-                "'타이완'",
-                "'타이와니스'",
-                "'타이완즈'"
-              ],
-              "answer": 0,
-              "explain": "Taiwanese는 '타이와니즈'예요. Taiwan('타이완')과 달라요."
-            },
-            {
               "type": "choice",
               "prompt": "'한식을 더 선호해요.'에 맞는 문장은?",
               "options": [
@@ -12009,44 +11402,6 @@
               ],
               "answer": 0,
               "explain": "prefer 뒤에 명사 Korean food를 바로 써요."
-            },
-            {
-              "type": "choice",
-              "prompt": "통화에서 'Absolutely!'라고 하셨어요. 이 말의 뜻은?",
-              "options": [
-                "정말 / 당연히",
-                "절대 안 돼요",
-                "가끔",
-                "아마도"
-              ],
-              "answer": 0,
-              "explain": "Absolutely는 '정말, 당연히'라는 뜻의 강조 표현이에요. 통화에서 정말 잘 쓰셨어요!"
-            },
-            {
-              "type": "blank",
-              "sentence": "I prefer ___ food.",
-              "ko": "한식을 더 선호해요.",
-              "options": [
-                "Korean",
-                "Korea",
-                "Koreans",
-                "Koreanish"
-              ],
-              "answer": 0,
-              "explain": "Korea는 나라 이름, Korean은 '한국의'라는 형용사예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I ___ Korean food.",
-              "ko": "한식을 더 선호해요.",
-              "options": [
-                "prefer",
-                "prefers",
-                "prefer to",
-                "preferring"
-              ],
-              "answer": 0,
-              "explain": "주어 I 뒤에는 동사원형 prefer예요."
             },
             {
               "type": "type",
@@ -12064,31 +11419,6 @@
               "pron": "prefer는 '프리퍼', Korean food는 '코리안 푸드'."
             },
             {
-              "type": "listen",
-              "en": "I prefer Korean food.",
-              "ko": "한식을 더 선호해요.",
-              "options": [
-                "I prefer Korean food.",
-                "I prefer Korean foods.",
-                "I prefer to Korean food.",
-                "I prefers Korean food."
-              ],
-              "answer": 0,
-              "explain": "prefer('프리퍼')와 Korean food('코리안 푸드')를 잘 들어 보세요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'prefer'의 뜻은?",
-              "options": [
-                "더 좋아하다",
-                "싫어하다",
-                "필요하다",
-                "준비하다"
-              ],
-              "answer": 0,
-              "explain": "prefer는 '더 좋아하다'예요. I prefer Korean food. = 한식을 더 좋아해요."
-            },
-            {
               "type": "choice",
               "prompt": "통화에서 \"I don't have.\"라고 하셨어요. '저는 없어요.'라고 하려면?",
               "options": [
@@ -12099,31 +11429,6 @@
               ],
               "answer": 0,
               "explain": "영어에서는 목적어 one까지 붙여야 자연스러워요. I don't have one.예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'I don't have one.'의 뜻은?",
-              "options": [
-                "저는 없어요.",
-                "저는 하나 있어요.",
-                "저는 못 해요.",
-                "저는 안 가요."
-              ],
-              "answer": 0,
-              "explain": "have는 '가지다', one은 앞에 나온 물건 하나를 가리켜요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I don't have ___.",
-              "ko": "저는 없어요.",
-              "options": [
-                "one",
-                "it",
-                "a",
-                "ones"
-              ],
-              "answer": 0,
-              "explain": "앞에 나온 물건 하나를 가리킬 때는 one을 써요."
             },
             {
               "type": "type",
@@ -12141,31 +11446,6 @@
               "pron": "don't have one은 '돈트 해브 원'으로 붙여요."
             },
             {
-              "type": "listen",
-              "en": "I don't have one.",
-              "ko": "저는 없어요.",
-              "options": [
-                "I don't have one.",
-                "I don't have.",
-                "I don't have it one.",
-                "I no have one."
-              ],
-              "answer": 0,
-              "explain": "don't('돈트') have one('해브 원')을 잘 들어 보세요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'I don't have one.'의 발음으로 가장 가까운 것은?",
-              "options": [
-                "'아이 돈트 해브 원'",
-                "'아이 돈 해브 원'",
-                "'아이 돈트 하브 온'",
-                "'아이 노트 해브 원'"
-              ],
-              "answer": 0,
-              "explain": "don't는 '돈트', have는 '해브', one은 '원'이에요."
-            },
-            {
               "type": "choice",
               "prompt": "'짠 과자를 좋아해요.'에 맞는 문장은?",
               "options": [
@@ -12176,44 +11456,6 @@
               ],
               "answer": 0,
               "explain": "짠맛은 salty('쏠티'), 과자는 복수 snacks예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'단 과자'와 '짠 과자'를 바르게 짝지은 것은?",
-              "options": [
-                "sweet snacks = 단 과자, salty snacks = 짠 과자",
-                "sweet snacks = 짠 과자, salty snacks = 단 과자",
-                "둘 다 같은 뜻이다",
-                "salty snacks = 매운 과자"
-              ],
-              "answer": 0,
-              "explain": "salty는 '짠', sweet는 '단'이에요. snacks는 복수라 s를 붙여요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I like ___ snacks.",
-              "ko": "짠 과자를 좋아해요.",
-              "options": [
-                "salty",
-                "salt",
-                "salting",
-                "sweety"
-              ],
-              "answer": 0,
-              "explain": "맛을 나타내는 형용사는 salty예요. salt는 명사 '소금'이에요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I like salty ___.",
-              "ko": "짠 과자를 좋아해요.",
-              "options": [
-                "snacks",
-                "snack",
-                "snackes",
-                "snacking"
-              ],
-              "answer": 0,
-              "explain": "여러 과자를 말하니 복수 snacks예요."
             },
             {
               "type": "type",
@@ -12231,31 +11473,6 @@
               "pron": "salty는 '쏠티', snacks는 '스낵스'."
             },
             {
-              "type": "listen",
-              "en": "I like salty snacks.",
-              "ko": "짠 과자를 좋아해요.",
-              "options": [
-                "I like salty snacks.",
-                "I like sweet snacks.",
-                "I like salty snack.",
-                "I likes salty snacks."
-              ],
-              "answer": 0,
-              "explain": "salty('쏠티')와 snacks('스낵스')를 잘 들어 보세요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'sweet snacks'의 뜻은?",
-              "options": [
-                "단 과자",
-                "짠 과자",
-                "매운 과자",
-                "싱거운 과자"
-              ],
-              "answer": 0,
-              "explain": "sweet은 '단', salty는 '짠'이에요."
-            },
-            {
               "type": "choice",
               "prompt": "통화에서 \"I don't do anything.\"이라고 하셨어요. '오늘 밤 아무것도 안 할 거예요.'라고 하려면?",
               "options": [
@@ -12266,44 +11483,6 @@
               ],
               "answer": 0,
               "explain": "앞으로 할 일은 be going to(말할 때 gonna)로 말해요. gonna 뒤에는 동사원형 do가 와요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'gonna'는 무엇의 줄임말인가요?",
-              "options": [
-                "going to",
-                "got to",
-                "gonna to",
-                "do to"
-              ],
-              "answer": 0,
-              "explain": "gonna는 going to를 말할 때 줄여 쓰는 말이에요. 글로 쓸 때는 going to가 좋아요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I'm not gonna ___ anything.",
-              "ko": "아무것도 안 할 거예요.",
-              "options": [
-                "do",
-                "doing",
-                "does",
-                "did"
-              ],
-              "answer": 0,
-              "explain": "gonna 뒤에는 동사원형 do가 와요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I'm not gonna do ___.",
-              "ko": "아무것도 안 할 거예요.",
-              "options": [
-                "anything",
-                "something",
-                "nothing",
-                "any"
-              ],
-              "answer": 0,
-              "explain": "not이 있으니 '아무것도'는 anything이에요. nothing을 또 쓰지 않아요."
             },
             {
               "type": "type",
@@ -12324,31 +11503,6 @@
               "pron": "I'm not gonna는 '아임 낫 거너', anything은 '애니띵'."
             },
             {
-              "type": "listen",
-              "en": "I'm not gonna do anything.",
-              "ko": "아무것도 안 할 거예요.",
-              "options": [
-                "I'm not gonna do anything.",
-                "I'm not gonna doing anything.",
-                "I don't do anything.",
-                "I'm not going do anything."
-              ],
-              "answer": 0,
-              "explain": "gonna('거너')와 anything('애니띵')을 잘 들어 보세요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'I'm not gonna do anything.'의 뜻은?",
-              "options": [
-                "아무것도 안 할 거예요.",
-                "뭔가 할 거예요.",
-                "아무것도 안 했어요.",
-                "아무것도 안 해요."
-              ],
-              "answer": 0,
-              "explain": "gonna = going to라서 앞으로의 계획이에요. not이 있으니 '아무것도 안 할 거예요'예요."
-            },
-            {
               "type": "choice",
               "prompt": "'일할 필요 없어요.'에 맞는 문장은?",
               "options": [
@@ -12359,44 +11513,6 @@
               ],
               "answer": 0,
               "explain": "have to는 '~해야 한다', 그 부정 don't have to는 '~할 필요 없다'예요. 통화에서 말한 I don't have to work.가 정답이에요!"
-            },
-            {
-              "type": "choice",
-              "prompt": "'I don't have to work.'의 뜻은?",
-              "options": [
-                "일할 필요 없어요.",
-                "일하면 안 돼요.",
-                "일을 다 했어요.",
-                "일하러 가야 해요."
-              ],
-              "answer": 0,
-              "explain": "don't have to는 '~할 필요 없다'예요. '~하면 안 된다'는 mustn't예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I don't have ___ work.",
-              "ko": "일할 필요 없어요.",
-              "options": [
-                "to",
-                "for",
-                "a",
-                "the"
-              ],
-              "answer": 0,
-              "explain": "have to('~해야 한다')의 to가 꼭 필요해요. don't have to예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I don't have to ___.",
-              "ko": "일할 필요 없어요.",
-              "options": [
-                "work",
-                "working",
-                "worked",
-                "works"
-              ],
-              "answer": 0,
-              "explain": "have to 뒤에는 동사원형 work가 와요."
             },
             {
               "type": "type",
@@ -12414,31 +11530,6 @@
               "pron": "don't have to는 '돈트 해프 투', work는 '워크'."
             },
             {
-              "type": "listen",
-              "en": "I don't have to work.",
-              "ko": "일할 필요 없어요.",
-              "options": [
-                "I don't have to work.",
-                "I don't have work.",
-                "I don't have to working.",
-                "I don't have to walk."
-              ],
-              "answer": 0,
-              "explain": "have to('해프 투')와 work('워크')를 잘 들어 보세요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'I don't have to work.'의 발음으로 가장 가까운 것은?",
-              "options": [
-                "'아이 돈트 해프 투 워크'",
-                "'아이 돈 해브 투 워크'",
-                "'아이 돈트 해브 투 웍'",
-                "'아이 노트 해프 투 워크'"
-              ],
-              "answer": 0,
-              "explain": "have to는 '해프 투', work는 '워크'예요."
-            },
-            {
               "type": "choice",
               "prompt": "통화에서 \"I find flower.\"라고 하셨어요. '꽃 한 송이를 찾았어요.'라고 하려면?",
               "options": [
@@ -12449,44 +11540,6 @@
               ],
               "answer": 0,
               "explain": "찾은 건 지난 일이라 과거형 found예요. 한 송이를 처음 말하니 a flower예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'꽃 한 송이를 찾았어요.'에 맞는 문장은?",
-              "options": [
-                "I found a flower.",
-                "I found a flowers.",
-                "I founded a flower.",
-                "I found an flower."
-              ],
-              "answer": 0,
-              "explain": "find의 과거는 found(ed 없음)예요. flower는 자음 소리로 시작해 a flower예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I ___ a flower.",
-              "ko": "꽃 한 송이를 찾았어요.",
-              "options": [
-                "found",
-                "find",
-                "founded",
-                "finding"
-              ],
-              "answer": 0,
-              "explain": "find('찾다')의 과거는 found예요. founded는 '설립했다'예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I found ___ flower.",
-              "ko": "꽃 한 송이를 찾았어요.",
-              "options": [
-                "a",
-                "an",
-                "the",
-                "some"
-              ],
-              "answer": 0,
-              "explain": "flower는 자음 소리로 시작해 a를 써요. an은 모음 소리 앞에만 와요."
             },
             {
               "type": "type",
@@ -12504,55 +11557,6 @@
               "pron": "found는 '파운드', a flower는 '어 플라워'."
             },
             {
-              "type": "listen",
-              "en": "I found a flower.",
-              "ko": "꽃 한 송이를 찾았어요.",
-              "options": [
-                "I found a flower.",
-                "I find a flower.",
-                "I found flower.",
-                "I found a flowers."
-              ],
-              "answer": 0,
-              "explain": "found('파운드')와 a flower('어 플라워')를 잘 들어 보세요."
-            },
-            {
-              "type": "choice",
-              "prompt": "통화에서 꽃 색을 물었을 때 \"It was green.\"이라고 답하셨어요. '초록색이었어요.'에 맞는 문장은?",
-              "options": [
-                "It was green.",
-                "It is green.",
-                "It was a green.",
-                "It were green."
-              ],
-              "answer": 0,
-              "explain": "지난 일이라 과거 was예요. It was green. = 초록색이었어요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'flower'의 발음으로 가장 가까운 것은?",
-              "options": [
-                "'플라워'",
-                "'플라우어'",
-                "'플로어'",
-                "'플라루'"
-              ],
-              "answer": 0,
-              "explain": "flower는 '플라워'예요. floor('플로어')와 다르게 r 소리를 살려요."
-            },
-            {
-              "type": "choice",
-              "prompt": "일본어로 '좋은 아침이에요(정중하게)'는?",
-              "options": [
-                "Ohayō gozaimasu. (おはようございます)",
-                "Konnichiwa. (こんにちは)",
-                "Arigatou. (ありがとう)",
-                "Sumimasen. (すみません)"
-              ],
-              "answer": 0,
-              "explain": "おはようございます(오하요오 고자이마스)는 '좋은 아침이에요'의 정중한 인사예요. こんにちは는 낮 인사, ありがとう는 고마워요, すみません은 실례합니다예요."
-            },
-            {
               "type": "choice",
               "prompt": "'Ohayō gozaimasu.'의 뜻은?",
               "options": [
@@ -12565,48 +11569,10 @@
               "explain": "おはようございます는 아침 인사 '좋은 아침이에요'예요."
             },
             {
-              "type": "choice",
-              "prompt": "'こんにちは'의 뜻은?",
-              "options": [
-                "안녕하세요 (낮 인사)",
-                "좋은 아침",
-                "고마워요",
-                "미안해요"
-              ],
-              "answer": 0,
-              "explain": "こんにちは(곤니치와)는 낮에 쓰는 '안녕하세요'예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "___ gozaimasu.",
-              "ko": "일본어로 '좋은 아침이에요' (おはようございます).",
-              "options": [
-                "Ohayō",
-                "Konnichiwa",
-                "Arigatou",
-                "Sumimasen"
-              ],
-              "answer": 0,
-              "explain": "おはようございます = Ohayō gozaimasu.예요."
-            },
-            {
               "type": "shadow",
               "en": "Ohayō gozaimasu.",
               "ko": "일본어로 '좋은 아침이에요' (おはようございます).",
               "pron": "일본어 '오하요오 고자이마스'. おはようございます."
-            },
-            {
-              "type": "listen",
-              "en": "Ohayō gozaimasu.",
-              "ko": "일본어로 '좋은 아침이에요' (おはようございます).",
-              "options": [
-                "Ohayō gozaimasu.",
-                "Konnichiwa.",
-                "Arigatou.",
-                "Sumimasen."
-              ],
-              "answer": 0,
-              "explain": "오하요오 고자이마스를 잘 들어 보세요."
             },
             {
               "type": "type",
@@ -12620,80 +11586,6 @@
                 "Ohayo gozaimasu.",
                 "Ohayou gozaimasu."
               ]
-            },
-            {
-              "type": "assemble",
-              "en": "I think I can hear you.",
-              "ko": "들리는 것 같아요.",
-              "tip": "I · think · I · can · hear · you 순서예요. can 뒤에는 동사원형 hear예요.",
-              "pron": "hear는 '히어', heal('힐')이 아니에요."
-            },
-            {
-              "type": "assemble",
-              "en": "I'm not gonna do anything.",
-              "ko": "아무것도 안 할 거예요.",
-              "tip": "I'm · not · gonna · do · anything 순서예요. gonna 뒤에는 동사원형 do예요.",
-              "pron": "I'm not gonna는 '아임 낫 거너'로 붙여요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'lunch' 앞에 a를 쓰지 않는 식사 표현 묶음은?",
-              "options": [
-                "breakfast, lunch, dinner",
-                "breakfast, lunch, snack",
-                "lunch, dinner, coffee",
-                "breakfast, dinner, water"
-              ],
-              "answer": 0,
-              "explain": "세 끼 식사 이름 breakfast·lunch·dinner에는 a를 붙이지 않아요."
-            },
-            {
-              "type": "choice",
-              "prompt": "다음 중 '~할 필요 없어요'의 뜻인 문장은?",
-              "options": [
-                "I don't have to work.",
-                "I don't have work.",
-                "I have to work.",
-                "I don't work."
-              ],
-              "answer": 0,
-              "explain": "don't have to + 동사원형 = '~할 필요 없어요'예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'대만 음식'을 바르게 말한 것은?",
-              "options": [
-                "Taiwanese food",
-                "Taiwan food",
-                "Taiwanish food",
-                "Taiwan's foods"
-              ],
-              "answer": 0,
-              "explain": "Taiwan(나라) → Taiwanese(대만의). Korea → Korean처럼 나라 이름이 형용사로 바뀌어요."
-            },
-            {
-              "type": "choice",
-              "prompt": "다음 중 과거형이 바르게 쓰인 문장은?",
-              "options": [
-                "I found a flower.",
-                "I find a flower yesterday.",
-                "I founded a flower.",
-                "I founds a flower."
-              ],
-              "answer": 0,
-              "explain": "find의 과거는 found예요. founded는 '설립했다'예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'아무것도 안 할 거예요.'를 gonna로 줄여 쓴 문장은?",
-              "options": [
-                "I'm not gonna do anything.",
-                "I'm not gonna doing anything.",
-                "I'm not gonna to do anything.",
-                "I don't gonna do anything."
-              ],
-              "answer": 0,
-              "explain": "gonna = going to예요. gonna 뒤에는 동사원형 do가 와요."
             }
           ]
         },
@@ -12765,6 +11657,332 @@
               "pron": "스페인어로 '데 나다'. 영어 You're welcome과 같은 뜻이에요."
             }
           ],
+          "notes": [
+            {
+              "en": "A portrait of my family is in my picture frame.",
+              "ko": "가족 초상화가 내 액자 안에 있어요.",
+              "tip": "'가족 초상화'는 a portrait of my family, '내 액자 안에'는 in my picture frame이에요. portrait 앞에 a를 붙여요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'portrait'의 발음으로 가장 가까운 것은?",
+              "ko": "",
+              "tip": "portrait는 '포-트릿'에 가깝게 읽어요. 앞쪽에 강세를 두고 뒤의 ai는 짧게 '릿'으로 들려요.",
+              "koreanAnswer": "'포-트릿' (POR-tret)"
+            },
+            {
+              "en": "'portrait'의 뜻은?",
+              "ko": "",
+              "tip": "portrait는 사람 얼굴을 그린 '초상화'예요. 사진·그림은 picture, 액자는 picture frame이에요.",
+              "koreanAnswer": "초상화"
+            },
+            {
+              "en": "picture frame",
+              "ko": "",
+              "tip": "'액자'는 picture frame(또는 photo frame)이에요. frame은 '틀', picture는 '사진, 그림'이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I bought what my friend recommended.",
+              "ko": "친구가 추천한 걸 샀어요.",
+              "tip": "이미 산 건 지난 일이라 recommended처럼 과거형을 써요. what + 주어(my friend) + 과거동사(recommended) 순서예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "what",
+              "ko": "",
+              "tip": "'~한 것'은 what으로 시작해요. what my friend recommended = 친구가 추천한 것이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I bought / what my friend recommended.",
+              "ko": "",
+              "tip": "I bought(샀어요) / what my friend recommended(친구가 추천한 것) 두 덩어리로 끊어 읽으면 쉬워요. what you said(네가 말한 것)도 같은 틀이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'recommend'의 뜻은?",
+              "ko": "",
+              "tip": "recommend는 '추천하다'예요. 과거형은 recommended예요.",
+              "koreanAnswer": "추천하다"
+            },
+            {
+              "en": "what you said",
+              "ko": "",
+              "tip": "what + 주어 + 동사: what you said예요. 오늘 문장도 what my friend recommended예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "what I bought",
+              "ko": "",
+              "tip": "what + 주어(I) + 과거동사(bought) 순서예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I watched three movies so far.",
+              "ko": "지금까지 영화 세 편을 봤어요.",
+              "tip": "이미 본 일이라 watch의 과거형 watched를 쓰고, 세 편이라 movies로 복수예요. '지금까지'는 so far예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "so far",
+              "ko": "",
+              "tip": "so far가 '지금까지'예요. 12월 25일에 배운 표현이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "watched",
+              "ko": "",
+              "tip": "watch + ed = watched('워치트')예요. 끝이 t 소리로 나요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I watched it.",
+              "ko": "",
+              "tip": "이미 본 일은 I watched it.이에요. 지금 보는 중이면 I'm watching it.이라고 해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "지난 일을 말할 때 과거형 watched가 필요한 이유는?",
+              "ko": "",
+              "tip": "이미 지난 일은 과거형 watched로 말해요. 매주 보는 습관이면 I watch movies every week.처럼 현재형을 써요.",
+              "koreanAnswer": "이미 본 지난 일이라서"
+            },
+            {
+              "en": "It's snowing a lot.",
+              "ko": "눈이 많이 와요.",
+              "tip": "'많이'는 well이 아니라 a lot을 써요. 지금 오고 있으니 It's snowing a lot.이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "snowing a lot",
+              "ko": "",
+              "tip": "눈·비가 '많이' 온다고 할 때는 a lot을 써요. snowing a lot이 자연스러워요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'snow'의 뜻은?",
+              "ko": "",
+              "tip": "snow는 '눈, 눈이 내리다'예요. snowing은 '눈이 오는 중'이에요.",
+              "koreanAnswer": "눈 (눈이 내리다)"
+            },
+            {
+              "en": "It's snowing now.",
+              "ko": "",
+              "tip": "지금 하고 있는 일은 be동사 + -ing: It's snowing now.예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I'm gonna walk my dog.",
+              "ko": "강아지 산책시킬 거예요.",
+              "tip": "gonna 뒤에는 동사원형 walk가 와요. '내 강아지'는 my dog이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I'm going to walk my dog.",
+              "ko": "강아지 산책시킬 거예요.",
+              "tip": "am을 줄인 I'm을 잊지 마세요. 정식 형태는 I'm going to walk my dog.이고, 말할 때 쓰는 I'm gonna walk my dog.도 정답으로 인정돼요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "going to",
+              "ko": "",
+              "tip": "gonna = going to예요. 말할 때 자주 쓰고, 글로 쓸 때는 going to가 좋아요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I'm going to",
+              "ko": "",
+              "tip": "I'm gonna = I'm going to예요. am을 줄여 I'm으로 써요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'I'm gonna walk my dog.'의 뜻은?",
+              "ko": "",
+              "tip": "gonna = going to, '~할 거예요'예요. walk my dog는 '강아지를 산책시키다'예요.",
+              "koreanAnswer": "강아지 산책시킬 거예요."
+            },
+            {
+              "en": "I'm gonna do that.",
+              "ko": "",
+              "tip": "going to는 말할 때 gonna('거너')로 줄어요. 글로 쓸 때는 I'm going to do that.처럼 원래대로 써요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "What does \"cozy\" mean?",
+              "ko": "\"cozy\"가 무슨 뜻이에요?",
+              "tip": "mean은 일반동사라서 it 하나일 때 does를 써요. What does \"cozy\" mean?이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "What does it mean?",
+              "ko": "",
+              "tip": "mean은 일반동사라 do/does로 질문해요. it 하나라서 does예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'cozy'의 발음으로 가장 가까운 것은?",
+              "ko": "",
+              "tip": "cozy는 '코우지'예요. coaching은 '코우칭'이라서 비슷하게 들려요.",
+              "koreanAnswer": "'코우지'"
+            },
+            {
+              "en": "'coaching'의 뜻은?",
+              "ko": "",
+              "tip": "coaching은 '코칭, 지도'예요. cozy('코우지')와 발음이 비슷해요.",
+              "koreanAnswer": "지도, 코칭"
+            },
+            {
+              "en": "'cozy'의 뜻은?",
+              "ko": "",
+              "tip": "cozy는 '포근한, 아늑한'이라는 뜻이에요. warm and comfortable과 비슷해요.",
+              "koreanAnswer": "포근한, 아늑한"
+            },
+            {
+              "en": "What does \"rest\" mean?",
+              "ko": "",
+              "tip": "What does + 단어 + mean? 틀 그대로예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Resting on the sofa feels cozy.",
+              "ko": "소파에서 쉬는 게 포근하게 느껴져요.",
+              "tip": "'쉬는 것'은 resting이에요. less는 '더 적은'이라는 다른 단어예요. 주어 Resting이 하나라 feels예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'rest'의 발음과 뜻을 바르게 짝지은 것은?",
+              "ko": "",
+              "tip": "rest('레스트')는 r 소리로 혀끝을 살짝 말아요. less('레스')는 l 소리로 혀끝을 윗니 뒤에 대요.",
+              "koreanAnswer": "rest = 쉬다 ('레스트', r 소리)"
+            },
+            {
+              "en": "'rest'의 r 소리와 'less'의 l 소리를 바르게 설명한 것은?",
+              "ko": "",
+              "tip": "r은 혀끝을 위로 살짝 말고, l은 혀끝을 윗니 뒤에 붙여요.",
+              "koreanAnswer": "rest는 혀끝을 입천장 쪽으로 살짝 말고, less는 혀끝을 윗니 뒤에 댄다"
+            },
+            {
+              "en": "warm and comfortable",
+              "ko": "",
+              "tip": "cozy는 '따뜻하고 편안한, 포근한'이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "quiet",
+              "ko": "",
+              "tip": "고요한, 조용한은 quiet('콰이엇')예요. quite('콰이트')는 '꽤'라는 다른 단어예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Quiet sounds make me feel peaceful.",
+              "ko": "조용한 소리가 나를 평온하게 해줘요.",
+              "tip": "quiet는 '콰이엇', peaceful은 '피스풀'. make me feel은 '메이크 미 필'로 붙여요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'make me feel' 뒤에 오는 말로 알맞은 것은?",
+              "ko": "",
+              "tip": "make me feel + 형용사: make me feel peaceful, make me feel happy, make me feel cozy예요.",
+              "koreanAnswer": "형용사 (peaceful, happy, cozy)"
+            },
+            {
+              "en": "peaceful",
+              "ko": "",
+              "tip": "peaceful은 '평온한, 평화로운'이에요. peace(평화)에서 나온 말이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "12월 25일에 배운 \"Sad movies make me cry.\"와 비슷한 틀은?",
+              "ko": "",
+              "tip": "make me cry(울려요)처럼 make me + 동사원형도 되고, make me feel peaceful처럼 make me feel + 형용사도 돼요.",
+              "koreanAnswer": "make me + 동사원형 / make me feel + 형용사"
+            },
+            {
+              "en": "'quiet'의 발음으로 가장 가까운 것은?",
+              "ko": "",
+              "tip": "quiet는 '콰이엇'이에요. quite는 '콰이트'로 다르게 읽어요.",
+              "koreanAnswer": "'콰이엇'"
+            },
+            {
+              "en": "Why are you so fast?",
+              "ko": "왜 이렇게 빨라요?",
+              "tip": "Why 뒤에는 are you 순서예요. so fast는 '이렇게 빨리'예요. 정말 필요한 말을 영어로 잘 만드셨어요!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'Why are you so fast?'의 뜻은?",
+              "ko": "",
+              "tip": "Why는 '왜', so fast는 '이렇게 빠른'이에요.",
+              "koreanAnswer": "왜 이렇게 빨라요?"
+            },
+            {
+              "en": "Can you speak more slowly?",
+              "ko": "천천히 말해 줄래요?",
+              "tip": "'더 천천히'는 more slowly예요. Can you + 동사원형 speak 순서예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I don't understand your dialogue.",
+              "ko": "네 말이 이해가 안 돼요.",
+              "tip": "understand는 동사라서 don't 뒤에 동사원형으로 써요. dialogue는 '대화, 말'이에요. I don't understand that.처럼 짧게 말해도 좋아요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "slowly",
+              "ko": "",
+              "tip": "동사를 꾸며 줄 때는 부사 slowly('슬로울리')를 써요. Please speak slowly.처럼 말해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "De nada.",
+              "ko": "천만에요. (스페인어)",
+              "tip": "De nada.는 '데 나다'라고 읽고 '천만에요'라는 뜻이에요. You're welcome과 같아요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'De nada.'의 뜻은?",
+              "ko": "",
+              "tip": "De nada.는 '천만에요'예요. 영어 You're welcome과 같아요.",
+              "koreanAnswer": "천만에요 (You're welcome)"
+            },
+            {
+              "en": "'De nada.'의 발음으로 가장 가까운 것은?",
+              "ko": "",
+              "tip": "De nada.는 '데 나다'라고 읽어요.",
+              "koreanAnswer": "'데 나다'"
+            },
+            {
+              "en": "Gracias.",
+              "ko": "",
+              "tip": "Gracias('그라시아스')는 '고마워요', De nada('데 나다')는 '천만에요'예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Por favor.",
+              "ko": "",
+              "tip": "Por favor('뽀르 파보르')는 '부탁합니다, 제발'이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "It's raining a lot.",
+              "ko": "",
+              "tip": "snowing a lot처럼 raining a lot이라고 해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Put the photo in the frame.",
+              "ko": "",
+              "tip": "12월 23일에 배운 문장이에요. 액자 안은 in the frame이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "스페인어 표현을 바르게 짝지은 것은?",
+              "ko": "",
+              "tip": "Gracias('그라시아스') = 고마워요, De nada('데 나다') = 천만에요, Por favor('뽀르 파보르') = 부탁합니다예요.",
+              "koreanAnswer": "Gracias = 고마워요, De nada = 천만에요, Por favor = 부탁합니다"
+            }
+          ],
           "questions": [
             {
               "type": "choice",
@@ -12777,68 +11995,6 @@
               ],
               "answer": 0,
               "explain": "'가족 초상화'는 a portrait of my family, '내 액자 안에'는 in my picture frame이에요. portrait 앞에 a를 붙여요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'가족 초상화가 내 액자 안에 있어요.'에 맞는 문장은?",
-              "options": [
-                "A portrait of my family is in my picture frame.",
-                "A portrait of my family is at my picture frame.",
-                "A portrait of my family are in my picture frame.",
-                "A portrait of my family is in my picture frames."
-              ],
-              "answer": 0,
-              "explain": "액자 안에 들어 있으니 in, 한 액자라 picture frame이에요. 주어 A portrait가 하나라 is예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'portrait'의 발음으로 가장 가까운 것은?",
-              "options": [
-                "'포-트릿' (POR-tret)",
-                "'포-트레이트' (por-TRAIT)",
-                "'프리-트릿' (PREE-trit)",
-                "'포-투-릿' (POR-too-rit)"
-              ],
-              "answer": 0,
-              "explain": "portrait는 '포-트릿'에 가깝게 읽어요. 앞쪽에 강세를 두고 뒤의 ai는 짧게 '릿'으로 들려요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'portrait'의 뜻은?",
-              "options": [
-                "초상화",
-                "액자",
-                "사진관",
-                "풍경화"
-              ],
-              "answer": 0,
-              "explain": "portrait는 사람 얼굴을 그린 '초상화'예요. 사진·그림은 picture, 액자는 picture frame이에요."
-            },
-            {
-              "type": "blank",
-              "sentence": "A portrait ___ my family is in my picture frame.",
-              "ko": "가족 초상화가 내 액자 안에 있어요.",
-              "options": [
-                "of",
-                "for",
-                "to",
-                "in"
-              ],
-              "answer": 0,
-              "explain": "'~의 초상화'는 a portrait of ~처럼 of를 써요."
-            },
-            {
-              "type": "blank",
-              "sentence": "A portrait of my family is ___ my picture frame.",
-              "ko": "가족 초상화가 내 액자 안에 있어요.",
-              "options": [
-                "in",
-                "on",
-                "at",
-                "to"
-              ],
-              "answer": 0,
-              "explain": "액자 안에 들어 있으니 in이에요. 벽에 걸면 on the wall이라고 해요."
             },
             {
               "type": "type",
@@ -12856,38 +12012,6 @@
               "pron": "portrait는 '포-트릿', a portrait of는 '어 포트릿 어브'로 붙여서. picture frame은 '픽처 프레임'."
             },
             {
-              "type": "listen",
-              "en": "A portrait of my family is in my picture frame.",
-              "ko": "가족 초상화가 내 액자 안에 있어요.",
-              "options": [
-                "A portrait of my family is in my picture frame.",
-                "A portrait of my family is in my picture frames.",
-                "A portrait of my family is in a picture frame.",
-                "Portrait of my family is in my picture frame."
-              ],
-              "answer": 0,
-              "explain": "portrait('포-트릿')와 my picture frame('마이 픽처 프레임')을 잘 들어 보세요."
-            },
-            {
-              "type": "choice",
-              "prompt": "12월 23일에 배운 '액자'를 영어로 하면?",
-              "options": [
-                "picture frame",
-                "portrait",
-                "painting frame",
-                "picture wall"
-              ],
-              "answer": 0,
-              "explain": "'액자'는 picture frame(또는 photo frame)이에요. frame은 '틀', picture는 '사진, 그림'이에요."
-            },
-            {
-              "type": "assemble",
-              "en": "A portrait of my family is in my picture frame.",
-              "ko": "가족 초상화가 내 액자 안에 있어요.",
-              "tip": "A · portrait · of · my · family · is · in · my · picture · frame 순서예요.",
-              "pron": "portrait는 '포-트릿'."
-            },
-            {
               "type": "choice",
               "prompt": "통화에서 질문이 길어서 헷갈렸던 문장이에요. '친구가 추천한 걸 샀어요.'에 맞는 문장은?",
               "options": [
@@ -12898,68 +12022,6 @@
               ],
               "answer": 0,
               "explain": "이미 산 건 지난 일이라 recommended처럼 과거형을 써요. what + 주어(my friend) + 과거동사(recommended) 순서예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "빈칸에 알맞은 말은? \"I bought ___ my friend recommended.\"",
-              "options": [
-                "what",
-                "who",
-                "where",
-                "when"
-              ],
-              "answer": 0,
-              "explain": "'~한 것'은 what으로 시작해요. what my friend recommended = 친구가 추천한 것이에요."
-            },
-            {
-              "type": "choice",
-              "prompt": "길게 느껴졌던 문장을 짧게 끊어 읽는 방법으로 가장 좋은 것은?",
-              "options": [
-                "I bought / what my friend recommended.",
-                "I bought what my / friend recommended it.",
-                "I / bought what my / friend recommended.",
-                "I bought what my friend / recommended / to."
-              ],
-              "answer": 0,
-              "explain": "I bought(샀어요) / what my friend recommended(친구가 추천한 것) 두 덩어리로 끊어 읽으면 쉬워요. what you said(네가 말한 것)도 같은 틀이에요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'recommend'의 뜻은?",
-              "options": [
-                "추천하다",
-                "기억하다",
-                "주문하다",
-                "설명하다"
-              ],
-              "answer": 0,
-              "explain": "recommend는 '추천하다'예요. 과거형은 recommended예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I bought what my friend ___.",
-              "ko": "친구가 추천한 걸 샀어요.",
-              "options": [
-                "recommended",
-                "recommend",
-                "recommends",
-                "recommending"
-              ],
-              "answer": 0,
-              "explain": "친구가 이미 추천한 일이라 과거형 recommended를 써요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I ___ what my friend recommended.",
-              "ko": "친구가 추천한 걸 샀어요.",
-              "options": [
-                "bought",
-                "buy",
-                "buying",
-                "buys"
-              ],
-              "answer": 0,
-              "explain": "산 건 지난 일이라 buy의 과거형 bought('봇')를 써요."
             },
             {
               "type": "type",
@@ -12977,43 +12039,6 @@
               "pron": "bought는 '봇', recommended는 '레커멘디드'. I bought / what my friend recommended 두 덩어리로."
             },
             {
-              "type": "listen",
-              "en": "I bought what my friend recommended.",
-              "ko": "친구가 추천한 걸 샀어요.",
-              "options": [
-                "I bought what my friend recommended.",
-                "I bought what my friend recommend.",
-                "I buy what my friend recommended.",
-                "I bought what my friend recommends."
-              ],
-              "answer": 0,
-              "explain": "bought('봇')와 recommended('레커멘디드')의 끝 -ed 소리를 잘 들어 보세요."
-            },
-            {
-              "type": "choice",
-              "prompt": "12월 25일에 배운 '네가 말한 것'은?",
-              "options": [
-                "what you said",
-                "what you say it",
-                "you said what",
-                "what did you said"
-              ],
-              "answer": 0,
-              "explain": "what + 주어 + 동사: what you said예요. 오늘 문장도 what my friend recommended예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'내가 산 것'을 what을 써서 표현하면?",
-              "options": [
-                "what I bought",
-                "what I buy",
-                "what bought I",
-                "what did I bought"
-              ],
-              "answer": 0,
-              "explain": "what + 주어(I) + 과거동사(bought) 순서예요."
-            },
-            {
               "type": "choice",
               "prompt": "통화에서 \"I watch it 3 movies\"라고 하셨어요. '지금까지 영화 세 편을 봤어요.'라고 하려면?",
               "options": [
@@ -13024,69 +12049,6 @@
               ],
               "answer": 0,
               "explain": "이미 본 일이라 watch의 과거형 watched를 쓰고, 세 편이라 movies로 복수예요. '지금까지'는 so far예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'지금까지'를 영어로 하면?",
-              "options": [
-                "so far",
-                "so long",
-                "far so",
-                "so fast"
-              ],
-              "answer": 0,
-              "explain": "so far가 '지금까지'예요. 12월 25일에 배운 표현이에요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'watch'의 과거형으로 알맞은 것은?",
-              "options": [
-                "watched",
-                "watchd",
-                "watchied",
-                "watching"
-              ],
-              "answer": 0,
-              "explain": "watch + ed = watched('워치트')예요. 끝이 t 소리로 나요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I ___ three movies so far.",
-              "ko": "지금까지 영화 세 편을 봤어요.",
-              "options": [
-                "watched",
-                "watch",
-                "watching",
-                "watches"
-              ],
-              "answer": 0,
-              "explain": "이미 본 영화니까 과거형 watched를 써요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I watched three ___ so far.",
-              "ko": "지금까지 영화 세 편을 봤어요.",
-              "options": [
-                "movies",
-                "movie",
-                "movie's",
-                "movy"
-              ],
-              "answer": 0,
-              "explain": "세 편이라 movie에 s를 붙여 movies예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I watched three movies ___ far.",
-              "ko": "지금까지 영화 세 편을 봤어요.",
-              "options": [
-                "so",
-                "too",
-                "very",
-                "such"
-              ],
-              "answer": 0,
-              "explain": "'지금까지'는 so far예요."
             },
             {
               "type": "type",
@@ -13104,43 +12066,6 @@
               "pron": "watched는 '워치트', three movies는 '쓰리 무비즈', so far는 '소 파'."
             },
             {
-              "type": "listen",
-              "en": "I watched three movies so far.",
-              "ko": "지금까지 영화 세 편을 봤어요.",
-              "options": [
-                "I watched three movies so far.",
-                "I watch three movies so far.",
-                "I watched three movie so far.",
-                "I watched three movies so fast."
-              ],
-              "answer": 0,
-              "explain": "watched('워치트')와 so far('소 파')를 잘 들어 보세요."
-            },
-            {
-              "type": "choice",
-              "prompt": "통화에서 \"I watched it.\"을 여러 번 따라 말하셨어요. 바른 문장은?",
-              "options": [
-                "I watched it.",
-                "I watch it yesterday.",
-                "I watching it.",
-                "I watches it."
-              ],
-              "answer": 0,
-              "explain": "이미 본 일은 I watched it.이에요. 지금 보는 중이면 I'm watching it.이라고 해요."
-            },
-            {
-              "type": "choice",
-              "prompt": "지난 일을 말할 때 과거형 watched가 필요한 이유는?",
-              "options": [
-                "이미 본 지난 일이라서",
-                "아직 안 본 일이라서",
-                "매일 하는 습관이라서",
-                "미래 계획이라서"
-              ],
-              "answer": 0,
-              "explain": "이미 지난 일은 과거형 watched로 말해요. 매주 보는 습관이면 I watch movies every week.처럼 현재형을 써요."
-            },
-            {
               "type": "choice",
               "prompt": "통화에서 \"Snowing well.\"이라고 하셨어요. '눈이 많이 와요.'에 맞는 문장은?",
               "options": [
@@ -13151,44 +12076,6 @@
               ],
               "answer": 0,
               "explain": "'많이'는 well이 아니라 a lot을 써요. 지금 오고 있으니 It's snowing a lot.이에요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'snowing well'을 바르게 고치면?",
-              "options": [
-                "snowing a lot",
-                "snowing many",
-                "snowing very",
-                "snowing much lot"
-              ],
-              "answer": 0,
-              "explain": "눈·비가 '많이' 온다고 할 때는 a lot을 써요. snowing a lot이 자연스러워요."
-            },
-            {
-              "type": "blank",
-              "sentence": "It's snowing ___ lot.",
-              "ko": "눈이 많이 와요.",
-              "options": [
-                "a",
-                "the",
-                "an",
-                "some"
-              ],
-              "answer": 0,
-              "explain": "'많이'는 a lot이라는 굳어진 표현이에요."
-            },
-            {
-              "type": "blank",
-              "sentence": "It's ___ a lot.",
-              "ko": "눈이 많이 와요.",
-              "options": [
-                "snowing",
-                "snow",
-                "snows",
-                "snowed"
-              ],
-              "answer": 0,
-              "explain": "지금 내리고 있는 일은 be동사 + -ing: It's snowing이에요."
             },
             {
               "type": "type",
@@ -13204,43 +12091,6 @@
               "en": "It's snowing a lot.",
               "ko": "눈이 많이 와요.",
               "pron": "It's snowing은 '잇츠 스노잉', a lot은 '어 랏'으로 붙여요."
-            },
-            {
-              "type": "listen",
-              "en": "It's snowing a lot.",
-              "ko": "눈이 많이 와요.",
-              "options": [
-                "It's snowing a lot.",
-                "It's snowing well.",
-                "It's snowing a lot of.",
-                "It snowing a lot."
-              ],
-              "answer": 0,
-              "explain": "snowing('스노잉')과 a lot('어 랏')을 잘 들어 보세요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'snow'의 뜻은?",
-              "options": [
-                "눈 (눈이 내리다)",
-                "비",
-                "바람",
-                "얼음"
-              ],
-              "answer": 0,
-              "explain": "snow는 '눈, 눈이 내리다'예요. snowing은 '눈이 오는 중'이에요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'지금 눈이 오고 있어요.'를 영어로 하면?",
-              "options": [
-                "It's snowing now.",
-                "It's snow now.",
-                "It snowing now.",
-                "It's a snow now."
-              ],
-              "answer": 0,
-              "explain": "지금 하고 있는 일은 be동사 + -ing: It's snowing now.예요."
             },
             {
               "type": "choice",
@@ -13264,97 +12114,10 @@
               "tip": "am을 줄인 I'm을 잊지 마세요. 정식 형태는 I'm going to walk my dog.이고, 말할 때 쓰는 I'm gonna walk my dog.도 정답으로 인정돼요."
             },
             {
-              "type": "choice",
-              "prompt": "gonna는 무엇의 줄임말인가요?",
-              "options": [
-                "going to",
-                "go to",
-                "want to",
-                "have to"
-              ],
-              "answer": 0,
-              "explain": "gonna = going to예요. 말할 때 자주 쓰고, 글로 쓸 때는 going to가 좋아요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'I'm gonna'를 풀어 쓴 정식 표현은?",
-              "options": [
-                "I'm going to",
-                "I'm go to",
-                "I gonna am",
-                "I'm gonna to"
-              ],
-              "answer": 0,
-              "explain": "I'm gonna = I'm going to예요. am을 줄여 I'm으로 써요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I'm gonna ___ my dog.",
-              "ko": "강아지 산책시킬 거예요.",
-              "options": [
-                "walk",
-                "walking",
-                "to walk",
-                "walked"
-              ],
-              "answer": 0,
-              "explain": "gonna 뒤에는 동사원형 walk가 와요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I'm gonna walk ___ dog.",
-              "ko": "강아지 산책시킬 거예요.",
-              "options": [
-                "my",
-                "me",
-                "mine",
-                "I"
-              ],
-              "answer": 0,
-              "explain": "명사 dog 앞에는 소유격 my를 써요."
-            },
-            {
               "type": "shadow",
               "en": "I'm gonna walk my dog.",
               "ko": "강아지 산책시킬 거예요.",
               "pron": "I'm gonna는 '아임 거너', walk my dog는 '워크 마이 도그'."
-            },
-            {
-              "type": "listen",
-              "en": "I'm gonna walk my dog.",
-              "ko": "강아지 산책시킬 거예요.",
-              "options": [
-                "I'm gonna walk my dog.",
-                "I'm gonna walk my dogs.",
-                "I'm gonna walking my dog.",
-                "I'm go to walk my dog."
-              ],
-              "answer": 0,
-              "explain": "gonna('거너')와 walk('워크')를 잘 들어 보세요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'I'm gonna walk my dog.'의 뜻은?",
-              "options": [
-                "강아지 산책시킬 거예요.",
-                "강아지랑 산책했어요.",
-                "강아지가 산책하고 있어요.",
-                "강아지에게 밥을 줄 거예요."
-              ],
-              "answer": 0,
-              "explain": "gonna = going to, '~할 거예요'예요. walk my dog는 '강아지를 산책시키다'예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "12월 24일에 배운 \"I'm going to do that.\"을 말할 때 줄여서 쓰면?",
-              "options": [
-                "I'm gonna do that.",
-                "I'm go to do that.",
-                "I gonna to do that.",
-                "I'm going do that."
-              ],
-              "answer": 0,
-              "explain": "going to는 말할 때 gonna('거너')로 줄어요. 글로 쓸 때는 I'm going to do that.처럼 원래대로 써요."
             },
             {
               "type": "choice",
@@ -13367,80 +12130,6 @@
               ],
               "answer": 0,
               "explain": "mean은 일반동사라서 it 하나일 때 does를 써요. What does \"cozy\" mean?이에요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'mean'은 일반동사예요. '그게 무슨 뜻이에요?'를 묻는 바른 문장은?",
-              "options": [
-                "What does it mean?",
-                "What do it mean?",
-                "What is it mean?",
-                "What mean it?"
-              ],
-              "answer": 0,
-              "explain": "mean은 일반동사라 do/does로 질문해요. it 하나라서 does예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'cozy'의 발음으로 가장 가까운 것은?",
-              "options": [
-                "'코우지'",
-                "'코우칭'",
-                "'코지 치'",
-                "'코우치'"
-              ],
-              "answer": 0,
-              "explain": "cozy는 '코우지'예요. coaching은 '코우칭'이라서 비슷하게 들려요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'coaching'의 뜻은?",
-              "options": [
-                "지도, 코칭",
-                "포근한, 아늑한",
-                "소파",
-                "조용한"
-              ],
-              "answer": 0,
-              "explain": "coaching은 '코칭, 지도'예요. cozy('코우지')와 발음이 비슷해요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'cozy'의 뜻은?",
-              "options": [
-                "포근한, 아늑한",
-                "빠른, 재빠른",
-                "조용한, 고요한",
-                "추천한"
-              ],
-              "answer": 0,
-              "explain": "cozy는 '포근한, 아늑한'이라는 뜻이에요. warm and comfortable과 비슷해요."
-            },
-            {
-              "type": "blank",
-              "sentence": "What ___ \"cozy\" mean?",
-              "ko": "\"cozy\"가 무슨 뜻이에요?",
-              "options": [
-                "does",
-                "do",
-                "is",
-                "are"
-              ],
-              "answer": 0,
-              "explain": "mean은 일반동사라서 does로 질문해요."
-            },
-            {
-              "type": "blank",
-              "sentence": "What does \"cozy\" ___?",
-              "ko": "\"cozy\"가 무슨 뜻이에요?",
-              "options": [
-                "mean",
-                "means",
-                "meaning",
-                "meant"
-              ],
-              "answer": 0,
-              "explain": "does 뒤에는 동사원형 mean을 써요."
             },
             {
               "type": "type",
@@ -13458,31 +12147,6 @@
               "pron": "cozy는 '코우지', does는 '더즈'로 가볍게. What does는 '왓 더즈'."
             },
             {
-              "type": "listen",
-              "en": "What does \"cozy\" mean?",
-              "ko": "\"cozy\"가 무슨 뜻이에요?",
-              "options": [
-                "What does \"cozy\" mean?",
-                "What do \"cozy\" mean?",
-                "What is \"cozy\" mean?",
-                "What does \"coaching\" mean?"
-              ],
-              "answer": 0,
-              "explain": "cozy('코우지')와 does('더즈')를 잘 들어 보세요."
-            },
-            {
-              "type": "choice",
-              "prompt": "12월 22일에 배운 틀로, 이번엔 'rest'의 뜻을 물으면?",
-              "options": [
-                "What does \"rest\" mean?",
-                "What do \"rest\" mean?",
-                "What is \"rest\" mean?",
-                "What \"rest\" does mean?"
-              ],
-              "answer": 0,
-              "explain": "What does + 단어 + mean? 틀 그대로예요."
-            },
-            {
               "type": "choice",
               "prompt": "통화에서 \"Less on the sofa\"로 들렸어요. '소파에서 쉬는 게 포근하게 느껴져요.'에 맞는 문장은?",
               "options": [
@@ -13493,81 +12157,6 @@
               ],
               "answer": 0,
               "explain": "'쉬는 것'은 resting이에요. less는 '더 적은'이라는 다른 단어예요. 주어 Resting이 하나라 feels예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'rest'의 발음과 뜻을 바르게 짝지은 것은?",
-              "options": [
-                "rest = 쉬다 ('레스트', r 소리)",
-                "rest = 더 적은 ('레스트', l 소리)",
-                "rest = 시험 ('레스트')",
-                "rest = 빠른 ('레스트')"
-              ],
-              "answer": 0,
-              "explain": "rest('레스트')는 r 소리로 혀끝을 살짝 말아요. less('레스')는 l 소리로 혀끝을 윗니 뒤에 대요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'rest'의 r 소리와 'less'의 l 소리를 바르게 설명한 것은?",
-              "options": [
-                "rest는 혀끝을 입천장 쪽으로 살짝 말고, less는 혀끝을 윗니 뒤에 댄다",
-                "rest는 l 소리, less는 r 소리",
-                "둘 다 발음이 똑같다",
-                "rest는 혀를 아예 쓰지 않는다"
-              ],
-              "answer": 0,
-              "explain": "r은 혀끝을 위로 살짝 말고, l은 혀끝을 윗니 뒤에 붙여요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'소파에서 쉬는 게 포근하게 느껴져요.'에 맞는 문장은?",
-              "options": [
-                "Resting on the sofa feels cozy.",
-                "Rest on the sofa feels cozy.",
-                "Resting on the sofa feel cozy.",
-                "Resting at the sofa is cozy feel."
-              ],
-              "answer": 0,
-              "explain": "'~하는 것'은 동사 + ing: Resting이 주어예요. 주어가 하나라 feels예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "Resting ___ the sofa feels cozy.",
-              "ko": "소파에서 쉬는 게 포근하게 느껴져요.",
-              "options": [
-                "on",
-                "in",
-                "at",
-                "to"
-              ],
-              "answer": 0,
-              "explain": "소파 위에 앉아 쉬니 on the sofa예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "Resting on the sofa ___ cozy.",
-              "ko": "소파에서 쉬는 게 포근하게 느껴져요.",
-              "options": [
-                "feels",
-                "feel",
-                "feeling",
-                "felt"
-              ],
-              "answer": 0,
-              "explain": "주어 Resting이 하나라 3인칭 단수 feels를 써요."
-            },
-            {
-              "type": "blank",
-              "sentence": "___ on the sofa feels cozy.",
-              "ko": "소파에서 쉬는 게 포근하게 느껴져요.",
-              "options": [
-                "Resting",
-                "Rest",
-                "Rests",
-                "Rested"
-              ],
-              "answer": 0,
-              "explain": "'쉬는 것'이 주어라서 동사에 -ing를 붙인 Resting이에요."
             },
             {
               "type": "type",
@@ -13585,43 +12174,6 @@
               "pron": "resting은 '레스팅'(r 소리), on the sofa는 '온 더 소파', feels cozy는 '필즈 코우지'."
             },
             {
-              "type": "listen",
-              "en": "Resting on the sofa feels cozy.",
-              "ko": "소파에서 쉬는 게 포근하게 느껴져요.",
-              "options": [
-                "Resting on the sofa feels cozy.",
-                "Less on the sofa feels cozy.",
-                "Resting on the sofa feel cozy.",
-                "Resting in the sofa feels cozy."
-              ],
-              "answer": 0,
-              "explain": "Resting('레스팅')의 r 소리와 feels cozy('필즈 코우지')를 잘 들어 보세요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'cozy'와 뜻이 가장 가까운 말은?",
-              "options": [
-                "warm and comfortable",
-                "fast and loud",
-                "cold and hard",
-                "quiet and sad"
-              ],
-              "answer": 0,
-              "explain": "cozy는 '따뜻하고 편안한, 포근한'이에요."
-            },
-            {
-              "type": "choice",
-              "prompt": "통화에서 '고요한'을 영어로 물으셨어요. '고요한, 조용한'에 맞는 말은?",
-              "options": [
-                "quiet",
-                "quite",
-                "quick",
-                "quit"
-              ],
-              "answer": 0,
-              "explain": "고요한, 조용한은 quiet('콰이엇')예요. quite('콰이트')는 '꽤'라는 다른 단어예요."
-            },
-            {
               "type": "choice",
               "prompt": "'조용한 소리가 나를 평온하게 해줘요.'에 맞는 문장은?",
               "options": [
@@ -13632,81 +12184,6 @@
               ],
               "answer": 0,
               "explain": "make me feel + 형용사(peaceful) 틀이에요. sounds가 복수라 make예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'make me feel' 뒤에 오는 말로 알맞은 것은?",
-              "options": [
-                "형용사 (peaceful, happy, cozy)",
-                "명사만 (peace, happiness)",
-                "동사원형 (feel)",
-                "부사만 (peacefully always)"
-              ],
-              "answer": 0,
-              "explain": "make me feel + 형용사: make me feel peaceful, make me feel happy, make me feel cozy예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'평온한'에 가장 가까운 말은?",
-              "options": [
-                "peaceful",
-                "fast",
-                "noisy",
-                "salty"
-              ],
-              "answer": 0,
-              "explain": "peaceful은 '평온한, 평화로운'이에요. peace(평화)에서 나온 말이에요."
-            },
-            {
-              "type": "choice",
-              "prompt": "12월 25일에 배운 \"Sad movies make me cry.\"와 비슷한 틀은?",
-              "options": [
-                "make me + 동사원형 / make me feel + 형용사",
-                "make to me + 명사만",
-                "making me + 부사만",
-                "make me + 과거형만"
-              ],
-              "answer": 0,
-              "explain": "make me cry(울려요)처럼 make me + 동사원형도 되고, make me feel peaceful처럼 make me feel + 형용사도 돼요."
-            },
-            {
-              "type": "blank",
-              "sentence": "Quiet sounds ___ me feel peaceful.",
-              "ko": "조용한 소리가 나를 평온하게 해줘요.",
-              "options": [
-                "make",
-                "makes",
-                "making",
-                "made"
-              ],
-              "answer": 0,
-              "explain": "sounds가 복수라서 make를 써요."
-            },
-            {
-              "type": "blank",
-              "sentence": "Quiet sounds make me ___ peaceful.",
-              "ko": "조용한 소리가 나를 평온하게 해줘요.",
-              "options": [
-                "feel",
-                "feels",
-                "feeling",
-                "felt"
-              ],
-              "answer": 0,
-              "explain": "make me 다음에는 동사원형 feel이에요."
-            },
-            {
-              "type": "blank",
-              "sentence": "Quiet sounds make me feel ___.",
-              "ko": "조용한 소리가 나를 평온하게 해줘요.",
-              "options": [
-                "peaceful",
-                "peace",
-                "peacefully",
-                "fast"
-              ],
-              "answer": 0,
-              "explain": "'평온하게 느껴져요'는 feel peaceful예요. feel 뒤에 형용사가 와요."
             },
             {
               "type": "type",
@@ -13724,31 +12201,6 @@
               "pron": "quiet는 '콰이엇', peaceful은 '피스풀'. make me feel은 '메이크 미 필'로 붙여요."
             },
             {
-              "type": "listen",
-              "en": "Quiet sounds make me feel peaceful.",
-              "ko": "조용한 소리가 나를 평온하게 해줘요.",
-              "options": [
-                "Quiet sounds make me feel peaceful.",
-                "Quiet sounds make me feel peace.",
-                "Quiet sound make me feel peaceful.",
-                "Quite sounds make me feel peaceful."
-              ],
-              "answer": 0,
-              "explain": "quiet('콰이엇')와 peaceful('피스풀')을 잘 들어 보세요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'quiet'의 발음으로 가장 가까운 것은?",
-              "options": [
-                "'콰이엇'",
-                "'콰이트'",
-                "'퀵'",
-                "'큐트'"
-              ],
-              "answer": 0,
-              "explain": "quiet는 '콰이엇'이에요. quite는 '콰이트'로 다르게 읽어요."
-            },
-            {
               "type": "choice",
               "prompt": "통화 끝에 직접 만들어 물어보신 문장이에요! '왜 이렇게 빨라요?'에 맞는 문장은?",
               "options": [
@@ -13759,55 +12211,6 @@
               ],
               "answer": 0,
               "explain": "Why 뒤에는 are you 순서예요. so fast는 '이렇게 빨리'예요. 정말 필요한 말을 영어로 잘 만드셨어요!"
-            },
-            {
-              "type": "choice",
-              "prompt": "'Why are you so fast?'의 뜻은?",
-              "options": [
-                "왜 이렇게 빨라요?",
-                "왜 이렇게 느려요?",
-                "언제 와요?",
-                "어디로 가요?"
-              ],
-              "answer": 0,
-              "explain": "Why는 '왜', so fast는 '이렇게 빠른'이에요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'천천히 말해 줄래요?'에 맞는 표현은?",
-              "options": [
-                "Can you speak more slowly?",
-                "Can you speak more fast?",
-                "Can you speaking slowly?",
-                "Do you speak slowly can?"
-              ],
-              "answer": 0,
-              "explain": "'더 천천히'는 more slowly예요. Can you + 동사원형 speak 순서예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'네 말이 이해가 안 돼요.'에 맞는 표현은?",
-              "options": [
-                "I don't understand your dialogue.",
-                "I don't understand your dialogue it.",
-                "I am not understand your dialogue.",
-                "I don't understanding your dialogue."
-              ],
-              "answer": 0,
-              "explain": "understand는 동사라서 don't 뒤에 동사원형으로 써요. dialogue는 '대화, 말'이에요. I don't understand that.처럼 짧게 말해도 좋아요."
-            },
-            {
-              "type": "blank",
-              "sentence": "Why ___ you so fast?",
-              "ko": "왜 이렇게 빨라요?",
-              "options": [
-                "are",
-                "do",
-                "is",
-                "does"
-              ],
-              "answer": 0,
-              "explain": "'너는 빠르다'는 be동사 are를 써요. fast는 형용사예요."
             },
             {
               "type": "blank",
@@ -13823,105 +12226,10 @@
               "explain": "speak(말하다)를 꾸며 주는 부사 slowly가 와요."
             },
             {
-              "type": "type",
-              "prompt": "'왜 이렇게 빨라요?'를 직접 써 보세요. 통화에서 직접 만드신 문장이에요.",
-              "ko": "왜 이렇게 빨라요?",
-              "answer": "Why are you so fast?",
-              "hint": "Why are you로 시작 · 5단어",
-              "tts": "Why are you so fast?",
-              "tip": "Why + are + you + so + fast 순서예요."
-            },
-            {
-              "type": "shadow",
-              "en": "Why are you so fast?",
-              "ko": "왜 이렇게 빨라요?",
-              "pron": "Why are you는 '와이 아 유', so fast는 '소 패스트'."
-            },
-            {
-              "type": "listen",
-              "en": "Why are you so fast?",
-              "ko": "왜 이렇게 빨라요?",
-              "options": [
-                "Why are you so fast?",
-                "Why you are so fast?",
-                "Why are you so fastly?",
-                "Why do you so fast?"
-              ],
-              "answer": 0,
-              "explain": "so fast('소 패스트')를 잘 들어 보세요."
-            },
-            {
-              "type": "type",
-              "prompt": "'천천히 말해 줄래요?'를 직접 써 보세요.",
-              "ko": "천천히 말해 줄래요?",
-              "answer": "Can you speak more slowly?",
-              "hint": "Can you로 시작 · 5단어",
-              "tts": "Can you speak more slowly?",
-              "tip": "Can you + 동사원형 speak. '더 천천히'는 more slowly예요."
-            },
-            {
-              "type": "shadow",
-              "en": "Can you speak more slowly?",
-              "ko": "천천히 말해 줄래요?",
-              "pron": "more slowly는 '모어 슬로울리'."
-            },
-            {
-              "type": "listen",
-              "en": "Can you speak more slowly?",
-              "ko": "천천히 말해 줄래요?",
-              "options": [
-                "Can you speak more slowly?",
-                "Can you speak more fast?",
-                "Can you speaking more slowly?",
-                "Can you speak slowly more?"
-              ],
-              "answer": 0,
-              "explain": "more slowly('모어 슬로울리')를 잘 들어 보세요."
-            },
-            {
               "type": "shadow",
               "en": "I don't understand your dialogue.",
               "ko": "네 말이 이해가 안 돼요.",
               "pron": "understand는 '언더스탠드', dialogue는 '다이얼로그'. don't는 '돈트'."
-            },
-            {
-              "type": "listen",
-              "en": "I don't understand your dialogue.",
-              "ko": "네 말이 이해가 안 돼요.",
-              "options": [
-                "I don't understand your dialogue.",
-                "I don't understand your dialog it.",
-                "I am not understand your dialogue.",
-                "I don't understanding your dialogue."
-              ],
-              "answer": 0,
-              "explain": "dialogue('다이얼로그')와 understand('언더스탠드')를 잘 들어 보세요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'천천히'를 영어로 하면?",
-              "options": [
-                "slowly",
-                "slow",
-                "slower",
-                "fast"
-              ],
-              "answer": 0,
-              "explain": "동사를 꾸며 줄 때는 부사 slowly('슬로울리')를 써요. Please speak slowly.처럼 말해요."
-            },
-            {
-              "type": "assemble",
-              "en": "Why are you so fast?",
-              "ko": "왜 이렇게 빨라요?",
-              "tip": "Why · are · you · so · fast 순서예요. Why 뒤에는 are you예요.",
-              "pron": "so fast는 '소 패스트'."
-            },
-            {
-              "type": "assemble",
-              "en": "Can you speak more slowly?",
-              "ko": "천천히 말해 줄래요?",
-              "tip": "Can · you · speak · more · slowly 순서예요.",
-              "pron": "more slowly는 '모어 슬로울리'."
             },
             {
               "type": "choice",
@@ -13934,67 +12242,6 @@
               ],
               "answer": 0,
               "explain": "De nada.는 '데 나다'라고 읽고 '천만에요'라는 뜻이에요. You're welcome과 같아요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'De nada.'의 뜻은?",
-              "options": [
-                "천만에요 (You're welcome)",
-                "고마워요 (Thank you)",
-                "부탁합니다 (Please)",
-                "안녕하세요 (Hello)"
-              ],
-              "answer": 0,
-              "explain": "De nada.는 '천만에요'예요. 영어 You're welcome과 같아요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'De nada.'의 발음으로 가장 가까운 것은?",
-              "options": [
-                "'데 나다'",
-                "'디 나다'",
-                "'더 나다'",
-                "'데 네이더'"
-              ],
-              "answer": 0,
-              "explain": "De nada.는 '데 나다'라고 읽어요."
-            },
-            {
-              "type": "choice",
-              "prompt": "스페인어 '고마워요'는?",
-              "options": [
-                "Gracias.",
-                "De nada.",
-                "Por favor.",
-                "Buenas noches."
-              ],
-              "answer": 0,
-              "explain": "Gracias('그라시아스')는 '고마워요', De nada('데 나다')는 '천만에요'예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "스페인어 '부탁합니다'는?",
-              "options": [
-                "Por favor.",
-                "De nada.",
-                "Gracias.",
-                "Buenos días."
-              ],
-              "answer": 0,
-              "explain": "Por favor('뽀르 파보르')는 '부탁합니다, 제발'이에요."
-            },
-            {
-              "type": "blank",
-              "sentence": "___ nada.",
-              "ko": "천만에요. (스페인어)",
-              "options": [
-                "De",
-                "Del",
-                "Da",
-                "Do"
-              ],
-              "answer": 0,
-              "explain": "De nada.예요. '데 나다'라고 읽어요."
             },
             {
               "type": "type",
@@ -14010,105 +12257,6 @@
               "en": "De nada.",
               "ko": "천만에요. (스페인어)",
               "pron": "스페인어로 '데 나다'. 영어 You're welcome과 같은 뜻이에요."
-            },
-            {
-              "type": "listen",
-              "en": "De nada.",
-              "ko": "천만에요. (스페인어)",
-              "options": [
-                "De nada.",
-                "De nata.",
-                "De nada no.",
-                "D nada."
-              ],
-              "answer": 0,
-              "explain": "De nada('데 나다')를 잘 들어 보세요."
-            },
-            {
-              "type": "choice",
-              "prompt": "영어 'You're welcome.'과 같은 뜻의 스페인어는?",
-              "options": [
-                "De nada.",
-                "Gracias.",
-                "Por favor.",
-                "Buenas noches."
-              ],
-              "answer": 0,
-              "explain": "You're welcome = De nada.예요. 스페인어 '천만에요'예요."
-            },
-            {
-              "type": "assemble",
-              "en": "I bought what my friend recommended.",
-              "ko": "친구가 추천한 걸 샀어요.",
-              "tip": "I · bought · what · my · friend · recommended 순서예요.",
-              "pron": "recommended는 '레커멘디드'."
-            },
-            {
-              "type": "assemble",
-              "en": "Quiet sounds make me feel peaceful.",
-              "ko": "조용한 소리가 나를 평온하게 해줘요.",
-              "tip": "Quiet · sounds · make · me · feel · peaceful 순서예요.",
-              "pron": "make me feel은 '메이크 미 필'."
-            },
-            {
-              "type": "choice",
-              "prompt": "통화에서 배운 '많이' 표현으로, '비가 많이 와요.'를 바르게 쓴 것은?",
-              "options": [
-                "It's raining a lot.",
-                "It's raining well.",
-                "It's raining many.",
-                "It's rain a lot."
-              ],
-              "answer": 0,
-              "explain": "snowing a lot처럼 raining a lot이라고 해요."
-            },
-            {
-              "type": "choice",
-              "prompt": "다음 중 과거형이 바르게 쓰인 문장은?",
-              "options": [
-                "I watched three movies so far.",
-                "I watch three movies so far.",
-                "I watched three movie so far.",
-                "I watching three movies so far."
-              ],
-              "answer": 0,
-              "explain": "지난 일이라 watched, 세 편이라 movies예요. I watched three movies so far."
-            },
-            {
-              "type": "choice",
-              "prompt": "12월 23일에 배운 '액자에 사진을 넣어요.'는?",
-              "options": [
-                "Put the photo in the frame.",
-                "Put the photo on the frame.",
-                "Hang the photo in the frame.",
-                "Put the photo into frame it."
-              ],
-              "answer": 0,
-              "explain": "12월 23일에 배운 문장이에요. 액자 안은 in the frame이에요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'~한 것'을 what으로 이어 말한 문장은?",
-              "options": [
-                "I bought what my friend recommended.",
-                "I bought that my friend recommended it.",
-                "I bought what did my friend recommended.",
-                "I bought my friend recommended what."
-              ],
-              "answer": 0,
-              "explain": "what + 주어 + 동사: what my friend recommended예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "스페인어 표현을 바르게 짝지은 것은?",
-              "options": [
-                "Gracias = 고마워요, De nada = 천만에요, Por favor = 부탁합니다",
-                "Gracias = 천만에요, De nada = 고마워요, Por favor = 부탁합니다",
-                "Gracias = 부탁합니다, De nada = 고마워요, Por favor = 천만에요",
-                "Gracias = 안녕, De nada = 고마워요, Por favor = 잘 가"
-              ],
-              "answer": 0,
-              "explain": "Gracias('그라시아스') = 고마워요, De nada('데 나다') = 천만에요, Por favor('뽀르 파보르') = 부탁합니다예요."
             }
           ]
         },
@@ -14164,19 +12312,321 @@
               "pron": "일본어 '곤방와'. こんばんは. Good evening에 해당해요."
             }
           ],
-          "questions": [
+          "notes": [
             {
-              "type": "choice",
-              "prompt": "통화에서 \"What did you like to play as a child?\"를 \"I have no child.\"로 알아들으셨어요. '어릴 때'라는 뜻의 표현은?",
-              "options": [
-                "as a child",
-                "have a child",
-                "a child play",
-                "with child"
-              ],
-              "answer": 0,
-              "explain": "as a child = 어릴 때, when I was young = 내가 어렸을 때예요. have a child는 '아이가 있다'라는 뜻이에요."
+              "en": "as a child",
+              "ko": "",
+              "tip": "as a child = 어릴 때, when I was young = 내가 어렸을 때예요. have a child는 '아이가 있다'라는 뜻이에요.",
+              "koreanAnswer": ""
             },
+            {
+              "en": "When I was young, I played the keyboard.",
+              "ko": "어렸을 때 키보드를 쳤어요.",
+              "tip": "지난 일이라 was·played를 쓰고, 악기 앞에는 the를 붙여요. When I was young, I played the keyboard.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "the",
+              "ko": "",
+              "tip": "악기 앞에는 the를 붙여요. play the keyboard, play the piano, play the guitar.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I played the piano.",
+              "ko": "",
+              "tip": "악기 piano 앞에도 the를 붙여요. 지난 일이라 played예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "played",
+              "ko": "",
+              "tip": "play + ed = played('플레이드')예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I played the keyboard.",
+              "ko": "키보드를 쳤어요.",
+              "tip": "악기 앞에는 the! play the keyboard, play the piano.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I have a child.",
+              "ko": "",
+              "tip": "have a child = 아이가 있어요. as a child = 어릴 때와 헷갈리지 마세요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "What did you like to play as a child?",
+              "ko": "어릴 때 뭘 하고 노는 걸 좋아했어요?",
+              "tip": "did you like to play('디쥬 라익 투 플레이')와 as a child('애즈 어 차일드')를 잘 들어 보세요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'as a child'의 뜻은?",
+              "ko": "",
+              "tip": "as a child = 어린 시절에, 어릴 때예요.",
+              "koreanAnswer": "어릴 때"
+            },
+            {
+              "en": "'did' 뒤에 오는 동사는 어떤 모양일까요?",
+              "ko": "",
+              "tip": "did가 이미 과거를 나타내서 뒤에는 동사원형 like를 써요.",
+              "koreanAnswer": "동사원형 (like)"
+            },
+            {
+              "en": "as a child / when I was young",
+              "ko": "",
+              "tip": "as a child와 when I was young이 둘 다 '어릴 때'예요. have a child는 '아이가 있다'예요!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I played music when I was young.",
+              "ko": "어릴 때 음악을 했어요.",
+              "tip": "played는 '플레이드', music은 '뮤직'. 악기·음악 앞에는 a를 붙이지 않아요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "play music",
+              "ko": "",
+              "tip": "악기나 음악을 연주할 때는 play를 써요. play music.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "music 앞에 붙는 말로 맞는 것은?",
+              "ko": "",
+              "tip": "music은 셀 수 없는 명사라 a나 an을 붙이지 않아요. I played music.",
+              "koreanAnswer": "아무것도 붙이지 않는다"
+            },
+            {
+              "en": "I like the smell of bread and coffee.",
+              "ko": "빵 냄새와 커피 냄새를 좋아해요.",
+              "tip": "the smell of는 '더 스멜 어브'로 붙여요. bread는 '브레드', coffee는 '커피'.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "the smell of ~",
+              "ko": "",
+              "tip": "the smell of ~ = ~의 냄새예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'smell'의 발음으로 가장 가까운 것은?",
+              "ko": "",
+              "tip": "smell은 '스멜'이에요. smile('스마일')과 헷갈리지 마세요.",
+              "koreanAnswer": "'스멜'"
+            },
+            {
+              "en": "'smell'의 뜻은?",
+              "ko": "",
+              "tip": "smell은 '냄새'(냄새가 나다)예요.",
+              "koreanAnswer": "냄새, 냄새가 나다"
+            },
+            {
+              "en": "'bread'의 뜻은?",
+              "ko": "",
+              "tip": "bread는 '브레드', 뜻은 '빵'이에요.",
+              "koreanAnswer": "빵"
+            },
+            {
+              "en": "I want to fly.",
+              "ko": "하늘을 날고 싶어요.",
+              "tip": "I · want · to · fly 순서예요. want to 뒤에는 동사원형 fly예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "superpower",
+              "ko": "",
+              "tip": "superpower = 초능력이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "read minds",
+              "ko": "",
+              "tip": "read minds = 마음을 읽다예요. 여러 사람 마음이라 minds로 복수예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "be invisible",
+              "ko": "",
+              "tip": "invisible = 눈에 안 보이는(투명한)이에요. visible은 '보이는'이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'fly'의 발음으로 가장 가까운 것은?",
+              "ko": "",
+              "tip": "fly는 '플라이'예요. f는 윗니로 아랫입술을 스치듯이 소리 내요.",
+              "koreanAnswer": "'플라이'"
+            },
+            {
+              "en": "I want to run.",
+              "ko": "",
+              "tip": "want to 뒤에는 동사원형이에요. run('런')이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Every single day and every moment.",
+              "ko": "매일매일, 그리고 모든 순간에요.",
+              "tip": "Every single day는 '에브리 싱글 데이', every moment는 '에브리 모먼트'.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "every single day",
+              "ko": "",
+              "tip": "every single day = 매일매일(강조)이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'every' 뒤에 오는 명사 모양은?",
+              "ko": "",
+              "tip": "every 뒤에는 단수 명사가 와요. every day, every moment.",
+              "koreanAnswer": "단수 (day, moment)"
+            },
+            {
+              "en": "'moment'의 뜻은?",
+              "ko": "",
+              "tip": "moment = 순간('모먼트')이에요.",
+              "koreanAnswer": "순간"
+            },
+            {
+              "en": "every moment",
+              "ko": "",
+              "tip": "every moment = 모든 순간이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "She always sleeps.",
+              "ko": "걔는 항상 자요.",
+              "tip": "She · always · sleeps 순서예요. She 뒤 동사에는 -s를 붙여요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'sleepy'의 뜻은?",
+              "ko": "",
+              "tip": "sleepy는 '졸린' 형용사예요. sleep은 '자다' 동사고요.",
+              "koreanAnswer": "졸린"
+            },
+            {
+              "en": "sleep",
+              "ko": "",
+              "tip": "sleep = 자다(동사), sleepy = 졸린(형용사)이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "-s (sleeps)",
+              "ko": "",
+              "tip": "he, she, it 뒤 현재 습관 동사에는 -s를 붙여요. She sleeps.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "He always sleeps.",
+              "ko": "",
+              "tip": "He도 3인칭 단수라 sleeps예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I sleep a lot at home, too.",
+              "ko": "저도 집에서 많이 자요.",
+              "tip": "I · sleep · a · lot · at · home · too 순서예요. too는 맨 끝에 와요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "a lot",
+              "ko": "",
+              "tip": "sleep a lot = 많이 자요. a lot이 '많이'예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "too",
+              "ko": "",
+              "tip": "'나도/또한'은 문장 끝에 too를 써요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "at home",
+              "ko": "",
+              "tip": "'집에서'는 at home이에요. home 앞에 the를 붙이지 않아요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Konbanwa. (こんばんは)",
+              "ko": "",
+              "tip": "こんばんは(곤방와)는 저녁 인사예요. こんにちは는 낮 인사, おはようございます는 아침 인사예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'Konbanwa.'의 뜻은?",
+              "ko": "",
+              "tip": "こんばんは는 저녁에 하는 '안녕하세요'예요. Good evening.",
+              "koreanAnswer": "안녕하세요 (저녁 인사)"
+            },
+            {
+              "en": "'Konbanwa.'의 발음으로 가장 가까운 것은?",
+              "ko": "",
+              "tip": "こんばんは는 '곤방와'로 읽어요.",
+              "koreanAnswer": "'곤방와'"
+            },
+            {
+              "en": "Konbanwa.",
+              "ko": "안녕하세요 (저녁 인사 · こんばんは)",
+              "tip": "こんばんは는 '곤방와'. Good evening과 같은 뜻이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Konnichiwa.",
+              "ko": "",
+              "tip": "こんにちは(곤니치와)는 낮 인사, こんばんは(곤방와)는 저녁 인사예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Konbanwa (저녁 인사 · 안녕하세요)",
+              "ko": "일본어로 저녁 인사",
+              "tip": "저녁 인사는 Konbanwa.(こんばんは)예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Arigatou.",
+              "ko": "",
+              "tip": "ありがとう(아리가또) = 고마워요예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "What does \"superpower\" mean?",
+              "ko": "",
+              "tip": "mean은 일반동사라 does를 쓰고, does 뒤에는 동사원형 mean이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I sleep a lot at home, too. / She always sleeps.",
+              "ko": "",
+              "tip": "I 뒤 sleep은 원형, She 뒤에는 -s를 붙여 sleeps예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "as a child / have a child",
+              "ko": "",
+              "tip": "as a child = 어릴 때, have a child = 아이가 있다예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "the smell of ~ / want to ~",
+              "ko": "",
+              "tip": "the smell of ~ = ~의 냄새, want to + 동사원형 = ~하고 싶다예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "일본어 인사 세 가지를 바르게 짝지은 것은?",
+              "ko": "",
+              "tip": "おはようございます(아침) · こんにちは(낮) · こんばんは(저녁)예요.",
+              "koreanAnswer": "Ohayō gozaimasu = 좋은 아침 / Konnichiwa = 낮 인사 / Konbanwa = 저녁 인사"
+            },
+            {
+              "en": "I sleep a lot at home.",
+              "ko": "",
+              "tip": "sleep a lot = 많이 자요예요.",
+              "koreanAnswer": ""
+            }
+          ],
+          "questions": [
             {
               "type": "choice",
               "prompt": "'어렸을 때 키보드를 쳤어요.'에 맞는 문장은?",
@@ -14188,55 +12638,6 @@
               ],
               "answer": 0,
               "explain": "지난 일이라 was·played를 쓰고, 악기 앞에는 the를 붙여요. When I was young, I played the keyboard."
-            },
-            {
-              "type": "choice",
-              "prompt": "악기 이름 앞에 꼭 붙이는 말은?",
-              "options": [
-                "the",
-                "a",
-                "an",
-                "없이 쓴다"
-              ],
-              "answer": 0,
-              "explain": "악기 앞에는 the를 붙여요. play the keyboard, play the piano, play the guitar."
-            },
-            {
-              "type": "choice",
-              "prompt": "'피아노를 쳤어요.'를 바르게 쓴 것은?",
-              "options": [
-                "I played the piano.",
-                "I played piano.",
-                "I played a piano.",
-                "I play the piano yesterday."
-              ],
-              "answer": 0,
-              "explain": "악기 piano 앞에도 the를 붙여요. 지난 일이라 played예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'play'의 과거형으로 알맞은 것은?",
-              "options": [
-                "played",
-                "plaied",
-                "playd",
-                "playing"
-              ],
-              "answer": 0,
-              "explain": "play + ed = played('플레이드')예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "When I ___ young, I played the keyboard.",
-              "ko": "어렸을 때 키보드를 쳤어요.",
-              "options": [
-                "was",
-                "were",
-                "am",
-                "is"
-              ],
-              "answer": 0,
-              "explain": "I 뒤에는 was를 써요. 지난 일이라 과거 was예요."
             },
             {
               "type": "blank",
@@ -14252,19 +12653,6 @@
               "explain": "악기 앞에는 the를 붙여요. played the keyboard."
             },
             {
-              "type": "blank",
-              "sentence": "When I was young, I ___ the keyboard.",
-              "ko": "어렸을 때 키보드를 쳤어요.",
-              "options": [
-                "played",
-                "play",
-                "plays",
-                "playing"
-              ],
-              "answer": 0,
-              "explain": "지난 일이라 play의 과거형 played예요."
-            },
-            {
               "type": "type",
               "prompt": "'어렸을 때 키보드를 쳤어요.'를 직접 써 보세요.",
               "ko": "어렸을 때 키보드를 쳤어요.",
@@ -14272,44 +12660,6 @@
               "hint": "When I was young, 로 시작 · 8단어",
               "tts": "When I was young, I played the keyboard.",
               "tip": "played는 '플레이드', the keyboard는 '더 키보드'. 악기 앞의 the를 잊지 마세요."
-            },
-            {
-              "type": "shadow",
-              "en": "When I was young, I played the keyboard.",
-              "ko": "어렸을 때 키보드를 쳤어요.",
-              "pron": "When I was young은 '웬 아이 워즈 영', played the keyboard는 '플레이드 더 키보드'."
-            },
-            {
-              "type": "listen",
-              "en": "When I was young, I played the keyboard.",
-              "ko": "어렸을 때 키보드를 쳤어요.",
-              "options": [
-                "When I was young, I played the keyboard.",
-                "When I was young, I played keyboard.",
-                "When I was young, I play the keyboard.",
-                "When I were young, I played the keyboard."
-              ],
-              "answer": 0,
-              "explain": "When I was young('웬 아이 워즈 영')과 played the keyboard를 잘 들어 보세요."
-            },
-            {
-              "type": "assemble",
-              "en": "When I was young, I played the keyboard.",
-              "ko": "어렸을 때 키보드를 쳤어요.",
-              "tip": "When · I · was · young · I · played · the · keyboard 순서예요. 악기 앞에 the를 꼭 넣어요.",
-              "pron": "When I was young은 '웬 아이 워즈 영'."
-            },
-            {
-              "type": "choice",
-              "prompt": "'아이가 있어요.'를 영어로 하면?",
-              "options": [
-                "I have a child.",
-                "I am a child.",
-                "I as a child.",
-                "I have childs."
-              ],
-              "answer": 0,
-              "explain": "have a child = 아이가 있어요. as a child = 어릴 때와 헷갈리지 마세요."
             },
             {
               "type": "choice",
@@ -14322,81 +12672,6 @@
               ],
               "answer": 0,
               "explain": "지난 일을 물으니 did, did 뒤에는 동사원형 like예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'as a child'의 뜻은?",
-              "options": [
-                "어릴 때",
-                "아이가 있어서",
-                "아이처럼",
-                "아이와 함께"
-              ],
-              "answer": 0,
-              "explain": "as a child = 어린 시절에, 어릴 때예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'did' 뒤에 오는 동사는 어떤 모양일까요?",
-              "options": [
-                "동사원형 (like)",
-                "과거형 (liked)",
-                "ing형 (liking)",
-                "-s형 (likes)"
-              ],
-              "answer": 0,
-              "explain": "did가 이미 과거를 나타내서 뒤에는 동사원형 like를 써요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'어릴 때'를 뜻하는 표현 두 가지를 바르게 짝지은 것은?",
-              "options": [
-                "as a child / when I was young",
-                "have a child / when I was young",
-                "as a child / have a child",
-                "a child / was young"
-              ],
-              "answer": 0,
-              "explain": "as a child와 when I was young이 둘 다 '어릴 때'예요. have a child는 '아이가 있다'예요!"
-            },
-            {
-              "type": "blank",
-              "sentence": "What ___ you like to play as a child?",
-              "ko": "어릴 때 뭘 하고 노는 걸 좋아했어요?",
-              "options": [
-                "did",
-                "do",
-                "was",
-                "were"
-              ],
-              "answer": 0,
-              "explain": "지난 일을 물으니 did를 써요."
-            },
-            {
-              "type": "blank",
-              "sentence": "What did you ___ to play as a child?",
-              "ko": "어릴 때 뭘 하고 노는 걸 좋아했어요?",
-              "options": [
-                "like",
-                "liked",
-                "likes",
-                "liking"
-              ],
-              "answer": 0,
-              "explain": "did 뒤에는 동사원형 like예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "What did you like to play ___ a child?",
-              "ko": "어릴 때 뭘 하고 노는 걸 좋아했어요?",
-              "options": [
-                "as",
-                "at",
-                "like",
-                "for"
-              ],
-              "answer": 0,
-              "explain": "as a child = 어릴 때예요."
             },
             {
               "type": "type",
@@ -14414,26 +12689,6 @@
               "pron": "What did you는 '와 디쥬', as a child는 '애즈 어 차일드'."
             },
             {
-              "type": "listen",
-              "en": "What did you like to play as a child?",
-              "ko": "어릴 때 뭘 하고 노는 걸 좋아했어요?",
-              "options": [
-                "What did you like to play as a child?",
-                "What do you like to play as a child?",
-                "What did you like play as a child?",
-                "What did you like to play a child?"
-              ],
-              "answer": 0,
-              "explain": "did you like to play('디쥬 라익 투 플레이')와 as a child('애즈 어 차일드')를 잘 들어 보세요."
-            },
-            {
-              "type": "assemble",
-              "en": "What did you like to play as a child?",
-              "ko": "어릴 때 뭘 하고 노는 걸 좋아했어요?",
-              "tip": "What · did · you · like · to · play · as · a · child 순서예요.",
-              "pron": "as a child는 '애즈 어 차일드'."
-            },
-            {
               "type": "choice",
               "prompt": "'어릴 때 음악을 했어요.'에 맞는 문장은?",
               "options": [
@@ -14444,69 +12699,6 @@
               ],
               "answer": 0,
               "explain": "지난 일이라 played·was, music은 셀 수 없는 명사라 a를 붙이지 않아요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'음악을 하다, 연주하다'를 영어로 하면?",
-              "options": [
-                "play music",
-                "do music",
-                "make a music",
-                "play a music"
-              ],
-              "answer": 0,
-              "explain": "악기나 음악을 연주할 때는 play를 써요. play music."
-            },
-            {
-              "type": "choice",
-              "prompt": "music 앞에 붙는 말로 맞는 것은?",
-              "options": [
-                "아무것도 붙이지 않는다",
-                "a",
-                "an",
-                "the"
-              ],
-              "answer": 0,
-              "explain": "music은 셀 수 없는 명사라 a나 an을 붙이지 않아요. I played music."
-            },
-            {
-              "type": "blank",
-              "sentence": "I played ___ when I was young.",
-              "ko": "어릴 때 음악을 했어요.",
-              "options": [
-                "music",
-                "a music",
-                "musics",
-                "the musics"
-              ],
-              "answer": 0,
-              "explain": "music은 셀 수 없는 명사라 그대로 music이에요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I ___ music when I was young.",
-              "ko": "어릴 때 음악을 했어요.",
-              "options": [
-                "played",
-                "play",
-                "plays",
-                "playing"
-              ],
-              "answer": 0,
-              "explain": "지난 일이라 played예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I played music when I ___ young.",
-              "ko": "어릴 때 음악을 했어요.",
-              "options": [
-                "was",
-                "were",
-                "am",
-                "is"
-              ],
-              "answer": 0,
-              "explain": "I 뒤에는 was예요."
             },
             {
               "type": "type",
@@ -14524,26 +12716,6 @@
               "pron": "played는 '플레이드', when I was young은 '웬 아이 워즈 영'."
             },
             {
-              "type": "listen",
-              "en": "I played music when I was young.",
-              "ko": "어릴 때 음악을 했어요.",
-              "options": [
-                "I played music when I was young.",
-                "I play music when I was young.",
-                "I played music when I am young.",
-                "I played a music when I was young."
-              ],
-              "answer": 0,
-              "explain": "played('플레이드')와 music('뮤직')을 잘 들어 보세요."
-            },
-            {
-              "type": "assemble",
-              "en": "I played music when I was young.",
-              "ko": "어릴 때 음악을 했어요.",
-              "tip": "I · played · music · when · I · was · young 순서예요.",
-              "pron": "music은 '뮤직', played는 '플레이드'."
-            },
-            {
               "type": "choice",
               "prompt": "'빵 냄새와 커피 냄새를 좋아해요.'에 맞는 문장은?",
               "options": [
@@ -14554,81 +12726,6 @@
               ],
               "answer": 0,
               "explain": "'~의 냄새'는 the smell of ~예요. the를 꼭 넣어요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'~의 냄새'를 영어로 하면?",
-              "options": [
-                "the smell of ~",
-                "the smell for ~",
-                "the smell to ~",
-                "the smell at ~"
-              ],
-              "answer": 0,
-              "explain": "the smell of ~ = ~의 냄새예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'smell'의 발음으로 가장 가까운 것은?",
-              "options": [
-                "'스멜'",
-                "'스마일'",
-                "'스메일'",
-                "'스멜스'"
-              ],
-              "answer": 0,
-              "explain": "smell은 '스멜'이에요. smile('스마일')과 헷갈리지 마세요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'smell'의 뜻은?",
-              "options": [
-                "냄새, 냄새가 나다",
-                "맛, 맛보다",
-                "소리, 들리다",
-                "모양, 보이다"
-              ],
-              "answer": 0,
-              "explain": "smell은 '냄새'(냄새가 나다)예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I like the smell ___ bread and coffee.",
-              "ko": "빵 냄새와 커피 냄새를 좋아해요.",
-              "options": [
-                "of",
-                "for",
-                "to",
-                "in"
-              ],
-              "answer": 0,
-              "explain": "the smell of ~ = ~의 냄새예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I like the ___ of bread and coffee.",
-              "ko": "빵 냄새와 커피 냄새를 좋아해요.",
-              "options": [
-                "smell",
-                "smells",
-                "smelling",
-                "smelled"
-              ],
-              "answer": 0,
-              "explain": "the 뒤에는 명사 smell이에요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I like the smell of bread ___ coffee.",
-              "ko": "빵 냄새와 커피 냄새를 좋아해요.",
-              "options": [
-                "and",
-                "or",
-                "but",
-                "with"
-              ],
-              "answer": 0,
-              "explain": "'A와 B'는 and로 이어요. bread and coffee."
             },
             {
               "type": "type",
@@ -14646,50 +12743,6 @@
               "pron": "the smell of는 '더 스멜 어브'로 붙여요. bread는 '브레드', coffee는 '커피'."
             },
             {
-              "type": "listen",
-              "en": "I like the smell of bread and coffee.",
-              "ko": "빵 냄새와 커피 냄새를 좋아해요.",
-              "options": [
-                "I like the smell of bread and coffee.",
-                "I like smell of bread and coffee.",
-                "I like the smell for bread and coffee.",
-                "I like the smells of bread and coffee."
-              ],
-              "answer": 0,
-              "explain": "the smell of('더 스멜 어브')와 bread and coffee를 잘 들어 보세요."
-            },
-            {
-              "type": "assemble",
-              "en": "I like the smell of bread and coffee.",
-              "ko": "빵 냄새와 커피 냄새를 좋아해요.",
-              "tip": "I · like · the · smell · of · bread · and · coffee 순서예요.",
-              "pron": "the smell of는 '더 스멜 어브'."
-            },
-            {
-              "type": "choice",
-              "prompt": "통화에서 \"I like smells.\"라고 하셨어요. 어떤 냄새인지 말하려면?",
-              "options": [
-                "I like the smell of bread and coffee.",
-                "I like smells bread.",
-                "I like a smell of bread.",
-                "I like smells of bread and coffee."
-              ],
-              "answer": 0,
-              "explain": "'~의 냄새'는 the smell of ~로 말해요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'bread'의 뜻은?",
-              "options": [
-                "빵",
-                "커피",
-                "우유",
-                "차"
-              ],
-              "answer": 0,
-              "explain": "bread는 '브레드', 뜻은 '빵'이에요."
-            },
-            {
               "type": "choice",
               "prompt": "'하늘을 날고 싶어요.'에 맞는 문장은?",
               "options": [
@@ -14700,93 +12753,6 @@
               ],
               "answer": 0,
               "explain": "want to 뒤에는 동사원형 fly를 써요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'초능력'을 영어로 하면?",
-              "options": [
-                "superpower",
-                "superman",
-                "powerful",
-                "super power man"
-              ],
-              "answer": 0,
-              "explain": "superpower = 초능력이에요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'마음을 읽다'를 영어로 하면?",
-              "options": [
-                "read minds",
-                "read mind",
-                "read the mind",
-                "mind read"
-              ],
-              "answer": 0,
-              "explain": "read minds = 마음을 읽다예요. 여러 사람 마음이라 minds로 복수예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'투명인간이 되다'를 영어로 하면?",
-              "options": [
-                "be invisible",
-                "be visible",
-                "be invisibility",
-                "be invisibly"
-              ],
-              "answer": 0,
-              "explain": "invisible = 눈에 안 보이는(투명한)이에요. visible은 '보이는'이에요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'fly'의 발음으로 가장 가까운 것은?",
-              "options": [
-                "'플라이'",
-                "'프라이'",
-                "'플레이'",
-                "'플리'"
-              ],
-              "answer": 0,
-              "explain": "fly는 '플라이'예요. f는 윗니로 아랫입술을 스치듯이 소리 내요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I want ___ fly.",
-              "ko": "하늘을 날고 싶어요.",
-              "options": [
-                "to",
-                "for",
-                "a",
-                "at"
-              ],
-              "answer": 0,
-              "explain": "want to + 동사원형이에요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I ___ to fly.",
-              "ko": "하늘을 날고 싶어요.",
-              "options": [
-                "want",
-                "wants",
-                "wanting",
-                "wanted"
-              ],
-              "answer": 0,
-              "explain": "I 뒤에는 want를 써요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I want to ___.",
-              "ko": "하늘을 날고 싶어요.",
-              "options": [
-                "fly",
-                "flying",
-                "flies",
-                "flew"
-              ],
-              "answer": 0,
-              "explain": "to 뒤에는 동사원형 fly예요."
             },
             {
               "type": "type",
@@ -14804,38 +12770,6 @@
               "pron": "I want to는 '아 원 투', fly는 '플라이'."
             },
             {
-              "type": "listen",
-              "en": "I want to fly.",
-              "ko": "하늘을 날고 싶어요.",
-              "options": [
-                "I want to fly.",
-                "I want fly.",
-                "I want to flying.",
-                "I wants to fly."
-              ],
-              "answer": 0,
-              "explain": "want to('원 투')와 fly('플라이')를 잘 들어 보세요."
-            },
-            {
-              "type": "assemble",
-              "en": "I want to fly.",
-              "ko": "하늘을 날고 싶어요.",
-              "tip": "I · want · to · fly 순서예요. want to 뒤에는 동사원형 fly예요.",
-              "pron": "want to는 '원 투'로 붙여요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'달리고 싶어요.'를 바르게 쓴 것은?",
-              "options": [
-                "I want to run.",
-                "I want to running.",
-                "I want run.",
-                "I want to ran."
-              ],
-              "answer": 0,
-              "explain": "want to 뒤에는 동사원형이에요. run('런')이에요."
-            },
-            {
               "type": "choice",
               "prompt": "'매일매일, 그리고 모든 순간에요.'에 맞는 문장은?",
               "options": [
@@ -14846,81 +12780,6 @@
               ],
               "answer": 0,
               "explain": "every 뒤에는 단수 명사가 와요. every day, every moment."
-            },
-            {
-              "type": "choice",
-              "prompt": "'매일매일'을 강조해서 말할 때는?",
-              "options": [
-                "every single day",
-                "every one day",
-                "every days",
-                "one every day"
-              ],
-              "answer": 0,
-              "explain": "every single day = 매일매일(강조)이에요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'every' 뒤에 오는 명사 모양은?",
-              "options": [
-                "단수 (day, moment)",
-                "복수 (days, moments)",
-                "항상 -ing",
-                "아무거나"
-              ],
-              "answer": 0,
-              "explain": "every 뒤에는 단수 명사가 와요. every day, every moment."
-            },
-            {
-              "type": "choice",
-              "prompt": "'moment'의 뜻은?",
-              "options": [
-                "순간",
-                "날",
-                "아침",
-                "주말"
-              ],
-              "answer": 0,
-              "explain": "moment = 순간('모먼트')이에요."
-            },
-            {
-              "type": "blank",
-              "sentence": "Every single ___ and every moment.",
-              "ko": "매일매일, 그리고 모든 순간에요.",
-              "options": [
-                "day",
-                "days",
-                "daily",
-                "daytime"
-              ],
-              "answer": 0,
-              "explain": "every 뒤에는 단수 day예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "Every single day and every ___.",
-              "ko": "매일매일, 그리고 모든 순간에요.",
-              "options": [
-                "moment",
-                "moments",
-                "minute",
-                "time"
-              ],
-              "answer": 0,
-              "explain": "every moment = 모든 순간이에요."
-            },
-            {
-              "type": "blank",
-              "sentence": "Every single day ___ every moment.",
-              "ko": "매일매일, 그리고 모든 순간에요.",
-              "options": [
-                "and",
-                "or",
-                "but",
-                "with"
-              ],
-              "answer": 0,
-              "explain": "'그리고'는 and예요."
             },
             {
               "type": "type",
@@ -14938,38 +12797,6 @@
               "pron": "Every single day는 '에브리 싱글 데이', moment는 '모먼트'."
             },
             {
-              "type": "listen",
-              "en": "Every single day and every moment.",
-              "ko": "매일매일, 그리고 모든 순간에요.",
-              "options": [
-                "Every single day and every moment.",
-                "Every single day and every moments.",
-                "Every day and every single moment.",
-                "Every single day or every moment."
-              ],
-              "answer": 0,
-              "explain": "Every single day('에브리 싱글 데이')와 every moment를 잘 들어 보세요."
-            },
-            {
-              "type": "assemble",
-              "en": "Every single day and every moment.",
-              "ko": "매일매일, 그리고 모든 순간에요.",
-              "tip": "Every · single · day · and · every · moment 순서예요.",
-              "pron": "single은 '싱글', moment는 '모먼트'."
-            },
-            {
-              "type": "choice",
-              "prompt": "이 멋진 문장은 통화에서 직접 말하신 거예요! '모든 순간'에 맞는 말은?",
-              "options": [
-                "every moment",
-                "every moments",
-                "all moment",
-                "every a moment"
-              ],
-              "answer": 0,
-              "explain": "every moment = 모든 순간이에요."
-            },
-            {
               "type": "choice",
               "prompt": "통화에서 \"Sleepy. Yeah.\"라고 하셨어요. '걔는 항상 자요.'에 맞는 문장은?",
               "options": [
@@ -14980,81 +12807,6 @@
               ],
               "answer": 0,
               "explain": "She는 3인칭 단수라 현재 동사에 -s를 붙여 sleeps예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'sleepy'의 뜻은?",
-              "options": [
-                "졸린",
-                "자다",
-                "잠깐",
-                "침대"
-              ],
-              "answer": 0,
-              "explain": "sleepy는 '졸린' 형용사예요. sleep은 '자다' 동사고요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'자다'라는 동사를 영어로 하면?",
-              "options": [
-                "sleep",
-                "sleepy",
-                "asleep",
-                "sleepily"
-              ],
-              "answer": 0,
-              "explain": "sleep = 자다(동사), sleepy = 졸린(형용사)이에요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'always(항상)'가 들어가는 자리로 알맞은 것은?",
-              "options": [
-                "She always sleeps.",
-                "She sleeps always.",
-                "Always she sleeps.",
-                "She always sleeping."
-              ],
-              "answer": 0,
-              "explain": "always는 일반동사 앞에 와요. She always sleeps."
-            },
-            {
-              "type": "blank",
-              "sentence": "She always ___.",
-              "ko": "걔는 항상 자요.",
-              "options": [
-                "sleeps",
-                "sleep",
-                "sleepy",
-                "sleeping"
-              ],
-              "answer": 0,
-              "explain": "3인칭 단수 She 뒤 현재 동사에는 -s! sleeps예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "___ always sleeps.",
-              "ko": "걔는 항상 자요.",
-              "options": [
-                "She",
-                "Her",
-                "Hers",
-                "She is"
-              ],
-              "answer": 0,
-              "explain": "주어 자리에는 She를 써요."
-            },
-            {
-              "type": "blank",
-              "sentence": "She ___ sleeps.",
-              "ko": "걔는 항상 자요.",
-              "options": [
-                "always",
-                "very",
-                "much",
-                "every"
-              ],
-              "answer": 0,
-              "explain": "always = 항상이에요."
             },
             {
               "type": "type",
@@ -15072,50 +12824,6 @@
               "pron": "always는 '올웨이즈', sleeps는 '슬립스'."
             },
             {
-              "type": "listen",
-              "en": "She always sleeps.",
-              "ko": "걔는 항상 자요.",
-              "options": [
-                "She always sleeps.",
-                "She always sleep.",
-                "She always sleepy.",
-                "She is always sleep."
-              ],
-              "answer": 0,
-              "explain": "She('쉬')와 sleeps('슬립스') 끝의 s 소리를 잘 들어 보세요."
-            },
-            {
-              "type": "assemble",
-              "en": "She always sleeps.",
-              "ko": "걔는 항상 자요.",
-              "tip": "She · always · sleeps 순서예요. She 뒤 동사에는 -s를 붙여요.",
-              "pron": "sleeps는 '슬립스'."
-            },
-            {
-              "type": "choice",
-              "prompt": "3인칭 단수(he, she, it) 현재 동사에 붙는 것은?",
-              "options": [
-                "-s (sleeps)",
-                "-ed (sleeped)",
-                "-ing (sleeping)",
-                "아무것도 안 붙인다"
-              ],
-              "answer": 0,
-              "explain": "he, she, it 뒤 현재 습관 동사에는 -s를 붙여요. She sleeps."
-            },
-            {
-              "type": "choice",
-              "prompt": "'그는 항상 자요.'를 바르게 쓴 것은?",
-              "options": [
-                "He always sleeps.",
-                "He always sleep.",
-                "He always sleepy.",
-                "He always sleeping."
-              ],
-              "answer": 0,
-              "explain": "He도 3인칭 단수라 sleeps예요."
-            },
-            {
               "type": "choice",
               "prompt": "'저도 집에서 많이 자요.'에 맞는 문장은?",
               "options": [
@@ -15126,94 +12834,6 @@
               ],
               "answer": 0,
               "explain": "'집에서'는 at home, '나도'는 문장 끝에 too예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'많이'를 sleep과 함께 쓰는 표현은?",
-              "options": [
-                "a lot",
-                "a many",
-                "lots a",
-                "much a"
-              ],
-              "answer": 0,
-              "explain": "sleep a lot = 많이 자요. a lot이 '많이'예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "문장 끝에 '나도'를 붙이려면?",
-              "options": [
-                "too",
-                "also",
-                "either",
-                "two"
-              ],
-              "answer": 0,
-              "explain": "'나도/또한'은 문장 끝에 too를 써요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'집에서'를 바르게 쓴 것은?",
-              "options": [
-                "at home",
-                "in home",
-                "on home",
-                "at the house"
-              ],
-              "answer": 0,
-              "explain": "'집에서'는 at home이에요. home 앞에 the를 붙이지 않아요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I sleep ___ lot at home, too.",
-              "ko": "저도 집에서 많이 자요.",
-              "options": [
-                "a",
-                "the",
-                "an",
-                "some"
-              ],
-              "answer": 0,
-              "explain": "a lot이 '많이'예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I sleep a lot ___ home, too.",
-              "ko": "저도 집에서 많이 자요.",
-              "options": [
-                "at",
-                "in",
-                "on",
-                "to"
-              ],
-              "answer": 0,
-              "explain": "at home = 집에서예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I sleep a lot at home, ___.",
-              "ko": "저도 집에서 많이 자요.",
-              "options": [
-                "too",
-                "two",
-                "to",
-                "also"
-              ],
-              "answer": 0,
-              "explain": "'나도'는 문장 끝에 too예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I ___ a lot at home, too.",
-              "ko": "저도 집에서 많이 자요.",
-              "options": [
-                "sleep",
-                "sleeps",
-                "sleeping",
-                "slept"
-              ],
-              "answer": 0,
-              "explain": "I 뒤에는 동사원형 sleep이에요."
             },
             {
               "type": "type",
@@ -15231,62 +12851,6 @@
               "pron": "sleep a lot은 '슬립 어 랏', at home은 '앳 홈', too는 '투'."
             },
             {
-              "type": "listen",
-              "en": "I sleep a lot at home, too.",
-              "ko": "저도 집에서 많이 자요.",
-              "options": [
-                "I sleep a lot at home, too.",
-                "I sleep a lot in home, too.",
-                "I sleep many at home, too.",
-                "I sleeps a lot at home, too."
-              ],
-              "answer": 0,
-              "explain": "sleep a lot('슬립 어 랏')과 at home, too를 잘 들어 보세요."
-            },
-            {
-              "type": "assemble",
-              "en": "I sleep a lot at home, too.",
-              "ko": "저도 집에서 많이 자요.",
-              "tip": "I · sleep · a · lot · at · home · too 순서예요. too는 맨 끝에 와요.",
-              "pron": "a lot은 '어 랏'으로 붙여요."
-            },
-            {
-              "type": "choice",
-              "prompt": "일본어로 '안녕하세요(저녁 인사)'는?",
-              "options": [
-                "Konbanwa. (こんばんは)",
-                "Konnichiwa. (こんにちは)",
-                "Ohayō gozaimasu. (おはようございます)",
-                "Arigatou. (ありがとう)"
-              ],
-              "answer": 0,
-              "explain": "こんばんは(곤방와)는 저녁 인사예요. こんにちは는 낮 인사, おはようございます는 아침 인사예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'Konbanwa.'의 뜻은?",
-              "options": [
-                "안녕하세요 (저녁 인사)",
-                "좋은 아침이에요",
-                "고마워요",
-                "잘 자요"
-              ],
-              "answer": 0,
-              "explain": "こんばんは는 저녁에 하는 '안녕하세요'예요. Good evening."
-            },
-            {
-              "type": "choice",
-              "prompt": "'Konbanwa.'의 발음으로 가장 가까운 것은?",
-              "options": [
-                "'곤방와'",
-                "'곤니치와'",
-                "'고방와'",
-                "'콘반와'"
-              ],
-              "answer": 0,
-              "explain": "こんばんは는 '곤방와'로 읽어요."
-            },
-            {
               "type": "choice",
               "prompt": "영어 'Good evening'과 같은 뜻의 일본어는?",
               "options": [
@@ -15297,31 +12861,6 @@
               ],
               "answer": 0,
               "explain": "Good evening = こんばんは, Konbanwa.예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'낮에 하는 안녕하세요'는 일본어로?",
-              "options": [
-                "Konnichiwa.",
-                "Konbanwa.",
-                "Ohayō gozaimasu.",
-                "Arigatou."
-              ],
-              "answer": 0,
-              "explain": "こんにちは(곤니치와)는 낮 인사, こんばんは(곤방와)는 저녁 인사예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "___ (저녁 인사 · 안녕하세요)",
-              "ko": "일본어로 저녁 인사",
-              "options": [
-                "Konbanwa",
-                "Konnichiwa",
-                "Arigatou",
-                "Sumimasen"
-              ],
-              "answer": 0,
-              "explain": "저녁 인사는 Konbanwa.(こんばんは)예요."
             },
             {
               "type": "type",
@@ -15341,139 +12880,6 @@
               "en": "Konbanwa.",
               "ko": "일본어로 '안녕하세요' (저녁 인사 · こんばんは)",
               "pron": "일본어 '곤방와'. こんばんは."
-            },
-            {
-              "type": "listen",
-              "en": "Konbanwa.",
-              "ko": "일본어로 '안녕하세요' (저녁 인사 · こんばんは)",
-              "options": [
-                "Konbanwa.",
-                "Konnichiwa.",
-                "Ohayō gozaimasu.",
-                "Arigatou."
-              ],
-              "answer": 0,
-              "explain": "こんばんは('곤방와')를 잘 들어 보세요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'고마워요'를 일본어로 하면?",
-              "options": [
-                "Arigatou.",
-                "Konbanwa.",
-                "Konnichiwa.",
-                "Sumimasen."
-              ],
-              "answer": 0,
-              "explain": "ありがとう(아리가또) = 고마워요예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "12월 26일 8시 통화에서 배운 틀로, 'superpower'가 무슨 뜻인지 물으면?",
-              "options": [
-                "What does \"superpower\" mean?",
-                "What do \"superpower\" mean?",
-                "What is \"superpower\" mean?",
-                "What does \"superpower\" means?"
-              ],
-              "answer": 0,
-              "explain": "mean은 일반동사라 does를 쓰고, does 뒤에는 동사원형 mean이에요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'나도 집에서 많이 자요'와 '걔는 항상 자요'를 바르게 짝지은 것은?",
-              "options": [
-                "I sleep a lot at home, too. / She always sleeps.",
-                "I sleep a lot at home, too. / She always sleep.",
-                "I sleeps a lot at home, too. / She always sleeps.",
-                "I sleep a lot at home, too. / She always sleepy."
-              ],
-              "answer": 0,
-              "explain": "I 뒤 sleep은 원형, She 뒤에는 -s를 붙여 sleeps예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'어릴 때'와 '아이가 있다'를 바르게 짝지은 것은?",
-              "options": [
-                "as a child / have a child",
-                "have a child / as a child",
-                "as a child / have child",
-                "when I was young / as a child"
-              ],
-              "answer": 0,
-              "explain": "as a child = 어릴 때, have a child = 아이가 있다예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "다음 중 과거형이 바르게 쓰인 문장은?",
-              "options": [
-                "When I was young, I played the keyboard.",
-                "When I was young, I play the keyboard.",
-                "When I am young, I played the keyboard.",
-                "When I was young, I playing the keyboard."
-              ],
-              "answer": 0,
-              "explain": "지난 일이라 was·played예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "악기와 함께 쓰는 문장으로 바른 것은?",
-              "options": [
-                "I played the keyboard.",
-                "I played a keyboard.",
-                "I played keyboard.",
-                "I played the keyboards."
-              ],
-              "answer": 0,
-              "explain": "악기 앞에는 the! play the keyboard, play the piano."
-            },
-            {
-              "type": "choice",
-              "prompt": "'~의 냄새'와 '~하고 싶다'를 바르게 짝지은 것은?",
-              "options": [
-                "the smell of ~ / want to ~",
-                "the smell for ~ / want to ~",
-                "the smell of ~ / want for ~",
-                "the smell to ~ / want to ~"
-              ],
-              "answer": 0,
-              "explain": "the smell of ~ = ~의 냄새, want to + 동사원형 = ~하고 싶다예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "일본어 인사 세 가지를 바르게 짝지은 것은?",
-              "options": [
-                "Ohayō gozaimasu = 좋은 아침 / Konnichiwa = 낮 인사 / Konbanwa = 저녁 인사",
-                "Ohayō gozaimasu = 저녁 인사 / Konnichiwa = 낮 인사 / Konbanwa = 좋은 아침",
-                "Ohayō gozaimasu = 좋은 아침 / Konnichiwa = 저녁 인사 / Konbanwa = 낮 인사",
-                "Ohayō gozaimasu = 고마워요 / Konnichiwa = 낮 인사 / Konbanwa = 저녁 인사"
-              ],
-              "answer": 0,
-              "explain": "おはようございます(아침) · こんにちは(낮) · こんばんは(저녁)예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "통화에서 \"Every single day and every— moment.\"라고 직접 말하셨어요. '매일매일, 그리고 모든 순간'에 맞는 말은?",
-              "options": [
-                "Every single day and every moment.",
-                "Every day and every moments.",
-                "Every single days and every moment.",
-                "Every single day and all moments."
-              ],
-              "answer": 0,
-              "explain": "every 뒤에는 단수 명사가 와요. Every single day and every moment."
-            },
-            {
-              "type": "choice",
-              "prompt": "'많이'를 바르게 쓴 문장은?",
-              "options": [
-                "I sleep a lot at home.",
-                "I sleep many at home.",
-                "I sleep a lots at home.",
-                "I sleep lot at home."
-              ],
-              "answer": 0,
-              "explain": "sleep a lot = 많이 자요예요."
             }
           ]
         },
@@ -15534,19 +12940,435 @@
               "pron": "스페인어로 '아과'/'아구아'. g를 'ㄱ' 소리로 내요. Aqua('아쿠아')와 달라요."
             }
           ],
-          "questions": [
+          "notes": [
             {
-              "type": "choice",
-              "prompt": "통화에서 질문을 따라 하지 않고 직접 \"Ask me a question.\"이라고 말하셨어요. 무슨 뜻일까요?",
-              "options": [
-                "질문 하나 해 주세요.",
-                "질문에 대답해 주세요.",
-                "질문이 뭐예요?",
-                "질문을 이해했어요."
-              ],
-              "answer": 0,
-              "explain": "Ask me a question. = (나에게) 질문 하나 해 주세요.예요. 통화에서 아주 자연스럽게 쓰신 멋진 문장이에요!"
+              "en": "통화에서 질문을 따라 하지 않고 직접 \"Ask me a question.\"이라고 말하셨어요. 무슨 뜻일까요?",
+              "ko": "",
+              "tip": "Ask me a question. = (나에게) 질문 하나 해 주세요.예요. 통화에서 아주 자연스럽게 쓰신 멋진 문장이에요!",
+              "koreanAnswer": "질문 하나 해 주세요."
             },
+            {
+              "en": "Ask me a question.",
+              "ko": "질문 하나 해 주세요.",
+              "tip": "question은 하나라 a question이에요. Ask me a question.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "me",
+              "ko": "",
+              "tip": "ask me처럼 ask 뒤에 사람을 바로 붙여요. Ask me a question.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'question'의 발음으로 가장 가까운 것은?",
+              "ko": "",
+              "tip": "question은 '퀘스천'이라고 발음해요. 중간의 t 소리는 거의 내지 않아요.",
+              "koreanAnswer": "'퀘스천'"
+            },
+            {
+              "en": "Answer my question.",
+              "ko": "",
+              "tip": "대답하다는 answer예요. Answer my question. = 내 질문에 대답해 주세요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I didn't hear you.",
+              "ko": "못 들었어요.",
+              "tip": "못 들은 건 지난 일이라 didn't를 쓰고, didn't 뒤에는 동사원형 hear예요. I didn't hear you.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'didn't' 뒤에 오는 동사의 모양은?",
+              "ko": "",
+              "tip": "didn't가 이미 과거를 나타내서 뒤에는 동사원형 hear를 써요.",
+              "koreanAnswer": "동사원형 (hear)"
+            },
+            {
+              "en": "'hear'의 뜻은?",
+              "ko": "",
+              "tip": "hear는 '히어'라고 읽고 '듣다'라는 뜻이에요.",
+              "koreanAnswer": "듣다"
+            },
+            {
+              "en": "hear",
+              "ko": "",
+              "tip": "hear = 히어 (듣다). heal = 힐 (낫다, 치유하다)와 발음이 달라요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "heal",
+              "ko": "",
+              "tip": "heal은 '힐'이라고 읽고 '치유하다'예요. hear('히어')와 꼭 구분해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I can't hear you.",
+              "ko": "",
+              "tip": "지금 들리지 않을 때는 I can't hear you.예요. 방금 못 들었을 때는 I didn't hear you.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Can you repeat, please?",
+              "ko": "",
+              "tip": "Can you repeat, please? = 다시 한번 말해 줄래요?예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I didn't do anything yesterday.",
+              "ko": "어제 아무것도 안 했어요.",
+              "tip": "지난 일이라 didn't, 뒤에는 동사원형 do, '아무것도'는 anything이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "anything",
+              "ko": "",
+              "tip": "not과 함께 쓰면 anything이 '아무것도'가 돼요. didn't do anything = 아무것도 안 했어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'didn't' 뒤의 do는 무슨 모양일까요?",
+              "ko": "",
+              "tip": "didn't가 과거라서 뒤에는 동사원형 do예요. did did가 아니에요.",
+              "koreanAnswer": "동사원형 do"
+            },
+            {
+              "en": "yesterday",
+              "ko": "",
+              "tip": "yesterday = 어제예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I didn't do anything.",
+              "ko": "",
+              "tip": "I didn't do anything.이 맞아요. 회화에서는 I did nothing.도 같은 뜻이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "What did you do yesterday?",
+              "ko": "",
+              "tip": "지난 일을 물으니 did, did 뒤에는 동사원형 do예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'I did nothing.'의 뜻은?",
+              "ko": "",
+              "tip": "I did nothing yesterday. = I didn't do anything yesterday. 둘 다 '아무것도 안 했어요'예요.",
+              "koreanAnswer": "아무것도 안 했어요."
+            },
+            {
+              "en": "a",
+              "ko": "",
+              "tip": "처음 이야기하는 대상은 a를 써요. I found a flower.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I found a flower and another dog.",
+              "ko": "꽃 하나랑 다른 강아지를 봤어요.",
+              "tip": "지난 일이라 found, 처음 말하는 꽃은 a flower, '또 다른 하나'는 another dog예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'another'의 뜻은?",
+              "ko": "",
+              "tip": "another = 하나 더 다른, '또 다른 하나'예요.",
+              "koreanAnswer": "또 다른 하나"
+            },
+            {
+              "en": "found",
+              "ko": "",
+              "tip": "find(찾다, 발견하다)의 과거형은 found('파운드')예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'found'의 발음으로 가장 가까운 것은?",
+              "ko": "",
+              "tip": "found는 '파운드'예요. pound와 같은 발음이에요.",
+              "koreanAnswer": "'파운드'"
+            },
+            {
+              "en": "cloud",
+              "ko": "",
+              "tip": "cloud = 구름이에요. 통화에서 cloud, leaf도 말씀하셨어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "leaf",
+              "ko": "",
+              "tip": "leaf = 나뭇잎이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "a dog",
+              "ko": "",
+              "tip": "처음 말하는 강아지는 a dog예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "When I was young, I played the keyboard.",
+              "ko": "어렸을 때 키보드를 쳤어요.",
+              "tip": "When · I · was · young · I · played · the · keyboard 순서예요. 악기 앞에 the를 꼭 넣어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "the",
+              "ko": "",
+              "tip": "악기 앞에는 the를 붙여요. play the keyboard, play the piano, play the guitar.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I played the piano.",
+              "ko": "",
+              "tip": "악기 piano 앞에도 the를 붙여요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "when I was young",
+              "ko": "",
+              "tip": "어렸을 때는 When I was young이에요. 지난 일이라 was를 써요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I played the guitar.",
+              "ko": "",
+              "tip": "악기 앞에는 the, 지난 일이라 played예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "She always plays at home.",
+              "ko": "걔는 항상 집에서 놀아요.",
+              "tip": "She는 3인칭 단수라 동사에 -s를 붙여 plays예요. She always plays at home.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "-s",
+              "ko": "",
+              "tip": "he, she, it 뒤 현재 동사에는 -s를 붙여요. plays, sleeps.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "plays",
+              "ko": "",
+              "tip": "play + s = plays예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "at home",
+              "ko": "",
+              "tip": "집에서 = at home이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'always'의 뜻은?",
+              "ko": "",
+              "tip": "always = 항상이에요.",
+              "koreanAnswer": "항상"
+            },
+            {
+              "en": "play",
+              "ko": "",
+              "tip": "play = 놀다예요. plays는 '플레이즈'라고 읽어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'plays'의 발음으로 가장 가까운 것은?",
+              "ko": "",
+              "tip": "plays는 '플레이즈'예요. s가 '스'가 아니라 '즈' 소리예요.",
+              "koreanAnswer": "'플레이즈'"
+            },
+            {
+              "en": "I tried what you said.",
+              "ko": "네가 말한 대로 해 봤어.",
+              "tip": "지난 일이라 try의 과거형 tried, '네가 말한 것'은 what you said예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "tried",
+              "ko": "",
+              "tip": "try는 y로 끝나서 y를 i로 고치고 ed를 붙여 tried예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'tried'의 발음으로 가장 가까운 것은?",
+              "ko": "",
+              "tip": "tried는 '트라이드'예요.",
+              "koreanAnswer": "'트라이드'"
+            },
+            {
+              "en": "what you said",
+              "ko": "",
+              "tip": "'~한 것'은 what + 주어 + 동사예요. what you said = 네가 말한 것.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'what did you say'의 뜻은?",
+              "ko": "",
+              "tip": "what did you say는 '뭐라고 했어요?'라는 질문이에요. '네가 말한 것'은 what you said예요.",
+              "koreanAnswer": "무슨 말을 했어요?"
+            },
+            {
+              "en": "I'm gonna try what you said.",
+              "ko": "",
+              "tip": "gonna 뒤에는 동사원형 try예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "What did you watch so far?",
+              "ko": "지금까지 뭐 봤어요?",
+              "tip": "did you는 '디쥬', watched는 '왓치트', so far는 '소 파'.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'watched'의 발음으로 알맞은 것은?",
+              "ko": "",
+              "tip": "watched는 watch 끝에 t 소리를 살짝 붙여 '왓치트'처럼 발음해요.",
+              "koreanAnswer": "watch 끝에 t 소리를 살짝 붙여 '왓치트'"
+            },
+            {
+              "en": "'so far'의 뜻은?",
+              "ko": "",
+              "tip": "so far = 지금까지예요.",
+              "koreanAnswer": "지금까지"
+            },
+            {
+              "en": "watched",
+              "ko": "",
+              "tip": "watch + ed = watched예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'did' 뒤에 오는 동사는?",
+              "ko": "",
+              "tip": "did가 이미 과거라 뒤에는 동사원형 watch예요.",
+              "koreanAnswer": "동사원형 watch"
+            },
+            {
+              "en": "I watched.",
+              "ko": "",
+              "tip": "지난 일이라 I watched.예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I watched a movie.",
+              "ko": "",
+              "tip": "지난 일이라 watched, 한 편이라 a movie예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I'm gonna do nothing tonight.",
+              "ko": "오늘 밤엔 아무것도 안 할 거예요.",
+              "tip": "I'm gonna do nothing tonight. = I'm not gonna do anything tonight.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I'm not gonna do anything.",
+              "ko": "",
+              "tip": "do nothing = not do anything, 둘 다 자연스러워요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "going to",
+              "ko": "",
+              "tip": "gonna = going to예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "tonight",
+              "ko": "",
+              "tip": "오늘 밤 = tonight이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "What are you gonna do tonight?",
+              "ko": "",
+              "tip": "What are you gonna do tonight? = 오늘 밤 뭐 할 거예요?",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I'm not gonna do anything tonight.",
+              "ko": "",
+              "tip": "not은 gonna 앞에 와요. I'm not gonna do anything tonight.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Agua.",
+              "ko": "물 (스페인어 · Water)",
+              "tip": "스페인어로 '아과'. g를 'ㄱ' 소리로 내요. Aqua('아쿠아')와 달라요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'Agua.'의 뜻은?",
+              "ko": "",
+              "tip": "Agua.는 '물'이에요. 영어 Water예요.",
+              "koreanAnswer": "물 (Water)"
+            },
+            {
+              "en": "'Agua.'의 발음으로 가장 가까운 것은?",
+              "ko": "",
+              "tip": "Agua.는 '아과' 또는 '아구아'라고 발음해요.",
+              "koreanAnswer": "'아과'"
+            },
+            {
+              "en": "Aqua",
+              "ko": "",
+              "tip": "Aqua는 '아쿠아', 스페인어 Agua는 '아과'예요. g 발음을 살려요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "g",
+              "ko": "",
+              "tip": "Aqua의 q 대신 Agua에는 g가 들어가요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Agua (스페인어로 '물')",
+              "ko": "물 (스페인어 · Water)",
+              "tip": "Agua.예요. '아과'/'아구아'라고 읽어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Gracias.",
+              "ko": "",
+              "tip": "Gracias('그라시아스') = 고마워요예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "De nada.",
+              "ko": "",
+              "tip": "De nada('데 나다') = 천만에요예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I didn't do anything yesterday. / I found a flower and another dog.",
+              "ko": "",
+              "tip": "I didn't do anything yesterday. / I found a flower and another dog.예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I tried what you said. / What did you watch so far?",
+              "ko": "",
+              "tip": "I tried what you said. / What did you watch so far?예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "She always plays at home. / I played the keyboard.",
+              "ko": "",
+              "tip": "She always plays at home. / I played the keyboard.예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "'듣다'와 '치유하다'를 바르게 짝지은 것은?",
+              "ko": "",
+              "tip": "hear('히어') = 듣다, heal('힐') = 치유하다예요.",
+              "koreanAnswer": "hear = 듣다 / heal = 치유하다"
+            },
+            {
+              "en": "스페인어 '물'을 바르게 짝지은 것은?",
+              "ko": "",
+              "tip": "Agua. = 물, '아과'/'아구아'예요. Aqua('아쿠아')와 달라요.",
+              "koreanAnswer": "Agua = 물 / '아과'"
+            }
+          ],
+          "questions": [
             {
               "type": "choice",
               "prompt": "'질문 하나 해 주세요.'에 맞는 문장은?",
@@ -15558,81 +13380,6 @@
               ],
               "answer": 0,
               "explain": "question은 하나라 a question이에요. Ask me a question."
-            },
-            {
-              "type": "choice",
-              "prompt": "ask 다음에 '나에게'를 붙이려면?",
-              "options": [
-                "me",
-                "to me",
-                "my",
-                "I"
-              ],
-              "answer": 0,
-              "explain": "ask me처럼 ask 뒤에 사람을 바로 붙여요. Ask me a question."
-            },
-            {
-              "type": "choice",
-              "prompt": "'question'의 발음으로 가장 가까운 것은?",
-              "options": [
-                "'퀘스천'",
-                "'퀘스티온'",
-                "'쿠에스티언'",
-                "'퀘스치온'"
-              ],
-              "answer": 0,
-              "explain": "question은 '퀘스천'이라고 발음해요. 중간의 t 소리는 거의 내지 않아요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'질문에 대답해 주세요.'에 맞는 문장은?",
-              "options": [
-                "Answer my question.",
-                "Ask me a question.",
-                "Ask my question.",
-                "Answer me a question."
-              ],
-              "answer": 0,
-              "explain": "대답하다는 answer예요. Answer my question. = 내 질문에 대답해 주세요."
-            },
-            {
-              "type": "blank",
-              "sentence": "Ask ___ a question.",
-              "ko": "질문 하나 해 주세요.",
-              "options": [
-                "me",
-                "my",
-                "I",
-                "to me"
-              ],
-              "answer": 0,
-              "explain": "ask 뒤에 사람이 오면 ask me예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "Ask me a ___.",
-              "ko": "질문 하나 해 주세요.",
-              "options": [
-                "question",
-                "questions",
-                "questioning",
-                "asked"
-              ],
-              "answer": 0,
-              "explain": "하나니까 a question이에요."
-            },
-            {
-              "type": "blank",
-              "sentence": "___ me a question.",
-              "ko": "질문 하나 해 주세요.",
-              "options": [
-                "Ask",
-                "Answer",
-                "Say",
-                "Tell"
-              ],
-              "answer": 0,
-              "explain": "질문을 해 달라고 할 때는 Ask me a question.이에요."
             },
             {
               "type": "type",
@@ -15650,26 +13397,6 @@
               "pron": "Ask me는 '애스크 미', a question은 '어 퀘스천'. 이어서 말해요."
             },
             {
-              "type": "listen",
-              "en": "Ask me a question.",
-              "ko": "질문 하나 해 주세요.",
-              "options": [
-                "Ask me a question.",
-                "Ask me questions.",
-                "Ask to me a question.",
-                "Ask me question."
-              ],
-              "answer": 0,
-              "explain": "'애스크 미 어 퀘스천'을 잘 들어 보세요."
-            },
-            {
-              "type": "assemble",
-              "en": "Ask me a question.",
-              "ko": "질문 하나 해 주세요.",
-              "tip": "Ask · me · a · question 순서예요.",
-              "pron": "Ask me는 '애스크 미'."
-            },
-            {
               "type": "choice",
               "prompt": "통화에서 \"Can you repeat, please?\"라고 하셨는데, '못 들었어요.'를 영어로 하면?",
               "options": [
@@ -15680,105 +13407,6 @@
               ],
               "answer": 0,
               "explain": "못 들은 건 지난 일이라 didn't를 쓰고, didn't 뒤에는 동사원형 hear예요. I didn't hear you."
-            },
-            {
-              "type": "choice",
-              "prompt": "'didn't' 뒤에 오는 동사의 모양은?",
-              "options": [
-                "동사원형 (hear)",
-                "과거형 (heard)",
-                "-ing형 (hearing)",
-                "-s형 (hears)"
-              ],
-              "answer": 0,
-              "explain": "didn't가 이미 과거를 나타내서 뒤에는 동사원형 hear를 써요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'hear'의 뜻은?",
-              "options": [
-                "듣다",
-                "치유하다",
-                "여기 있다",
-                "말하다"
-              ],
-              "answer": 0,
-              "explain": "hear는 '히어'라고 읽고 '듣다'라는 뜻이에요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'듣다'라는 뜻으로 '히어'라고 발음하는 단어는?",
-              "options": [
-                "hear",
-                "heal",
-                "hair",
-                "hill"
-              ],
-              "answer": 0,
-              "explain": "hear = 히어 (듣다). heal = 힐 (낫다, 치유하다)와 발음이 달라요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'치유하다, 낫게 하다'를 영어로 하면?",
-              "options": [
-                "heal",
-                "hear",
-                "heel",
-                "health"
-              ],
-              "answer": 0,
-              "explain": "heal은 '힐'이라고 읽고 '치유하다'예요. hear('히어')와 꼭 구분해요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'지금 잘 안 들려요.'라고 할 때 알맞은 문장은?",
-              "options": [
-                "I can't hear you.",
-                "I didn't hear you.",
-                "I don't listen you.",
-                "I didn't heard you."
-              ],
-              "answer": 0,
-              "explain": "지금 들리지 않을 때는 I can't hear you.예요. 방금 못 들었을 때는 I didn't hear you."
-            },
-            {
-              "type": "blank",
-              "sentence": "I didn't ___ you.",
-              "ko": "못 들었어요.",
-              "options": [
-                "hear",
-                "heard",
-                "hearing",
-                "hears"
-              ],
-              "answer": 0,
-              "explain": "didn't 뒤에는 동사원형 hear예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I ___ hear you.",
-              "ko": "못 들었어요.",
-              "options": [
-                "didn't",
-                "don't",
-                "wasn't",
-                "hasn't"
-              ],
-              "answer": 0,
-              "explain": "방금 못 들었을 때는 didn't hear예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I didn't hear ___.",
-              "ko": "못 들었어요.",
-              "options": [
-                "you",
-                "your",
-                "yours",
-                "yourself"
-              ],
-              "answer": 0,
-              "explain": "듣는 대상이 '너'라서 you예요."
             },
             {
               "type": "type",
@@ -15796,38 +13424,6 @@
               "pron": "didn't hear는 '디든트 히어'로 붙여요."
             },
             {
-              "type": "listen",
-              "en": "I didn't hear you.",
-              "ko": "못 들었어요.",
-              "options": [
-                "I didn't hear you.",
-                "I don't hear you.",
-                "I didn't heard you.",
-                "I didn't here you."
-              ],
-              "answer": 0,
-              "explain": "didn't hear를 잘 들어 보세요."
-            },
-            {
-              "type": "assemble",
-              "en": "I didn't hear you.",
-              "ko": "못 들었어요.",
-              "tip": "I · didn't · hear · you 순서예요.",
-              "pron": "didn't hear는 '디든트 히어'."
-            },
-            {
-              "type": "choice",
-              "prompt": "'다시 말해 줄래요?'를 바르게 쓴 것은?",
-              "options": [
-                "Can you repeat, please?",
-                "Can you repeat again more?",
-                "Can you saying repeat?",
-                "Repeat you please?"
-              ],
-              "answer": 0,
-              "explain": "Can you repeat, please? = 다시 한번 말해 줄래요?예요."
-            },
-            {
               "type": "choice",
               "prompt": "통화에서 '어제 아무것도 안 했어요.'를 한 번에 완벽하게 말하셨어요. 맞는 문장은?",
               "options": [
@@ -15838,105 +13434,6 @@
               ],
               "answer": 0,
               "explain": "지난 일이라 didn't, 뒤에는 동사원형 do, '아무것도'는 anything이에요."
-            },
-            {
-              "type": "choice",
-              "prompt": "부정문에서 '아무것도'를 뜻하는 말은?",
-              "options": [
-                "anything",
-                "something",
-                "everything",
-                "anything's"
-              ],
-              "answer": 0,
-              "explain": "not과 함께 쓰면 anything이 '아무것도'가 돼요. didn't do anything = 아무것도 안 했어요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'didn't' 뒤의 do는 무슨 모양일까요?",
-              "options": [
-                "동사원형 do",
-                "과거형 did",
-                "doing",
-                "does"
-              ],
-              "answer": 0,
-              "explain": "didn't가 과거라서 뒤에는 동사원형 do예요. did did가 아니에요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'어제'를 영어로 하면?",
-              "options": [
-                "yesterday",
-                "tomorrow",
-                "today",
-                "ago"
-              ],
-              "answer": 0,
-              "explain": "yesterday = 어제예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'아무것도 안 했어요.'를 바르게 쓴 것은?",
-              "options": [
-                "I didn't do anything.",
-                "I didn't do nothing.",
-                "I don't did anything.",
-                "I did nothing didn't."
-              ],
-              "answer": 0,
-              "explain": "I didn't do anything.이 맞아요. 회화에서는 I did nothing.도 같은 뜻이에요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'어제 뭐 했어요?'라는 질문으로 맞는 것은?",
-              "options": [
-                "What did you do yesterday?",
-                "What do you do yesterday?",
-                "What did you did yesterday?",
-                "What you did yesterday?"
-              ],
-              "answer": 0,
-              "explain": "지난 일을 물으니 did, did 뒤에는 동사원형 do예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I didn't ___ anything yesterday.",
-              "ko": "어제 아무것도 안 했어요.",
-              "options": [
-                "do",
-                "did",
-                "does",
-                "doing"
-              ],
-              "answer": 0,
-              "explain": "didn't 뒤에는 동사원형 do예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I didn't do ___ yesterday.",
-              "ko": "어제 아무것도 안 했어요.",
-              "options": [
-                "anything",
-                "something",
-                "everything",
-                "anything's"
-              ],
-              "answer": 0,
-              "explain": "부정문에서 '아무것도'는 anything이에요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I didn't do anything ___.",
-              "ko": "어제 아무것도 안 했어요.",
-              "options": [
-                "yesterday",
-                "tomorrow",
-                "now",
-                "ago"
-              ],
-              "answer": 0,
-              "explain": "'어제'는 문장 끝에 yesterday예요."
             },
             {
               "type": "type",
@@ -15954,50 +13451,6 @@
               "pron": "didn't do는 '디든트 두', anything은 '애니씽'."
             },
             {
-              "type": "listen",
-              "en": "I didn't do anything yesterday.",
-              "ko": "어제 아무것도 안 했어요.",
-              "options": [
-                "I didn't do anything yesterday.",
-                "I didn't do nothing yesterday.",
-                "I don't do anything yesterday.",
-                "I didn't did anything yesterday."
-              ],
-              "answer": 0,
-              "explain": "didn't do anything을 잘 들어 보세요."
-            },
-            {
-              "type": "assemble",
-              "en": "I didn't do anything yesterday.",
-              "ko": "어제 아무것도 안 했어요.",
-              "tip": "I · didn't · do · anything · yesterday 순서예요.",
-              "pron": "didn't do는 '디든트 두'."
-            },
-            {
-              "type": "choice",
-              "prompt": "'I did nothing.'의 뜻은?",
-              "options": [
-                "아무것도 안 했어요.",
-                "뭐든지 다 했어요.",
-                "아무거나 해요.",
-                "아무것도 안 해요."
-              ],
-              "answer": 0,
-              "explain": "I did nothing yesterday. = I didn't do anything yesterday. 둘 다 '아무것도 안 했어요'예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "통화에서 산책하며 본 것을 말할 때 \"I found the flower.\"라고 하셨어요. 처음 꺼내는 것에는 the 대신 무엇을 쓸까요?",
-              "options": [
-                "a",
-                "the",
-                "an",
-                "(없음)"
-              ],
-              "answer": 0,
-              "explain": "처음 이야기하는 대상은 a를 써요. I found a flower."
-            },
-            {
               "type": "choice",
               "prompt": "'꽃 하나랑 다른 강아지를 봤어요.'에 맞는 문장은?",
               "options": [
@@ -16008,105 +13461,6 @@
               ],
               "answer": 0,
               "explain": "지난 일이라 found, 처음 말하는 꽃은 a flower, '또 다른 하나'는 another dog예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'another'의 뜻은?",
-              "options": [
-                "또 다른 하나",
-                "둘 다",
-                "많은",
-                "같은 하나"
-              ],
-              "answer": 0,
-              "explain": "another = 하나 더 다른, '또 다른 하나'예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'find'의 과거형은?",
-              "options": [
-                "found",
-                "finded",
-                "founded",
-                "finding"
-              ],
-              "answer": 0,
-              "explain": "find(찾다, 발견하다)의 과거형은 found('파운드')예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'found'의 발음으로 가장 가까운 것은?",
-              "options": [
-                "'파운드'",
-                "'펀드'",
-                "'폰드'",
-                "'파운디드'"
-              ],
-              "answer": 0,
-              "explain": "found는 '파운드'예요. pound와 같은 발음이에요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'구름'을 영어로 하면?",
-              "options": [
-                "cloud",
-                "flower",
-                "leaf",
-                "dog"
-              ],
-              "answer": 0,
-              "explain": "cloud = 구름이에요. 통화에서 cloud, leaf도 말씀하셨어요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'나뭇잎'을 영어로 하면?",
-              "options": [
-                "leaf",
-                "cloud",
-                "flower",
-                "grass"
-              ],
-              "answer": 0,
-              "explain": "leaf = 나뭇잎이에요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I found ___ flower and another dog.",
-              "ko": "꽃 하나랑 다른 강아지를 봤어요.",
-              "options": [
-                "a",
-                "the",
-                "an",
-                "some"
-              ],
-              "answer": 0,
-              "explain": "처음 말하는 꽃이라 a flower예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I found a flower and ___ dog.",
-              "ko": "꽃 하나랑 다른 강아지를 봤어요.",
-              "options": [
-                "another",
-                "other",
-                "the other",
-                "others"
-              ],
-              "answer": 0,
-              "explain": "'또 다른 하나의 강아지'는 another dog예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I ___ a flower and another dog.",
-              "ko": "꽃 하나랑 다른 강아지를 봤어요.",
-              "options": [
-                "found",
-                "find",
-                "finded",
-                "finding"
-              ],
-              "answer": 0,
-              "explain": "지난 일이라 find의 과거형 found를 써요."
             },
             {
               "type": "type",
@@ -16124,38 +13478,6 @@
               "pron": "found a flower는 '파운드 어 플라워', another dog는 '어나더 도그'."
             },
             {
-              "type": "listen",
-              "en": "I found a flower and another dog.",
-              "ko": "꽃 하나랑 다른 강아지를 봤어요.",
-              "options": [
-                "I found a flower and another dog.",
-                "I found the flower and another dog.",
-                "I found a flower and other dog.",
-                "I found a flower and another dogs."
-              ],
-              "answer": 0,
-              "explain": "found a flower와 another dog를 잘 들어 보세요."
-            },
-            {
-              "type": "assemble",
-              "en": "I found a flower and another dog.",
-              "ko": "꽃 하나랑 다른 강아지를 봤어요.",
-              "tip": "I · found · a · flower · and · another · dog 순서예요.",
-              "pron": "found a flower는 '파운드 어 플라워'."
-            },
-            {
-              "type": "choice",
-              "prompt": "'강아지 한 마리를 봤어요.'에서 처음 말하는 강아지에 맞는 표현은?",
-              "options": [
-                "a dog",
-                "the dog",
-                "an dog",
-                "dogs"
-              ],
-              "answer": 0,
-              "explain": "처음 말하는 강아지는 a dog예요."
-            },
-            {
               "type": "choice",
               "prompt": "통화에서 \"When I was young, I played a keyboard.\"라고 하셨어요. 바르게 고치면?",
               "options": [
@@ -16166,93 +13488,6 @@
               ],
               "answer": 0,
               "explain": "악기 이름 앞에는 a가 아니라 the를 붙여요. played the keyboard."
-            },
-            {
-              "type": "choice",
-              "prompt": "악기 이름 앞에 꼭 붙이는 말은?",
-              "options": [
-                "the",
-                "a",
-                "an",
-                "(없이 쓴다)"
-              ],
-              "answer": 0,
-              "explain": "악기 앞에는 the를 붙여요. play the keyboard, play the piano, play the guitar."
-            },
-            {
-              "type": "choice",
-              "prompt": "'피아노를 쳤어요.'를 바르게 쓴 것은?",
-              "options": [
-                "I played the piano.",
-                "I played a piano.",
-                "I played piano.",
-                "I played the pianos."
-              ],
-              "answer": 0,
-              "explain": "악기 piano 앞에도 the를 붙여요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'어렸을 때'를 뜻하는 표현은?",
-              "options": [
-                "when I was young",
-                "when I am young",
-                "when I young",
-                "what I was young"
-              ],
-              "answer": 0,
-              "explain": "어렸을 때는 When I was young이에요. 지난 일이라 was를 써요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'기타를 쳤어요.'를 바르게 쓴 것은?",
-              "options": [
-                "I played the guitar.",
-                "I played a guitar.",
-                "I played guitar a.",
-                "I play the guitar yesterday."
-              ],
-              "answer": 0,
-              "explain": "악기 앞에는 the, 지난 일이라 played예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "When I was young, I played ___ keyboard.",
-              "ko": "어렸을 때 키보드를 쳤어요.",
-              "options": [
-                "the",
-                "a",
-                "an",
-                "some"
-              ],
-              "answer": 0,
-              "explain": "악기 앞에는 the를 붙여요."
-            },
-            {
-              "type": "blank",
-              "sentence": "When I ___ young, I played the keyboard.",
-              "ko": "어렸을 때 키보드를 쳤어요.",
-              "options": [
-                "was",
-                "were",
-                "am",
-                "is"
-              ],
-              "answer": 0,
-              "explain": "I 뒤에는 was를 써요."
-            },
-            {
-              "type": "blank",
-              "sentence": "When I was young, I ___ the keyboard.",
-              "ko": "어렸을 때 키보드를 쳤어요.",
-              "options": [
-                "played",
-                "play",
-                "plays",
-                "playing"
-              ],
-              "answer": 0,
-              "explain": "지난 일이라 play의 과거형 played예요."
             },
             {
               "type": "type",
@@ -16270,26 +13505,6 @@
               "pron": "When I was young은 '웬 아이 워즈 영', played the keyboard는 '플레이드 더 키보드'."
             },
             {
-              "type": "listen",
-              "en": "When I was young, I played the keyboard.",
-              "ko": "어렸을 때 키보드를 쳤어요.",
-              "options": [
-                "When I was young, I played the keyboard.",
-                "When I was young, I played a keyboard.",
-                "When I was young, I play the keyboard.",
-                "When I were young, I played the keyboard."
-              ],
-              "answer": 0,
-              "explain": "played the keyboard('플레이드 더 키보드')를 잘 들어 보세요."
-            },
-            {
-              "type": "assemble",
-              "en": "When I was young, I played the keyboard.",
-              "ko": "어렸을 때 키보드를 쳤어요.",
-              "tip": "When · I · was · young · I · played · the · keyboard 순서예요. 악기 앞에 the를 꼭 넣어요.",
-              "pron": "played the keyboard는 '플레이드 더 키보드'."
-            },
-            {
               "type": "choice",
               "prompt": "통화에서 \"She always plays. At home.\"이라고 스스로 고쳐 말하셨어요. 바르게 쓴 것은?",
               "options": [
@@ -16300,105 +13515,6 @@
               ],
               "answer": 0,
               "explain": "She는 3인칭 단수라 동사에 -s를 붙여 plays예요. She always plays at home."
-            },
-            {
-              "type": "choice",
-              "prompt": "She처럼 3인칭 단수 현재 동사에 붙는 것은?",
-              "options": [
-                "-s",
-                "-ed",
-                "-ing",
-                "(아무것도 안 붙인다)"
-              ],
-              "answer": 0,
-              "explain": "he, she, it 뒤 현재 동사에는 -s를 붙여요. plays, sleeps."
-            },
-            {
-              "type": "choice",
-              "prompt": "'play'의 3인칭 단수형은?",
-              "options": [
-                "plays",
-                "plaies",
-                "playes",
-                "play"
-              ],
-              "answer": 0,
-              "explain": "play + s = plays예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'집에서'를 바르게 쓴 것은?",
-              "options": [
-                "at home",
-                "in home",
-                "on home",
-                "at the home"
-              ],
-              "answer": 0,
-              "explain": "집에서 = at home이에요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'always'의 뜻은?",
-              "options": [
-                "항상",
-                "가끔",
-                "절대",
-                "아직"
-              ],
-              "answer": 0,
-              "explain": "always = 항상이에요."
-            },
-            {
-              "type": "choice",
-              "prompt": "통화에서 'She always sleeps.' 대신 말을 바꿔 \"She always plays at home.\"이라고 하셨어요. '놀다'는?",
-              "options": [
-                "play",
-                "sleep",
-                "eat",
-                "study"
-              ],
-              "answer": 0,
-              "explain": "play = 놀다예요. plays는 '플레이즈'라고 읽어요."
-            },
-            {
-              "type": "blank",
-              "sentence": "She always ___ at home.",
-              "ko": "걔는 항상 집에서 놀아요.",
-              "options": [
-                "plays",
-                "play",
-                "playing",
-                "played"
-              ],
-              "answer": 0,
-              "explain": "She 뒤에는 3인칭 단수형 plays예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "She always plays ___ home.",
-              "ko": "걔는 항상 집에서 놀아요.",
-              "options": [
-                "at",
-                "in",
-                "on",
-                "to"
-              ],
-              "answer": 0,
-              "explain": "'집에서'는 at home이에요."
-            },
-            {
-              "type": "blank",
-              "sentence": "She ___ plays at home.",
-              "ko": "걔는 항상 집에서 놀아요.",
-              "options": [
-                "always",
-                "very",
-                "much",
-                "every"
-              ],
-              "answer": 0,
-              "explain": "'항상'은 always예요."
             },
             {
               "type": "type",
@@ -16416,38 +13532,6 @@
               "pron": "always는 '올웨이즈', plays는 '플레이즈'예요."
             },
             {
-              "type": "listen",
-              "en": "She always plays at home.",
-              "ko": "걔는 항상 집에서 놀아요.",
-              "options": [
-                "She always plays at home.",
-                "She always play at home.",
-                "She always playing at home.",
-                "She plays always at home."
-              ],
-              "answer": 0,
-              "explain": "always plays at home을 잘 들어 보세요."
-            },
-            {
-              "type": "assemble",
-              "en": "She always plays at home.",
-              "ko": "걔는 항상 집에서 놀아요.",
-              "tip": "She · always · plays · at · home 순서예요.",
-              "pron": "plays at home은 '플레이즈 앳 홈'."
-            },
-            {
-              "type": "choice",
-              "prompt": "'plays'의 발음으로 가장 가까운 것은?",
-              "options": [
-                "'플레이즈'",
-                "'플레이스'",
-                "'플레이'",
-                "'플레이즈드'"
-              ],
-              "answer": 0,
-              "explain": "plays는 '플레이즈'예요. s가 '스'가 아니라 '즈' 소리예요."
-            },
-            {
               "type": "choice",
               "prompt": "통화에서 \"I try to reset.\"이라고 들렸는데, '네가 말한 대로 해 봤어.'에 맞는 문장은?",
               "options": [
@@ -16458,93 +13542,6 @@
               ],
               "answer": 0,
               "explain": "지난 일이라 try의 과거형 tried, '네가 말한 것'은 what you said예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'try'의 과거형은?",
-              "options": [
-                "tried",
-                "tryed",
-                "tryd",
-                "trying"
-              ],
-              "answer": 0,
-              "explain": "try는 y로 끝나서 y를 i로 고치고 ed를 붙여 tried예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'tried'의 발음으로 가장 가까운 것은?",
-              "options": [
-                "'트라이드'",
-                "'트라이디드'",
-                "'트리드'",
-                "'트라이즈'"
-              ],
-              "answer": 0,
-              "explain": "tried는 '트라이드'예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'네가 말한 것'을 영어로 하면?",
-              "options": [
-                "what you said",
-                "what did you say",
-                "what you say",
-                "that you said it"
-              ],
-              "answer": 0,
-              "explain": "'~한 것'은 what + 주어 + 동사예요. what you said = 네가 말한 것."
-            },
-            {
-              "type": "choice",
-              "prompt": "'what did you say'의 뜻은?",
-              "options": [
-                "무슨 말을 했어요?",
-                "네가 말한 것",
-                "네가 말할 것",
-                "네가 말하는 중"
-              ],
-              "answer": 0,
-              "explain": "what did you say는 '뭐라고 했어요?'라는 질문이에요. '네가 말한 것'은 what you said예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I ___ what you said.",
-              "ko": "네가 말한 대로 해 봤어.",
-              "options": [
-                "tried",
-                "try",
-                "tryed",
-                "trying"
-              ],
-              "answer": 0,
-              "explain": "지난 일이라 tried예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I tried ___ you said.",
-              "ko": "네가 말한 대로 해 봤어.",
-              "options": [
-                "what",
-                "that",
-                "which",
-                "it"
-              ],
-              "answer": 0,
-              "explain": "'네가 말한 것'은 what you said예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I tried what you ___.",
-              "ko": "네가 말한 대로 해 봤어.",
-              "options": [
-                "said",
-                "say",
-                "says",
-                "saying"
-              ],
-              "answer": 0,
-              "explain": "네가 말한(지난) 것이라 said예요."
             },
             {
               "type": "type",
@@ -16562,38 +13559,6 @@
               "pron": "tried는 '트라이드', what you said는 '왓 유 세드'."
             },
             {
-              "type": "listen",
-              "en": "I tried what you said.",
-              "ko": "네가 말한 대로 해 봤어.",
-              "options": [
-                "I tried what you said.",
-                "I try what you said.",
-                "I tried what did you say.",
-                "I tried what you say."
-              ],
-              "answer": 0,
-              "explain": "tried와 what you said를 잘 들어 보세요."
-            },
-            {
-              "type": "assemble",
-              "en": "I tried what you said.",
-              "ko": "네가 말한 대로 해 봤어.",
-              "tip": "I · tried · what · you · said 순서예요.",
-              "pron": "what you said는 '왓 유 세드'."
-            },
-            {
-              "type": "choice",
-              "prompt": "'네가 말한 대로 해 볼게.'를 바르게 쓴 것은?",
-              "options": [
-                "I'm gonna try what you said.",
-                "I'm gonna tried what you said.",
-                "I try gonna what you said.",
-                "I'm try what you said."
-              ],
-              "answer": 0,
-              "explain": "gonna 뒤에는 동사원형 try예요."
-            },
-            {
               "type": "choice",
               "prompt": "통화에서 \"What did you watch?\"에 이어 '지금까지'를 붙이면?",
               "options": [
@@ -16604,105 +13569,6 @@
               ],
               "answer": 0,
               "explain": "'지금까지'는 so far예요. What did you watch so far?"
-            },
-            {
-              "type": "choice",
-              "prompt": "'watched'의 발음으로 알맞은 것은?",
-              "options": [
-                "watch 끝에 t 소리를 살짝 붙여 '왓치트'",
-                "'와치드'",
-                "'워치드'",
-                "'왓츠'"
-              ],
-              "answer": 0,
-              "explain": "watched는 watch 끝에 t 소리를 살짝 붙여 '왓치트'처럼 발음해요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'so far'의 뜻은?",
-              "options": [
-                "지금까지",
-                "아주 멀리",
-                "조금씩",
-                "나중에"
-              ],
-              "answer": 0,
-              "explain": "so far = 지금까지예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'watch'의 과거형은?",
-              "options": [
-                "watched",
-                "watchd",
-                "watchied",
-                "watching"
-              ],
-              "answer": 0,
-              "explain": "watch + ed = watched예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'did' 뒤에 오는 동사는?",
-              "options": [
-                "동사원형 watch",
-                "과거형 watched",
-                "-ing형 watching",
-                "-s형 watches"
-              ],
-              "answer": 0,
-              "explain": "did가 이미 과거라 뒤에는 동사원형 watch예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "통화에서 \"I watch.\"라고 답하셨어요. '봤어요.'라고 하려면?",
-              "options": [
-                "I watched.",
-                "I watch.",
-                "I am watch.",
-                "I watching."
-              ],
-              "answer": 0,
-              "explain": "지난 일이라 I watched.예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "What did you ___ so far?",
-              "ko": "지금까지 뭐 봤어요?",
-              "options": [
-                "watch",
-                "watched",
-                "watching",
-                "watches"
-              ],
-              "answer": 0,
-              "explain": "did 뒤에는 동사원형 watch예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "What did you watch ___?",
-              "ko": "지금까지 뭐 봤어요?",
-              "options": [
-                "so far",
-                "so near",
-                "far so",
-                "very far"
-              ],
-              "answer": 0,
-              "explain": "'지금까지'는 so far예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "What ___ you watch so far?",
-              "ko": "지금까지 뭐 봤어요?",
-              "options": [
-                "did",
-                "do",
-                "was",
-                "were"
-              ],
-              "answer": 0,
-              "explain": "지난 일을 물으니 did를 써요."
             },
             {
               "type": "type",
@@ -16720,38 +13586,6 @@
               "pron": "did you는 '디쥬', watched는 '왓치트', so far는 '소 파'."
             },
             {
-              "type": "listen",
-              "en": "What did you watch so far?",
-              "ko": "지금까지 뭐 봤어요?",
-              "options": [
-                "What did you watch so far?",
-                "What did you watched so far?",
-                "What do you watch so far?",
-                "What did you watch far so?"
-              ],
-              "answer": 0,
-              "explain": "did you watch와 so far를 잘 들어 보세요."
-            },
-            {
-              "type": "assemble",
-              "en": "What did you watch so far?",
-              "ko": "지금까지 뭐 봤어요?",
-              "tip": "What · did · you · watch · so · far 순서예요.",
-              "pron": "watched so far는 '왓치트 소 파'."
-            },
-            {
-              "type": "choice",
-              "prompt": "'영화를 봤어요.'를 바르게 쓴 것은?",
-              "options": [
-                "I watched a movie.",
-                "I watch a movie yesterday.",
-                "I watched a movies.",
-                "I did watched a movie."
-              ],
-              "answer": 0,
-              "explain": "지난 일이라 watched, 한 편이라 a movie예요."
-            },
-            {
               "type": "choice",
               "prompt": "통화에서 \"오늘 밤엔 아무것도 안 할 거예요.\"를 바르게 말한 것은?",
               "options": [
@@ -16762,93 +13596,6 @@
               ],
               "answer": 0,
               "explain": "gonna 뒤에는 동사원형 do예요. I'm gonna do nothing tonight."
-            },
-            {
-              "type": "choice",
-              "prompt": "'I'm gonna do nothing.'과 같은 뜻의 문장은?",
-              "options": [
-                "I'm not gonna do anything.",
-                "I'm gonna do anything.",
-                "I'm gonna something do.",
-                "I don't do nothing."
-              ],
-              "answer": 0,
-              "explain": "do nothing = not do anything, 둘 다 자연스러워요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'gonna'는 무엇의 줄임말?",
-              "options": [
-                "going to",
-                "got to",
-                "want to",
-                "have to"
-              ],
-              "answer": 0,
-              "explain": "gonna = going to예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'오늘 밤'을 영어로 하면?",
-              "options": [
-                "tonight",
-                "today night",
-                "this tonight",
-                "last night"
-              ],
-              "answer": 0,
-              "explain": "오늘 밤 = tonight이에요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'오늘 밤엔 뭐 할 거예요?'라는 질문으로 맞는 것은?",
-              "options": [
-                "What are you gonna do tonight?",
-                "What did you do tonight?",
-                "What are you do tonight?",
-                "What you gonna tonight?"
-              ],
-              "answer": 0,
-              "explain": "What are you gonna do tonight? = 오늘 밤 뭐 할 거예요?"
-            },
-            {
-              "type": "blank",
-              "sentence": "I'm gonna ___ nothing tonight.",
-              "ko": "오늘 밤엔 아무것도 안 할 거예요.",
-              "options": [
-                "do",
-                "doing",
-                "did",
-                "does"
-              ],
-              "answer": 0,
-              "explain": "gonna 뒤에는 동사원형 do예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I'm gonna do ___ tonight.",
-              "ko": "오늘 밤엔 아무것도 안 할 거예요.",
-              "options": [
-                "nothing",
-                "anything",
-                "everything",
-                "something"
-              ],
-              "answer": 0,
-              "explain": "'아무것도'는 nothing이에요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I'm gonna do nothing ___.",
-              "ko": "오늘 밤엔 아무것도 안 할 거예요.",
-              "options": [
-                "tonight",
-                "today",
-                "last night",
-                "yesterday"
-              ],
-              "answer": 0,
-              "explain": "'오늘 밤'은 tonight이에요."
             },
             {
               "type": "type",
@@ -16866,38 +13613,6 @@
               "pron": "gonna는 '가너'로 이어서 발음해요."
             },
             {
-              "type": "listen",
-              "en": "I'm gonna do nothing tonight.",
-              "ko": "오늘 밤엔 아무것도 안 할 거예요.",
-              "options": [
-                "I'm gonna do nothing tonight.",
-                "I'm gonna do anything tonight.",
-                "I'm gonna nothing do tonight.",
-                "I'm gonna did nothing tonight."
-              ],
-              "answer": 0,
-              "explain": "gonna do nothing tonight을 잘 들어 보세요."
-            },
-            {
-              "type": "assemble",
-              "en": "I'm gonna do nothing tonight.",
-              "ko": "오늘 밤엔 아무것도 안 할 거예요.",
-              "tip": "I'm · gonna · do · nothing · tonight 순서예요.",
-              "pron": "nothing은 '너씽', tonight은 '투나잇'."
-            },
-            {
-              "type": "choice",
-              "prompt": "'오늘 밤엔 아무것도 안 할 거예요.'를 not으로 바르게 쓴 것은?",
-              "options": [
-                "I'm not gonna do anything tonight.",
-                "I'm not gonna do nothing tonight.",
-                "I'm gonna not do anything tonight.",
-                "I not gonna do anything tonight."
-              ],
-              "answer": 0,
-              "explain": "not은 gonna 앞에 와요. I'm not gonna do anything tonight."
-            },
-            {
               "type": "choice",
               "prompt": "스페인어로 '물'은?",
               "options": [
@@ -16908,79 +13623,6 @@
               ],
               "answer": 0,
               "explain": "스페인어로 물은 Agua.예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'Agua.'의 뜻은?",
-              "options": [
-                "물 (Water)",
-                "불 (Fire)",
-                "우유 (Milk)",
-                "물고기 (Fish)"
-              ],
-              "answer": 0,
-              "explain": "Agua.는 '물'이에요. 영어 Water예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'Agua.'의 발음으로 가장 가까운 것은?",
-              "options": [
-                "'아과'",
-                "'아쿠아'",
-                "'아그아'",
-                "'아가'"
-              ],
-              "answer": 0,
-              "explain": "Agua.는 '아과' 또는 '아구아'라고 발음해요."
-            },
-            {
-              "type": "choice",
-              "prompt": "라틴어·영어권에서 '아쿠아'라고 쓰는 말은?",
-              "options": [
-                "Aqua",
-                "Agua",
-                "Aqwa",
-                "Akwa"
-              ],
-              "answer": 0,
-              "explain": "Aqua는 '아쿠아', 스페인어 Agua는 '아과'예요. g 발음을 살려요."
-            },
-            {
-              "type": "choice",
-              "prompt": "스페인어 'Agua'에서 영어 'Aqua'와 다른 글자는?",
-              "options": [
-                "g",
-                "q",
-                "c",
-                "k"
-              ],
-              "answer": 0,
-              "explain": "Aqua의 q 대신 Agua에는 g가 들어가요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'물 좀 주세요'에 나오는 '물'이라는 뜻의 스페인어 단어로 맞는 것은?",
-              "options": [
-                "agua",
-                "aqua",
-                "leche",
-                "pan"
-              ],
-              "answer": 0,
-              "explain": "agua = 물, leche = 우유, pan = 빵이에요."
-            },
-            {
-              "type": "blank",
-              "sentence": "___ (스페인어로 '물')",
-              "ko": "물 (스페인어 · Water)",
-              "options": [
-                "Agua",
-                "Aqua",
-                "Agoua",
-                "Aga"
-              ],
-              "answer": 0,
-              "explain": "Agua.예요. '아과'/'아구아'라고 읽어요."
             },
             {
               "type": "type",
@@ -17001,139 +13643,6 @@
               "en": "Agua.",
               "ko": "물 (스페인어 · Water)",
               "pron": "스페인어로 '아과'. g를 'ㄱ' 소리로 내요. Aqua('아쿠아')와 달라요."
-            },
-            {
-              "type": "listen",
-              "en": "Agua.",
-              "ko": "물 (스페인어 · Water)",
-              "options": [
-                "Agua.",
-                "Aqua.",
-                "Aguada.",
-                "Aguas."
-              ],
-              "answer": 0,
-              "explain": "Agua('아과')를 잘 들어 보세요."
-            },
-            {
-              "type": "choice",
-              "prompt": "스페인어로 '고마워요'는?",
-              "options": [
-                "Gracias.",
-                "De nada.",
-                "Agua.",
-                "Por favor."
-              ],
-              "answer": 0,
-              "explain": "Gracias('그라시아스') = 고마워요예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "스페인어로 '천만에요'는?",
-              "options": [
-                "De nada.",
-                "Gracias.",
-                "Agua.",
-                "Buenos días."
-              ],
-              "answer": 0,
-              "explain": "De nada('데 나다') = 천만에요예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "다음 중 '못 들었어요.'를 바르게 쓴 것은?",
-              "options": [
-                "I didn't hear you.",
-                "I don't hear you.",
-                "I didn't heard you.",
-                "I don't listen you."
-              ],
-              "answer": 0,
-              "explain": "didn't + 동사원형 hear. I didn't hear you."
-            },
-            {
-              "type": "choice",
-              "prompt": "다음 중 '질문 하나 해 주세요.'를 바르게 쓴 것은?",
-              "options": [
-                "Ask me a question.",
-                "Ask me a questions.",
-                "Ask to me a question.",
-                "Ask me question."
-              ],
-              "answer": 0,
-              "explain": "Ask me a question. = 질문 하나 해 주세요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'어제 아무것도 안 했어요.'와 '꽃 하나랑 다른 강아지를 봤어요.'를 바르게 짝지은 것은?",
-              "options": [
-                "I didn't do anything yesterday. / I found a flower and another dog.",
-                "I don't do anything yesterday. / I found the flower and other dog.",
-                "I didn't did anything yesterday. / I find a flower and another dog.",
-                "I didn't do nothing yesterday. / I found a flower and another dogs."
-              ],
-              "answer": 0,
-              "explain": "I didn't do anything yesterday. / I found a flower and another dog.예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'네가 말한 대로 해 봤어.'와 '지금까지 뭐 봤어요?'를 바르게 짝지은 것은?",
-              "options": [
-                "I tried what you said. / What did you watch so far?",
-                "I try what you said. / What did you watched so far?",
-                "I tried what did you say. / What do you watch so far?",
-                "I tried what you said. / What did you watch far so?"
-              ],
-              "answer": 0,
-              "explain": "I tried what you said. / What did you watch so far?예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "3인칭 단수와 악기 표현을 바르게 쓴 것은?",
-              "options": [
-                "She always plays at home. / I played the keyboard.",
-                "She always play at home. / I played a keyboard.",
-                "She always plays at home. / I played keyboard.",
-                "She always playing at home. / I played the keyboards."
-              ],
-              "answer": 0,
-              "explain": "She always plays at home. / I played the keyboard.예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'오늘 밤엔 아무것도 안 할 거예요.'를 바르게 쓴 것은?",
-              "options": [
-                "I'm gonna do nothing tonight.",
-                "I'm gonna do anything tonight.",
-                "I'm gonna did nothing tonight.",
-                "I'm gonna nothing do tonight."
-              ],
-              "answer": 0,
-              "explain": "I'm gonna do nothing tonight. = I'm not gonna do anything tonight."
-            },
-            {
-              "type": "choice",
-              "prompt": "'듣다'와 '치유하다'를 바르게 짝지은 것은?",
-              "options": [
-                "hear = 듣다 / heal = 치유하다",
-                "hear = 치유하다 / heal = 듣다",
-                "hear = 듣다 / heal = 말하다",
-                "hear = 말하다 / heal = 듣다"
-              ],
-              "answer": 0,
-              "explain": "hear('히어') = 듣다, heal('힐') = 치유하다예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "스페인어 '물'을 바르게 짝지은 것은?",
-              "options": [
-                "Agua = 물 / '아과'",
-                "Aqua = 물 / '아과'",
-                "Agua = 불 / '아과'",
-                "Agua = 물 / '아쿠아'"
-              ],
-              "answer": 0,
-              "explain": "Agua. = 물, '아과'/'아구아'예요. Aqua('아쿠아')와 달라요."
             }
           ]
         }
@@ -17205,6 +13714,386 @@
               "pron": "did를 세게 '디드', eat은 원형 '잇'. '나 진짜 먹었다니까!' 하고 힘줄 때만 쓰는 강조 문장이에요."
             }
           ],
+          "notes": [
+            {
+              "en": "\"Do you like music?\"의 뜻은?",
+              "ko": "",
+              "tip": "Do you + 동사? 틀에 like music(음악을 좋아하다)만 끼워 넣은 질문이에요.",
+              "koreanAnswer": "너 음악 좋아해?"
+            },
+            {
+              "en": "Do you like music?",
+              "ko": "너 음악 좋아해?",
+              "tip": "질문은 Do you + 동사원형! Are you는 '너 ~이니?'라서 '좋아하다'에는 쓰지 않아요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Yes, I do.",
+              "ko": "",
+              "tip": "Do로 물었으니 Do로 받아요. Yes, I do. / No, I don't.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"Do you like coffee?\"의 뜻은?",
+              "ko": "",
+              "tip": "Do you + 동사? 틀에 like coffee를 끼워 넣었어요.",
+              "koreanAnswer": "너 커피 좋아해?"
+            },
+            {
+              "en": "Do you like coffee?",
+              "ko": "너 커피 좋아해?",
+              "tip": "Do · you · like · coffee 순서예요. Do you 뒤에는 동사원형 like!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"Do you like coffee?\"에서 coffee 앞에 a를 붙이지 않는 까닭은?",
+              "ko": "",
+              "tip": "coffee는 보통 셀 수 없는 명사라 a나 -s를 붙이지 않고 coffee 그대로 써요.",
+              "koreanAnswer": "coffee는 셀 수 없는 명사라서"
+            },
+            {
+              "en": "\"Did you sleep yesterday?\"의 뜻은?",
+              "ko": "",
+              "tip": "Did you + 동사원형? 틀이에요. yesterday(어제)가 있으니 과거 did!",
+              "koreanAnswer": "너 어제 잤어?"
+            },
+            {
+              "en": "Did you sleep yesterday?",
+              "ko": "너 어제 잤어?",
+              "tip": "어제 잤는지 묻는 거라 yesterday예요. tomorrow(내일)는 아직 오지 않은 일이라 과거 질문과 어울리지 않아요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"Did you slept yesterday?\"가 틀린 까닭은?",
+              "ko": "",
+              "tip": "과거 표시를 두 번 쓰면 '어제 잤었었어?' 같은 중복이에요. did 하나에만 과거를 맡기고 sleep은 원형으로!",
+              "koreanAnswer": "did가 이미 과거라서 sleep을 동사원형으로 써야 해요"
+            },
+            {
+              "en": "slept",
+              "ko": "",
+              "tip": "sleep은 불규칙 동사라 과거형이 slept('슬렙트')예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"Did you eat?\"의 뜻은?",
+              "ko": "",
+              "tip": "Did you + 동사원형? 틀의 대표 문장이에요.",
+              "koreanAnswer": "너 먹었어?"
+            },
+            {
+              "en": "Did you eat?",
+              "ko": "너 먹었어?",
+              "tip": "Did · you · eat 순서예요. did 뒤에는 원형 eat!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"Did you ate?\"가 틀린 까닭은?",
+              "ko": "",
+              "tip": "did가 과거 딱지를 들고 있으니 뒤에는 원형 eat!",
+              "koreanAnswer": "did 뒤에는 동사원형 eat을 써야 해요"
+            },
+            {
+              "en": "ate",
+              "ko": "",
+              "tip": "eat의 과거형은 ate('에이트')예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"What is your favorite song?\"의 뜻은?",
+              "ko": "",
+              "tip": "What is your + 명사? 틀에 favorite song(제일 좋아하는 노래)을 끼워 넣었어요.",
+              "koreanAnswer": "네가 제일 좋아하는 노래가 뭐야?"
+            },
+            {
+              "en": "What is your favorite song?",
+              "ko": "네가 제일 좋아하는 노래가 뭐야?",
+              "tip": "What is your는 '와릿 유어'처럼 붙여요. favorite는 '페이버릿', song은 '쏭'.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "favorite",
+              "ko": "",
+              "tip": "favorite = '제일 좋아하는'이에요. like와 섞어 쓰지 않아요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "My favorite song is this one.",
+              "ko": "",
+              "tip": "'내가 제일 좋아하는 노래는 바로 이거야'처럼 My favorite song is ~.로 답해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"What is your favorite color?\"의 뜻은?",
+              "ko": "",
+              "tip": "What is your + 명사? 틀에 favorite color를 끼워 넣었어요.",
+              "koreanAnswer": "네가 제일 좋아하는 색이 뭐야?"
+            },
+            {
+              "en": "What is your favorite color?",
+              "ko": "네가 제일 좋아하는 색이 뭐야?",
+              "tip": "favorite는 '페이버릿', color는 '컬러'. What is your는 '와릿 유어'.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "My favorite color is blue.",
+              "ko": "",
+              "tip": "My favorite color is blue. = 내가 제일 좋아하는 색은 파랑이야.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "favorite color",
+              "ko": "",
+              "tip": "favorite(제일 좋아하는)가 명사 color 앞에 와요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I didn't eat.\"의 뜻은?",
+              "ko": "",
+              "tip": "didn't = did not, '안 ~했어'라는 과거 부정이에요.",
+              "koreanAnswer": "나 안 먹었어."
+            },
+            {
+              "en": "I didn't eat.",
+              "ko": "나 안 먹었어.",
+              "tip": "이미 지난 일(과거)이라 didn't eat이에요. don't eat은 '안 먹어(현재)'예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I didn't ate.\"가 틀린 까닭은?",
+              "ko": "",
+              "tip": "didn't가 과거를 맡으니 뒤에는 원형 eat만!",
+              "koreanAnswer": "didn't 뒤에는 동사원형 eat을 써야 해요"
+            },
+            {
+              "en": "did not",
+              "ko": "",
+              "tip": "didn't = did not이에요. 과거 부정을 만드는 말이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I slept.\"의 뜻은?",
+              "ko": "",
+              "tip": "slept는 sleep(자다)의 과거형이에요.",
+              "koreanAnswer": "나 잤어."
+            },
+            {
+              "en": "I slept.",
+              "ko": "나 잤어.",
+              "tip": "sleep의 과거형 slept('슬렙트'). did 없이 동사 하나로 과거를 말해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I slept.\"에 did를 쓰지 않는 까닭은?",
+              "ko": "",
+              "tip": "did / didn't는 부정문·의문문에서 쓰고, 평소 긍정문은 동사가 직접 과거형으로 변해요.",
+              "koreanAnswer": "평범한 긍정문은 동사가 직접 과거형이 되니까"
+            },
+            {
+              "en": "I slept last night.",
+              "ko": "나 잤어.",
+              "tip": "과거 slept와 어울리는 건 last night(어젯밤)이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I ate.\"의 뜻은?",
+              "ko": "",
+              "tip": "ate는 eat(먹다)의 과거형이에요.",
+              "koreanAnswer": "나 먹었어."
+            },
+            {
+              "en": "I ate.",
+              "ko": "나 먹었어.",
+              "tip": "평범한 긍정문은 did 없이 I ate. '진짜 먹었다니까!' 하고 강조할 때만 I did eat!이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I ate.\"와 \"I did eat!\"의 차이는?",
+              "ko": "",
+              "tip": "평소 긍정문은 I ate. 힘줘서 '진짜 했다니까!' 할 때만 I did eat!이에요.",
+              "koreanAnswer": "I ate.는 그냥 '나 먹었어', I did eat!은 '나 진짜 먹었다니까!' 하고 강조"
+            },
+            {
+              "en": "I ate pizza yesterday.",
+              "ko": "나 먹었어.",
+              "tip": "어제 먹었다는 과거라 ate예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I ate yesterday.",
+              "ko": "나 먹었어.",
+              "tip": "yesterday(어제)가 있으니 과거형 ate!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I did eat!\"의 뜻은?",
+              "ko": "",
+              "tip": "긍정문에 did를 넣으면 '정말로, 진짜로 했다'고 힘주는 강조 문장이 돼요.",
+              "koreanAnswer": "나 진짜 먹었다니까!"
+            },
+            {
+              "en": "\"I did eat!\"에서 eat이 ate가 아닌 까닭은?",
+              "ko": "",
+              "tip": "did가 나오면 뒤에는 무조건 동사원형! 그래서 did eat!",
+              "koreanAnswer": "did 뒤에는 무조건 동사원형을 써야 해서"
+            },
+            {
+              "en": "\"I did ate!\"가 틀린 까닭은?",
+              "ko": "",
+              "tip": "did + ate처럼 과거를 두 번 쓰면 틀려요. did + eat!",
+              "koreanAnswer": "did 뒤에는 동사원형 eat을 써야 해요"
+            },
+            {
+              "en": "긍정문에서 \"did + 동사원형\"을 쓰는 건 언제일까요?",
+              "ko": "",
+              "tip": "평소엔 부정문·의문문에서만 did를 쓰고, 긍정문은 '진짜 했다니까!' 하고 힘줄 때만 예외적으로 I did eat!처럼 써요.",
+              "koreanAnswer": "'진짜 했다니까!' 하고 강조할 때만"
+            },
+            {
+              "en": "I did eat!",
+              "ko": "나 진짜 먹었다니까!",
+              "tip": "평소 긍정문은 I ate. '진짜 했다니까!' 하고 힘줄 때만 I did eat!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "질문 만드는 틀 3개 중 '너 ~해?'(현재)를 묻는 틀은?",
+              "ko": "",
+              "tip": "Do you + 동사? = 너 ~해?",
+              "koreanAnswer": "Do you + 동사?"
+            },
+            {
+              "en": "'너 어제 ~했어?'(과거)를 묻는 틀은?",
+              "ko": "",
+              "tip": "Did you + 동사원형? = 너 (과거에) ~했어?",
+              "koreanAnswer": "Did you + 동사원형?"
+            },
+            {
+              "en": "'네가 제일 좋아하는 ~가 뭐야?'를 묻는 틀은?",
+              "ko": "",
+              "tip": "What is your + 명사? = 네가 제일 좋아하는 ~가 뭐야?",
+              "koreanAnswer": "What is your + 명사?"
+            },
+            {
+              "en": "Do you + 동사? — 너 ~해?",
+              "ko": "질문 틀 ① (현재)",
+              "tip": "현재 질문 틀은 Do you + 동사?예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Did you + 동사원형? — 너 어제 ~했어?",
+              "ko": "질문 틀 ② (과거)",
+              "tip": "과거 질문 틀은 Did you + 동사원형?예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "What is your + 명사?",
+              "ko": "질문 틀 ③",
+              "tip": "What is your + 명사? 틀이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "옛날 영어(셰익스피어 시절)에는 '먹었어?'를 어떻게 물었을까요?",
+              "ko": "",
+              "tip": "옛날에는 동사를 직접 앞으로 끌고 나와 Ate you?, Slept you?처럼 물었다고 해요.",
+              "koreanAnswer": "Ate you?처럼 동사를 직접 앞으로 꺼냈다"
+            },
+            {
+              "en": "그럼 왜 지금은 did를 맨 앞에 세우게 됐을까요?",
+              "ko": "",
+              "tip": "맨 앞에 do / did 딱지 하나만 세우고 뒤 동사는 그대로 두자! 하고 굳어졌어요.",
+              "koreanAnswer": "동사마다 과거형과 어순을 바꾸는 게 번거로워서"
+            },
+            {
+              "en": "\"Did you slept?\"처럼 과거 표시를 두 번 쓰면 어떤 느낌일까요?",
+              "ko": "",
+              "tip": "과거 표시는 한 번만! 맨 앞 did 하나에 몰아줘요.",
+              "koreanAnswer": "'어제 잤었었어?'처럼 과거를 두 번 겹쳐 쓴 느낌"
+            },
+            {
+              "en": "did가 들고 있는 \"딱지\"는?",
+              "ko": "",
+              "tip": "did는 '과거예요!'라는 딱지를 들고 있어서 뒤 동사는 원형 그대로 둬요.",
+              "koreanAnswer": "과거 딱지"
+            },
+            {
+              "en": "didn't가 들고 있는 \"딱지\"는?",
+              "ko": "",
+              "tip": "didn't = did not. 과거이면서 '안 ~했다'는 부정 딱지까지 들고 있어요.",
+              "koreanAnswer": "과거 + 부정 딱지"
+            },
+            {
+              "en": "한 줄 정리: did / didn't가 나오면 뒤 동사는?",
+              "ko": "",
+              "tip": "did / didn't가 나오면 뒤에는 무조건 동사원형! 이거 하나만 기억하세요.",
+              "koreanAnswer": "무조건 동사원형"
+            },
+            {
+              "en": "Did you slept yesterday?",
+              "ko": "",
+              "tip": "Did you slept? ❌ — did 뒤에는 원형 sleep!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I slept. / I ate.",
+              "ko": "",
+              "tip": "긍정문은 did 없이 동사가 직접 과거형이 돼요. slept / ate!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "do / did / didn't는 평소 어디에 쓰나요?",
+              "ko": "",
+              "tip": "평소엔 부정문과 의문문에서 써요. 긍정문은 동사가 직접 과거형! 단, '진짜 했다니까!' 강조할 때만 I did eat!처럼 예외적으로 써요.",
+              "koreanAnswer": "부정문과 의문문"
+            },
+            {
+              "en": "\"Do you like music?\"과 \"Did you like music?\"의 차이는?",
+              "ko": "",
+              "tip": "do는 현재, did는 과거! 그래서 Did you like music?은 '음악 좋아했어?'예요.",
+              "koreanAnswer": "Do는 지금(현재), Did는 과거 — '음악 좋아했어?'"
+            },
+            {
+              "en": "\"Are you like music?\"가 틀린 까닭은?",
+              "ko": "",
+              "tip": "be동사(am / are / is)는 '~이다'. '좋아하다' 같은 일반동사를 질문할 때는 Do you like ~?예요.",
+              "koreanAnswer": "like는 일반동사라 Do you like music?이 맞아요"
+            },
+            {
+              "en": "Yes, I did.",
+              "ko": "",
+              "tip": "Did로 물었으니 Did로 받아요. Yes, I did. / No, I didn't.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "No, I didn't.",
+              "ko": "",
+              "tip": "Did로 물었으니 No, I didn't.로 받아요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Do you like music? / Do you like coffee?",
+              "ko": "",
+              "tip": "Do you + 동사? 틀에 like music / like coffee를 각각 넣었어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Did you sleep yesterday? / Did you eat?",
+              "ko": "",
+              "tip": "Did you + 동사원형! slept·ate가 아니라 sleep·eat!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "What is your favorite song? / What is your favorite color?",
+              "ko": "",
+              "tip": "둘 다 What is your + 명사? 틀!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I didn't eat. / I did eat!",
+              "ko": "",
+              "tip": "didn't + 동사원형 / 강조 did + 동사원형!",
+              "koreanAnswer": ""
+            }
+          ],
           "questions": [
             {
               "type": "choice",
@@ -17216,70 +14105,7 @@
                 "너 음악 들어?"
               ],
               "answer": 0,
-              "explain": "Do you + 동사? 틀에 like music(음악을 좋아하다)만 끼워 넣은 질문이에요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'너 음악 좋아해?'를 바르게 쓴 것은?",
-              "options": [
-                "Do you like music?",
-                "Are you like music?",
-                "Do you likes music?",
-                "You like music?"
-              ],
-              "answer": 0,
-              "explain": "질문은 Do you + 동사원형! Are you는 '너 ~이니?'라서 '좋아하다'에는 쓰지 않아요."
-            },
-            {
-              "type": "choice",
-              "prompt": "\"Do you like music?\"에 알맞은 대답은?",
-              "options": [
-                "Yes, I do.",
-                "Yes, I am.",
-                "Yes, I like.",
-                "Yes, you do."
-              ],
-              "answer": 0,
-              "explain": "Do로 물었으니 Do로 받아요. Yes, I do. / No, I don't."
-            },
-            {
-              "type": "blank",
-              "sentence": "Do you ___ music?",
-              "ko": "너 음악 좋아해?",
-              "options": [
-                "like",
-                "likes",
-                "liking",
-                "liked"
-              ],
-              "answer": 0,
-              "explain": "Do you 뒤에는 동사원형 like를 써요."
-            },
-            {
-              "type": "blank",
-              "sentence": "___ you like music?",
-              "ko": "너 음악 좋아해?",
-              "options": [
-                "Do",
-                "Are",
-                "Does",
-                "Is"
-              ],
-              "answer": 0,
-              "explain": "지금 음악을 좋아하는지 묻는 현재 질문이라 Do you예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "Do you like ___?",
-              "ko": "너 음악 좋아해?",
-              "options": [
-                "music",
-                "musics",
-                "a music",
-                "musical"
-              ],
-              "answer": 0,
-              "explain": "music은 셀 수 없는 명사라 a도 -s도 붙이지 않아요."
+              "explain": "Do you + 동사원형? 틀에 like music(음악을 좋아하다)을 끼워 넣은 질문이에요. '좋아하다'는 일반동사라서 Are you가 아니라 Do you로 물어요. Do you like music? = 너 음악 좋아해?"
             },
             {
               "type": "type",
@@ -17297,38 +14123,6 @@
               "pron": "Do you는 '두 유'로 붙여 '듀'처럼 들려요. like music은 '라이크 뮤직'."
             },
             {
-              "type": "listen",
-              "en": "Do you like music?",
-              "ko": "너 음악 좋아해?",
-              "options": [
-                "Do you like music?",
-                "Did you like music?",
-                "Do you likes music?",
-                "Are you like music?"
-              ],
-              "answer": 0,
-              "explain": "'두 유 라이크 뮤직'을 잘 들어 보세요."
-            },
-            {
-              "type": "assemble",
-              "en": "Do you like music?",
-              "ko": "너 음악 좋아해?",
-              "tip": "Do · you · like · music 순서예요. Do you 뒤에는 동사원형 like!",
-              "pron": "Do you는 '두 유', like music은 '라이크 뮤직'."
-            },
-            {
-              "type": "choice",
-              "prompt": "\"Do you like coffee?\"의 뜻은?",
-              "options": [
-                "너 커피 좋아해?",
-                "너 커피 마셨어?",
-                "네가 좋아하는 커피는 뭐야?",
-                "너 커피 좋아했어?"
-              ],
-              "answer": 0,
-              "explain": "Do you + 동사? 틀에 like coffee를 끼워 넣었어요."
-            },
-            {
               "type": "choice",
               "prompt": "'너 커피 좋아해?'를 바르게 쓴 것은?",
               "options": [
@@ -17338,58 +14132,7 @@
                 "Did you like coffee?"
               ],
               "answer": 0,
-              "explain": "Do you 뒤에는 동사원형 like. Did you는 과거라 '좋아했어?'가 돼요."
-            },
-            {
-              "type": "choice",
-              "prompt": "\"Do you like coffee?\"에서 coffee 앞에 a를 붙이지 않는 까닭은?",
-              "options": [
-                "coffee는 셀 수 없는 명사라서",
-                "coffee가 동사라서",
-                "질문이라서",
-                "coffee가 복수라서"
-              ],
-              "answer": 0,
-              "explain": "coffee는 보통 셀 수 없는 명사라 a나 -s를 붙이지 않고 coffee 그대로 써요."
-            },
-            {
-              "type": "blank",
-              "sentence": "Do you ___ coffee?",
-              "ko": "너 커피 좋아해?",
-              "options": [
-                "like",
-                "likes",
-                "liking",
-                "liked"
-              ],
-              "answer": 0,
-              "explain": "Do you 뒤에는 동사원형 like!"
-            },
-            {
-              "type": "blank",
-              "sentence": "Do you like ___?",
-              "ko": "너 커피 좋아해?",
-              "options": [
-                "coffee",
-                "a coffee",
-                "coffees",
-                "a coffees"
-              ],
-              "answer": 0,
-              "explain": "coffee는 셀 수 없는 명사라 coffee 그대로 써요."
-            },
-            {
-              "type": "blank",
-              "sentence": "___ you like coffee?",
-              "ko": "너 커피 좋아해?",
-              "options": [
-                "Do",
-                "Does",
-                "Are",
-                "Did"
-              ],
-              "answer": 0,
-              "explain": "지금 좋아하는지 묻는 거라 Do you예요."
+              "explain": "Do you 뒤에는 동사원형 like. Did you는 과거라 '좋아했어?'가 돼요. coffee는 셀 수 없는 명사라 a나 -s를 붙이지 않고 coffee 그대로 써요. Do you like coffee? = 너 커피 좋아해?"
             },
             {
               "type": "type",
@@ -17407,38 +14150,6 @@
               "pron": "Do you는 '두 유', coffee는 '커피'."
             },
             {
-              "type": "listen",
-              "en": "Do you like coffee?",
-              "ko": "너 커피 좋아해?",
-              "options": [
-                "Do you like coffee?",
-                "Do you like a coffee?",
-                "Do you likes coffee?",
-                "Did you like coffee?"
-              ],
-              "answer": 0,
-              "explain": "'두 유 라이크 커피'를 잘 들어 보세요."
-            },
-            {
-              "type": "assemble",
-              "en": "Do you like coffee?",
-              "ko": "너 커피 좋아해?",
-              "tip": "Do · you · like · coffee 순서예요. Do you 뒤에는 동사원형 like!",
-              "pron": "Do you는 '두 유', coffee는 '커피'."
-            },
-            {
-              "type": "choice",
-              "prompt": "\"Did you sleep yesterday?\"의 뜻은?",
-              "options": [
-                "너 어제 잤어?",
-                "너 어제 잘 거야?",
-                "너 어제 꿈 꿨어?",
-                "너 잠 잘 자니?"
-              ],
-              "answer": 0,
-              "explain": "Did you + 동사원형? 틀이에요. yesterday(어제)가 있으니 과거 did!"
-            },
-            {
               "type": "choice",
               "prompt": "'너 어제 잤어?'를 바르게 쓴 것은?",
               "options": [
@@ -17448,70 +14159,7 @@
                 "Did you sleeping yesterday?"
               ],
               "answer": 0,
-              "explain": "did가 이미 과거 딱지를 들고 있어서 sleep은 원형! Did you slept? ❌"
-            },
-            {
-              "type": "choice",
-              "prompt": "\"Did you slept yesterday?\"가 틀린 까닭은?",
-              "options": [
-                "did가 이미 과거라서 sleep을 동사원형으로 써야 해요",
-                "yesterday가 빠져서",
-                "you를 빼야 해서",
-                "sleep이 명사라서"
-              ],
-              "answer": 0,
-              "explain": "과거 표시를 두 번 쓰면 '어제 잤었었어?' 같은 중복이에요. did 하나에만 과거를 맡기고 sleep은 원형으로!"
-            },
-            {
-              "type": "choice",
-              "prompt": "'sleep'의 과거형은?",
-              "options": [
-                "slept",
-                "sleeped",
-                "sleeps",
-                "sleeping"
-              ],
-              "answer": 0,
-              "explain": "sleep은 불규칙 동사라 과거형이 slept('슬렙트')예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "Did you ___ yesterday?",
-              "ko": "너 어제 잤어?",
-              "options": [
-                "sleep",
-                "slept",
-                "sleeping",
-                "sleeps"
-              ],
-              "answer": 0,
-              "explain": "did 뒤에는 무조건 동사원형 sleep! Did you slept? ❌"
-            },
-            {
-              "type": "blank",
-              "sentence": "Did you sleep ___?",
-              "ko": "너 어제 잤어?",
-              "options": [
-                "yesterday",
-                "tomorrow",
-                "next week",
-                "now"
-              ],
-              "answer": 0,
-              "explain": "어제 잤는지 묻는 거라 yesterday예요. tomorrow(내일)는 아직 오지 않은 일이라 과거 질문과 어울리지 않아요."
-            },
-            {
-              "type": "blank",
-              "sentence": "___ you sleep yesterday?",
-              "ko": "너 어제 잤어?",
-              "options": [
-                "Did",
-                "Do",
-                "Does",
-                "Are"
-              ],
-              "answer": 0,
-              "explain": "yesterday(어제)가 있으니 과거 질문 Did you예요."
+              "explain": "did가 이미 과거 딱지를 들고 있어서 sleep은 원형! Did you slept? ❌ 옛날 영어(셰익스피어 시절)에는 Slept you?처럼 동사를 직접 앞으로 꺼냈다가, 동사마다 과거형과 어순을 바꾸는 게 번거로워서 맨 앞에 do/did 딱지 하나만 세우고 뒤 동사는 원형 그대로 두는 쪽으로 굳어졌어요. 과거 표시를 두 번 쓰면 '어제 잤었었어?' 같은 중복이라 did 하나에만 과거를 맡겨요. Did you sleep yesterday? = 너 어제 잤어?"
             },
             {
               "type": "type",
@@ -17529,26 +14177,6 @@
               "pron": "Did you는 '디쥬'로 붙여요. sleep은 '슬립', yesterday는 '예스터데이'."
             },
             {
-              "type": "listen",
-              "en": "Did you sleep yesterday?",
-              "ko": "너 어제 잤어?",
-              "options": [
-                "Did you sleep yesterday?",
-                "Did you slept yesterday?",
-                "Do you sleep yesterday?",
-                "Did you sleep tomorrow?"
-              ],
-              "answer": 0,
-              "explain": "'디쥬 슬립 예스터데이'를 잘 들어 보세요."
-            },
-            {
-              "type": "assemble",
-              "en": "Did you sleep yesterday?",
-              "ko": "너 어제 잤어?",
-              "tip": "Did · you · sleep · yesterday 순서예요. did 뒤에는 원형 sleep!",
-              "pron": "Did you는 '디쥬'."
-            },
-            {
               "type": "choice",
               "prompt": "\"Did you eat?\"의 뜻은?",
               "options": [
@@ -17558,82 +14186,7 @@
                 "너 배고파?"
               ],
               "answer": 0,
-              "explain": "Did you + 동사원형? 틀의 대표 문장이에요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'너 먹었어?'를 바르게 쓴 것은?",
-              "options": [
-                "Did you eat?",
-                "Did you ate?",
-                "Do you ate?",
-                "Did you eating?"
-              ],
-              "answer": 0,
-              "explain": "Did you + 동사원형! Did you ate? ❌"
-            },
-            {
-              "type": "choice",
-              "prompt": "\"Did you ate?\"가 틀린 까닭은?",
-              "options": [
-                "did 뒤에는 동사원형 eat을 써야 해요",
-                "you 대신 I를 써야 해요",
-                "was를 써야 해요",
-                "eat을 eats로 써야 해요"
-              ],
-              "answer": 0,
-              "explain": "did가 과거 딱지를 들고 있으니 뒤에는 원형 eat!"
-            },
-            {
-              "type": "choice",
-              "prompt": "'eat'의 과거형은?",
-              "options": [
-                "ate",
-                "eated",
-                "eat",
-                "eaten"
-              ],
-              "answer": 0,
-              "explain": "eat의 과거형은 ate('에이트')예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "Did you ___?",
-              "ko": "너 먹었어?",
-              "options": [
-                "eat",
-                "ate",
-                "eats",
-                "eating"
-              ],
-              "answer": 0,
-              "explain": "did 뒤에는 동사원형 eat!"
-            },
-            {
-              "type": "blank",
-              "sentence": "___ you eat?",
-              "ko": "너 먹었어?",
-              "options": [
-                "Did",
-                "Do",
-                "Does",
-                "Are"
-              ],
-              "answer": 0,
-              "explain": "이미 먹었는지(과거) 묻는 거라 Did you eat?예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "Did ___ eat?",
-              "ko": "너 먹었어?",
-              "options": [
-                "you",
-                "your",
-                "yours",
-                "yourself"
-              ],
-              "answer": 0,
-              "explain": "'너'가 주어라서 you예요."
+              "explain": "Did you + 동사원형? 틀의 대표 문장이에요. did가 과거 딱지를 들고 있으니 뒤에는 ate가 아니라 원형 eat! Do you eat?는 '너 먹어?'(현재)예요. Did you eat? = 너 먹었어?"
             },
             {
               "type": "type",
@@ -17651,38 +14204,6 @@
               "pron": "Did you는 '디쥬'로 붙여요. eat은 '잇'으로 길게."
             },
             {
-              "type": "listen",
-              "en": "Did you eat?",
-              "ko": "너 먹었어?",
-              "options": [
-                "Did you eat?",
-                "Did you ate?",
-                "Do you eat?",
-                "Did you eats?"
-              ],
-              "answer": 0,
-              "explain": "'디쥬 잇'을 잘 들어 보세요."
-            },
-            {
-              "type": "assemble",
-              "en": "Did you eat?",
-              "ko": "너 먹었어?",
-              "tip": "Did · you · eat 순서예요. did 뒤에는 원형 eat!",
-              "pron": "Did you는 '디쥬'."
-            },
-            {
-              "type": "choice",
-              "prompt": "\"What is your favorite song?\"의 뜻은?",
-              "options": [
-                "네가 제일 좋아하는 노래가 뭐야?",
-                "네가 제일 좋아하는 가수는 누구야?",
-                "그 노래 좋아해?",
-                "무슨 노래를 들었어?"
-              ],
-              "answer": 0,
-              "explain": "What is your + 명사? 틀에 favorite song(제일 좋아하는 노래)을 끼워 넣었어요."
-            },
-            {
               "type": "choice",
               "prompt": "'네가 제일 좋아하는 노래가 뭐야?'를 바르게 쓴 것은?",
               "options": [
@@ -17692,70 +14213,7 @@
                 "What is your favorite songs?"
               ],
               "answer": 0,
-              "explain": "What is your + 명사? 틀! you(너)가 아니라 소유격 your(너의)예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "\"What is your + 명사?\" 틀에서 \"제일 좋아하는\"을 뜻하는 말은?",
-              "options": [
-                "favorite",
-                "like",
-                "love",
-                "best"
-              ],
-              "answer": 0,
-              "explain": "favorite = '제일 좋아하는'이에요. like와 섞어 쓰지 않아요."
-            },
-            {
-              "type": "choice",
-              "prompt": "\"What is your favorite song?\"에 알맞은 대답은?",
-              "options": [
-                "My favorite song is this one.",
-                "Yes, I do.",
-                "I am a song.",
-                "It is favorite song."
-              ],
-              "answer": 0,
-              "explain": "'내가 제일 좋아하는 노래는 바로 이거야'처럼 My favorite song is ~.로 답해요."
-            },
-            {
-              "type": "blank",
-              "sentence": "What is your ___ song?",
-              "ko": "네가 제일 좋아하는 노래가 뭐야?",
-              "options": [
-                "favorite",
-                "favorites",
-                "like",
-                "better"
-              ],
-              "answer": 0,
-              "explain": "'제일 좋아하는'은 favorite예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "What ___ your favorite song?",
-              "ko": "네가 제일 좋아하는 노래가 뭐야?",
-              "options": [
-                "is",
-                "are",
-                "do",
-                "did"
-              ],
-              "answer": 0,
-              "explain": "주어가 your favorite song 하나라서 is예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "What is ___ favorite song?",
-              "ko": "네가 제일 좋아하는 노래가 뭐야?",
-              "options": [
-                "your",
-                "you",
-                "yours",
-                "my"
-              ],
-              "answer": 0,
-              "explain": "상대에게 묻는 거라 your(너의)예요."
+              "explain": "What is your + 명사? 틀! you(너)가 아니라 소유격 your(너의)예요. favorite = '제일 좋아하는', song = '노래'. What is your favorite song? = 네가 제일 좋아하는 노래가 뭐야?"
             },
             {
               "type": "type",
@@ -17773,26 +14231,6 @@
               "pron": "What is your는 '와릿 유어'처럼 붙여요. favorite는 '페이버릿', song은 '쏭'."
             },
             {
-              "type": "listen",
-              "en": "What is your favorite song?",
-              "ko": "네가 제일 좋아하는 노래가 뭐야?",
-              "options": [
-                "What is your favorite song?",
-                "What is your favorite songs?",
-                "What is you favorite song?",
-                "What do your favorite song?"
-              ],
-              "answer": 0,
-              "explain": "'와릿 유어 페이버릿 쏭'을 잘 들어 보세요."
-            },
-            {
-              "type": "assemble",
-              "en": "What is your favorite song?",
-              "ko": "네가 제일 좋아하는 노래가 뭐야?",
-              "tip": "What · is · your · favorite · song 순서예요.",
-              "pron": "favorite는 '페이버릿'."
-            },
-            {
               "type": "choice",
               "prompt": "\"What is your favorite color?\"의 뜻은?",
               "options": [
@@ -17802,82 +14240,7 @@
                 "그 색 좋았어?"
               ],
               "answer": 0,
-              "explain": "What is your + 명사? 틀에 favorite color를 끼워 넣었어요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'네가 제일 좋아하는 색이 뭐야?'를 바르게 쓴 것은?",
-              "options": [
-                "What is your favorite color?",
-                "What is your favorite colors?",
-                "What are your favorite color?",
-                "What is you favorite color?"
-              ],
-              "answer": 0,
-              "explain": "What is your + 명사? 틀. 색 하나를 묻기 때문에 단수 color예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "\"What is your favorite color?\"에 알맞은 대답은?",
-              "options": [
-                "My favorite color is blue.",
-                "Yes, I do.",
-                "I am blue.",
-                "Blue is favorite my color."
-              ],
-              "answer": 0,
-              "explain": "My favorite color is blue. = 내가 제일 좋아하는 색은 파랑이야."
-            },
-            {
-              "type": "choice",
-              "prompt": "질문 틀 \"What is your ___?\"에 \"제일 좋아하는 색\"을 넣으려면?",
-              "options": [
-                "favorite color",
-                "color favorite",
-                "like color",
-                "color's like"
-              ],
-              "answer": 0,
-              "explain": "favorite(제일 좋아하는)가 명사 color 앞에 와요."
-            },
-            {
-              "type": "blank",
-              "sentence": "What is your favorite ___?",
-              "ko": "네가 제일 좋아하는 색이 뭐야?",
-              "options": [
-                "color",
-                "colors",
-                "coloring",
-                "colored"
-              ],
-              "answer": 0,
-              "explain": "색 하나를 묻는 거라 단수 color예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "What is your ___ color?",
-              "ko": "네가 제일 좋아하는 색이 뭐야?",
-              "options": [
-                "favorite",
-                "favorites",
-                "like",
-                "most"
-              ],
-              "answer": 0,
-              "explain": "'제일 좋아하는'은 favorite예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "What ___ your favorite color?",
-              "ko": "네가 제일 좋아하는 색이 뭐야?",
-              "options": [
-                "is",
-                "are",
-                "do",
-                "did"
-              ],
-              "answer": 0,
-              "explain": "your favorite color 하나라서 is예요."
+              "explain": "What is your + 명사? 틀에 favorite color(제일 좋아하는 색)를 끼워 넣었어요. favorite는 명사 앞에 오고, 색 하나를 묻기 때문에 단수 color예요. What is your favorite color? = 네가 제일 좋아하는 색이 뭐야?"
             },
             {
               "type": "type",
@@ -17895,38 +14258,6 @@
               "pron": "favorite는 '페이버릿', color는 '컬러'. What is your는 '와릿 유어'."
             },
             {
-              "type": "listen",
-              "en": "What is your favorite color?",
-              "ko": "네가 제일 좋아하는 색이 뭐야?",
-              "options": [
-                "What is your favorite color?",
-                "What are your favorite color?",
-                "What is your favorite colors?",
-                "What is your favorite song?"
-              ],
-              "answer": 0,
-              "explain": "'와릿 유어 페이버릿 컬러'를 잘 들어 보세요."
-            },
-            {
-              "type": "assemble",
-              "en": "What is your favorite color?",
-              "ko": "네가 제일 좋아하는 색이 뭐야?",
-              "tip": "What · is · your · favorite · color 순서예요.",
-              "pron": "favorite는 '페이버릿', color는 '컬러'."
-            },
-            {
-              "type": "choice",
-              "prompt": "\"I didn't eat.\"의 뜻은?",
-              "options": [
-                "나 안 먹었어.",
-                "나 먹었어.",
-                "나 먹을 거야.",
-                "너 안 먹었어?"
-              ],
-              "answer": 0,
-              "explain": "didn't = did not, '안 ~했어'라는 과거 부정이에요."
-            },
-            {
               "type": "choice",
               "prompt": "'나 안 먹었어.'를 바르게 쓴 것은?",
               "options": [
@@ -17936,70 +14267,7 @@
                 "I didn't eating."
               ],
               "answer": 0,
-              "explain": "didn't도 과거 딱지를 들고 있어서 뒤에는 동사원형 eat!"
-            },
-            {
-              "type": "choice",
-              "prompt": "\"I didn't ate.\"가 틀린 까닭은?",
-              "options": [
-                "didn't 뒤에는 동사원형 eat을 써야 해요",
-                "eat 대신 slept를 써야 해요",
-                "I 대신 You를 써야 해요",
-                "didn't 대신 don't를 써야 해요"
-              ],
-              "answer": 0,
-              "explain": "didn't가 과거를 맡으니 뒤에는 원형 eat만!"
-            },
-            {
-              "type": "choice",
-              "prompt": "\"didn't\"는 무엇의 줄임말일까요?",
-              "options": [
-                "did not",
-                "do not",
-                "does not",
-                "was not"
-              ],
-              "answer": 0,
-              "explain": "didn't = did not이에요. 과거 부정을 만드는 말이에요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I didn't ___.",
-              "ko": "나 안 먹었어.",
-              "options": [
-                "eat",
-                "ate",
-                "eaten",
-                "eating"
-              ],
-              "answer": 0,
-              "explain": "didn't 뒤에는 동사원형 eat!"
-            },
-            {
-              "type": "blank",
-              "sentence": "I ___ eat.",
-              "ko": "나 안 먹었어.",
-              "options": [
-                "didn't",
-                "don't",
-                "wasn't",
-                "haven't"
-              ],
-              "answer": 0,
-              "explain": "이미 지난 일(과거)이라 didn't eat이에요. don't eat은 '안 먹어(현재)'예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "___ didn't eat.",
-              "ko": "나 안 먹었어.",
-              "options": [
-                "I",
-                "Me",
-                "My",
-                "Mine"
-              ],
-              "answer": 0,
-              "explain": "문장 맨 앞 주어는 I예요."
+              "explain": "didn't = did not. didn't가 이미 과거 딱지를 들고 있어서 뒤에는 원형 eat만! I didn't ate. ❌ I don't eat.은 '안 먹어'(현재)예요. I didn't eat. = 나 안 먹었어."
             },
             {
               "type": "type",
@@ -18017,26 +14285,6 @@
               "pron": "didn't는 '디든트'로 붙여요. eat은 원형 '잇'."
             },
             {
-              "type": "listen",
-              "en": "I didn't eat.",
-              "ko": "나 안 먹었어.",
-              "options": [
-                "I didn't eat.",
-                "I didn't ate.",
-                "I don't eat.",
-                "I didn't eating."
-              ],
-              "answer": 0,
-              "explain": "'아이 디든트 잇'을 잘 들어 보세요."
-            },
-            {
-              "type": "assemble",
-              "en": "I didn't eat.",
-              "ko": "나 안 먹었어.",
-              "tip": "I · didn't · eat 순서예요. didn't 뒤에는 원형 eat!",
-              "pron": "didn't는 '디든트'로 붙여요."
-            },
-            {
               "type": "choice",
               "prompt": "\"I slept.\"의 뜻은?",
               "options": [
@@ -18046,69 +14294,7 @@
                 "나 안 잤어."
               ],
               "answer": 0,
-              "explain": "slept는 sleep(자다)의 과거형이에요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'나 잤어.'를 바르게 쓴 것은?",
-              "options": [
-                "I slept.",
-                "I sleeped.",
-                "I was slept.",
-                "I did slept."
-              ],
-              "answer": 0,
-              "explain": "평범한 긍정문은 did 없이 동사가 직접 과거형이 돼요. sleep → slept!"
-            },
-            {
-              "type": "choice",
-              "prompt": "'sleep'의 과거형은?",
-              "options": [
-                "slept",
-                "sleeped",
-                "sleeps",
-                "sleeping"
-              ],
-              "answer": 0,
-              "explain": "sleep은 불규칙 동사라 slept('슬렙트')예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "\"I slept.\"에 did를 쓰지 않는 까닭은?",
-              "options": [
-                "평범한 긍정문은 동사가 직접 과거형이 되니까",
-                "sleep가 명사라서",
-                "과거가 아니라서",
-                "slept가 현재형이라서"
-              ],
-              "answer": 0,
-              "explain": "did / didn't는 부정문·의문문에서 쓰고, 평소 긍정문은 동사가 직접 과거형으로 변해요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I ___ last night.",
-              "ko": "나 잤어.",
-              "options": [
-                "slept",
-                "sleep",
-                "sleeps",
-                "sleeping"
-              ],
-              "answer": 0,
-              "explain": "어젯밤 잤다는 과거라 slept예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I slept ___.",
-              "ko": "나 잤어.",
-              "options": [
-                "last night",
-                "tomorrow",
-                "next week",
-                "now"
-              ],
-              "answer": 0,
-              "explain": "과거 slept와 어울리는 건 last night(어젯밤)이에요."
+              "explain": "slept는 sleep(자다)의 과거형이에요. 평범한 긍정문은 did 없이 동사가 직접 과거형이 돼요. did / didn't는 부정문·의문문에서 쓰고요. I slept. = 나 잤어."
             },
             {
               "type": "type",
@@ -18126,38 +14312,6 @@
               "pron": "slept는 '슬렙트'로 끝을 살짝 끊어요."
             },
             {
-              "type": "listen",
-              "en": "I slept.",
-              "ko": "나 잤어.",
-              "options": [
-                "I slept.",
-                "I sleeped.",
-                "I sleep.",
-                "I did slept."
-              ],
-              "answer": 0,
-              "explain": "'아이 슬렙트'를 잘 들어 보세요."
-            },
-            {
-              "type": "assemble",
-              "en": "I slept.",
-              "ko": "나 잤어.",
-              "tip": "I · slept 순서예요. sleep의 과거형 slept!",
-              "pron": "slept는 '슬렙트'."
-            },
-            {
-              "type": "choice",
-              "prompt": "\"I ate.\"의 뜻은?",
-              "options": [
-                "나 먹었어.",
-                "나 먹어.",
-                "나 안 먹었어.",
-                "나 먹을 거야."
-              ],
-              "answer": 0,
-              "explain": "ate는 eat(먹다)의 과거형이에요."
-            },
-            {
               "type": "choice",
               "prompt": "'나 먹었어.'를 바르게 쓴 것은?",
               "options": [
@@ -18167,57 +14321,7 @@
                 "I eating."
               ],
               "answer": 0,
-              "explain": "평범한 긍정문은 동사가 직접 과거형! eat → ate."
-            },
-            {
-              "type": "choice",
-              "prompt": "'eat'의 과거형은?",
-              "options": [
-                "ate",
-                "eated",
-                "eat",
-                "eating"
-              ],
-              "answer": 0,
-              "explain": "eat의 과거형은 ate('에이트')예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "\"I ate.\"와 \"I did eat!\"의 차이는?",
-              "options": [
-                "I ate.는 그냥 '나 먹었어', I did eat!은 '나 진짜 먹었다니까!' 하고 강조",
-                "I ate.가 질문이고 I did eat!이 대답",
-                "둘 다 틀린 문장",
-                "I did eat!은 미래"
-              ],
-              "answer": 0,
-              "explain": "평소 긍정문은 I ate. 힘줘서 '진짜 했다니까!' 할 때만 I did eat!이에요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I ___ pizza yesterday.",
-              "ko": "나 먹었어.",
-              "options": [
-                "ate",
-                "eat",
-                "eats",
-                "eating"
-              ],
-              "answer": 0,
-              "explain": "어제 먹었다는 과거라 ate예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I ___ yesterday.",
-              "ko": "나 먹었어.",
-              "options": [
-                "ate",
-                "eat",
-                "eaten",
-                "eating"
-              ],
-              "answer": 0,
-              "explain": "yesterday(어제)가 있으니 과거형 ate!"
+              "explain": "평범한 긍정문은 동사가 직접 과거형! eat → ate. '진짜 했다니까!' 하고 힘줄 때만 I did eat!이에요. I ate. = 나 먹었어."
             },
             {
               "type": "type",
@@ -18235,74 +14339,6 @@
               "pron": "ate는 '에이트'예요. eat('잇')과 발음이 달라요."
             },
             {
-              "type": "listen",
-              "en": "I ate.",
-              "ko": "나 먹었어.",
-              "options": [
-                "I ate.",
-                "I eated.",
-                "I eat.",
-                "I did ate."
-              ],
-              "answer": 0,
-              "explain": "'아이 에이트'를 잘 들어 보세요."
-            },
-            {
-              "type": "assemble",
-              "en": "I ate.",
-              "ko": "나 먹었어.",
-              "tip": "I · ate 순서예요. eat의 과거형 ate!",
-              "pron": "ate는 '에이트'."
-            },
-            {
-              "type": "choice",
-              "prompt": "\"I did eat!\"의 뜻은?",
-              "options": [
-                "나 진짜 먹었다니까!",
-                "나 안 먹었어.",
-                "나 먹었어?",
-                "나 먹을 거야."
-              ],
-              "answer": 0,
-              "explain": "긍정문에 did를 넣으면 '정말로, 진짜로 했다'고 힘주는 강조 문장이 돼요."
-            },
-            {
-              "type": "choice",
-              "prompt": "\"I did eat!\"에서 eat이 ate가 아닌 까닭은?",
-              "options": [
-                "did 뒤에는 무조건 동사원형을 써야 해서",
-                "ate가 없어서",
-                "감탄문이라서",
-                "eats가 맞아서"
-              ],
-              "answer": 0,
-              "explain": "did가 나오면 뒤에는 무조건 동사원형! 그래서 did eat!"
-            },
-            {
-              "type": "choice",
-              "prompt": "\"I did ate!\"가 틀린 까닭은?",
-              "options": [
-                "did 뒤에는 동사원형 eat을 써야 해요",
-                "did 대신 does를 써야 해요",
-                "대문자라서",
-                "느낌표를 빼야 해서"
-              ],
-              "answer": 0,
-              "explain": "did + ate처럼 과거를 두 번 쓰면 틀려요. did + eat!"
-            },
-            {
-              "type": "choice",
-              "prompt": "평소 긍정문 '나 먹었어.'는 어떻게 말할까요?",
-              "options": [
-                "I ate.",
-                "I did eat.",
-                "Did I eat.",
-                "I didn't eat."
-              ],
-              "answer": 0,
-              "explain": "평범한 긍정문은 did 없이 I ate. '진짜 먹었다니까!' 하고 강조할 때만 I did eat!이에요."
-            },
-            {
               "type": "choice",
               "prompt": "긍정문에서 \"did + 동사원형\"을 쓰는 건 언제일까요?",
               "options": [
@@ -18312,33 +14348,7 @@
                 "질문할 때"
               ],
               "answer": 0,
-              "explain": "평소엔 부정문·의문문에서만 did를 쓰고, 긍정문은 '진짜 했다니까!' 하고 힘줄 때만 예외적으로 I did eat!처럼 써요."
-            },
-            {
-              "type": "blank",
-              "sentence": "I did ___!",
-              "ko": "나 진짜 먹었다니까!",
-              "options": [
-                "eat",
-                "ate",
-                "eats",
-                "eating"
-              ],
-              "answer": 0,
-              "explain": "did 뒤에는 동사원형 eat!"
-            },
-            {
-              "type": "blank",
-              "sentence": "I ___ eat!",
-              "ko": "나 진짜 먹었다니까!",
-              "options": [
-                "did",
-                "do",
-                "was",
-                "does"
-              ],
-              "answer": 0,
-              "explain": "긍정문에서 '진짜 했다니까!' 하고 강조할 때는 did!"
+              "explain": "평소엔 부정문·의문문에서만 did를 쓰고, 긍정문은 '진짜 했다니까!' 하고 힘줄 때만 예외적으로 I did eat!처럼 써요. did가 과거 딱지를 들고 있으니 뒤에는 무조건 동사원형 eat! I did eat! = 나 진짜 먹었다니까!"
             },
             {
               "type": "type",
@@ -18354,401 +14364,80 @@
               "en": "I did eat!",
               "ko": "나 진짜 먹었다니까!",
               "pron": "did를 세게 '디드', eat은 원형 '잇'으로 읽어요."
+            }
+          ]
+        },
+        {
+          "id": "ai-1227-l2",
+          "title": "💬 POV · What is your POV?",
+          "emoji": "💬",
+          "intro": "12월 27일 일요일 아침 채팅에서 'what is the pov'라고 물어보셔서 알려 드린 표현이에요. POV는 point of view의 줄임말로 '관점, 시각, 견해'라는 뜻이에요. 발음은 알파벳을 한 글자씩 '피-오-브이'. SNS 캡션에서는 'POV:' 뒤에 장면을 붙여 '~한 상황을 내 시점에서 본다면'이라는 뜻으로 자주 써요. 예를 들어 'POV: you are my dog.'는 '넌 지금 내 강아지인 상황'이라는 뜻의 상황극 캡션이에요. 질문은 'What is your POV?' — '네 관점은 뭐야?'라고 물을 때 써요. Great job today!",
+          "phrases": [
+            {
+              "en": "What is your POV?",
+              "ko": "네 관점(견해)은 뭐야?",
+              "pron": "POV는 알파벳을 한 글자씩 '피-오-브이'. What is your는 '와릿 유어'처럼 붙여요."
             },
             {
-              "type": "listen",
-              "en": "I did eat!",
-              "ko": "나 진짜 먹었다니까!",
+              "en": "POV: you are my dog.",
+              "ko": "SNS 캡션: 넌 지금 내 강아지인 상황",
+              "pron": "POV는 '피-오-브이', you are는 '유 아'로 붙여 읽어요. you're로 줄여도 돼요."
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "prompt": "\"POV\"는 무엇의 줄임말일까요?",
               "options": [
-                "I did eat!",
-                "I did ate!",
-                "I ate did!",
-                "I didn't eat!"
+                "point of view (관점, 시각)",
+                "power of voice",
+                "person of value",
+                "place of visit"
               ],
               "answer": 0,
-              "explain": "'아이 디드 잇'을 잘 들어 보세요."
+              "explain": "POV = point of view. '관점, 시각, 견해'라는 뜻이에요. 발음은 알파벳을 한 글자씩 '피-오-브이'로 해요."
             },
             {
-              "type": "assemble",
-              "en": "I did eat!",
-              "ko": "나 진짜 먹었다니까!",
-              "tip": "I · did · eat 순서예요. did 뒤에는 원형 eat!",
-              "pron": "did를 세게 '디드'."
+              "type": "type",
+              "prompt": "'네 관점은 뭐야?'를 직접 써 보세요.",
+              "ko": "네 관점은 뭐야?",
+              "answer": "What is your POV?",
+              "hint": "What으로 시작 · 4단어",
+              "tts": "What is your POV?",
+              "tip": "POV는 대문자 세 글자로 써요. What is your는 '와릿 유어'."
+            },
+            {
+              "type": "shadow",
+              "en": "What is your POV?",
+              "ko": "네 관점은 뭐야?",
+              "pron": "POV는 한 글자씩 '피-오-브이'로 읽어요. What is your는 '와릿 유어'."
             },
             {
               "type": "choice",
-              "prompt": "질문 만드는 틀 3개 중 '너 ~해?'(현재)를 묻는 틀은?",
+              "prompt": "SNS 캡션에서 \"POV: you are my dog.\"는 무슨 뜻일까요?",
               "options": [
-                "Do you + 동사?",
-                "Did you + 동사원형?",
-                "What is your + 명사?",
-                "Are you + 명사?"
+                "넌 지금 내 강아지인 상황 (내 시점에서 본 장면)",
+                "너는 내 강아지를 좋아해",
+                "내 강아지는 어디 있어?",
+                "나는 네 강아지가 될 거야"
               ],
               "answer": 0,
-              "explain": "Do you + 동사? = 너 ~해?"
+              "explain": "SNS에서는 POV: 뒤에 장면을 붙여 '이 상황을 내 시점에서 보면'이라는 뜻으로 써요. 누가 진짜로 말을 거는 게 아니라 상황극 캡션이에요."
             },
             {
-              "type": "choice",
-              "prompt": "'너 어제 ~했어?'(과거)를 묻는 틀은?",
-              "options": [
-                "Did you + 동사원형?",
-                "Do you + 동사?",
-                "What is your + 명사?",
-                "Were you + 동사?"
-              ],
-              "answer": 0,
-              "explain": "Did you + 동사원형? = 너 (과거에) ~했어?"
+              "type": "type",
+              "prompt": "'POV: 넌 내 강아지인 상황'을 SNS 캡션처럼 써 보세요.",
+              "ko": "POV: 넌 내 강아지인 상황",
+              "answer": "POV: you are my dog.",
+              "hint": "POV:로 시작 · 5단어",
+              "tts": "POV: you are my dog.",
+              "tip": "POV: 뒤에 콜론(:)을 붙이고 상황을 써요. you are는 you're로 줄여도 돼요."
             },
             {
-              "type": "choice",
-              "prompt": "'네가 제일 좋아하는 ~가 뭐야?'를 묻는 틀은?",
-              "options": [
-                "What is your + 명사?",
-                "What do you + 동사?",
-                "Do you + 명사?",
-                "Is your + 동사?"
-              ],
-              "answer": 0,
-              "explain": "What is your + 명사? = 네가 제일 좋아하는 ~가 뭐야?"
-            },
-            {
-              "type": "blank",
-              "sentence": "___ you + 동사? — 너 ~해?",
-              "ko": "질문 틀 ① (현재)",
-              "options": [
-                "Do",
-                "Did",
-                "What",
-                "Does"
-              ],
-              "answer": 0,
-              "explain": "현재 질문 틀은 Do you + 동사?예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "___ you + 동사원형? — 너 어제 ~했어?",
-              "ko": "질문 틀 ② (과거)",
-              "options": [
-                "Did",
-                "Do",
-                "Does",
-                "Is"
-              ],
-              "answer": 0,
-              "explain": "과거 질문 틀은 Did you + 동사원형?예요."
-            },
-            {
-              "type": "blank",
-              "sentence": "What ___ your + 명사?",
-              "ko": "질문 틀 ③",
-              "options": [
-                "is",
-                "are",
-                "do",
-                "did"
-              ],
-              "answer": 0,
-              "explain": "What is your + 명사? 틀이에요."
-            },
-            {
-              "type": "choice",
-              "prompt": "\"Do you + 동사?\" 틀에 \"커피 좋아하다\"를 넣으면?",
-              "options": [
-                "Do you like coffee?",
-                "Do you coffee like?",
-                "Do you likes coffee?",
-                "Do coffee you like?"
-              ],
-              "answer": 0,
-              "explain": "틀의 빈칸에 like coffee만 쏙 넣으면 돼요."
-            },
-            {
-              "type": "choice",
-              "prompt": "\"Did you + 동사원형?\" 틀에 \"eat\"을 넣으면?",
-              "options": [
-                "Did you eat?",
-                "Did you ate?",
-                "Do you eat?",
-                "Did you eaten?"
-              ],
-              "answer": 0,
-              "explain": "틀 뒤에는 동사원형! Did you eat?"
-            },
-            {
-              "type": "choice",
-              "prompt": "\"What is your + 명사?\" 틀에 \"favorite song\"을 넣으면?",
-              "options": [
-                "What is your favorite song?",
-                "What is your song favorite?",
-                "What are your favorite song?",
-                "What is your favorite songs?"
-              ],
-              "answer": 0,
-              "explain": "명사 자리에 favorite song을 통째로 넣으면 돼요."
-            },
-            {
-              "type": "choice",
-              "prompt": "옛날 영어(셰익스피어 시절)에는 '먹었어?'를 어떻게 물었을까요?",
-              "options": [
-                "Ate you?처럼 동사를 직접 앞으로 꺼냈다",
-                "Did you eat?처럼 did를 앞에 세웠다",
-                "You ate?처럼 평서문에 물음표만 붙였다",
-                "Were you eat?"
-              ],
-              "answer": 0,
-              "explain": "옛날에는 동사를 직접 앞으로 끌고 나와 Ate you?, Slept you?처럼 물었다고 해요."
-            },
-            {
-              "type": "choice",
-              "prompt": "그럼 왜 지금은 did를 맨 앞에 세우게 됐을까요?",
-              "options": [
-                "동사마다 과거형과 어순을 바꾸는 게 번거로워서",
-                "did가 더 멋있어 보여서",
-                "영어 단어가 줄어들어서",
-                "발음이 어려워서"
-              ],
-              "answer": 0,
-              "explain": "맨 앞에 do / did 딱지 하나만 세우고 뒤 동사는 그대로 두자! 하고 굳어졌어요."
-            },
-            {
-              "type": "choice",
-              "prompt": "\"Did you slept?\"처럼 과거 표시를 두 번 쓰면 어떤 느낌일까요?",
-              "options": [
-                "'어제 잤었었어?'처럼 과거를 두 번 겹쳐 쓴 느낌",
-                "더 정중한 느낌",
-                "현재를 뜻하는 느낌",
-                "뜻이 그대로라 괜찮음"
-              ],
-              "answer": 0,
-              "explain": "과거 표시는 한 번만! 맨 앞 did 하나에 몰아줘요."
-            },
-            {
-              "type": "choice",
-              "prompt": "did가 들고 있는 \"딱지\"는?",
-              "options": [
-                "과거 딱지",
-                "현재 딱지",
-                "미래 딱지",
-                "복수 딱지"
-              ],
-              "answer": 0,
-              "explain": "did는 '과거예요!'라는 딱지를 들고 있어서 뒤 동사는 원형 그대로 둬요."
-            },
-            {
-              "type": "choice",
-              "prompt": "didn't가 들고 있는 \"딱지\"는?",
-              "options": [
-                "과거 + 부정 딱지",
-                "현재 딱지",
-                "미래 딱지",
-                "의문 딱지"
-              ],
-              "answer": 0,
-              "explain": "didn't = did not. 과거이면서 '안 ~했다'는 부정 딱지까지 들고 있어요."
-            },
-            {
-              "type": "choice",
-              "prompt": "한 줄 정리: did / didn't가 나오면 뒤 동사는?",
-              "options": [
-                "무조건 동사원형",
-                "무조건 과거형",
-                "-ing형",
-                "-s형"
-              ],
-              "answer": 0,
-              "explain": "did / didn't가 나오면 뒤에는 무조건 동사원형! 이거 하나만 기억하세요."
-            },
-            {
-              "type": "choice",
-              "prompt": "다음 중 올바른 문장은?",
-              "options": [
-                "Did you eat?",
-                "Did you ate?",
-                "Did you eaten?",
-                "Did you eats?"
-              ],
-              "answer": 0,
-              "explain": "did 뒤에는 원형 eat!"
-            },
-            {
-              "type": "choice",
-              "prompt": "다음 중 올바른 문장은?",
-              "options": [
-                "I didn't eat.",
-                "I didn't ate.",
-                "I don't ate.",
-                "I wasn't eat."
-              ],
-              "answer": 0,
-              "explain": "didn't 뒤에는 원형 eat!"
-            },
-            {
-              "type": "choice",
-              "prompt": "다음 중 올바른 문장은?",
-              "options": [
-                "I slept.",
-                "I sleeped.",
-                "I did slept.",
-                "I did sleeped."
-              ],
-              "answer": 0,
-              "explain": "평범한 긍정문은 동사가 직접 과거형! sleep → slept."
-            },
-            {
-              "type": "choice",
-              "prompt": "다음 중 틀린 문장은?",
-              "options": [
-                "Did you slept yesterday?",
-                "Did you sleep yesterday?",
-                "I didn't eat.",
-                "I ate."
-              ],
-              "answer": 0,
-              "explain": "Did you slept? ❌ — did 뒤에는 원형 sleep!"
-            },
-            {
-              "type": "choice",
-              "prompt": "평범한 긍정문 '나 잤어.'와 '나 먹었어.'를 바르게 쓴 것은?",
-              "options": [
-                "I slept. / I ate.",
-                "I did slept. / I did ate.",
-                "I sleeped. / I eated.",
-                "Did I sleep. / Did I eat."
-              ],
-              "answer": 0,
-              "explain": "긍정문은 did 없이 동사가 직접 과거형이 돼요. slept / ate!"
-            },
-            {
-              "type": "choice",
-              "prompt": "'나 진짜 먹었다니까!'처럼 강조할 때만 쓰는 문장은?",
-              "options": [
-                "I did eat!",
-                "I ate!",
-                "I didn't eat.",
-                "Did you eat?"
-              ],
-              "answer": 0,
-              "explain": "평소 긍정문은 I ate. '진짜 했다니까!' 하고 힘줄 때만 I did eat!"
-            },
-            {
-              "type": "choice",
-              "prompt": "do / did / didn't는 평소 어디에 쓰나요?",
-              "options": [
-                "부정문과 의문문",
-                "긍정문에만",
-                "의문문에만",
-                "부정문에만"
-              ],
-              "answer": 0,
-              "explain": "평소엔 부정문과 의문문에서 써요. 긍정문은 동사가 직접 과거형! 단, '진짜 했다니까!' 강조할 때만 I did eat!처럼 예외적으로 써요."
-            },
-            {
-              "type": "choice",
-              "prompt": "\"Do you like music?\"과 \"Did you like music?\"의 차이는?",
-              "options": [
-                "Do는 지금(현재), Did는 과거 — '음악 좋아했어?'",
-                "둘 다 같은 뜻",
-                "Did가 현재 — '좋아해?'",
-                "Do가 과거"
-              ],
-              "answer": 0,
-              "explain": "do는 현재, did는 과거! 그래서 Did you like music?은 '음악 좋아했어?'예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "\"Are you like music?\"가 틀린 까닭은?",
-              "options": [
-                "like는 일반동사라 Do you like music?이 맞아요",
-                "music 앞에 the가 필요해서",
-                "you 대신 I를 써야 해서",
-                "Are가 과거라서"
-              ],
-              "answer": 0,
-              "explain": "be동사(am / are / is)는 '~이다'. '좋아하다' 같은 일반동사를 질문할 때는 Do you like ~?예요."
-            },
-            {
-              "type": "choice",
-              "prompt": "\"Did you sleep yesterday?\"에 \"응, 잤어.\"라고 대답하면?",
-              "options": [
-                "Yes, I did.",
-                "Yes, I was.",
-                "Yes, I do.",
-                "Yes, I am."
-              ],
-              "answer": 0,
-              "explain": "Did로 물었으니 Did로 받아요. Yes, I did. / No, I didn't."
-            },
-            {
-              "type": "choice",
-              "prompt": "\"Did you eat?\"에 \"아니, 안 먹었어.\"라고 대답하면?",
-              "options": [
-                "No, I didn't.",
-                "No, I don't.",
-                "No, I wasn't.",
-                "No, I did."
-              ],
-              "answer": 0,
-              "explain": "Did로 물었으니 No, I didn't.로 받아요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'너 음악 좋아해?'와 '너 커피 좋아해?'를 바르게 짝지은 것은?",
-              "options": [
-                "Do you like music? / Do you like coffee?",
-                "Do you likes music? / Do you like coffee?",
-                "Are you like music? / Do you like coffee?",
-                "Do you like music? / Do you liked coffee?"
-              ],
-              "answer": 0,
-              "explain": "Do you + 동사? 틀에 like music / like coffee를 각각 넣었어요."
-            },
-            {
-              "type": "choice",
-              "prompt": "'너 어제 잤어?'와 '너 먹었어?'를 바르게 짝지은 것은?",
-              "options": [
-                "Did you sleep yesterday? / Did you eat?",
-                "Did you slept yesterday? / Did you ate?",
-                "Do you sleep yesterday? / Do you eat?",
-                "Did you sleeping yesterday? / Did you eating?"
-              ],
-              "answer": 0,
-              "explain": "Did you + 동사원형! slept·ate가 아니라 sleep·eat!"
-            },
-            {
-              "type": "choice",
-              "prompt": "'네가 제일 좋아하는 노래가 뭐야?'와 '네가 제일 좋아하는 색이 뭐야?'를 바르게 짝지은 것은?",
-              "options": [
-                "What is your favorite song? / What is your favorite color?",
-                "What is your favorite song? / What is your favorite color's?",
-                "What your favorite song is? / What is your favorite color?",
-                "What are your favorite song? / What is your favorite colors?"
-              ],
-              "answer": 0,
-              "explain": "둘 다 What is your + 명사? 틀!"
-            },
-            {
-              "type": "choice",
-              "prompt": "'나 안 먹었어.'와 '나 진짜 먹었다니까!'를 바르게 짝지은 것은?",
-              "options": [
-                "I didn't eat. / I did eat!",
-                "I didn't ate. / I did ate!",
-                "I don't eat. / I do eat!",
-                "I didn't eat. / I ate did!"
-              ],
-              "answer": 0,
-              "explain": "didn't + 동사원형 / 강조 did + 동사원형!"
-            },
-            {
-              "type": "choice",
-              "prompt": "'나 잤어.'와 '나 먹었어.'를 바르게 짝지은 것은?",
-              "options": [
-                "I slept. / I ate.",
-                "I slept. / I eated.",
-                "I sleeped. / I ate.",
-                "I did slept. / I ate."
-              ],
-              "answer": 0,
-              "explain": "평범한 긍정문은 동사가 직접 과거형!"
+              "type": "shadow",
+              "en": "POV: you are my dog.",
+              "ko": "SNS 캡션: 넌 지금 내 강아지인 상황",
+              "pron": "POV는 '피-오-브이', you are는 '유 아'로 붙여 읽어요."
             }
           ]
         }

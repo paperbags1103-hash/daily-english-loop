@@ -8,7 +8,7 @@
 (function () {
   'use strict';
 
-  var APP_VERSION = '3.4.31';
+  var APP_VERSION = '3.4.32';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -1064,6 +1064,12 @@
 
   /* 해설 노트 — 같은 문장은 하나로 모으고, 가장 자세한 설명을 고른다 */
   function noteTipsOf(lesson) {
+    /* 문제를 표현당 3문항으로 줄인 레슨은 원래 📖 해설 노트를 lesson.notes 에 그대로 보존한다 */
+    if (lesson && Array.isArray(lesson.notes)) {
+      return lesson.notes.filter(function (n) { return n && n.tip; }).map(function (n) {
+        return { en: n.en || '', ko: n.ko || '', tip: n.tip || '', koreanAnswer: n.koreanAnswer || '' };
+      });
+    }
     var order = [], map = {};
     (lesson.questions || []).forEach(function (q) {
       var tip = q.explain || q.tip || q.pron || '';
