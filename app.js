@@ -8,7 +8,7 @@
 (function () {
   'use strict';
 
-  var APP_VERSION = '3.4.27';
+  var APP_VERSION = '3.4.28';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -2373,7 +2373,8 @@
   function startCardSession(filter) {
     cardSession.filter = filter === 'all' ? 'all' : 'due';
     if (cardSession.filter === 'all') {
-      cardSession.keys = DECK.map(function (c) { return c.key; });
+      /* v3.4.28: '전체 카드'는 맨 윗장(첫 카드)이 아니라 맨 아랫장(마지막 카드)부터 넘긴다 */
+      cardSession.keys = DECK.map(function (c) { return c.key; }).reverse();
     } else {
       var store = cardStore();
       cardSession.keys = cardDueList().sort(function (a, b) {
