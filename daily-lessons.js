@@ -17139,5 +17139,1620 @@
         }
       ]
     },
+    {
+      "id": "ai-1227",
+      "date": "2026-12-27",
+      "title": "12월 27일 · 질문 틀 3개·did + 동사원형·I did eat!",
+      "subtitle": "Do you like music? · Do you like coffee? · Did you sleep yesterday? · Did you eat? · What is your favorite song? · What is your favorite color? · I didn't eat. · I slept. · I ate. · I did eat!",
+      "emoji": "🙋",
+      "color": "purple",
+      "custom": true,
+      "lessons": [
+        {
+          "id": "ai-1227-l1",
+          "title": "🙋 질문 틀 3개 · did + 동사원형 · I did eat!",
+          "emoji": "🙋",
+          "intro": "12월 27일 일요일 아침 채팅에서 함께 연습한 질문 만드는 틀 3개와 did + 동사원형의 원리를 모았어요. 질문은 어순이 거꾸로라 통째로 외우면 어렵지만, 딱 3개 틀에 단어만 끼워 넣으면 돼요. ① Do you + 동사? — 너 ~해? (Do you like music? / Do you like coffee?) ② Did you + 동사원형? — 너 어제/아까 ~했어? (Did you sleep yesterday? / Did you eat?) ③ What is your + 명사? — 네가 제일 좋아하는 ~가 뭐야? (What is your favorite song? / What is your favorite color?) 그리고 '왜 굳이 did를 쓰는지'가 진짜 핵심이에요. 옛날 영어(셰익스피어 시절)에는 Ate you?, Slept you?처럼 동사를 직접 앞으로 꺼냈다고 해요. 그런데 동사마다 과거형과 어순을 바꾸는 게 번거로워서, 맨 앞에 do/did 딱지 하나만 세우고 뒤 동사는 원래 모양 그대로 두는 쪽으로 굳어졌어요. 과거 표시를 두 번 쓰면('어제 먹었었었어?' 느낌) 중복이라, 맨 앞 did/didn't 하나에만 과거 딱지를 몰아줘요. 그래서 did / didn't 뒤에는 무조건 동사원형! Did you slept? ❌ → Did you sleep? ⭕, Did you ate? ❌ → Did you eat? ⭕, I didn't ate. ❌ → I didn't eat. ⭕. 평범한 긍정문은 did가 없으니까 동사가 직접 과거형으로 바뀌어요 — I slept. / I ate. 그런데 긍정문에서도 '나 진짜 먹었다니까!' 하고 힘줄 때만 예외적으로 I did eat!처럼 did + 동사원형을 써요. 질문하는 문장을 잘 못 만들겠다고 하셨지만, 오늘 Do you like music? → Did you sleep? → I did eat!까지 직접 만들어 보신 아주 멋진 아침이었어요! Great job today!",
+          "phrases": [
+            {
+              "en": "Do you like music?",
+              "ko": "너 음악 좋아해?",
+              "pron": "Do you는 '두 유'로 붙여 '듀'처럼 들려요. like music은 '라이크 뮤직'."
+            },
+            {
+              "en": "Do you like coffee?",
+              "ko": "너 커피 좋아해?",
+              "pron": "Do you는 '두 유', coffee는 '커피'로 첫 음절을 세게."
+            },
+            {
+              "en": "Did you sleep yesterday?",
+              "ko": "너 어제 잤어?",
+              "pron": "Did you는 '디쥬'로 붙여요. sleep은 '슬립', yesterday는 '예스터데이'. did 뒤에는 slept가 아니라 원형 sleep!"
+            },
+            {
+              "en": "Did you eat?",
+              "ko": "너 먹었어?",
+              "pron": "Did you는 '디쥬', eat은 '잇'(길게 이). ate('에이트')가 아니에요."
+            },
+            {
+              "en": "What is your favorite song?",
+              "ko": "네가 제일 좋아하는 노래가 뭐야?",
+              "pron": "What is your는 '와릿 유어'처럼 붙여요. favorite는 '페이버릿', song은 '쏭'."
+            },
+            {
+              "en": "What is your favorite color?",
+              "ko": "네가 제일 좋아하는 색이 뭐야?",
+              "pron": "favorite는 '페이버릿', color는 '컬러'. What is your는 '와릿 유어'처럼 붙여요."
+            },
+            {
+              "en": "I didn't eat.",
+              "ko": "나 안 먹었어.",
+              "pron": "didn't는 '디든트', eat은 원형 '잇'. didn't가 과거 딱지를 들고 있어서 ate가 아니라 eat!"
+            },
+            {
+              "en": "I slept.",
+              "ko": "나 잤어.",
+              "pron": "slept는 '슬렙트' — sleep의 과거형이에요."
+            },
+            {
+              "en": "I ate.",
+              "ko": "나 먹었어.",
+              "pron": "ate는 '에이트' — eat의 과거형이에요."
+            },
+            {
+              "en": "I did eat!",
+              "ko": "나 진짜 먹었다니까!",
+              "pron": "did를 세게 '디드', eat은 원형 '잇'. '나 진짜 먹었다니까!' 하고 힘줄 때만 쓰는 강조 문장이에요."
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "prompt": "\"Do you like music?\"의 뜻은?",
+              "options": [
+                "너 음악 좋아해?",
+                "너 음악 좋아했어?",
+                "네가 좋아하는 노래는 뭐야?",
+                "너 음악 들어?"
+              ],
+              "answer": 0,
+              "explain": "Do you + 동사? 틀에 like music(음악을 좋아하다)만 끼워 넣은 질문이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'너 음악 좋아해?'를 바르게 쓴 것은?",
+              "options": [
+                "Do you like music?",
+                "Are you like music?",
+                "Do you likes music?",
+                "You like music?"
+              ],
+              "answer": 0,
+              "explain": "질문은 Do you + 동사원형! Are you는 '너 ~이니?'라서 '좋아하다'에는 쓰지 않아요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"Do you like music?\"에 알맞은 대답은?",
+              "options": [
+                "Yes, I do.",
+                "Yes, I am.",
+                "Yes, I like.",
+                "Yes, you do."
+              ],
+              "answer": 0,
+              "explain": "Do로 물었으니 Do로 받아요. Yes, I do. / No, I don't."
+            },
+            {
+              "type": "blank",
+              "sentence": "Do you ___ music?",
+              "ko": "너 음악 좋아해?",
+              "options": [
+                "like",
+                "likes",
+                "liking",
+                "liked"
+              ],
+              "answer": 0,
+              "explain": "Do you 뒤에는 동사원형 like를 써요."
+            },
+            {
+              "type": "blank",
+              "sentence": "___ you like music?",
+              "ko": "너 음악 좋아해?",
+              "options": [
+                "Do",
+                "Are",
+                "Does",
+                "Is"
+              ],
+              "answer": 0,
+              "explain": "지금 음악을 좋아하는지 묻는 현재 질문이라 Do you예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "Do you like ___?",
+              "ko": "너 음악 좋아해?",
+              "options": [
+                "music",
+                "musics",
+                "a music",
+                "musical"
+              ],
+              "answer": 0,
+              "explain": "music은 셀 수 없는 명사라 a도 -s도 붙이지 않아요."
+            },
+            {
+              "type": "type",
+              "prompt": "'너 음악 좋아해?'를 직접 써 보세요.",
+              "ko": "너 음악 좋아해?",
+              "answer": "Do you like music?",
+              "hint": "Do로 시작 · 4단어",
+              "tts": "Do you like music?",
+              "tip": "Do you는 '두 유', like music은 '라이크 뮤직'이에요."
+            },
+            {
+              "type": "shadow",
+              "en": "Do you like music?",
+              "ko": "너 음악 좋아해?",
+              "pron": "Do you는 '두 유'로 붙여 '듀'처럼 들려요. like music은 '라이크 뮤직'."
+            },
+            {
+              "type": "listen",
+              "en": "Do you like music?",
+              "ko": "너 음악 좋아해?",
+              "options": [
+                "Do you like music?",
+                "Did you like music?",
+                "Do you likes music?",
+                "Are you like music?"
+              ],
+              "answer": 0,
+              "explain": "'두 유 라이크 뮤직'을 잘 들어 보세요."
+            },
+            {
+              "type": "assemble",
+              "en": "Do you like music?",
+              "ko": "너 음악 좋아해?",
+              "tip": "Do · you · like · music 순서예요. Do you 뒤에는 동사원형 like!",
+              "pron": "Do you는 '두 유', like music은 '라이크 뮤직'."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"Do you like coffee?\"의 뜻은?",
+              "options": [
+                "너 커피 좋아해?",
+                "너 커피 마셨어?",
+                "네가 좋아하는 커피는 뭐야?",
+                "너 커피 좋아했어?"
+              ],
+              "answer": 0,
+              "explain": "Do you + 동사? 틀에 like coffee를 끼워 넣었어요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'너 커피 좋아해?'를 바르게 쓴 것은?",
+              "options": [
+                "Do you like coffee?",
+                "Do you likes coffee?",
+                "Are you like coffee?",
+                "Did you like coffee?"
+              ],
+              "answer": 0,
+              "explain": "Do you 뒤에는 동사원형 like. Did you는 과거라 '좋아했어?'가 돼요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"Do you like coffee?\"에서 coffee 앞에 a를 붙이지 않는 까닭은?",
+              "options": [
+                "coffee는 셀 수 없는 명사라서",
+                "coffee가 동사라서",
+                "질문이라서",
+                "coffee가 복수라서"
+              ],
+              "answer": 0,
+              "explain": "coffee는 보통 셀 수 없는 명사라 a나 -s를 붙이지 않고 coffee 그대로 써요."
+            },
+            {
+              "type": "blank",
+              "sentence": "Do you ___ coffee?",
+              "ko": "너 커피 좋아해?",
+              "options": [
+                "like",
+                "likes",
+                "liking",
+                "liked"
+              ],
+              "answer": 0,
+              "explain": "Do you 뒤에는 동사원형 like!"
+            },
+            {
+              "type": "blank",
+              "sentence": "Do you like ___?",
+              "ko": "너 커피 좋아해?",
+              "options": [
+                "coffee",
+                "a coffee",
+                "coffees",
+                "a coffees"
+              ],
+              "answer": 0,
+              "explain": "coffee는 셀 수 없는 명사라 coffee 그대로 써요."
+            },
+            {
+              "type": "blank",
+              "sentence": "___ you like coffee?",
+              "ko": "너 커피 좋아해?",
+              "options": [
+                "Do",
+                "Does",
+                "Are",
+                "Did"
+              ],
+              "answer": 0,
+              "explain": "지금 좋아하는지 묻는 거라 Do you예요."
+            },
+            {
+              "type": "type",
+              "prompt": "'너 커피 좋아해?'를 직접 써 보세요.",
+              "ko": "너 커피 좋아해?",
+              "answer": "Do you like coffee?",
+              "hint": "Do로 시작 · 4단어",
+              "tts": "Do you like coffee?",
+              "tip": "coffee는 '커피'. Do you는 '두 유'."
+            },
+            {
+              "type": "shadow",
+              "en": "Do you like coffee?",
+              "ko": "너 커피 좋아해?",
+              "pron": "Do you는 '두 유', coffee는 '커피'."
+            },
+            {
+              "type": "listen",
+              "en": "Do you like coffee?",
+              "ko": "너 커피 좋아해?",
+              "options": [
+                "Do you like coffee?",
+                "Do you like a coffee?",
+                "Do you likes coffee?",
+                "Did you like coffee?"
+              ],
+              "answer": 0,
+              "explain": "'두 유 라이크 커피'를 잘 들어 보세요."
+            },
+            {
+              "type": "assemble",
+              "en": "Do you like coffee?",
+              "ko": "너 커피 좋아해?",
+              "tip": "Do · you · like · coffee 순서예요. Do you 뒤에는 동사원형 like!",
+              "pron": "Do you는 '두 유', coffee는 '커피'."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"Did you sleep yesterday?\"의 뜻은?",
+              "options": [
+                "너 어제 잤어?",
+                "너 어제 잘 거야?",
+                "너 어제 꿈 꿨어?",
+                "너 잠 잘 자니?"
+              ],
+              "answer": 0,
+              "explain": "Did you + 동사원형? 틀이에요. yesterday(어제)가 있으니 과거 did!"
+            },
+            {
+              "type": "choice",
+              "prompt": "'너 어제 잤어?'를 바르게 쓴 것은?",
+              "options": [
+                "Did you sleep yesterday?",
+                "Did you slept yesterday?",
+                "Do you sleep yesterday?",
+                "Did you sleeping yesterday?"
+              ],
+              "answer": 0,
+              "explain": "did가 이미 과거 딱지를 들고 있어서 sleep은 원형! Did you slept? ❌"
+            },
+            {
+              "type": "choice",
+              "prompt": "\"Did you slept yesterday?\"가 틀린 까닭은?",
+              "options": [
+                "did가 이미 과거라서 sleep을 동사원형으로 써야 해요",
+                "yesterday가 빠져서",
+                "you를 빼야 해서",
+                "sleep이 명사라서"
+              ],
+              "answer": 0,
+              "explain": "과거 표시를 두 번 쓰면 '어제 잤었었어?' 같은 중복이에요. did 하나에만 과거를 맡기고 sleep은 원형으로!"
+            },
+            {
+              "type": "choice",
+              "prompt": "'sleep'의 과거형은?",
+              "options": [
+                "slept",
+                "sleeped",
+                "sleeps",
+                "sleeping"
+              ],
+              "answer": 0,
+              "explain": "sleep은 불규칙 동사라 과거형이 slept('슬렙트')예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "Did you ___ yesterday?",
+              "ko": "너 어제 잤어?",
+              "options": [
+                "sleep",
+                "slept",
+                "sleeping",
+                "sleeps"
+              ],
+              "answer": 0,
+              "explain": "did 뒤에는 무조건 동사원형 sleep! Did you slept? ❌"
+            },
+            {
+              "type": "blank",
+              "sentence": "Did you sleep ___?",
+              "ko": "너 어제 잤어?",
+              "options": [
+                "yesterday",
+                "tomorrow",
+                "next week",
+                "now"
+              ],
+              "answer": 0,
+              "explain": "어제 잤는지 묻는 거라 yesterday예요. tomorrow(내일)는 아직 오지 않은 일이라 과거 질문과 어울리지 않아요."
+            },
+            {
+              "type": "blank",
+              "sentence": "___ you sleep yesterday?",
+              "ko": "너 어제 잤어?",
+              "options": [
+                "Did",
+                "Do",
+                "Does",
+                "Are"
+              ],
+              "answer": 0,
+              "explain": "yesterday(어제)가 있으니 과거 질문 Did you예요."
+            },
+            {
+              "type": "type",
+              "prompt": "'너 어제 잤어?'를 직접 써 보세요.",
+              "ko": "너 어제 잤어?",
+              "answer": "Did you sleep yesterday?",
+              "hint": "Did로 시작 · 4단어",
+              "tts": "Did you sleep yesterday?",
+              "tip": "did 뒤에는 slept가 아니라 동사원형 sleep! Did you는 '디쥬'."
+            },
+            {
+              "type": "shadow",
+              "en": "Did you sleep yesterday?",
+              "ko": "너 어제 잤어?",
+              "pron": "Did you는 '디쥬'로 붙여요. sleep은 '슬립', yesterday는 '예스터데이'."
+            },
+            {
+              "type": "listen",
+              "en": "Did you sleep yesterday?",
+              "ko": "너 어제 잤어?",
+              "options": [
+                "Did you sleep yesterday?",
+                "Did you slept yesterday?",
+                "Do you sleep yesterday?",
+                "Did you sleep tomorrow?"
+              ],
+              "answer": 0,
+              "explain": "'디쥬 슬립 예스터데이'를 잘 들어 보세요."
+            },
+            {
+              "type": "assemble",
+              "en": "Did you sleep yesterday?",
+              "ko": "너 어제 잤어?",
+              "tip": "Did · you · sleep · yesterday 순서예요. did 뒤에는 원형 sleep!",
+              "pron": "Did you는 '디쥬'."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"Did you eat?\"의 뜻은?",
+              "options": [
+                "너 먹었어?",
+                "너 먹을 거야?",
+                "너 뭐 먹어?",
+                "너 배고파?"
+              ],
+              "answer": 0,
+              "explain": "Did you + 동사원형? 틀의 대표 문장이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'너 먹었어?'를 바르게 쓴 것은?",
+              "options": [
+                "Did you eat?",
+                "Did you ate?",
+                "Do you ate?",
+                "Did you eating?"
+              ],
+              "answer": 0,
+              "explain": "Did you + 동사원형! Did you ate? ❌"
+            },
+            {
+              "type": "choice",
+              "prompt": "\"Did you ate?\"가 틀린 까닭은?",
+              "options": [
+                "did 뒤에는 동사원형 eat을 써야 해요",
+                "you 대신 I를 써야 해요",
+                "was를 써야 해요",
+                "eat을 eats로 써야 해요"
+              ],
+              "answer": 0,
+              "explain": "did가 과거 딱지를 들고 있으니 뒤에는 원형 eat!"
+            },
+            {
+              "type": "choice",
+              "prompt": "'eat'의 과거형은?",
+              "options": [
+                "ate",
+                "eated",
+                "eat",
+                "eaten"
+              ],
+              "answer": 0,
+              "explain": "eat의 과거형은 ate('에이트')예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "Did you ___?",
+              "ko": "너 먹었어?",
+              "options": [
+                "eat",
+                "ate",
+                "eats",
+                "eating"
+              ],
+              "answer": 0,
+              "explain": "did 뒤에는 동사원형 eat!"
+            },
+            {
+              "type": "blank",
+              "sentence": "___ you eat?",
+              "ko": "너 먹었어?",
+              "options": [
+                "Did",
+                "Do",
+                "Does",
+                "Are"
+              ],
+              "answer": 0,
+              "explain": "이미 먹었는지(과거) 묻는 거라 Did you eat?예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "Did ___ eat?",
+              "ko": "너 먹었어?",
+              "options": [
+                "you",
+                "your",
+                "yours",
+                "yourself"
+              ],
+              "answer": 0,
+              "explain": "'너'가 주어라서 you예요."
+            },
+            {
+              "type": "type",
+              "prompt": "'너 먹었어?'를 직접 써 보세요.",
+              "ko": "너 먹었어?",
+              "answer": "Did you eat?",
+              "hint": "Did로 시작 · 3단어",
+              "tts": "Did you eat?",
+              "tip": "Did you는 '디쥬', eat은 '잇'. ate가 아니에요!"
+            },
+            {
+              "type": "shadow",
+              "en": "Did you eat?",
+              "ko": "너 먹었어?",
+              "pron": "Did you는 '디쥬'로 붙여요. eat은 '잇'으로 길게."
+            },
+            {
+              "type": "listen",
+              "en": "Did you eat?",
+              "ko": "너 먹었어?",
+              "options": [
+                "Did you eat?",
+                "Did you ate?",
+                "Do you eat?",
+                "Did you eats?"
+              ],
+              "answer": 0,
+              "explain": "'디쥬 잇'을 잘 들어 보세요."
+            },
+            {
+              "type": "assemble",
+              "en": "Did you eat?",
+              "ko": "너 먹었어?",
+              "tip": "Did · you · eat 순서예요. did 뒤에는 원형 eat!",
+              "pron": "Did you는 '디쥬'."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"What is your favorite song?\"의 뜻은?",
+              "options": [
+                "네가 제일 좋아하는 노래가 뭐야?",
+                "네가 제일 좋아하는 가수는 누구야?",
+                "그 노래 좋아해?",
+                "무슨 노래를 들었어?"
+              ],
+              "answer": 0,
+              "explain": "What is your + 명사? 틀에 favorite song(제일 좋아하는 노래)을 끼워 넣었어요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'네가 제일 좋아하는 노래가 뭐야?'를 바르게 쓴 것은?",
+              "options": [
+                "What is your favorite song?",
+                "What your favorite song is?",
+                "What is you favorite song?",
+                "What is your favorite songs?"
+              ],
+              "answer": 0,
+              "explain": "What is your + 명사? 틀! you(너)가 아니라 소유격 your(너의)예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"What is your + 명사?\" 틀에서 \"제일 좋아하는\"을 뜻하는 말은?",
+              "options": [
+                "favorite",
+                "like",
+                "love",
+                "best"
+              ],
+              "answer": 0,
+              "explain": "favorite = '제일 좋아하는'이에요. like와 섞어 쓰지 않아요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"What is your favorite song?\"에 알맞은 대답은?",
+              "options": [
+                "My favorite song is this one.",
+                "Yes, I do.",
+                "I am a song.",
+                "It is favorite song."
+              ],
+              "answer": 0,
+              "explain": "'내가 제일 좋아하는 노래는 바로 이거야'처럼 My favorite song is ~.로 답해요."
+            },
+            {
+              "type": "blank",
+              "sentence": "What is your ___ song?",
+              "ko": "네가 제일 좋아하는 노래가 뭐야?",
+              "options": [
+                "favorite",
+                "favorites",
+                "like",
+                "better"
+              ],
+              "answer": 0,
+              "explain": "'제일 좋아하는'은 favorite예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "What ___ your favorite song?",
+              "ko": "네가 제일 좋아하는 노래가 뭐야?",
+              "options": [
+                "is",
+                "are",
+                "do",
+                "did"
+              ],
+              "answer": 0,
+              "explain": "주어가 your favorite song 하나라서 is예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "What is ___ favorite song?",
+              "ko": "네가 제일 좋아하는 노래가 뭐야?",
+              "options": [
+                "your",
+                "you",
+                "yours",
+                "my"
+              ],
+              "answer": 0,
+              "explain": "상대에게 묻는 거라 your(너의)예요."
+            },
+            {
+              "type": "type",
+              "prompt": "'네가 제일 좋아하는 노래가 뭐야?'를 직접 써 보세요.",
+              "ko": "네가 제일 좋아하는 노래가 뭐야?",
+              "answer": "What is your favorite song?",
+              "hint": "What으로 시작 · 5단어",
+              "tts": "What is your favorite song?",
+              "tip": "What is your는 '와릿 유어'처럼 붙여요. favorite는 '페이버릿'."
+            },
+            {
+              "type": "shadow",
+              "en": "What is your favorite song?",
+              "ko": "네가 제일 좋아하는 노래가 뭐야?",
+              "pron": "What is your는 '와릿 유어'처럼 붙여요. favorite는 '페이버릿', song은 '쏭'."
+            },
+            {
+              "type": "listen",
+              "en": "What is your favorite song?",
+              "ko": "네가 제일 좋아하는 노래가 뭐야?",
+              "options": [
+                "What is your favorite song?",
+                "What is your favorite songs?",
+                "What is you favorite song?",
+                "What do your favorite song?"
+              ],
+              "answer": 0,
+              "explain": "'와릿 유어 페이버릿 쏭'을 잘 들어 보세요."
+            },
+            {
+              "type": "assemble",
+              "en": "What is your favorite song?",
+              "ko": "네가 제일 좋아하는 노래가 뭐야?",
+              "tip": "What · is · your · favorite · song 순서예요.",
+              "pron": "favorite는 '페이버릿'."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"What is your favorite color?\"의 뜻은?",
+              "options": [
+                "네가 제일 좋아하는 색이 뭐야?",
+                "네가 제일 좋아하는 옷이 뭐야?",
+                "무슨 색을 입었어?",
+                "그 색 좋았어?"
+              ],
+              "answer": 0,
+              "explain": "What is your + 명사? 틀에 favorite color를 끼워 넣었어요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'네가 제일 좋아하는 색이 뭐야?'를 바르게 쓴 것은?",
+              "options": [
+                "What is your favorite color?",
+                "What is your favorite colors?",
+                "What are your favorite color?",
+                "What is you favorite color?"
+              ],
+              "answer": 0,
+              "explain": "What is your + 명사? 틀. 색 하나를 묻기 때문에 단수 color예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"What is your favorite color?\"에 알맞은 대답은?",
+              "options": [
+                "My favorite color is blue.",
+                "Yes, I do.",
+                "I am blue.",
+                "Blue is favorite my color."
+              ],
+              "answer": 0,
+              "explain": "My favorite color is blue. = 내가 제일 좋아하는 색은 파랑이야."
+            },
+            {
+              "type": "choice",
+              "prompt": "질문 틀 \"What is your ___?\"에 \"제일 좋아하는 색\"을 넣으려면?",
+              "options": [
+                "favorite color",
+                "color favorite",
+                "like color",
+                "color's like"
+              ],
+              "answer": 0,
+              "explain": "favorite(제일 좋아하는)가 명사 color 앞에 와요."
+            },
+            {
+              "type": "blank",
+              "sentence": "What is your favorite ___?",
+              "ko": "네가 제일 좋아하는 색이 뭐야?",
+              "options": [
+                "color",
+                "colors",
+                "coloring",
+                "colored"
+              ],
+              "answer": 0,
+              "explain": "색 하나를 묻는 거라 단수 color예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "What is your ___ color?",
+              "ko": "네가 제일 좋아하는 색이 뭐야?",
+              "options": [
+                "favorite",
+                "favorites",
+                "like",
+                "most"
+              ],
+              "answer": 0,
+              "explain": "'제일 좋아하는'은 favorite예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "What ___ your favorite color?",
+              "ko": "네가 제일 좋아하는 색이 뭐야?",
+              "options": [
+                "is",
+                "are",
+                "do",
+                "did"
+              ],
+              "answer": 0,
+              "explain": "your favorite color 하나라서 is예요."
+            },
+            {
+              "type": "type",
+              "prompt": "'네가 제일 좋아하는 색이 뭐야?'를 직접 써 보세요.",
+              "ko": "네가 제일 좋아하는 색이 뭐야?",
+              "answer": "What is your favorite color?",
+              "hint": "What으로 시작 · 5단어",
+              "tts": "What is your favorite color?",
+              "tip": "favorite는 '페이버릿', color는 '컬러'."
+            },
+            {
+              "type": "shadow",
+              "en": "What is your favorite color?",
+              "ko": "네가 제일 좋아하는 색이 뭐야?",
+              "pron": "favorite는 '페이버릿', color는 '컬러'. What is your는 '와릿 유어'."
+            },
+            {
+              "type": "listen",
+              "en": "What is your favorite color?",
+              "ko": "네가 제일 좋아하는 색이 뭐야?",
+              "options": [
+                "What is your favorite color?",
+                "What are your favorite color?",
+                "What is your favorite colors?",
+                "What is your favorite song?"
+              ],
+              "answer": 0,
+              "explain": "'와릿 유어 페이버릿 컬러'를 잘 들어 보세요."
+            },
+            {
+              "type": "assemble",
+              "en": "What is your favorite color?",
+              "ko": "네가 제일 좋아하는 색이 뭐야?",
+              "tip": "What · is · your · favorite · color 순서예요.",
+              "pron": "favorite는 '페이버릿', color는 '컬러'."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"I didn't eat.\"의 뜻은?",
+              "options": [
+                "나 안 먹었어.",
+                "나 먹었어.",
+                "나 먹을 거야.",
+                "너 안 먹었어?"
+              ],
+              "answer": 0,
+              "explain": "didn't = did not, '안 ~했어'라는 과거 부정이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'나 안 먹었어.'를 바르게 쓴 것은?",
+              "options": [
+                "I didn't eat.",
+                "I didn't ate.",
+                "I don't ate.",
+                "I didn't eating."
+              ],
+              "answer": 0,
+              "explain": "didn't도 과거 딱지를 들고 있어서 뒤에는 동사원형 eat!"
+            },
+            {
+              "type": "choice",
+              "prompt": "\"I didn't ate.\"가 틀린 까닭은?",
+              "options": [
+                "didn't 뒤에는 동사원형 eat을 써야 해요",
+                "eat 대신 slept를 써야 해요",
+                "I 대신 You를 써야 해요",
+                "didn't 대신 don't를 써야 해요"
+              ],
+              "answer": 0,
+              "explain": "didn't가 과거를 맡으니 뒤에는 원형 eat만!"
+            },
+            {
+              "type": "choice",
+              "prompt": "\"didn't\"는 무엇의 줄임말일까요?",
+              "options": [
+                "did not",
+                "do not",
+                "does not",
+                "was not"
+              ],
+              "answer": 0,
+              "explain": "didn't = did not이에요. 과거 부정을 만드는 말이에요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I didn't ___.",
+              "ko": "나 안 먹었어.",
+              "options": [
+                "eat",
+                "ate",
+                "eaten",
+                "eating"
+              ],
+              "answer": 0,
+              "explain": "didn't 뒤에는 동사원형 eat!"
+            },
+            {
+              "type": "blank",
+              "sentence": "I ___ eat.",
+              "ko": "나 안 먹었어.",
+              "options": [
+                "didn't",
+                "don't",
+                "wasn't",
+                "haven't"
+              ],
+              "answer": 0,
+              "explain": "이미 지난 일(과거)이라 didn't eat이에요. don't eat은 '안 먹어(현재)'예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "___ didn't eat.",
+              "ko": "나 안 먹었어.",
+              "options": [
+                "I",
+                "Me",
+                "My",
+                "Mine"
+              ],
+              "answer": 0,
+              "explain": "문장 맨 앞 주어는 I예요."
+            },
+            {
+              "type": "type",
+              "prompt": "'나 안 먹었어.'를 직접 써 보세요.",
+              "ko": "나 안 먹었어.",
+              "answer": "I didn't eat.",
+              "hint": "I didn't로 시작 · 4단어",
+              "tts": "I didn't eat.",
+              "tip": "didn't는 '디든트', eat은 원형 '잇'. ate가 아니에요!"
+            },
+            {
+              "type": "shadow",
+              "en": "I didn't eat.",
+              "ko": "나 안 먹었어.",
+              "pron": "didn't는 '디든트'로 붙여요. eat은 원형 '잇'."
+            },
+            {
+              "type": "listen",
+              "en": "I didn't eat.",
+              "ko": "나 안 먹었어.",
+              "options": [
+                "I didn't eat.",
+                "I didn't ate.",
+                "I don't eat.",
+                "I didn't eating."
+              ],
+              "answer": 0,
+              "explain": "'아이 디든트 잇'을 잘 들어 보세요."
+            },
+            {
+              "type": "assemble",
+              "en": "I didn't eat.",
+              "ko": "나 안 먹었어.",
+              "tip": "I · didn't · eat 순서예요. didn't 뒤에는 원형 eat!",
+              "pron": "didn't는 '디든트'로 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"I slept.\"의 뜻은?",
+              "options": [
+                "나 잤어.",
+                "나 자고 있어.",
+                "나 잘 거야.",
+                "나 안 잤어."
+              ],
+              "answer": 0,
+              "explain": "slept는 sleep(자다)의 과거형이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'나 잤어.'를 바르게 쓴 것은?",
+              "options": [
+                "I slept.",
+                "I sleeped.",
+                "I was slept.",
+                "I did slept."
+              ],
+              "answer": 0,
+              "explain": "평범한 긍정문은 did 없이 동사가 직접 과거형이 돼요. sleep → slept!"
+            },
+            {
+              "type": "choice",
+              "prompt": "'sleep'의 과거형은?",
+              "options": [
+                "slept",
+                "sleeped",
+                "sleeps",
+                "sleeping"
+              ],
+              "answer": 0,
+              "explain": "sleep은 불규칙 동사라 slept('슬렙트')예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"I slept.\"에 did를 쓰지 않는 까닭은?",
+              "options": [
+                "평범한 긍정문은 동사가 직접 과거형이 되니까",
+                "sleep가 명사라서",
+                "과거가 아니라서",
+                "slept가 현재형이라서"
+              ],
+              "answer": 0,
+              "explain": "did / didn't는 부정문·의문문에서 쓰고, 평소 긍정문은 동사가 직접 과거형으로 변해요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I ___ last night.",
+              "ko": "나 잤어.",
+              "options": [
+                "slept",
+                "sleep",
+                "sleeps",
+                "sleeping"
+              ],
+              "answer": 0,
+              "explain": "어젯밤 잤다는 과거라 slept예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I slept ___.",
+              "ko": "나 잤어.",
+              "options": [
+                "last night",
+                "tomorrow",
+                "next week",
+                "now"
+              ],
+              "answer": 0,
+              "explain": "과거 slept와 어울리는 건 last night(어젯밤)이에요."
+            },
+            {
+              "type": "type",
+              "prompt": "'나 잤어.'를 직접 써 보세요.",
+              "ko": "나 잤어.",
+              "answer": "I slept.",
+              "hint": "I로 시작 · 2단어",
+              "tts": "I slept.",
+              "tip": "sleep의 과거형 slept('슬렙트'). did 없이 동사 하나로 과거를 말해요."
+            },
+            {
+              "type": "shadow",
+              "en": "I slept.",
+              "ko": "나 잤어.",
+              "pron": "slept는 '슬렙트'로 끝을 살짝 끊어요."
+            },
+            {
+              "type": "listen",
+              "en": "I slept.",
+              "ko": "나 잤어.",
+              "options": [
+                "I slept.",
+                "I sleeped.",
+                "I sleep.",
+                "I did slept."
+              ],
+              "answer": 0,
+              "explain": "'아이 슬렙트'를 잘 들어 보세요."
+            },
+            {
+              "type": "assemble",
+              "en": "I slept.",
+              "ko": "나 잤어.",
+              "tip": "I · slept 순서예요. sleep의 과거형 slept!",
+              "pron": "slept는 '슬렙트'."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"I ate.\"의 뜻은?",
+              "options": [
+                "나 먹었어.",
+                "나 먹어.",
+                "나 안 먹었어.",
+                "나 먹을 거야."
+              ],
+              "answer": 0,
+              "explain": "ate는 eat(먹다)의 과거형이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'나 먹었어.'를 바르게 쓴 것은?",
+              "options": [
+                "I ate.",
+                "I eated.",
+                "I did ate.",
+                "I eating."
+              ],
+              "answer": 0,
+              "explain": "평범한 긍정문은 동사가 직접 과거형! eat → ate."
+            },
+            {
+              "type": "choice",
+              "prompt": "'eat'의 과거형은?",
+              "options": [
+                "ate",
+                "eated",
+                "eat",
+                "eating"
+              ],
+              "answer": 0,
+              "explain": "eat의 과거형은 ate('에이트')예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"I ate.\"와 \"I did eat!\"의 차이는?",
+              "options": [
+                "I ate.는 그냥 '나 먹었어', I did eat!은 '나 진짜 먹었다니까!' 하고 강조",
+                "I ate.가 질문이고 I did eat!이 대답",
+                "둘 다 틀린 문장",
+                "I did eat!은 미래"
+              ],
+              "answer": 0,
+              "explain": "평소 긍정문은 I ate. 힘줘서 '진짜 했다니까!' 할 때만 I did eat!이에요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I ___ pizza yesterday.",
+              "ko": "나 먹었어.",
+              "options": [
+                "ate",
+                "eat",
+                "eats",
+                "eating"
+              ],
+              "answer": 0,
+              "explain": "어제 먹었다는 과거라 ate예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I ___ yesterday.",
+              "ko": "나 먹었어.",
+              "options": [
+                "ate",
+                "eat",
+                "eaten",
+                "eating"
+              ],
+              "answer": 0,
+              "explain": "yesterday(어제)가 있으니 과거형 ate!"
+            },
+            {
+              "type": "type",
+              "prompt": "'나 먹었어.'를 직접 써 보세요.",
+              "ko": "나 먹었어.",
+              "answer": "I ate.",
+              "hint": "I로 시작 · 2단어",
+              "tts": "I ate.",
+              "tip": "eat의 과거형 ate('에이트')예요."
+            },
+            {
+              "type": "shadow",
+              "en": "I ate.",
+              "ko": "나 먹었어.",
+              "pron": "ate는 '에이트'예요. eat('잇')과 발음이 달라요."
+            },
+            {
+              "type": "listen",
+              "en": "I ate.",
+              "ko": "나 먹었어.",
+              "options": [
+                "I ate.",
+                "I eated.",
+                "I eat.",
+                "I did ate."
+              ],
+              "answer": 0,
+              "explain": "'아이 에이트'를 잘 들어 보세요."
+            },
+            {
+              "type": "assemble",
+              "en": "I ate.",
+              "ko": "나 먹었어.",
+              "tip": "I · ate 순서예요. eat의 과거형 ate!",
+              "pron": "ate는 '에이트'."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"I did eat!\"의 뜻은?",
+              "options": [
+                "나 진짜 먹었다니까!",
+                "나 안 먹었어.",
+                "나 먹었어?",
+                "나 먹을 거야."
+              ],
+              "answer": 0,
+              "explain": "긍정문에 did를 넣으면 '정말로, 진짜로 했다'고 힘주는 강조 문장이 돼요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"I did eat!\"에서 eat이 ate가 아닌 까닭은?",
+              "options": [
+                "did 뒤에는 무조건 동사원형을 써야 해서",
+                "ate가 없어서",
+                "감탄문이라서",
+                "eats가 맞아서"
+              ],
+              "answer": 0,
+              "explain": "did가 나오면 뒤에는 무조건 동사원형! 그래서 did eat!"
+            },
+            {
+              "type": "choice",
+              "prompt": "\"I did ate!\"가 틀린 까닭은?",
+              "options": [
+                "did 뒤에는 동사원형 eat을 써야 해요",
+                "did 대신 does를 써야 해요",
+                "대문자라서",
+                "느낌표를 빼야 해서"
+              ],
+              "answer": 0,
+              "explain": "did + ate처럼 과거를 두 번 쓰면 틀려요. did + eat!"
+            },
+            {
+              "type": "choice",
+              "prompt": "평소 긍정문 '나 먹었어.'는 어떻게 말할까요?",
+              "options": [
+                "I ate.",
+                "I did eat.",
+                "Did I eat.",
+                "I didn't eat."
+              ],
+              "answer": 0,
+              "explain": "평범한 긍정문은 did 없이 I ate. '진짜 먹었다니까!' 하고 강조할 때만 I did eat!이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "긍정문에서 \"did + 동사원형\"을 쓰는 건 언제일까요?",
+              "options": [
+                "'진짜 했다니까!' 하고 강조할 때만",
+                "항상",
+                "부정문에서",
+                "질문할 때"
+              ],
+              "answer": 0,
+              "explain": "평소엔 부정문·의문문에서만 did를 쓰고, 긍정문은 '진짜 했다니까!' 하고 힘줄 때만 예외적으로 I did eat!처럼 써요."
+            },
+            {
+              "type": "blank",
+              "sentence": "I did ___!",
+              "ko": "나 진짜 먹었다니까!",
+              "options": [
+                "eat",
+                "ate",
+                "eats",
+                "eating"
+              ],
+              "answer": 0,
+              "explain": "did 뒤에는 동사원형 eat!"
+            },
+            {
+              "type": "blank",
+              "sentence": "I ___ eat!",
+              "ko": "나 진짜 먹었다니까!",
+              "options": [
+                "did",
+                "do",
+                "was",
+                "does"
+              ],
+              "answer": 0,
+              "explain": "긍정문에서 '진짜 했다니까!' 하고 강조할 때는 did!"
+            },
+            {
+              "type": "type",
+              "prompt": "'나 진짜 먹었다니까!'를 직접 써 보세요.",
+              "ko": "나 진짜 먹었다니까!",
+              "answer": "I did eat!",
+              "hint": "I did로 시작 · 4단어",
+              "tts": "I did eat!",
+              "tip": "did로 힘주고 eat은 원형! '아이 디드 잇'."
+            },
+            {
+              "type": "shadow",
+              "en": "I did eat!",
+              "ko": "나 진짜 먹었다니까!",
+              "pron": "did를 세게 '디드', eat은 원형 '잇'으로 읽어요."
+            },
+            {
+              "type": "listen",
+              "en": "I did eat!",
+              "ko": "나 진짜 먹었다니까!",
+              "options": [
+                "I did eat!",
+                "I did ate!",
+                "I ate did!",
+                "I didn't eat!"
+              ],
+              "answer": 0,
+              "explain": "'아이 디드 잇'을 잘 들어 보세요."
+            },
+            {
+              "type": "assemble",
+              "en": "I did eat!",
+              "ko": "나 진짜 먹었다니까!",
+              "tip": "I · did · eat 순서예요. did 뒤에는 원형 eat!",
+              "pron": "did를 세게 '디드'."
+            },
+            {
+              "type": "choice",
+              "prompt": "질문 만드는 틀 3개 중 '너 ~해?'(현재)를 묻는 틀은?",
+              "options": [
+                "Do you + 동사?",
+                "Did you + 동사원형?",
+                "What is your + 명사?",
+                "Are you + 명사?"
+              ],
+              "answer": 0,
+              "explain": "Do you + 동사? = 너 ~해?"
+            },
+            {
+              "type": "choice",
+              "prompt": "'너 어제 ~했어?'(과거)를 묻는 틀은?",
+              "options": [
+                "Did you + 동사원형?",
+                "Do you + 동사?",
+                "What is your + 명사?",
+                "Were you + 동사?"
+              ],
+              "answer": 0,
+              "explain": "Did you + 동사원형? = 너 (과거에) ~했어?"
+            },
+            {
+              "type": "choice",
+              "prompt": "'네가 제일 좋아하는 ~가 뭐야?'를 묻는 틀은?",
+              "options": [
+                "What is your + 명사?",
+                "What do you + 동사?",
+                "Do you + 명사?",
+                "Is your + 동사?"
+              ],
+              "answer": 0,
+              "explain": "What is your + 명사? = 네가 제일 좋아하는 ~가 뭐야?"
+            },
+            {
+              "type": "blank",
+              "sentence": "___ you + 동사? — 너 ~해?",
+              "ko": "질문 틀 ① (현재)",
+              "options": [
+                "Do",
+                "Did",
+                "What",
+                "Does"
+              ],
+              "answer": 0,
+              "explain": "현재 질문 틀은 Do you + 동사?예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "___ you + 동사원형? — 너 어제 ~했어?",
+              "ko": "질문 틀 ② (과거)",
+              "options": [
+                "Did",
+                "Do",
+                "Does",
+                "Is"
+              ],
+              "answer": 0,
+              "explain": "과거 질문 틀은 Did you + 동사원형?예요."
+            },
+            {
+              "type": "blank",
+              "sentence": "What ___ your + 명사?",
+              "ko": "질문 틀 ③",
+              "options": [
+                "is",
+                "are",
+                "do",
+                "did"
+              ],
+              "answer": 0,
+              "explain": "What is your + 명사? 틀이에요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"Do you + 동사?\" 틀에 \"커피 좋아하다\"를 넣으면?",
+              "options": [
+                "Do you like coffee?",
+                "Do you coffee like?",
+                "Do you likes coffee?",
+                "Do coffee you like?"
+              ],
+              "answer": 0,
+              "explain": "틀의 빈칸에 like coffee만 쏙 넣으면 돼요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"Did you + 동사원형?\" 틀에 \"eat\"을 넣으면?",
+              "options": [
+                "Did you eat?",
+                "Did you ate?",
+                "Do you eat?",
+                "Did you eaten?"
+              ],
+              "answer": 0,
+              "explain": "틀 뒤에는 동사원형! Did you eat?"
+            },
+            {
+              "type": "choice",
+              "prompt": "\"What is your + 명사?\" 틀에 \"favorite song\"을 넣으면?",
+              "options": [
+                "What is your favorite song?",
+                "What is your song favorite?",
+                "What are your favorite song?",
+                "What is your favorite songs?"
+              ],
+              "answer": 0,
+              "explain": "명사 자리에 favorite song을 통째로 넣으면 돼요."
+            },
+            {
+              "type": "choice",
+              "prompt": "옛날 영어(셰익스피어 시절)에는 '먹었어?'를 어떻게 물었을까요?",
+              "options": [
+                "Ate you?처럼 동사를 직접 앞으로 꺼냈다",
+                "Did you eat?처럼 did를 앞에 세웠다",
+                "You ate?처럼 평서문에 물음표만 붙였다",
+                "Were you eat?"
+              ],
+              "answer": 0,
+              "explain": "옛날에는 동사를 직접 앞으로 끌고 나와 Ate you?, Slept you?처럼 물었다고 해요."
+            },
+            {
+              "type": "choice",
+              "prompt": "그럼 왜 지금은 did를 맨 앞에 세우게 됐을까요?",
+              "options": [
+                "동사마다 과거형과 어순을 바꾸는 게 번거로워서",
+                "did가 더 멋있어 보여서",
+                "영어 단어가 줄어들어서",
+                "발음이 어려워서"
+              ],
+              "answer": 0,
+              "explain": "맨 앞에 do / did 딱지 하나만 세우고 뒤 동사는 그대로 두자! 하고 굳어졌어요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"Did you slept?\"처럼 과거 표시를 두 번 쓰면 어떤 느낌일까요?",
+              "options": [
+                "'어제 잤었었어?'처럼 과거를 두 번 겹쳐 쓴 느낌",
+                "더 정중한 느낌",
+                "현재를 뜻하는 느낌",
+                "뜻이 그대로라 괜찮음"
+              ],
+              "answer": 0,
+              "explain": "과거 표시는 한 번만! 맨 앞 did 하나에 몰아줘요."
+            },
+            {
+              "type": "choice",
+              "prompt": "did가 들고 있는 \"딱지\"는?",
+              "options": [
+                "과거 딱지",
+                "현재 딱지",
+                "미래 딱지",
+                "복수 딱지"
+              ],
+              "answer": 0,
+              "explain": "did는 '과거예요!'라는 딱지를 들고 있어서 뒤 동사는 원형 그대로 둬요."
+            },
+            {
+              "type": "choice",
+              "prompt": "didn't가 들고 있는 \"딱지\"는?",
+              "options": [
+                "과거 + 부정 딱지",
+                "현재 딱지",
+                "미래 딱지",
+                "의문 딱지"
+              ],
+              "answer": 0,
+              "explain": "didn't = did not. 과거이면서 '안 ~했다'는 부정 딱지까지 들고 있어요."
+            },
+            {
+              "type": "choice",
+              "prompt": "한 줄 정리: did / didn't가 나오면 뒤 동사는?",
+              "options": [
+                "무조건 동사원형",
+                "무조건 과거형",
+                "-ing형",
+                "-s형"
+              ],
+              "answer": 0,
+              "explain": "did / didn't가 나오면 뒤에는 무조건 동사원형! 이거 하나만 기억하세요."
+            },
+            {
+              "type": "choice",
+              "prompt": "다음 중 올바른 문장은?",
+              "options": [
+                "Did you eat?",
+                "Did you ate?",
+                "Did you eaten?",
+                "Did you eats?"
+              ],
+              "answer": 0,
+              "explain": "did 뒤에는 원형 eat!"
+            },
+            {
+              "type": "choice",
+              "prompt": "다음 중 올바른 문장은?",
+              "options": [
+                "I didn't eat.",
+                "I didn't ate.",
+                "I don't ate.",
+                "I wasn't eat."
+              ],
+              "answer": 0,
+              "explain": "didn't 뒤에는 원형 eat!"
+            },
+            {
+              "type": "choice",
+              "prompt": "다음 중 올바른 문장은?",
+              "options": [
+                "I slept.",
+                "I sleeped.",
+                "I did slept.",
+                "I did sleeped."
+              ],
+              "answer": 0,
+              "explain": "평범한 긍정문은 동사가 직접 과거형! sleep → slept."
+            },
+            {
+              "type": "choice",
+              "prompt": "다음 중 틀린 문장은?",
+              "options": [
+                "Did you slept yesterday?",
+                "Did you sleep yesterday?",
+                "I didn't eat.",
+                "I ate."
+              ],
+              "answer": 0,
+              "explain": "Did you slept? ❌ — did 뒤에는 원형 sleep!"
+            },
+            {
+              "type": "choice",
+              "prompt": "평범한 긍정문 '나 잤어.'와 '나 먹었어.'를 바르게 쓴 것은?",
+              "options": [
+                "I slept. / I ate.",
+                "I did slept. / I did ate.",
+                "I sleeped. / I eated.",
+                "Did I sleep. / Did I eat."
+              ],
+              "answer": 0,
+              "explain": "긍정문은 did 없이 동사가 직접 과거형이 돼요. slept / ate!"
+            },
+            {
+              "type": "choice",
+              "prompt": "'나 진짜 먹었다니까!'처럼 강조할 때만 쓰는 문장은?",
+              "options": [
+                "I did eat!",
+                "I ate!",
+                "I didn't eat.",
+                "Did you eat?"
+              ],
+              "answer": 0,
+              "explain": "평소 긍정문은 I ate. '진짜 했다니까!' 하고 힘줄 때만 I did eat!"
+            },
+            {
+              "type": "choice",
+              "prompt": "do / did / didn't는 평소 어디에 쓰나요?",
+              "options": [
+                "부정문과 의문문",
+                "긍정문에만",
+                "의문문에만",
+                "부정문에만"
+              ],
+              "answer": 0,
+              "explain": "평소엔 부정문과 의문문에서 써요. 긍정문은 동사가 직접 과거형! 단, '진짜 했다니까!' 강조할 때만 I did eat!처럼 예외적으로 써요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"Do you like music?\"과 \"Did you like music?\"의 차이는?",
+              "options": [
+                "Do는 지금(현재), Did는 과거 — '음악 좋아했어?'",
+                "둘 다 같은 뜻",
+                "Did가 현재 — '좋아해?'",
+                "Do가 과거"
+              ],
+              "answer": 0,
+              "explain": "do는 현재, did는 과거! 그래서 Did you like music?은 '음악 좋아했어?'예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"Are you like music?\"가 틀린 까닭은?",
+              "options": [
+                "like는 일반동사라 Do you like music?이 맞아요",
+                "music 앞에 the가 필요해서",
+                "you 대신 I를 써야 해서",
+                "Are가 과거라서"
+              ],
+              "answer": 0,
+              "explain": "be동사(am / are / is)는 '~이다'. '좋아하다' 같은 일반동사를 질문할 때는 Do you like ~?예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"Did you sleep yesterday?\"에 \"응, 잤어.\"라고 대답하면?",
+              "options": [
+                "Yes, I did.",
+                "Yes, I was.",
+                "Yes, I do.",
+                "Yes, I am."
+              ],
+              "answer": 0,
+              "explain": "Did로 물었으니 Did로 받아요. Yes, I did. / No, I didn't."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"Did you eat?\"에 \"아니, 안 먹었어.\"라고 대답하면?",
+              "options": [
+                "No, I didn't.",
+                "No, I don't.",
+                "No, I wasn't.",
+                "No, I did."
+              ],
+              "answer": 0,
+              "explain": "Did로 물었으니 No, I didn't.로 받아요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'너 음악 좋아해?'와 '너 커피 좋아해?'를 바르게 짝지은 것은?",
+              "options": [
+                "Do you like music? / Do you like coffee?",
+                "Do you likes music? / Do you like coffee?",
+                "Are you like music? / Do you like coffee?",
+                "Do you like music? / Do you liked coffee?"
+              ],
+              "answer": 0,
+              "explain": "Do you + 동사? 틀에 like music / like coffee를 각각 넣었어요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'너 어제 잤어?'와 '너 먹었어?'를 바르게 짝지은 것은?",
+              "options": [
+                "Did you sleep yesterday? / Did you eat?",
+                "Did you slept yesterday? / Did you ate?",
+                "Do you sleep yesterday? / Do you eat?",
+                "Did you sleeping yesterday? / Did you eating?"
+              ],
+              "answer": 0,
+              "explain": "Did you + 동사원형! slept·ate가 아니라 sleep·eat!"
+            },
+            {
+              "type": "choice",
+              "prompt": "'네가 제일 좋아하는 노래가 뭐야?'와 '네가 제일 좋아하는 색이 뭐야?'를 바르게 짝지은 것은?",
+              "options": [
+                "What is your favorite song? / What is your favorite color?",
+                "What is your favorite song? / What is your favorite color's?",
+                "What your favorite song is? / What is your favorite color?",
+                "What are your favorite song? / What is your favorite colors?"
+              ],
+              "answer": 0,
+              "explain": "둘 다 What is your + 명사? 틀!"
+            },
+            {
+              "type": "choice",
+              "prompt": "'나 안 먹었어.'와 '나 진짜 먹었다니까!'를 바르게 짝지은 것은?",
+              "options": [
+                "I didn't eat. / I did eat!",
+                "I didn't ate. / I did ate!",
+                "I don't eat. / I do eat!",
+                "I didn't eat. / I ate did!"
+              ],
+              "answer": 0,
+              "explain": "didn't + 동사원형 / 강조 did + 동사원형!"
+            },
+            {
+              "type": "choice",
+              "prompt": "'나 잤어.'와 '나 먹었어.'를 바르게 짝지은 것은?",
+              "options": [
+                "I slept. / I ate.",
+                "I slept. / I eated.",
+                "I sleeped. / I ate.",
+                "I did slept. / I ate."
+              ],
+              "answer": 0,
+              "explain": "평범한 긍정문은 동사가 직접 과거형!"
+            }
+          ]
+        }
+      ]
+    },
   ];
 })(window);
