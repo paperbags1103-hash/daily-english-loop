@@ -8,7 +8,7 @@
 (function () {
   'use strict';
 
-  var APP_VERSION = '3.4.26';
+  var APP_VERSION = '3.4.27';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -2167,11 +2167,13 @@
   /* =========================================================
    * 9b. 망각곡선 카드 (간격 반복 플래시카드)
    *   daily-lessons.js 의 모든 문장을 중복 없이 모아
-   *   1 → 3 → 7 → 14 → 30일 간격으로 다시 만난다.
+   *   😎 외웠어요는 3 → 7 → 14 → 30일 간격으로 다시 만나고,
+   *   🕰 오래된기억은 7일 뒤에 다시 만난다.
    * ======================================================= */
   var CARD_DAY = 86400000;
   var CARD_AGAIN_MS = 10 * 60000;        /* 😵 다시 → 10분 뒤 큐 */
-  var CARD_STEPS = [1, 3, 7, 14, 30];    /* 😎 외웠어요 간격 */
+  var CARD_STEPS = [3, 7, 14, 30];       /* 😎 외웠어요 간격 (v3.4.27: 첫 간격 1일 → 3일) */
+  var CARD_OLD_DAYS = 7;                 /* 🕰 오래된기억 → 7일 뒤 */
 
   function cardStore() { if (!state.cards || typeof state.cards !== 'object') state.cards = {}; return state.cards; }
 
@@ -2346,6 +2348,10 @@
       e.due = now + CARD_DAY;
       e.level = 'learning';
       e.lapses = (e.lapses || 0) + 1;
+    } else if (kind === 'old') {
+      e.interval = CARD_OLD_DAYS;
+      e.due = now + CARD_OLD_DAYS * CARD_DAY;
+      e.level = 'learning';
     } else {
       var next = cardNextGap(card);
       e.interval = next;
@@ -2359,7 +2365,7 @@
     saveState();
   }
 
-  var cardSession = { filter: 'due', keys: [], pos: 0, flipped: false, stat: { again: 0, hard: 0, good: 0 }, inited: false };
+  var cardSession = { filter: 'due', keys: [], pos: 0, flipped: false, stat: { again: 0, hard: 0, good: 0, old: 0 }, inited: false };
   var CARD_BATCH = 20;                   /* 한 번에 넘기는 카드 수 — 하루에 다 몰아 보지 않게 */
 
   function cardDir() { return state.cardsDir === 'en' ? 'en' : 'ko'; }
@@ -2377,7 +2383,7 @@
     }
     cardSession.pos = 0;
     cardSession.flipped = false;
-    cardSession.stat = { again: 0, hard: 0, good: 0 };
+    cardSession.stat = { again: 0, hard: 0, good: 0, old: 0 };
     cardSession.inited = true;
   }
 
@@ -2412,6 +2418,7 @@
     rateCard(card, kind);
     if (kind === 'again') cardSession.stat.again++;
     else if (kind === 'hard') cardSession.stat.hard++;
+    else if (kind === 'old') cardSession.stat.old++;
     else cardSession.stat.good++;
     cardSession.pos += 1;
     cardSession.flipped = false;
@@ -2435,7 +2442,7 @@
     h += '<div class="cards-hero">';
     h += '<div class="ch-top"><span class="ch-kicker">오늘 볼 카드</span><span class="ch-all">전체 ' + total + '장</span></div>';
     h += '<div class="ch-num"><b>' + Math.min(due, CARD_BATCH) + '</b>장 <span>준비됐어요</span></div>';
-    h += '<div class="ch-sub">한 번에 ' + CARD_BATCH + '장씩 · 복습할 카드 ' + due + '장 중에서 골라요 · 간격 1→3→7→14→30일</div>';
+    h += '<div class="ch-sub">한 번에 ' + CARD_BATCH + '장씩 · 복습할 카드 ' + due + '장 중에서 골라요 · 간격 3→7→14→30일</div>';
     h += '</div>';
 
     h += '<div class="filter-row">';
@@ -2462,9 +2469,10 @@
       } else {
         h += '<p>' + cardSession.keys.length + '장을 넘겼어요. 기억이 흐려질 때 다시 나와요.</p>';
         h += '<div class="cd-stats">';
-        h += '<span>😵 다시 <b>' + cardSession.stat.again + '</b></span>';
-        h += '<span>🤔 헷갈림 <b>' + cardSession.stat.hard + '</b></span>';
-        h += '<span>😎 외웠어요 <b>' + cardSession.stat.good + '</b></span>';
+        h += '<span>😵 다시 <b>' + (cardSession.stat.again || 0) + '</b></span>';
+        h += '<span>🤔 헷갈림 <b>' + (cardSession.stat.hard || 0) + '</b></span>';
+        h += '<span>😎 외웠어요 <b>' + (cardSession.stat.good || 0) + '</b></span>';
+        h += '<span>🕰️ 오래된기억 <b>' + (cardSession.stat.old || 0) + '</b></span>';
         h += '</div>';
         if (due > 0) h += '<p class="cd-note">아직 오늘 볼 카드가 ' + due + '장 더 있어요. 한 번에 ' + CARD_BATCH + '장씩 나눠 봐요.</p>';
       }
@@ -2504,6 +2512,7 @@
     h += '<button class="rate-btn again" data-rate="again"><span>😵</span><b>다시</b><small>10분 뒤</small></button>';
     h += '<button class="rate-btn hard" data-rate="hard"><span>🤔</span><b>헷갈림</b><small>1일 뒤</small></button>';
     h += '<button class="rate-btn good" data-rate="good"><span>😎</span><b>외웠어요</b><small>' + cardNextGap(card) + '일 뒤</small></button>';
+    h += '<button class="rate-btn old" data-rate="old"><span>🕰️</span><b>오래된기억</b><small>' + CARD_OLD_DAYS + '일 뒤</small></button>';
     h += '</div>';
     h += '</div>';
 

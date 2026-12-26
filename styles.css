@@ -835,19 +835,21 @@ b { font-weight: 900; }
 }
 .ff-tip-ico { margin-right: 4px; }
 
-.rate-row { display: flex; gap: 8px; margin-top: 10px; transition: opacity .2s ease; }
+.rate-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin-top: 10px; transition: opacity .2s ease; }
 .rate-row.idle { opacity: .35; pointer-events: none; }
 .rate-btn {
-  flex: 1; display: flex; flex-direction: column; align-items: center; gap: 2px;
-  padding: 11px 6px; border-radius: 16px;
+  min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 2px;
+  padding: 11px 2px; border-radius: 16px;
   border: 2px solid var(--line); background: #fff; box-shadow: 0 3px 0 var(--line-2);
 }
 .rate-btn span { font-size: 20px; line-height: 1; }
-.rate-btn b { font-size: 13px; font-weight: 900; letter-spacing: -.3px; }
-.rate-btn small { font-size: 10.5px; color: var(--muted); font-weight: 800; }
+.rate-btn b { font-size: 12.5px; font-weight: 900; letter-spacing: -.3px; white-space: nowrap; }
+.rate-btn small { font-size: 10.5px; color: var(--muted); font-weight: 800; white-space: nowrap; }
 .rate-btn.again { border-color: #ffd9d9; background: #fff8f8; }
 .rate-btn.hard { border-color: #ffe9a3; background: #fffdf4; }
 .rate-btn.good { border-color: #cdebb2; background: #f7ffef; }
+.rate-btn.old { border-color: #ddd2ff; background: #faf7ff; }
+.rate-btn.old b { font-size: 11.5px; letter-spacing: -.4px; }
 .rate-btn:active { transform: translateY(2px); box-shadow: none; }
 
 .cards-done {
