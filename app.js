@@ -8,7 +8,7 @@
 (function () {
   'use strict';
 
-  var APP_VERSION = '3.4.36';
+  var APP_VERSION = '3.4.37';
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -82,6 +82,75 @@
     if (h !== x) out.push(h);
     return out;
   }
+  /* 축약형 ↔ 비축약형 정준형 — 비교할 때만 쓴다(화면에 보여 주는 정답 문장은 그대로).
+     I'm from Korea. == I am from Korea. · I don't do anything. == I do not do anything.
+     · I won't go. == I will not go. · I can't sleep. == I cannot sleep. == I can not sleep.
+     · I'm not gonna do anything. == I am not going to do anything.
+     토큰(단어) 단위로만 바꾸므로 did/didn't·have/had 같은 문법 차이는 넘지 않는다.
+     (I didn't had breakfast yet. != I have not had breakfast yet.) */
+  var CONTRACT_FIXED = {
+    "i'm": 'i am', "you're": 'you are', "we're": 'we are', "they're": 'they are',
+    "let's": 'let us', "here's": 'here is',
+    "don't": 'do not', "doesn't": 'does not', "didn't": 'did not',
+    "isn't": 'is not', "aren't": 'are not', "wasn't": 'was not', "weren't": 'were not',
+    "haven't": 'have not', "hasn't": 'has not', "hadn't": 'had not',
+    "can't": 'can not', "cannot": 'can not', "couldn't": 'could not',
+    "won't": 'will not', "wouldn't": 'would not', "shouldn't": 'should not', "mustn't": 'must not',
+    "i've": 'i have', "you've": 'you have', "we've": 'we have', "they've": 'they have',
+    "i'll": 'i will', "you'll": 'you will', "he'll": 'he will', "she'll": 'she will', "we'll": 'we will', "they'll": 'they will',
+    "i'd": 'i would', "you'd": 'you would', "he'd": 'he would', "she'd": 'she would', "we'd": 'we would', "they'd": 'they would',
+  };
+  /* 's는 보통 be동사(is)지만 뒤에 과거분사가 오면 has일 수도 있다 — It's been ~ == It has been ~
+     he's a doctor == he is a doctor (has는 아니다)처럼 뒤 단어를 보고 안전할 때만 has 후보를 더한다. */
+  var CONTRACT_S_IS = {
+    "he's": 'he', "she's": 'she', "it's": 'it', "that's": 'that',
+    "there's": 'there', "what's": 'what', "who's": 'who', "where's": 'where', "how's": 'how',
+  };
+  var IRREG_PARTICIPLE = ' been got gotten gone done had seen eaten taken made come become left lost found heard felt met sent spent built bought brought thought taught caught kept slept meant dealt dreamt learnt paid said laid sold told held stood understood won sat hit put cut let set shut read run begun drunk sung swum written driven chosen spoken broken woken worn torn born forgotten given shown known flown grown thrown drawn blown ridden risen fallen forgiven hidden bitten shaken ';
+  var BE_FORM = { am: 1, is: 1, are: 1, was: 1, were: 1 };
+  function looksParticiple(w) {
+    if (!w) return false;
+    if (IRREG_PARTICIPLE.indexOf(' ' + w + ' ') >= 0) return true;
+    return w.length > 3 && /(ed|en)$/.test(w);
+  }
+  function canonTokenForms(w, next, prev, prev2, casualOK) {
+    if (casualOK) {
+      /* gonna는 be동사(또는 be + not) 뒤에서만 'going to'로 편다 — 'gonna bed' 같은 오답을 막는다 */
+      if (w === 'gonna') return (BE_FORM[prev] || (prev === 'not' && BE_FORM[prev2])) ? ['going to'] : ['gonna'];
+      if (w === 'wanna') return ['want to'];
+      if (w === 'gotta') return ['got to'];
+    }
+    if (CONTRACT_FIXED[w]) {
+      var arr = [CONTRACT_FIXED[w]];
+      if (/'d$/.test(w) && next === 'better') arr.push(CONTRACT_FIXED[w].replace(/ would$/, ' had'));
+      return arr;
+    }
+    if (CONTRACT_S_IS[w]) {
+      var base = CONTRACT_S_IS[w], arr2 = [base + ' is'];
+      if (looksParticiple(next)) arr2.push(base + ' has');
+      return arr2;
+    }
+    return [w];
+  }
+  function canonForms(s, casualOK) {
+    var t = normTyped(s);
+    if (!t) return [];
+    var toks = t.split(' '), out = [''];
+    for (var i = 0; i < toks.length; i++) {
+      var nxt = [], nextTok = toks[i + 1] || '';
+      for (var p = 0; p < out.length; p++) {
+        var words = out[p] ? out[p].split(' ') : [];
+        var opts = canonTokenForms(toks[i], nextTok, words[words.length - 1] || '', words[words.length - 2] || '', casualOK);
+        for (var k = 0; k < opts.length; k++) {
+          var np = out[p] ? out[p] + ' ' + opts[k] : opts[k];
+          if (nxt.indexOf(np) < 0) nxt.push(np);
+        }
+      }
+      out = nxt;
+      if (out.length > 8) out = out.slice(0, 8);
+    }
+    return out;
+  }
   function typeCandidates(q) {
     var list = [];
     if (nonEmpty(q && q.answer)) list.push(String(q.answer));
@@ -97,8 +166,13 @@
   function checkTyped(typed, q) {
     var t = normTyped(typed);
     if (!t) return 'no';
-    var cands = typeCandidates(q), i;
-    for (i = 0; i < cands.length; i++) if (normTyped(cands[i]) === t) return 'ok';
+    var cands = typeCandidates(q), i, j;
+    var casualOK = !(q && q.noCasual);
+    var mine = canonForms(typed, casualOK);
+    for (i = 0; i < cands.length; i++) {
+      var cc = canonForms(cands[i], casualOK);
+      for (j = 0; j < mine.length; j++) if (cc.indexOf(mine[j]) >= 0) return 'ok';
+    }
     var bare = t.replace(/'/g, '');
     for (i = 0; i < cands.length; i++) if (normTyped(cands[i]).replace(/'/g, '') === bare) return 'apos';
     return 'no';
