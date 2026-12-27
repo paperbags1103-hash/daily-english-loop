@@ -3817,10 +3817,10 @@
               prompt: "'아직 아침 안 먹었어요.'를 끝까지 직접 써 보세요.",
               ko: '나 아직 아침 안 먹었어요.',
               answer: "I haven't had breakfast yet.",
-              accept: ['I have not had breakfast yet.'],
+              accept: ['I have not had breakfast yet.', "I didn't have breakfast yet."],
               hint: "I haven't had breakfast yet · 5단어",
               tts: "I haven't had breakfast yet.",
-              tip: "have - had - had. haven't 뒤에 과거분사 had를 꼭 넣고, yet은 맨 끝에 붙여요. breakfast는 b-r-e-a-k-f-a-s-t.",
+              tip: "have - had - had. haven't 뒤에 과거분사 had를 꼭 넣고, yet은 맨 끝에 붙여요. breakfast는 b-r-e-a-k-f-a-s-t. 미국 회화에서는 I didn't have breakfast yet.도 많이 써서 정답으로 인정해요. (didn't 뒤엔 원형 have!)",
             },
             {
               type: 'type',
