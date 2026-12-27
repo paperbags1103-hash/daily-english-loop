@@ -13651,8 +13651,8 @@
     {
       "id": "ai-1227",
       "date": "2026-12-27",
-      "title": "12월 27일 · 질문 틀 3개·did + 동사원형·I did eat!",
-      "subtitle": "Do you like music? · Do you like coffee? · Did you sleep yesterday? · Did you eat? · What is your favorite song? · What is your favorite color? · I didn't eat. · I slept. · I ate. · I did eat!",
+      "title": "12월 27일 · 질문 틀 3개·did + 동사원형·I did eat!·POV·rubber band jumping·What is the book about?·Adiós",
+      "subtitle": "Do you like music? · Do you like coffee? · Did you sleep yesterday? · Did you eat? · What is your favorite song? · What is your favorite color? · I didn't eat. · I slept. · I ate. · I did eat! · What is your POV? · POV: you are my dog. · When I was young, I played rubber band jumping. · I like the smell of coffee. · Can you repeat, please? · I didn't hear you. · I'm gonna do nothing. · What does document mean? · What is the book about? · Why are you serious? · Adiós.",
       "emoji": "🙋",
       "color": "purple",
       "custom": true,
@@ -14438,6 +14438,539 @@
               "en": "POV: you are my dog.",
               "ko": "SNS 캡션: 넌 지금 내 강아지인 상황",
               "pron": "POV는 '피-오-브이', you are는 '유 아'로 붙여 읽어요."
+            }
+          ]
+        },
+        {
+          "id": "ai-1227-l3",
+          "title": "🔁 rubber band jumping · What is the book about? · Adiós",
+          "emoji": "🔁",
+          "intro": "12월 27일 일요일 11시 30분 복습 통화에서 함께 연습한 표현 9개를 표현당 딱 3문항으로 가볍게 모았어요. 어린 시절 고무줄놀이(When I was young, I played rubber band jumping.), 커피 냄새(I like the smell of coffee.), 다시 말해 달라는 부탁(Can you repeat, please? · I didn't hear you.), 아무것도 안 할 거예요(I'm gonna do nothing.), 뜻을 묻는 질문 틀(What does document mean?), 어순을 고친 질문(What is the book about?), 직접 만든 질문(Why are you serious?), 그리고 스페인어 작별 인사(Adiós.)까지! 오늘 통화에서 직접 만들어 보신 질문들이 정말 멋졌어요. 천천히 소리 내어 따라 말해 보세요. Great job today!",
+          "phrases": [
+            {
+              "en": "When I was young, I played rubber band jumping.",
+              "ko": "어렸을 때 고무줄놀이를 했어요.",
+              "pron": "When I was young은 '웬 아이 워즈 영'처럼 붙여 읽고, rubber band는 '러버 밴드', jumping은 '점핑'이에요."
+            },
+            {
+              "en": "I like the smell of coffee.",
+              "ko": "나는 커피 냄새가 좋아요.",
+              "pron": "the smell of는 '더 스멜 러브'처럼 붙여요. coffee는 '커피'. 'to' 없이 the smell of coffee예요."
+            },
+            {
+              "en": "Can you repeat, please?",
+              "ko": "다시 말씀해 주시겠어요?",
+              "pron": "Can you는 '캔 유', repeat은 '리피트', please는 '플리즈'예요."
+            },
+            {
+              "en": "I didn't hear you.",
+              "ko": "못 들었어요.",
+              "pron": "didn't는 '디든트', hear는 '히어'예요. hear는 here('여기')와 소리가 같아요."
+            },
+            {
+              "en": "I'm gonna do nothing.",
+              "ko": "아무것도 안 할 거예요.",
+              "pron": "I'm gonna는 '아임 거너'로 붙여요. do nothing은 '두 낫씽'이에요."
+            },
+            {
+              "en": "What does document mean?",
+              "ko": "document가 무슨 뜻이에요?",
+              "pron": "What does는 '왓 더즈', document는 '다큐먼트', mean은 '민'이에요."
+            },
+            {
+              "en": "What is the book about?",
+              "ko": "그 책은 뭐에 관한 거예요?",
+              "pron": "What is the는 '와릿 더'처럼 붙이고, about은 '어바웃'이에요."
+            },
+            {
+              "en": "Why are you serious?",
+              "ko": "왜 그렇게 진지해요?",
+              "pron": "Why는 '와이', are you는 '아 유', serious는 '시리어스'예요."
+            },
+            {
+              "en": "Adiós.",
+              "ko": "안녕히 가세요. (스페인어 · Goodbye)",
+              "pron": "스페인어로 '아디오스'. 강세는 '오'에 두고 d를 부드럽게 읽어요."
+            }
+          ],
+          "notes": [
+            {
+              "en": "\"When I was young, I played rubber band jumping.\"의 뜻은?",
+              "ko": "",
+              "tip": "When I was young은 '내가 어렸을 때', I played는 '~를 했어요'라는 과거형이에요. rubber band는 '고무줄', rubber band jumping은 '고무줄놀이'예요. 12월 26일 통화에서 배운 'When I was young, I played ~' 틀에 오늘 고무줄놀이를 끼워 넣었어요.",
+              "koreanAnswer": "어렸을 때 고무줄놀이를 했어요."
+            },
+            {
+              "en": "When I was young",
+              "ko": "",
+              "tip": "어렸을 때 = When I was young. be동사 was(과거형)를 써요. When I am young이 아니라 When I was young! 뒤에 콤마(,)를 찍고 I played를 이어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "rubber band jumping",
+              "ko": "",
+              "tip": "고무줄놀이 = rubber band jumping. rubber band(고무줄)와 jumping(뛰기·놀이)을 붙여 써요. 줄넘기(jump rope, skip rope)와 달라요 — 줄넘기는 줄 하나를 넘는 운동이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "rubber band / jumping",
+              "ko": "",
+              "tip": "발음은 '러버 밴드' + '점핑'. rubber의 첫 음절에 힘을 주고, band의 d는 가볍게. played는 '플레이드'로 짧게 읽어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I like the smell of coffee.\"의 뜻은?",
+              "ko": "",
+              "tip": "나는 커피 냄새가 좋아요. '~의 냄새'는 the smell of ~예요. 12월 26일 통화에서 'I like the smell of bread and coffee.'로 배운 틀이에요.",
+              "koreanAnswer": "나는 커피 냄새가 좋아요."
+            },
+            {
+              "en": "I like the smell of coffee.",
+              "ko": "",
+              "tip": "지금 느끼는 좋아함은 현재형 like! liked(과거형)가 아니에요. 'to'를 넣어 I like to smell of coffee.라고 하지 않아요. the smell of coffee 그대로예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "the smell of ~",
+              "ko": "",
+              "tip": "~의 냄새 = the smell of ~. smell 앞에 the를 꼭 붙여요. '커피 냄새가 좋아요'는 I like the smell of coffee., '커피가 좋아요'는 I like coffee.예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "smell",
+              "ko": "",
+              "tip": "발음은 '스멜'. the smell of는 '더 스멜 러브'처럼 붙여 읽어요. coffee는 '커피'.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"Can you repeat, please?\"의 뜻은?",
+              "ko": "",
+              "tip": "상대방이 작게 말했을 때 '다시 말씀해 주시겠어요?'라고 공손하게 부탁하는 표현이에요. repeat은 '다시 말하다'. 12월 17일 통화에서 배운 표현이에요.",
+              "koreanAnswer": "다시 말씀해 주시겠어요?"
+            },
+            {
+              "en": "Can you repeat, please?",
+              "ko": "",
+              "tip": "Can you + 동사원형 ~?은 '~해 주시겠어요?'라는 공손한 부탁 틀이에요. please를 맨 끝에 붙이면 더 부드러워요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Can you repeat, please? / I didn't hear you.",
+              "ko": "",
+              "tip": "상대가 작게 말했을 때는 Can you repeat, please? 잘 안 들렸을 때는 I didn't hear you. 두 가지를 같이 기억해 두세요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "repeat",
+              "ko": "",
+              "tip": "발음은 '리피트'. 두 번째 음절에 힘을 줘요(리-피-트). please는 '플리즈'.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I didn't hear you.\"의 뜻은?",
+              "ko": "",
+              "tip": "못 들었어요. 과거 부정 didn't + 동사원형 hear예요. 12월 25일 레슨의 'Sorry, I didn't hear that.'와 같은 표현이에요.",
+              "koreanAnswer": "못 들었어요."
+            },
+            {
+              "en": "I didn't hear you.",
+              "ko": "",
+              "tip": "didn't가 이미 과거 딱지를 들고 있어서 뒤에는 동사원형 hear! heard('들었다')가 아니에요. I didn't heard you. ❌ → I didn't hear you. ⭕",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "hear",
+              "ko": "",
+              "tip": "hear는 '히어'로, here('여기')와 소리가 같아요. hear는 '(소리가) 들리다', listen은 '귀 기울여 듣다'예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "hear / heard",
+              "ko": "",
+              "tip": "hear의 과거형은 heard('허드')예요. 하지만 didn't 뒤에는 언제나 원형 hear를 써요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I'm gonna do nothing.\"의 뜻은?",
+              "ko": "",
+              "tip": "아무것도 안 할 거예요. gonna는 going to를 줄인 말이고, do nothing은 '아무것도 안 하다'예요. 12월 26일 'I'm gonna do nothing tonight.'에서 배웠어요.",
+              "koreanAnswer": "아무것도 안 할 거예요."
+            },
+            {
+              "en": "I'm gonna do nothing.",
+              "ko": "",
+              "tip": "'~할 거예요'라는 미래 계획은 be going to, 회화에서는 I'm gonna로 줄여요. gonna 다음에는 동사원형 do가 와요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I don't do nothing. ❌",
+              "ko": "",
+              "tip": "부정을 두 번 쓰면(이중부정) 오히려 '뭔가 한다'는 뜻이 돼요. '아무것도 안 할 거예요'는 I'm gonna do nothing. 또는 I'm not gonna do anything.이라고 해요.",
+              "koreanAnswer": "아무것도 안 할 거예요"
+            },
+            {
+              "en": "gonna / nothing",
+              "ko": "",
+              "tip": "gonna는 '거너', nothing은 '너씽'으로 읽어요. nothing의 th는 혀끝을 윗니 사이에 살짝 물고 내요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"What does document mean?\"의 뜻은?",
+              "ko": "",
+              "tip": "document가 무슨 뜻이에요? 뜻을 물을 때는 What does + 단어 + mean? 틀을 써요. 오늘 통화에서 직접 만드신 완벽한 질문이에요!",
+              "koreanAnswer": "document가 무슨 뜻이에요?"
+            },
+            {
+              "en": "What does ___ mean?",
+              "ko": "",
+              "tip": "뜻을 묻는 질문 틀! What does + 단어 + mean? mean은 일반동사라서 does 다음에는 동사원형 mean을 써요. What does document means? ❌",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "document",
+              "ko": "",
+              "tip": "document = 서류, 문서. '다큐먼트'로 읽어요. 12월 22일 'What does \"rural\" mean?', 12월 26일 'What does \"cozy\" mean?'처럼 같은 틀이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "What does document mean?",
+              "ko": "",
+              "tip": "발음은 '왓 더즈 다큐먼트 민'. What does는 '왓 더즈'로 붙여 읽고, mean은 길게 늘이지 않아요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"What is the book about?\"의 뜻은?",
+              "ko": "",
+              "tip": "그 책은 뭐에 관한 거예요? What is the book about? 어순이에요. 12월 26일 'What is your favorite song?' 틀에 book을 끼워 넣은 질문이에요.",
+              "koreanAnswer": "그 책은 뭐에 관한 거예요?"
+            },
+            {
+              "en": "What is the book about?",
+              "ko": "",
+              "tip": "의문사 What + is + the book + about? 순서예요. about은 '~에 관한'이라는 뜻으로 문장 맨 끝에 와요. What is about book? ❌ → What is the book about? ⭕",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "What is about book? ❌",
+              "ko": "",
+              "tip": "about을 동사 앞에 두지 않아요. the book의 the도 잊지 말고! 오늘 통화에서 짚어 준 어순을 기억해요.",
+              "koreanAnswer": "What is the book about?"
+            },
+            {
+              "en": "about",
+              "ko": "",
+              "tip": "발음은 '어바웃'. What is the는 '와릿 더'처럼 붙여 읽어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"Why are you serious?\"의 뜻은?",
+              "ko": "",
+              "tip": "왜 그렇게 진지해요? '왜'는 Why예요. serious는 '진지한, 심각한'이라는 형용사예요. 오늘 통화에서 직접 만드신 질문이에요!",
+              "koreanAnswer": "왜 그렇게 진지해요?"
+            },
+            {
+              "en": "Why are you serious?",
+              "ko": "",
+              "tip": "Why + are you + 형용사? 틀! 'Why are you so fast?'와 같은 모양이에요. 왜를 물을 때는 What이 아니라 Why를 써요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "serious",
+              "ko": "",
+              "tip": "serious = 진지한, 심각한. '시리어스'로 읽어요. '쎄리어스'가 아니에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Why are you ~?",
+              "ko": "",
+              "tip": "발음은 '와이 아 유 시리어스'. are you는 '아 유'로 붙여 읽어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"Adiós.\"의 뜻은?",
+              "ko": "",
+              "tip": "스페인어로 '안녕히 가세요'(Goodbye)예요. 오늘 통화 마지막 스페인어 퀴즈에서 Adiós라고 답하셨어요. Buenos días는 '좋은 아침이에요'라는 아침 인사예요.",
+              "koreanAnswer": "안녕히 가세요"
+            },
+            {
+              "en": "Adiós.",
+              "ko": "",
+              "tip": "스페인어 작별 인사 Adiós. ó 위에 있는 점(강세표)은 '오'를 세게 읽으라는 표시예요. '아디오스'라고 또박또박.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Adiós. / Buenos días.",
+              "ko": "",
+              "tip": "헷갈리기 쉬워요! Buenos días = 좋은 아침이에요(아침 인사), Adiós. = 안녕히 가세요(작별 인사).",
+              "koreanAnswer": "안녕히 가세요"
+            },
+            {
+              "en": "Adiós.",
+              "ko": "",
+              "tip": "d를 부드럽게, 강세는 '오'에 두고 '아디오스'. 직접 쓰기에서는 adios, 아디오스로 써도 정답이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "More review from today",
+              "ko": "",
+              "tip": "오늘 통화에서 함께 잘 맞힌 복습 표현: picture frame(액자), She always sleeps at home., I had to vacuum., I found a flower. / I found roses., Why are you so fast?. 모두 잘 기억하고 있어요!",
+              "koreanAnswer": ""
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "prompt": "\"When I was young, I played rubber band jumping.\"의 뜻은?",
+              "options": [
+                "어렸을 때 고무줄놀이를 했어요.",
+                "어렸을 때 줄넘기를 했어요.",
+                "어렸을 때 고무줄을 샀어요.",
+                "지금 고무줄놀이를 해요."
+              ],
+              "answer": 0,
+              "explain": "When I was young은 '내가 어렸을 때', I played는 '~를 했어요'(과거형)예요. rubber band는 '고무줄', rubber band jumping은 '고무줄놀이'예요. 줄넘기(jump rope, skip rope)와 달라요. 12월 26일 통화에서 배운 'When I was young, I played ~' 틀에 고무줄놀이를 끼워 넣었어요."
+            },
+            {
+              "type": "type",
+              "prompt": "'어렸을 때 고무줄놀이를 했어요.'를 직접 써 보세요.",
+              "ko": "어렸을 때 고무줄놀이를 했어요.",
+              "answer": "When I was young, I played rubber band jumping.",
+              "hint": "When I was young으로 시작 · 9단어",
+              "tts": "When I was young, I played rubber band jumping.",
+              "tip": "When I was young은 '웬 아이 워즈 영', rubber band는 '러버 밴드', jumping은 '점핑'이에요."
+            },
+            {
+              "type": "shadow",
+              "en": "When I was young, I played rubber band jumping.",
+              "ko": "어렸을 때 고무줄놀이를 했어요.",
+              "pron": "When I was young은 '웬 아이 워즈 영'으로 붙여 읽고, young 뒤에 잠깐 쉬어요. rubber band는 '러버 밴드', jumping은 '점핑'."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"I like the smell of coffee.\"의 바른 뜻은?",
+              "options": [
+                "나는 커피 냄새가 좋아요.",
+                "나는 커피 냄새를 맡았어요.",
+                "나는 커피를 좋아해요.",
+                "나는 커피 냄새가 싫어요."
+              ],
+              "answer": 0,
+              "explain": "지금 느끼는 좋아함이라 현재형 like예요(liked 아님). '~의 냄새'는 the smell of ~. 'to' 없이 I like the smell of coffee.라고 해요. smell 앞에 the를 꼭 붙이세요."
+            },
+            {
+              "type": "type",
+              "prompt": "'나는 커피 냄새가 좋아요.'를 직접 써 보세요.",
+              "ko": "나는 커피 냄새가 좋아요.",
+              "answer": "I like the smell of coffee.",
+              "hint": "I like로 시작 · 6단어",
+              "tts": "I like the smell of coffee.",
+              "tip": "the smell of ~ = ~의 냄새예요. 'to' 없이 the smell of coffee! liked가 아니라 현재형 like예요."
+            },
+            {
+              "type": "shadow",
+              "en": "I like the smell of coffee.",
+              "ko": "나는 커피 냄새가 좋아요.",
+              "pron": "the는 '더'로 가볍게, smell of는 '스멜 러브'처럼 붙여요. coffee는 '커피'."
+            },
+            {
+              "type": "choice",
+              "prompt": "상대방이 아주 작게 말할 때, 다시 부탁하는 자연스러운 표현은?",
+              "options": [
+                "Can you repeat, please?",
+                "Can you speak fast?",
+                "What is your name?",
+                "I don't know you."
+              ],
+              "answer": 0,
+              "explain": "상대가 잘 안 들리거나 작게 말했을 때 '다시 말씀해 주시겠어요?'라고 공손하게 부탁해요. repeat은 '다시 말하다'. please를 끝에 붙이면 더 부드러워요. 12월 17일 통화에서 배운 표현이에요."
+            },
+            {
+              "type": "type",
+              "prompt": "'다시 말씀해 주시겠어요?'를 직접 써 보세요.",
+              "ko": "다시 말씀해 주시겠어요?",
+              "answer": "Can you repeat, please?",
+              "hint": "Can you로 시작 · 4단어",
+              "tts": "Can you repeat, please?",
+              "tip": "repeat은 '리피트'. please 앞에는 쉼표(,)를 찍어요."
+            },
+            {
+              "type": "shadow",
+              "en": "Can you repeat, please?",
+              "ko": "다시 말씀해 주시겠어요?",
+              "pron": "Can you는 '캔 유', repeat은 '리피트', please는 '플리즈'로 읽어요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'못 들었어요.'를 바르게 쓴 것은?",
+              "options": [
+                "I didn't hear you.",
+                "I didn't heard you.",
+                "I don't heard you.",
+                "I didn't hear to you."
+              ],
+              "answer": 0,
+              "explain": "과거 부정은 didn't + 동사원형 hear예요. did가 이미 과거라 heard('들었다')가 아니라 hear를 써요. '못 들었어요'는 I didn't hear you."
+            },
+            {
+              "type": "type",
+              "prompt": "'못 들었어요.'를 직접 써 보세요.",
+              "ko": "못 들었어요.",
+              "answer": "I didn't hear you.",
+              "hint": "I didn't로 시작 · 4단어",
+              "tts": "I didn't hear you.",
+              "tip": "didn't 뒤에는 동사원형 hear! heard가 아니에요. hear는 '히어'."
+            },
+            {
+              "type": "shadow",
+              "en": "I didn't hear you.",
+              "ko": "못 들었어요.",
+              "pron": "didn't는 '디든트', hear는 '히어', you는 '유'. hear는 here('여기')와 소리가 같아요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'아무것도 안 할 거예요.'를 바르게 쓴 것은?",
+              "options": [
+                "I'm gonna do nothing.",
+                "I don't do nothing.",
+                "I'm gonna do anything.",
+                "I didn't do nothing."
+              ],
+              "answer": 0,
+              "explain": "'~할 거예요'라는 미래 계획은 be going to, 회화에서는 I'm gonna로 줄여요. do nothing은 '아무것도 안 하다'. I don't do nothing.처럼 부정을 두 번 쓰면(이중부정) 오히려 '뭔가 한다'는 뜻이 돼요."
+            },
+            {
+              "type": "type",
+              "prompt": "'아무것도 안 할 거예요.'를 직접 써 보세요.",
+              "ko": "아무것도 안 할 거예요.",
+              "answer": "I'm gonna do nothing.",
+              "accept": [
+                "I'm going to do nothing."
+              ],
+              "hint": "I'm gonna로 시작 · 4단어",
+              "tts": "I'm gonna do nothing.",
+              "tip": "gonna는 '거너'로 붙여요. do nothing은 '두 낫씽'."
+            },
+            {
+              "type": "shadow",
+              "en": "I'm gonna do nothing.",
+              "ko": "아무것도 안 할 거예요.",
+              "pron": "I'm gonna는 '아임 거너'로 붙여 읽어요. do nothing은 '두 낫씽', nothing의 th는 혀를 이 사이에 살짝."
+            },
+            {
+              "type": "choice",
+              "prompt": "'document가 무슨 뜻이에요?'를 바르게 쓴 것은?",
+              "options": [
+                "What does document mean?",
+                "What is document mean?",
+                "What do document mean?",
+                "What does document means?"
+              ],
+              "answer": 0,
+              "explain": "뜻을 물을 때는 What does + 단어 + mean? 틀이에요. mean은 일반동사라서 does 다음에는 동사원형 mean! What is document mean? ❌, What does document means? ❌. document는 '서류, 문서'예요."
+            },
+            {
+              "type": "type",
+              "prompt": "'document가 무슨 뜻이에요?'를 직접 써 보세요.",
+              "ko": "document가 무슨 뜻이에요?",
+              "answer": "What does document mean?",
+              "accept": [
+                "What does \"document\" mean?"
+              ],
+              "hint": "What does로 시작 · 4단어",
+              "tts": "What does document mean?",
+              "tip": "What does + 단어 + mean? 틀 그대로! document는 '다큐먼트'로 읽어요."
+            },
+            {
+              "type": "shadow",
+              "en": "What does document mean?",
+              "ko": "document가 무슨 뜻이에요?",
+              "pron": "What does는 '왓 더즈', document는 '다큐먼트', mean은 '민'으로 짧게 읽어요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'그 책은 뭐에 관한 거예요?'를 바르게 쓴 것은?",
+              "options": [
+                "What is the book about?",
+                "What is about the book?",
+                "What the book is about?",
+                "What about is the book?"
+              ],
+              "answer": 0,
+              "explain": "의문사 What + be동사 is + 주어 the book + about? 순서예요. about은 '~에 관한'이라는 뜻으로 문장 맨 끝에 와요. What is about book? ❌ → What is the book about? ⭕"
+            },
+            {
+              "type": "type",
+              "prompt": "'그 책은 뭐에 관한 거예요?'를 직접 써 보세요.",
+              "ko": "그 책은 뭐에 관한 거예요?",
+              "answer": "What is the book about?",
+              "hint": "What is로 시작 · 5단어",
+              "tts": "What is the book about?",
+              "tip": "about은 맨 끝에! the book에서 the도 잊지 마세요."
+            },
+            {
+              "type": "shadow",
+              "en": "What is the book about?",
+              "ko": "그 책은 뭐에 관한 거예요?",
+              "pron": "What is the는 '와릿 더'처럼 붙여요. about은 '어바웃'."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"Why are you serious?\"의 뜻은?",
+              "options": [
+                "왜 그렇게 진지해요?",
+                "왜 그렇게 빨라요?",
+                "언제 그렇게 진지해요?",
+                "너는 진지한 사람이에요?"
+              ],
+              "answer": 0,
+              "explain": "'왜'는 Why예요. What이 아니라 Why! serious는 '진지한, 심각한'이라는 뜻이고 '시리어스'로 읽어요. 오늘 통화에서 직접 만드신 질문이에요."
+            },
+            {
+              "type": "type",
+              "prompt": "'왜 그렇게 진지해요?'를 직접 써 보세요.",
+              "ko": "왜 그렇게 진지해요?",
+              "answer": "Why are you serious?",
+              "hint": "Why로 시작 · 4단어",
+              "tts": "Why are you serious?",
+              "tip": "Why는 '와이', serious는 '시리어스'. 왜를 물을 때는 Why!"
+            },
+            {
+              "type": "shadow",
+              "en": "Why are you serious?",
+              "ko": "왜 그렇게 진지해요?",
+              "pron": "Why는 '와이', are you는 '아 유'로 붙여요. serious는 '시리어스'."
+            },
+            {
+              "type": "choice",
+              "prompt": "스페인어로 'Goodbye(안녕히 가세요)'는?",
+              "options": [
+                "Adiós.",
+                "Buenos días.",
+                "Gracias.",
+                "Por favor."
+              ],
+              "answer": 0,
+              "explain": "스페인어 작별 인사는 Adiós.('아디오스')예요. Buenos días는 '좋은 아침이에요'(아침 인사), Gracias는 '고마워요', Por favor는 '부탁해요'예요."
+            },
+            {
+              "type": "type",
+              "prompt": "스페인어로 '안녕히 가세요'를 직접 써 보세요.",
+              "ko": "안녕히 가세요 (스페인어 · Goodbye)",
+              "answer": "Adiós.",
+              "accept": [
+                "adios",
+                "adiós",
+                "아디오스"
+              ],
+              "hint": "A로 시작 · 5글자",
+              "tts": "Adiós.",
+              "tip": "스페인어로 '아디오스'. adios로 써도, 아디오스로 써도 정답이에요."
+            },
+            {
+              "type": "shadow",
+              "en": "Adiós.",
+              "ko": "안녕히 가세요 (스페인어 · Goodbye)",
+              "pron": "스페인어로 '아디오스'. 강세는 '오'에 두고, d를 부드럽게 읽어요."
             }
           ]
         }
