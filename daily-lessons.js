@@ -11491,9 +11491,14 @@
               "answer": "I'm not gonna do anything.",
               "hint": "I'm not gonna do anything · 6단어",
               "tts": "I'm not gonna do anything.",
-              "tip": "gonna는 going to의 줄임말. gonna 뒤에는 동사원형 do, anything은 한 단어예요.",
+              "tip": "gonna는 going to의 줄임말. gonna 뒤에는 동사원형 do, anything은 한 단어예요. I'm gonna는 I am going to와 완전히 같은 뜻이에요!",
               "accept": [
-                "I'm not going to do anything."
+                "I'm not going to do anything.",
+                "I am not going to do anything.",
+                "I am not gonna do anything.",
+                "I'm gonna do nothing.",
+                "I am going to do nothing.",
+                "I'm going to do nothing."
               ]
             },
             {
@@ -13602,6 +13607,14 @@
               "prompt": "'오늘 밤엔 아무것도 안 할 거예요.'를 직접 써 보세요.",
               "ko": "오늘 밤엔 아무것도 안 할 거예요.",
               "answer": "I'm gonna do nothing tonight.",
+              "accept": [
+                "I'm going to do nothing tonight.",
+                "I am going to do nothing tonight.",
+                "I am gonna do nothing tonight.",
+                "I'm not gonna do anything tonight.",
+                "I am not going to do anything tonight.",
+                "I'm not going to do anything tonight."
+              ],
               "hint": "I'm gonna로 시작 · 6단어",
               "tts": "I'm gonna do nothing tonight.",
               "tip": "gonna는 '가너', nothing은 '너씽', tonight은 '투나잇'."
@@ -14844,11 +14857,16 @@
               "ko": "아무것도 안 할 거예요.",
               "answer": "I'm gonna do nothing.",
               "accept": [
-                "I'm going to do nothing."
+                "I'm going to do nothing.",
+                "I am going to do nothing.",
+                "I am gonna do nothing.",
+                "I'm not gonna do anything.",
+                "I am not going to do anything.",
+                "I'm not going to do anything."
               ],
               "hint": "I'm gonna로 시작 · 4단어",
               "tts": "I'm gonna do nothing.",
-              "tip": "gonna는 '거너'로 붙여요. do nothing은 '두 낫씽'."
+              "tip": "gonna는 '거너'로 붙여요. do nothing은 '두 낫씽'. I'm gonna는 I am going to와 완전히 같은 뜻이에요!"
             },
             {
               "type": "shadow",
@@ -14976,5 +14994,265 @@
         }
       ]
     },
+    {
+      "id": "ai-1228",
+      "date": "2026-12-28",
+      "title": "12월 28일 · I don't do anything vs I do nothing · I am not going to do anything · I am going to do nothing",
+      "subtitle": "I don't do anything. · I do nothing. · I am not going to do anything. · I am going to do nothing.",
+      "emoji": "🤷",
+      "color": "teal",
+      "custom": true,
+      "lessons": [
+        {
+          "id": "ai-1228-l1",
+          "title": "🤷 I don't do anything vs I do nothing",
+          "emoji": "🤷",
+          "intro": "12월 28일 월요일 아침 채팅에서 'i do not do anything and i do nothig what is the diffrence'라고 물어보셔서 알려 드린 표현이에요. 둘 다 '난 아무것도 안 해요'라는 뜻은 똑같지만, I don't do anything.(I do not do anything.)은 평소 회화에서 제일 자연스럽게 쓰는 말투이고, I do nothing.은 '진짜 하나도! 딱 0!' 하고 단호하거나 시크하게 강조하는 느낌이에요. anything은 부정문(don't)과 짝꿍이고, nothing 안에는 이미 '안 한다(not)' 뜻이 들어 있어 앞에 don't를 또 쓰면 안 돼요! I don't do nothing.은 이중부정이라 X! 철자도 주의해요 — nothig가 아니라 nothing(n-o-t-h-i-n-g)이에요. 이어서 going to로 바로 응용한 두 문장도 함께 넣었어요. I am not going to do anything.(줄여서 I'm not gonna do anything.)은 평범한 미래 부정 — no가 아니라 not을 쓰고 going to 뒤에 동사 do를 꼭 넣어요. I am going to do nothing.(줄여서 I'm gonna do nothing.)은 같은 원리로 강조·단호함을 담은 문장이에요. 오늘 아침 바로 응용하신 게 정말 멋져요! Great job today!",
+          "phrases": [
+            {
+              "en": "I don't do anything.",
+              "ko": "난 아무것도 안 해요. (평범·자연스러운 말투)",
+              "pron": "don't는 '돈트'로 짧게, do anything은 '두 애니띵'으로 붙여 읽어요. anything의 th는 혀끝을 이 사이에 살짝."
+            },
+            {
+              "en": "I do nothing.",
+              "ko": "난 진짜 아무것도 안 해요. (강조·단호함)",
+              "pron": "nothing은 '낫씽'으로 읽어요. th는 혀끝을 윗니 사이에 살짝 물고 내요. do nothing은 '두 낫씽'으로 붙여요."
+            },
+            {
+              "en": "I am not going to do anything.",
+              "ko": "난 아무것도 안 할 거예요. (평범·자연스러운 말투)",
+              "pron": "I am not going to는 '아임 낫 고잉 투'처럼 이어 읽고, 줄여서 '아임 낫 거너'라고도 해요. do anything은 '두 애니띵'."
+            },
+            {
+              "en": "I am going to do nothing.",
+              "ko": "난 진짜 아무것도 안 할 거예요. (강조·단호함)",
+              "pron": "I am going to는 '아임 고잉 투'처럼 이어 읽고, 줄여서 '아임 거너'예요. do nothing은 '두 낫씽'으로 붙여요."
+            }
+          ],
+          "notes": [
+            {
+              "en": "\"I don't do anything.\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 28일 아침 채팅에서 'i do not do anything and i do nothig what is the diffrence'라고 물어보셨어요. 둘 다 '난 아무것도 안 해요'라는 뜻이에요. I don't do anything.은 평소 회화에서 제일 자연스럽게 쓰는 말투예요.",
+              "koreanAnswer": "난 아무것도 안 해요."
+            },
+            {
+              "en": "I don't do anything.",
+              "ko": "난 아무것도 안 해요. (평범·자연스러운 말투)",
+              "tip": "I do not do anything.과 같아요. 평소 회화에서 제일 자연스럽게 쓰여요. anything은 부정문(don't)과 짝꿍! 부정문에서 some 대신 anything을 써요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "anything",
+              "ko": "",
+              "tip": "부정문(don't)과 짝꿍! '아무것도'라는 뜻이 돼요. 긍정문에서 I do anything.이라고 하면 '난 뭐든지 해'라는 다른 뜻이 되니 조심해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I don't do anything. / I do nothing.",
+              "ko": "",
+              "tip": "뜻은 똑같이 '난 아무것도 안 해요.'예요. I don't do anything.은 평범·자연스러운 말투, I do nothing.은 '진짜 하나도! 딱 0!' 하고 단호하거나 시크하게 강조하는 느낌이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I do nothing.\"의 뜻은?",
+              "ko": "",
+              "tip": "nothing 안에 이미 '안 한다(not)' 뜻이 들어 있어요. 그래서 앞에 don't를 쓰지 않아요. '난 진짜 아무것도 안 해요'라는 강조·단호한 느낌이에요.",
+              "koreanAnswer": "난 진짜 아무것도 안 해요."
+            },
+            {
+              "en": "I do nothing.",
+              "ko": "난 진짜 아무것도 안 해요. (강조·단호함)",
+              "tip": "nothing 안에 이미 '안 한다(not)' 뜻이 들어 있어 앞에 don't를 쓰면 안 돼요! 철자 주의: nothing (n-o-t-h-i-n-g). I don't do nothing.은 이중부정이라 X!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I don't do nothing. ❌",
+              "ko": "",
+              "tip": "부정을 두 번 쓰면(이중부정) 오히려 '뭔가 한다'는 뜻이 돼요. '아무것도 안 해요'는 I don't do anything. 또는 I do nothing.이라고 해요.",
+              "koreanAnswer": "난 아무것도 안 해요."
+            },
+            {
+              "en": "nothing",
+              "ko": "",
+              "tip": "철자는 n-o-t-h-i-n-g! nothig처럼 h를 빼먹지 않도록 주의해요. 뜻은 '아무것도(없음)'이고 '낫씽'으로 읽어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I am not going to do anything.\"의 뜻은?",
+              "ko": "",
+              "tip": "아침 채팅에서 'i am no going to anything'이라고 바로 응용해 보셨는데, no → not, going to 뒤에 동사 do를 넣으면 I am not going to do anything.이 돼요. '난 아무것도 안 할 거예요'(평범·자연스러운 말투)예요.",
+              "koreanAnswer": "난 아무것도 안 할 거예요."
+            },
+            {
+              "en": "I am not going to do anything.",
+              "ko": "난 아무것도 안 할 거예요. (평범·자연스러운 말투)",
+              "tip": "no가 아니라 not을 쓰고, going to 뒤에 동사 do를 꼭 넣어요! 줄여서 I'm not gonna do anything.이라고 해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "no → not / be going to + 동사원형",
+              "ko": "",
+              "tip": "부정은 no가 아니라 not! am 뒤에 not을 붙여 I am not으로 써요. going to 뒤에는 동사원형 do를 꼭 넣어요: I am not going to do anything. (I am no going to anything. ❌)",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I am not going to do anything. / I'm not gonna do anything.",
+              "ko": "",
+              "tip": "같은 문장이에요. going to는 말할 때 gonna로 줄여요. 12월 25일·26일 통화에서 배운 I'm not gonna do anything.이 바로 이 문장의 줄임말이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I am going to do nothing.\"의 뜻은?",
+              "ko": "",
+              "tip": "'난 진짜 아무것도 안 할 거예요'라는 강조·단호한 느낌이에요. 아침 채팅에서 'i am going to do nothing'이라고 직접 써 보셨어요!",
+              "koreanAnswer": "난 진짜 아무것도 안 할 거예요."
+            },
+            {
+              "en": "I am going to do nothing.",
+              "ko": "난 진짜 아무것도 안 할 거예요. (강조·단호함)",
+              "tip": "nothing 안에 이미 '안 한다' 뜻이 들어 있어 앞에 not을 쓰면 안 돼요! 줄여서 I'm gonna do nothing.이라고 해요. 12월 27일 통화에서 배운 I'm gonna do nothing.과 같은 문장이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I am not going to do nothing. ❌",
+              "ko": "",
+              "tip": "not과 nothing을 같이 쓰면 이중부정이에요. '아무것도 안 할 거예요'는 I am not going to do anything. 또는 I am going to do nothing.이라고 해요.",
+              "koreanAnswer": "난 아무것도 안 할 거예요."
+            },
+            {
+              "en": "going to / gonna",
+              "ko": "",
+              "tip": "두 문장 모두 going to를 gonna로 줄여 말할 수 있어요(I'm not gonna do anything. / I'm gonna do nothing.). gonna 뒤에는 동사원형 do가 와요.",
+              "koreanAnswer": ""
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "prompt": "\"I don't do anything.\"의 뜻은?",
+              "options": [
+                "난 아무것도 안 해요. (평범·자연스러운 말투)",
+                "난 진짜 아무것도 안 해요. (강조·단호함)",
+                "난 뭐든지 다 해요.",
+                "난 아무것도 안 했어요."
+              ],
+              "answer": 0,
+              "explain": "I do not do anything.과 같아요. 평소 회화에서 제일 자연스럽게 쓰여요. anything은 부정문(don't)과 짝꿍!"
+            },
+            {
+              "type": "type",
+              "prompt": "'난 아무것도 안 해요.'를 평범하고 자연스러운 말투로 직접 써 보세요.",
+              "ko": "난 아무것도 안 해요. (평범·자연스러운 말투)",
+              "answer": "I don't do anything.",
+              "accept": [
+                "I do not do anything."
+              ],
+              "hint": "I don't로 시작 · 4단어",
+              "tts": "I don't do anything.",
+              "tip": "I do not do anything.과 같아요. anything은 부정문(don't)과 짝꿍! don't를 do not으로 풀어 써도 정답이에요."
+            },
+            {
+              "type": "shadow",
+              "en": "I don't do anything.",
+              "ko": "난 아무것도 안 해요. (평범·자연스러운 말투)",
+              "pron": "don't는 '돈트'로 짧게, do anything은 '두 애니띵'으로 붙여 읽어요. anything의 th는 혀끝을 이 사이에 살짝."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"I do nothing.\"의 뜻은?",
+              "options": [
+                "난 진짜 아무것도 안 해요. (강조·단호함)",
+                "난 아무것도 안 해요. (평범·자연스러운 말투)",
+                "난 아무것도 안 할 거예요.",
+                "난 아무것도 몰라요."
+              ],
+              "answer": 0,
+              "explain": "nothing 안에 이미 '안 한다(not)' 뜻이 들어 있어 앞에 don't를 쓰면 안 돼요! 철자 주의: nothing (n-o-t-h-i-n-g). I don't do nothing은 이중부정이라 X!"
+            },
+            {
+              "type": "type",
+              "prompt": "'난 진짜 아무것도 안 해요.'를 강조하고 단호하게 직접 써 보세요.",
+              "ko": "난 진짜 아무것도 안 해요. (강조·단호함)",
+              "answer": "I do nothing.",
+              "hint": "I do로 시작 · 3단어",
+              "tts": "I do nothing.",
+              "tip": "nothing 안에 이미 '안 한다' 뜻이 있어요. 철자 주의: nothing (n-o-t-h-i-n-g)! I don't do nothing.은 이중부정이라 X!"
+            },
+            {
+              "type": "shadow",
+              "en": "I do nothing.",
+              "ko": "난 진짜 아무것도 안 해요. (강조·단호함)",
+              "pron": "nothing은 '낫씽'으로 읽고 th는 혀끝을 윗니 사이에 살짝 물고 내요. do nothing은 '두 낫씽'으로 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'난 아무것도 안 할 거예요.'를 평범하고 자연스러운 말투로 바르게 쓴 것은?",
+              "options": [
+                "I am not going to do anything.",
+                "I am no going to anything.",
+                "I am not going to do nothing.",
+                "I don't going to do anything."
+              ],
+              "answer": 0,
+              "explain": "no가 아니라 not을 쓰고, going to 뒤에 동사 do를 꼭 넣어요! 줄여서 I'm not gonna do anything.이라고 해요."
+            },
+            {
+              "type": "type",
+              "prompt": "'난 아무것도 안 할 거예요.'를 평범하고 자연스러운 말투로 직접 써 보세요. going to를 gonna로 줄여도 정답이에요.",
+              "ko": "난 아무것도 안 할 거예요. (평범·자연스러운 말투)",
+              "answer": "I am not going to do anything.",
+              "accept": [
+                "I'm not going to do anything.",
+                "I am not gonna do anything.",
+                "I'm not gonna do anything."
+              ],
+              "hint": "I am not으로 시작 · 7단어",
+              "tts": "I am not going to do anything.",
+              "tip": "no가 아니라 not! going to 뒤에 동사 do를 꼭 넣어요. 줄여서 I'm not gonna do anything."
+            },
+            {
+              "type": "shadow",
+              "en": "I am not going to do anything.",
+              "ko": "난 아무것도 안 할 거예요. (평범·자연스러운 말투)",
+              "pron": "I am not going to는 '아임 낫 고잉 투'처럼 이어 읽고, 줄여서 '아임 낫 거너'라고도 해요. do anything은 '두 애니띵'."
+            },
+            {
+              "type": "choice",
+              "prompt": "'난 진짜 아무것도 안 할 거예요.'를 강조하고 단호하게 바르게 쓴 것은?",
+              "options": [
+                "I am going to do nothing.",
+                "I am not going to do nothing.",
+                "I am going to do not anything.",
+                "I am going to doing nothing."
+              ],
+              "answer": 0,
+              "explain": "nothing 안에 이미 '안 한다' 뜻이 들어 있어 앞에 not을 쓰면 안 돼요! 줄여서 I'm gonna do nothing.이라고 해요."
+            },
+            {
+              "type": "type",
+              "prompt": "'난 진짜 아무것도 안 할 거예요.'를 강조하고 단호하게 직접 써 보세요. going to를 gonna로 줄여도 정답이에요.",
+              "ko": "난 진짜 아무것도 안 할 거예요. (강조·단호함)",
+              "answer": "I am going to do nothing.",
+              "accept": [
+                "I'm going to do nothing.",
+                "I am gonna do nothing.",
+                "I'm gonna do nothing."
+              ],
+              "hint": "I am going으로 시작 · 6단어",
+              "tts": "I am going to do nothing.",
+              "tip": "nothing 안에 이미 '안 한다' 뜻이 있어요. 줄여서 I'm gonna do nothing."
+            },
+            {
+              "type": "shadow",
+              "en": "I am going to do nothing.",
+              "ko": "난 진짜 아무것도 안 할 거예요. (강조·단호함)",
+              "pron": "I am going to는 '아임 고잉 투'처럼 이어 읽고, 줄여서 '아임 거너'라고도 해요. do nothing은 '두 낫씽'."
+            }
+          ]
+        }
+      ]
+    }
   ];
 })(window);
