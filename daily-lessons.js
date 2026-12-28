@@ -14997,8 +14997,8 @@
     {
       "id": "ai-1228",
       "date": "2026-12-28",
-      "title": "12월 28일 · anything·nothing·going to · breakfast 발음 · It was cozy · Leche",
-      "subtitle": "I don't do anything. · I do nothing. · I am not going to do anything. · I am going to do nothing. · I didn't have breakfast yet. · When I was young, I played rubber band jumping. · I played the keyboard. · She always sleeps. · I like the smell of bread and coffee. · It was cozy. · I like a peaceful place. · Leche.",
+      "title": "12월 28일 · anything·nothing·going to · breakfast 발음 · It was cozy · Leche · lying down · gato",
+      "subtitle": "I don't do anything. · I do nothing. · I am not going to do anything. · I am going to do nothing. · I didn't have breakfast yet. · When I was young, I played rubber band jumping. · I played the keyboard. · She always sleeps. · I like the smell of bread and coffee. · It was cozy. · I like a peaceful place. · Leche. · I'm lying down on the bed. · I'm going to watch YouTube. · My cat always sleeps. · I like a peaceful place. · This song makes me smile. · I watched Evangelion. · Where do you live? · I'm disappointed in myself. · Gato.",
       "emoji": "🤷",
       "color": "teal",
       "custom": true,
@@ -15734,6 +15734,544 @@
               "en": "Leche.",
               "ko": "우유 (스페인어 · Milk)",
               "pron": "스페인어로 '레체'. lecture('렉처')와 달라요. h는 거의 소리 내지 않고 '레체'."
+            }
+          ]
+        },
+        {
+          "id": "ai-1228-l3",
+          "title": "🌙 Lying down · This song makes me smile · gato",
+          "emoji": "🌙",
+          "intro": "12월 28일 월요일 밤 8시 총복습 통화(9분 18초)에서 끝까지 함께한 표현 9개를 표현당 딱 3문항으로 가볍게 모았어요. 침대에 누워 있다는 말(I'm lying down on the bed. — on bed가 아니라 on the bed!), 유튜브 볼 거예요(I'm going to watch YouTube. — '볼 거예요'는 watch!), 고양이 이야기(My cat always sleeps. — is always sleeps가 아니라 is를 빼고 always sleeps!), 좋아하는 곳(I like a peaceful place. — 셀 수 있는 명사 앞 관사 a 챙기기!), 웃음 나는 노래(This song makes me smile. — is makes가 아니라 makes만!), 에반게리온(I watched Evangelion. — 과거 시제 -ed!), 통화에서 직접 만드신 질문(Where do you live? — Where + do + you + live?), 스스로에게 아쉬웠던 마음(I'm disappointed in myself. — disappointed 뒤에 전치사 in!), 그리고 스페인어 고양이(Gato — 가토, 일본어 ねこ와 구분!)까지! 잊어버리는 건 당연하니 복습할수록 단단해져요! 오늘 밤 통화에서 정말 잘하셨어요. Good night!",
+          "phrases": [
+            {
+              "en": "I'm lying down on the bed.",
+              "ko": "침대에 누워 있어요.",
+              "pron": "lying은 '라이잉', down은 '다운' — lying down을 '라이잉 다운'으로 붙여요. on the bed는 '온 더 베드'."
+            },
+            {
+              "en": "I'm going to watch YouTube.",
+              "ko": "유튜브 볼 거예요.",
+              "pron": "going to는 '고잉 투'처럼 이어 읽고, 줄여서 '거너'라고도 해요. watch는 '왓치', YouTube는 '유튜브'."
+            },
+            {
+              "en": "My cat always sleeps.",
+              "ko": "제 고양이는 항상 자요.",
+              "pron": "always는 '올웨이즈', sleeps는 '슬립스' — is를 붙이지 않고 always sleeps로 말해요."
+            },
+            {
+              "en": "I like a peaceful place.",
+              "ko": "조용하고 평화로운 곳이 좋아요.",
+              "pron": "peaceful은 '피스풀', place는 '플레이스'. a peaceful place는 '어 피스풀 플레이스'예요."
+            },
+            {
+              "en": "This song makes me smile.",
+              "ko": "이 노래 들으면 웃음 나요.",
+              "pron": "makes는 '메익스', smile은 '스마일' — makes me를 '메익스 미'로 붙여요."
+            },
+            {
+              "en": "I watched Evangelion.",
+              "ko": "에반게리온 봤어요.",
+              "pron": "watched는 '왓치트' — ed는 '트'로 가볍게. Evangelion은 '이반젤리온'."
+            },
+            {
+              "en": "Where do you live?",
+              "ko": "어디 살아요?",
+              "pron": "Where는 '웨어', live는 '리브' — Where do you를 '웨어 두 유'로 붙여요."
+            },
+            {
+              "en": "I'm disappointed in myself.",
+              "ko": "저 자신에게 실망했어요.",
+              "pron": "disappointed는 '디서포인티드', in myself는 '인 마이셀프' — in을 살짝 붙여요."
+            },
+            {
+              "en": "Gato.",
+              "ko": "고양이 (스페인어 · Cat)",
+              "pron": "스페인어로 '가토' — '가'에 강세를 주고 '가-토'로 또박또박. 일본어 ねこ(neko)와 헷갈리지 마세요!"
+            }
+          ],
+          "notes": [
+            {
+              "en": "\"I'm lying down on the bed.\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 28일 밤 8시 총복습 통화에서 '쉴 때 뭐 해요?'라는 질문에 답한 문장이에요.",
+              "koreanAnswer": "침대에 누워 있어요."
+            },
+            {
+              "en": "I'm lying down on the bed.",
+              "ko": "침대에 누워 있어요.",
+              "tip": "on bed가 아니라 on the bed! 관사 the를 꼭 넣어요. lie(눕다) → lying.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "on the bed",
+              "ko": "침대 위에",
+              "tip": "침대처럼 특정한 곳 앞에는 the! on bed ❌ · on the bed ✅",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "lying down",
+              "ko": "누워 있는 중",
+              "tip": "lie('눕다')에 -ing가 붙으면 lying('라이잉'). 지금 누워 있는 상태를 말해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "lie down",
+              "ko": "눕다",
+              "tip": "'라이 다운'. I'm lying down.은 '누워 있어요'예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I'm going to watch YouTube.\"의 뜻은?",
+              "ko": "",
+              "tip": "'오늘 밤 뭐 할 거예요?'라는 질문에 답한 문장이에요. '볼 거예요'는 going to watch!",
+              "koreanAnswer": "유튜브 볼 거예요."
+            },
+            {
+              "en": "I'm going to watch YouTube.",
+              "ko": "유튜브 볼 거예요.",
+              "tip": "going to 뒤에는 동사원형 watch! 지금 보는 중이면 I'm watching YouTube.예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I'm watching YouTube.",
+              "ko": "유튜브 보고 있어요. (지금 보는 중)",
+              "tip": "지금 보고 있는 중은 I'm watching YouTube. '볼 거예요'(미래)는 I'm going to watch YouTube.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "watch",
+              "ko": "보다 (영상·TV·경기)",
+              "tip": "'왓치'. 유튜브·TV·영화는 watch! look은 시선을 두는 '보다'예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"My cat always sleeps.\"의 뜻은?",
+              "ko": "",
+              "tip": "고양이 이야기를 하며 '고양이는 뭘 항상 해요?'라는 질문에 답한 문장이에요.",
+              "koreanAnswer": "제 고양이는 항상 자요."
+            },
+            {
+              "en": "My cat always sleeps.",
+              "ko": "제 고양이는 항상 자요.",
+              "tip": "is always sleeps ❌ — is를 빼고 always sleeps ✅! 주어가 My cat이라 sleeps.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "is always sleeps ❌ / always sleeps ✅",
+              "ko": "",
+              "tip": "be동사(is)와 일반동사(sleeps)를 한 문장에 같이 쓰지 않아요. is를 빼고 always sleeps!",
+              "koreanAnswer": "제 고양이는 항상 자요."
+            },
+            {
+              "en": "sleeps",
+              "ko": "자요 (3인칭 단수)",
+              "tip": "My cat·She·He·It 뒤 동사에는 -s! sleep → sleeps('슬립스').",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I like a peaceful place.\"의 뜻은?",
+              "ko": "",
+              "tip": "좋아하는 곳이 어떤 곳인지 '조용하고 평화로운 곳'이라고 답한 문장이에요.",
+              "koreanAnswer": "조용하고 평화로운 곳이 좋아요."
+            },
+            {
+              "en": "I like a peaceful place.",
+              "ko": "조용하고 평화로운 곳이 좋아요.",
+              "tip": "셀 수 있는 명사 place 앞에는 관사 a를 꼭! peaceful place ❌ → a peaceful place ✅",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "a (관사)",
+              "ko": "하나의",
+              "tip": "셀 수 있는 명사 하나를 말할 때 앞에 a를 붙여요. a peaceful place, a cat, a song.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "peaceful",
+              "ko": "평화로운, 조용한",
+              "tip": "'피스풀' — peace('평화') + ful. I like a quiet place.도 같은 뜻이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"This song makes me smile.\"의 뜻은?",
+              "ko": "",
+              "tip": "'어떤 노래가 웃음 나게 해요?'라는 질문에 답한 문장이에요.",
+              "koreanAnswer": "이 노래 들으면 웃음 나요."
+            },
+            {
+              "en": "This song makes me smile.",
+              "ko": "이 노래 들으면 웃음 나요.",
+              "tip": "is makes ❌ — makes만! make + 사람(me) + 동사원형(smile) 틀!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "make + 사람 + 동사원형",
+              "ko": "~가 …하게 만들다",
+              "tip": "makes me smile('나를 웃게 해') · makes me happy('나를 행복하게 해'). make 뒤에는 동사원형을 써요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "smile",
+              "ko": "웃다, 미소",
+              "tip": "'스마일'. makes me smile = 나를 웃게 해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I watched Evangelion.\"의 뜻은?",
+              "ko": "",
+              "tip": "어떤 영화를 좋아했는지 묻자 '에반게리온'을 봤다고 답한 문장이에요.",
+              "koreanAnswer": "에반게리온 봤어요."
+            },
+            {
+              "en": "I watched Evangelion.",
+              "ko": "에반게리온 봤어요.",
+              "tip": "지난 일이라 watch → watched (-ed)! did watched ❌ · did watch ✅",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "watched",
+              "ko": "봤어요 (과거)",
+              "tip": "'왓치트'. watch + ed — ed는 '트'로 가볍게 발음해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I watched TV today.",
+              "ko": "오늘 TV 봤어요.",
+              "tip": "오늘 연습한 문장이에요. 반대는 I didn't watch TV.예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"Where do you live?\"의 뜻은?",
+              "ko": "",
+              "tip": "통화에서 직접 만드신 질문이에요! 정말 잘 만드셨어요.",
+              "koreanAnswer": "어디 살아요?"
+            },
+            {
+              "en": "Where do you live?",
+              "ko": "어디 살아요?",
+              "tip": "Where + do + you + 동사원형 live? 질문할 때 do를 꼭 넣어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Where are you live? ❌ / Where do you live? ✅",
+              "ko": "",
+              "tip": "일반동사 live로 질문할 때는 do! are는 be동사와 함께 써요.",
+              "koreanAnswer": "어디 살아요?"
+            },
+            {
+              "en": "I live in + 장소",
+              "ko": "…에 살아요",
+              "tip": "'어디 살아요?'의 대답은 I live in + 장소! in을 꼭 붙여요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I'm disappointed in myself.\"의 뜻은?",
+              "ko": "",
+              "tip": "통화 끝에 스스로에게 아쉬운 마음이 들었다고 하셔서 알려 드린 표현이에요. 전혀 실망하실 일 아니에요!",
+              "koreanAnswer": "저 자신에게 실망했어요."
+            },
+            {
+              "en": "I'm disappointed in myself.",
+              "ko": "저 자신에게 실망했어요.",
+              "tip": "disappointed 뒤에 전치사 in을 꼭 붙여요! in myself = 나 자신에게. 잊어버리는 건 당연하니 복습할수록 단단해져요!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "disappointed",
+              "ko": "실망한",
+              "tip": "'디서포인티드' — disappointed in + 사람/자신. disappointed myself ❌",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "myself",
+              "ko": "나 자신",
+              "tip": "'마이셀프'. I'm disappointed in myself. = 저 자신에게 실망했어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"Gato\"의 뜻은?",
+              "ko": "",
+              "tip": "스페인어 Unit 1 단어예요. 고양이(Cat)예요.",
+              "koreanAnswer": "고양이 (스페인어 · Cat)"
+            },
+            {
+              "en": "Gato",
+              "ko": "고양이 (스페인어 · Cat)",
+              "tip": "'가토'라고 읽어요. ga에 강세! 일본어 ねこ(neko)와 헷갈리지 마세요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "ねこ (neko)",
+              "ko": "고양이 (일본어)",
+              "tip": "일본어 '고양이'예요. 통화에서 스페인어를 물었는데 ねこ가 튀어나왔다고 하셨어요 — 두 나라 말이 한꺼번에 나온 거라 정말 멋져요!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "perro",
+              "ko": "개 (스페인어)",
+              "tip": "'페로'예요. 고양이 gato('가토')와 헷갈리지 마세요!",
+              "koreanAnswer": ""
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "prompt": "\"침대에 누워 있어요.\"를 바르게 쓴 것은?",
+              "options": [
+                "I'm lying down on the bed.",
+                "I'm lying down on bed.",
+                "I'm lie down on the bed.",
+                "I'm lying down the bed."
+              ],
+              "answer": 0,
+              "explain": "on the bed! 침대처럼 특정한 곳 앞에는 관사 the를 넣어요. lie(눕다)의 -ing는 lying이에요."
+            },
+            {
+              "type": "type",
+              "prompt": "\"침대에 누워 있어요.\"를 직접 써 보세요.",
+              "ko": "침대에 누워 있어요.",
+              "answer": "I'm lying down on the bed.",
+              "accept": [
+                "I am lying down on the bed."
+              ],
+              "hint": "I'm lying으로 시작 · 6단어",
+              "tts": "I'm lying down on the bed.",
+              "tip": "on bed가 아니라 on the bed! 관사 the를 꼭 넣어요."
+            },
+            {
+              "type": "shadow",
+              "en": "I'm lying down on the bed.",
+              "ko": "침대에 누워 있어요.",
+              "pron": "lying은 '라이잉', down은 '다운' — lying down을 '라이잉 다운'으로 붙여요. on the bed는 '온 더 베드'."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"유튜브 볼 거예요.\"를 바르게 쓴 것은?",
+              "options": [
+                "I'm going to watch YouTube.",
+                "I'm going to watching YouTube.",
+                "I'm go to watch YouTube.",
+                "I'm going watch YouTube."
+              ],
+              "answer": 0,
+              "explain": "going to 뒤에는 동사원형 watch! '볼 거예요'는 watch예요. 지금 보는 중이라면 I'm watching YouTube.라고 해요."
+            },
+            {
+              "type": "type",
+              "prompt": "\"유튜브 볼 거예요.\"를 직접 써 보세요.",
+              "ko": "유튜브 볼 거예요.",
+              "answer": "I'm going to watch YouTube.",
+              "accept": [
+                "I am going to watch YouTube."
+              ],
+              "hint": "I'm going to로 시작 · 5단어",
+              "tts": "I'm going to watch YouTube.",
+              "tip": "'볼 거예요'는 going to watch! 지금 보는 중은 I'm watching YouTube.예요."
+            },
+            {
+              "type": "shadow",
+              "en": "I'm going to watch YouTube.",
+              "ko": "유튜브 볼 거예요.",
+              "pron": "going to는 '고잉 투'처럼 이어 읽고, 줄여서 '거너'라고도 해요. watch는 '왓치', YouTube는 '유튜브'."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"제 고양이는 항상 자요.\"를 바르게 쓴 것은?",
+              "options": [
+                "My cat always sleeps.",
+                "My cat is always sleeps.",
+                "My cat always sleep.",
+                "My cat is always sleep."
+              ],
+              "answer": 0,
+              "explain": "is와 일반동사 sleeps를 같이 쓰면 안 돼요! is를 빼고 always sleeps! 주어가 My cat(3인칭 단수)이라 sleeps예요."
+            },
+            {
+              "type": "type",
+              "prompt": "\"제 고양이는 항상 자요.\"를 직접 써 보세요.",
+              "ko": "제 고양이는 항상 자요.",
+              "answer": "My cat always sleeps.",
+              "hint": "My cat으로 시작 · 4단어",
+              "tts": "My cat always sleeps.",
+              "tip": "is always sleeps가 아니라 is를 빼고 always sleeps! sleeps 끝의 -s를 꼭 붙여요."
+            },
+            {
+              "type": "shadow",
+              "en": "My cat always sleeps.",
+              "ko": "제 고양이는 항상 자요.",
+              "pron": "always는 '올웨이즈', sleeps는 '슬립스' — is를 붙이지 않고 always sleeps로 말해요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"조용하고 평화로운 곳이 좋아요.\"를 바르게 쓴 것은?",
+              "options": [
+                "I like a peaceful place.",
+                "I like peaceful place.",
+                "I like a peace place.",
+                "I like a peacefully place."
+              ],
+              "answer": 0,
+              "explain": "셀 수 있는 명사 place 앞에는 관사 a를 꼭 챙겨요! a peaceful place. peaceful는 형용사 '평화로운'이에요."
+            },
+            {
+              "type": "type",
+              "prompt": "\"조용하고 평화로운 곳이 좋아요.\"를 직접 써 보세요.",
+              "ko": "조용하고 평화로운 곳이 좋아요.",
+              "answer": "I like a peaceful place.",
+              "accept": [
+                "I like a quiet place."
+              ],
+              "hint": "I like a로 시작 · 5단어",
+              "tts": "I like a peaceful place.",
+              "tip": "peaceful은 '피스풀'. place 앞에 a를 빼먹지 마세요! I like a quiet place.도 같은 뜻이에요."
+            },
+            {
+              "type": "shadow",
+              "en": "I like a peaceful place.",
+              "ko": "조용하고 평화로운 곳이 좋아요.",
+              "pron": "peaceful은 '피스풀', place는 '플레이스'. a peaceful place는 '어 피스풀 플레이스'예요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"이 노래 들으면 웃음 나요.\"를 바르게 쓴 것은?",
+              "options": [
+                "This song makes me smile.",
+                "This song is makes me smile.",
+                "This song makes me smiling.",
+                "This song make me smile."
+              ],
+              "answer": 0,
+              "explain": "is makes가 아니라 makes만! make + 사람(me) + 동사원형(smile) 틀! This song은 3인칭 단수라 makes예요."
+            },
+            {
+              "type": "type",
+              "prompt": "\"이 노래 들으면 웃음 나요.\"를 직접 써 보세요.",
+              "ko": "이 노래 들으면 웃음 나요.",
+              "answer": "This song makes me smile.",
+              "hint": "This song으로 시작 · 5단어",
+              "tts": "This song makes me smile.",
+              "tip": "make + 사람 + 동사원형! makes me smile. make 뒤에 to를 넣지 않아요."
+            },
+            {
+              "type": "shadow",
+              "en": "This song makes me smile.",
+              "ko": "이 노래 들으면 웃음 나요.",
+              "pron": "makes는 '메익스', smile은 '스마일' — makes me를 '메익스 미'로 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"에반게리온 봤어요.\"를 바르게 쓴 것은?",
+              "options": [
+                "I watched Evangelion.",
+                "I watch Evangelion.",
+                "I watching Evangelion.",
+                "I did watched Evangelion."
+              ],
+              "answer": 0,
+              "explain": "지난 일이라 watch에 -ed를 붙여 watched! did를 쓰면 did watch처럼 동사원형을 써요."
+            },
+            {
+              "type": "type",
+              "prompt": "\"에반게리온 봤어요.\"를 직접 써 보세요.",
+              "ko": "에반게리온 봤어요.",
+              "answer": "I watched Evangelion.",
+              "hint": "I watched로 시작 · 3단어",
+              "tts": "I watched Evangelion.",
+              "tip": "watch + ed = watched('왓치트'). 지난 일이라 과거 시제 -ed를 꼭 붙여요."
+            },
+            {
+              "type": "shadow",
+              "en": "I watched Evangelion.",
+              "ko": "에반게리온 봤어요.",
+              "pron": "watched는 '왓치트' — ed는 '트'로 가볍게. Evangelion은 '이반젤리온'."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"어디 살아요?\"를 바르게 쓴 것은?",
+              "options": [
+                "Where do you live?",
+                "Where you live?",
+                "Where are you live?",
+                "Where do you living?"
+              ],
+              "answer": 0,
+              "explain": "Where + do + you + 동사원형 live? 통화에서 직접 만드신 질문이에요! 정말 잘 만드셨어요!"
+            },
+            {
+              "type": "type",
+              "prompt": "\"어디 살아요?\"를 직접 써 보세요.",
+              "ko": "어디 살아요?",
+              "answer": "Where do you live?",
+              "hint": "Where do로 시작 · 4단어",
+              "tts": "Where do you live?",
+              "tip": "질문할 때 Where + do + you + 동사원형! do를 빼먹지 마세요."
+            },
+            {
+              "type": "shadow",
+              "en": "Where do you live?",
+              "ko": "어디 살아요?",
+              "pron": "Where는 '웨어', live는 '리브' — Where do you는 '웨어 두 유'로 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"저 자신에게 실망했어요.\"를 바르게 쓴 것은?",
+              "options": [
+                "I'm disappointed in myself.",
+                "I'm disappointed myself.",
+                "I'm disappointed of myself.",
+                "I'm disappoint in myself."
+              ],
+              "answer": 0,
+              "explain": "disappointed 뒤에는 전치사 in! in myself = 나 자신에게. '실망한' 상태라 형용사 disappointed를 써요. 잊어버리는 건 당연하니 복습할수록 단단해져요!"
+            },
+            {
+              "type": "type",
+              "prompt": "\"저 자신에게 실망했어요.\"를 직접 써 보세요.",
+              "ko": "저 자신에게 실망했어요.",
+              "answer": "I'm disappointed in myself.",
+              "accept": [
+                "I am disappointed in myself."
+              ],
+              "hint": "I'm disappointed로 시작 · 4단어",
+              "tts": "I'm disappointed in myself.",
+              "tip": "disappointed in myself — in을 꼭 붙여요! 잊어버리는 건 당연하니 복습할수록 단단해져요!"
+            },
+            {
+              "type": "shadow",
+              "en": "I'm disappointed in myself.",
+              "ko": "저 자신에게 실망했어요.",
+              "pron": "disappointed는 '디서포인티드', in myself는 '인 마이셀프' — in을 살짝 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "스페인어로 '고양이(Cat)'는?",
+              "options": [
+                "Gato.",
+                "Neko.",
+                "Perro.",
+                "Pato."
+              ],
+              "answer": 0,
+              "explain": "'가토' — 스페인어로 고양이는 gato예요! neko(ねこ)는 일본어예요. perro('페로')는 개, pato는 오리예요."
+            },
+            {
+              "type": "type",
+              "prompt": "스페인어로 '고양이'를 직접 써 보세요.",
+              "ko": "고양이 (스페인어 · Cat)",
+              "answer": "Gato.",
+              "accept": [
+                "gato",
+                "가토"
+              ],
+              "hint": "G로 시작 · 4글자",
+              "tts": "Gato.",
+              "tip": "스페인어로 '가토'. neko는 일본어 ねこ! gato로 써도, 가토로 써도 정답이에요."
+            },
+            {
+              "type": "shadow",
+              "en": "Gato.",
+              "ko": "고양이 (스페인어 · Cat)",
+              "pron": "스페인어로 '가토' — '가'에 강세를 주고 '가-토'로 또박또박. 일본어 ねこ(neko)와 헷갈리지 마세요!"
             }
           ]
         }
