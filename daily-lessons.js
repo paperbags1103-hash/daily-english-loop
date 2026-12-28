@@ -16276,6 +16276,318 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ai-1229",
+      "date": "2026-12-29",
+      "title": "12월 29일 · too much vs too many",
+      "subtitle": "I studied on Duolingo. · I drink too much coffee. · There are too many cats. · Don't spend too much money. · Don't eat too much cheese.",
+      "emoji": "⚖️",
+      "color": "sky",
+      "custom": true,
+      "lessons": [
+        {
+          "id": "ai-1229-l1",
+          "title": "⚖️ too much vs too many",
+          "emoji": "⚖️",
+          "intro": "12월 29일 화요일 아침 채팅에서 'too much and too many'를 물어보셨고, 이어서 직접 만든 문장 'don't eat too many cheese'까지 교정하며 오늘의 표현 5개를 표현당 딱 3문항으로 가볍게 모았어요. 핵심은 하나! 뒤에 -s가 붙는 셀 수 있는 것은 too many, 액체·덩어리처럼 셀 수 없는 것은 too much예요. 듀오링고로 공부했어요(I studied on Duolingo. — learned Duolingo 대신 studied on Duolingo 또는 did Duolingo!), 커피를 너무 많이 마셔요(I drink too much coffee. — coffee는 셀 수 없는 액체라 too much!), 고양이가 너무 많아요(There are too many cats. — -s가 붙는 복수 cats는 too many!), 돈 너무 많이 쓰지 마요(Don't spend too much money. — money도 셀 수 없어서 too much!), 그리고 직접 만드신 치즈 문장(Don't eat too much cheese. — too many cheese가 아니라 too much cheese! bread·butter·rice·meat도 모두 too much!)까지. 틀려도 괜찮아요, 세 번씩 가볍게 반복할수록 저절로 입에 붙어요! Great job!",
+          "phrases": [
+            {
+              "en": "I studied on Duolingo.",
+              "ko": "듀오링고로 공부했어요.",
+              "pron": "studied는 '스터디드', on Duolingo는 '온 듀오링고' — studied on을 '스터디드 온'으로 붙여 읽어요. -ed는 '드'로 가볍게."
+            },
+            {
+              "en": "I drink too much coffee.",
+              "ko": "커피를 너무 많이 마셔요.",
+              "pron": "drink는 '드링크', too much는 '투 머치', coffee는 '커피' — too much coffee를 '투 머치 커피'로 붙여요."
+            },
+            {
+              "en": "There are too many cats.",
+              "ko": "고양이가 너무 많아요.",
+              "pron": "There are는 '데어 아', too many는 '투 매니', cats는 '캣스' — There are too many를 '데어 아 투 매니'로 붙여요."
+            },
+            {
+              "en": "Don't spend too much money.",
+              "ko": "돈 너무 많이 쓰지 마요.",
+              "pron": "Don't는 '돈트', spend는 '스펜드', money는 '머니' — spend too much를 '스펜드 투 머치'로 붙여요."
+            },
+            {
+              "en": "Don't eat too much cheese.",
+              "ko": "치즈를 너무 많이 먹지 마세요.",
+              "pron": "Don't는 '돈트', eat은 '이트', cheese는 '치즈' — eat too much를 '이트 투 머치'로 붙여요."
+            }
+          ],
+          "notes": [
+            {
+              "en": "\"I studied on Duolingo.\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 29일 아침 채팅에서 'i stuyed sctence too much and too many'라고 물어보셔서 알려 드린 문장이에요. 'learned duolingo'보다 studied on Duolingo가 자연스러워요.",
+              "koreanAnswer": "듀오링고로 공부했어요."
+            },
+            {
+              "en": "I studied on Duolingo.",
+              "ko": "듀오링고로 공부했어요.",
+              "tip": "지난 일이라 study → studied(-ed)! '~로 공부하다'는 studied on + 앱/사이트예요. I did Duolingo.라고도 해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "learned Duolingo ❌ / studied on Duolingo ✅",
+              "ko": "",
+              "tip": "'듀오링고로 공부했어요'는 learned Duolingo보다 studied on Duolingo 또는 I did Duolingo.가 자연스러워요.",
+              "koreanAnswer": "듀오링고로 공부했어요."
+            },
+            {
+              "en": "I did Duolingo.",
+              "ko": "듀오링고 했어요. (같은 뜻)",
+              "tip": "가장 짧고 편한 말이에요. 듀오링고로 공부했어요는 I studied on Duolingo. 또는 I did Duolingo. 둘 다 좋아요!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I drink too much coffee.\"의 뜻은?",
+              "ko": "",
+              "tip": "coffee처럼 셀 수 없는 액체는 too much! '커피를 너무 많이 마셔요'라는 뜻이에요.",
+              "koreanAnswer": "커피를 너무 많이 마셔요."
+            },
+            {
+              "en": "I drink too much coffee.",
+              "ko": "커피를 너무 많이 마셔요.",
+              "tip": "coffee는 셀 수 없는 액체라 too much! too many coffee ❌ · too much coffee ✅",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "too much + 셀 수 없는 명사",
+              "ko": "너무 많은 ~",
+              "tip": "coffee, water, tea, milk처럼 셀 수 없는 액체는 모두 too much예요. too much coffee · too much water.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "too many coffee ❌ / too much coffee ✅",
+              "ko": "",
+              "tip": "뒤에 -s가 붙지 않는 액체·덩어리는 too much! '너무 많이'를 too many라고 하면 틀려요.",
+              "koreanAnswer": "커피를 너무 많이 마셔요."
+            },
+            {
+              "en": "\"There are too many cats.\"의 뜻은?",
+              "ko": "",
+              "tip": "cats처럼 셀 수 있는 복수(-s)는 too many! '고양이가 너무 많아요'라는 뜻이에요.",
+              "koreanAnswer": "고양이가 너무 많아요."
+            },
+            {
+              "en": "There are too many cats.",
+              "ko": "고양이가 너무 많아요.",
+              "tip": "cats는 셀 수 있는 복수(-s)라 too many! 고양이가 여러 마리라 There are! too much cats ❌ · There is too many cats ❌",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "too many + 셀 수 있는 복수",
+              "ko": "너무 많은 ~",
+              "tip": "cats, apples, questions처럼 -s가 붙는 셀 수 있는 것은 모두 too many예요. too many cats · too many apples.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "There are / There is",
+              "ko": "~이 있다",
+              "tip": "뒤에 여러 개(복수)가 오면 There are, 하나면 There is! There are too many cats.예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"Don't spend too much money.\"의 뜻은?",
+              "ko": "",
+              "tip": "money는 셀 수 없는 명사 취급이라 too much money! '돈 너무 많이 쓰지 마요'라는 뜻이에요.",
+              "koreanAnswer": "돈 너무 많이 쓰지 마요."
+            },
+            {
+              "en": "Don't spend too much money.",
+              "ko": "돈 너무 많이 쓰지 마요.",
+              "tip": "money는 셀 수 없는 명사 취급이라 too much money! Don't 뒤에는 동사원형 spend예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "money",
+              "ko": "돈 (셀 수 없는 명사)",
+              "tip": "돈은 셀 수 없어요! too many money ❌ · too much money ✅. '돈이 너무 많아요'도 There is too much money.예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Don't + 동사원형",
+              "ko": "~하지 마세요",
+              "tip": "'~하지 마세요'는 Don't + 동사원형! Don't spend(쓰지 마세요) · Don't eating ❌ · Don't eat ✅",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"Don't eat too much cheese.\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 29일 아침에 직접 만드신 문장이에요! cheese는 잘라 먹는 덩어리 음식이라 셀 수 없어서 too much cheese! '치즈를 너무 많이 먹지 마세요'라는 뜻이에요.",
+              "koreanAnswer": "치즈를 너무 많이 먹지 마세요."
+            },
+            {
+              "en": "Don't eat too much cheese.",
+              "ko": "치즈를 너무 많이 먹지 마세요.",
+              "tip": "too many cheese ❌ · too much cheese ✅! cheese는 잘라 먹는 덩어리 음식이라 셀 수 없는 명사예요. Don't 뒤에는 동사원형 eat!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "too many cheese ❌ / too much cheese ✅",
+              "ko": "",
+              "tip": "직접 만드신 'don't eat too many cheese'를 고친 문장이에요. cheese는 셀 수 없어서 too much cheese! 정말 잘 만드셨어요!",
+              "koreanAnswer": "치즈를 너무 많이 먹지 마세요."
+            },
+            {
+              "en": "bread · butter · rice · meat",
+              "ko": "빵 · 버터 · 밥 · 고기 (모두 셀 수 없음)",
+              "tip": "cheese처럼 잘라 먹는 덩어리 음식은 모두 too much예요! too much bread · too much butter · too much rice · too much meat.",
+              "koreanAnswer": ""
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "prompt": "\"듀오링고로 공부했어요.\"를 바르게 쓴 것은?",
+              "options": [
+                "I studied on Duolingo.",
+                "I learned Duolingo.",
+                "I studied Duolingo on.",
+                "I study on Duolingo."
+              ],
+              "answer": 0,
+              "explain": "learned Duolingo보다 studied on Duolingo가 자연스러워요! 지난 일이라 study → studied(-ed). I did Duolingo.라고도 해요."
+            },
+            {
+              "type": "type",
+              "prompt": "\"듀오링고로 공부했어요.\"를 직접 써 보세요.",
+              "ko": "듀오링고로 공부했어요.",
+              "answer": "I studied on Duolingo.",
+              "accept": [
+                "I did Duolingo."
+              ],
+              "hint": "I studied on으로 시작 · 4단어",
+              "tts": "I studied on Duolingo.",
+              "tip": "learned Duolingo ❌ — studied on Duolingo 또는 did Duolingo! 지난 일이라 studied(-ed)를 써요."
+            },
+            {
+              "type": "shadow",
+              "en": "I studied on Duolingo.",
+              "ko": "듀오링고로 공부했어요.",
+              "pron": "studied는 '스터디드', on Duolingo는 '온 듀오링고' — studied on을 '스터디드 온'으로 붙여 읽어요. -ed는 '드'로 가볍게."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"커피를 너무 많이 마셔요.\"를 바르게 쓴 것은?",
+              "options": [
+                "I drink too much coffee.",
+                "I drink too many coffee.",
+                "I drink too much coffees.",
+                "I drink too much a coffee."
+              ],
+              "answer": 0,
+              "explain": "coffee처럼 셀 수 없는 액체는 too much! too many coffee ❌ · too much coffee ✅"
+            },
+            {
+              "type": "type",
+              "prompt": "\"커피를 너무 많이 마셔요.\"를 직접 써 보세요.",
+              "ko": "커피를 너무 많이 마셔요.",
+              "answer": "I drink too much coffee.",
+              "hint": "I drink too much로 시작 · 5단어",
+              "tts": "I drink too much coffee.",
+              "tip": "coffee는 셀 수 없는 액체라 too much! too many coffee가 아니라 too much coffee예요."
+            },
+            {
+              "type": "shadow",
+              "en": "I drink too much coffee.",
+              "ko": "커피를 너무 많이 마셔요.",
+              "pron": "drink는 '드링크', too much는 '투 머치', coffee는 '커피' — too much coffee를 '투 머치 커피'로 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"고양이가 너무 많아요.\"를 바르게 쓴 것은?",
+              "options": [
+                "There are too many cats.",
+                "There are too much cats.",
+                "There is too many cats.",
+                "There are too many cat."
+              ],
+              "answer": 0,
+              "explain": "cats처럼 셀 수 있는 복수(-s)는 too many! 여러 마리라 There are! too much cats ❌ · There is too many cats ❌"
+            },
+            {
+              "type": "type",
+              "prompt": "\"고양이가 너무 많아요.\"를 직접 써 보세요.",
+              "ko": "고양이가 너무 많아요.",
+              "answer": "There are too many cats.",
+              "hint": "There are too many로 시작 · 5단어",
+              "tts": "There are too many cats.",
+              "tip": "cats처럼 -s가 붙는 셀 수 있는 것은 too many! are도 잊지 마세요."
+            },
+            {
+              "type": "shadow",
+              "en": "There are too many cats.",
+              "ko": "고양이가 너무 많아요.",
+              "pron": "There are는 '데어 아', too many는 '투 매니', cats는 '캣스' — There are too many를 '데어 아 투 매니'로 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"돈 너무 많이 쓰지 마요.\"를 바르게 쓴 것은?",
+              "options": [
+                "Don't spend too much money.",
+                "Don't spend too many money.",
+                "Don't spend too much moneys.",
+                "Don't spending too much money."
+              ],
+              "answer": 0,
+              "explain": "money는 셀 수 없는 명사 취급이라 too much money! Don't 뒤에는 동사원형 spend예요."
+            },
+            {
+              "type": "type",
+              "prompt": "\"돈 너무 많이 쓰지 마요.\"를 직접 써 보세요.",
+              "ko": "돈 너무 많이 쓰지 마요.",
+              "answer": "Don't spend too much money.",
+              "accept": [
+                "Do not spend too much money."
+              ],
+              "hint": "Don't spend로 시작 · 5단어",
+              "tts": "Don't spend too much money.",
+              "tip": "money는 셀 수 없는 명사라 too much money! Don't 뒤에는 동사원형 spend예요."
+            },
+            {
+              "type": "shadow",
+              "en": "Don't spend too much money.",
+              "ko": "돈 너무 많이 쓰지 마요.",
+              "pron": "Don't는 '돈트', spend는 '스펜드', money는 '머니' — spend too much를 '스펜드 투 머치'로 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"치즈를 너무 많이 먹지 마세요.\"를 바르게 쓴 것은?",
+              "options": [
+                "Don't eat too much cheese.",
+                "Don't eat too many cheese.",
+                "Don't eat too much cheeses.",
+                "Don't eating too much cheese."
+              ],
+              "answer": 0,
+              "explain": "cheese는 잘라 먹는 덩어리 음식이라 셀 수 없어요 → too much cheese! too many cheese ❌. bread·butter·rice·meat도 똑같아요."
+            },
+            {
+              "type": "type",
+              "prompt": "\"치즈를 너무 많이 먹지 마세요.\"를 직접 써 보세요.",
+              "ko": "치즈를 너무 많이 먹지 마세요.",
+              "answer": "Don't eat too much cheese.",
+              "accept": [
+                "Do not eat too much cheese."
+              ],
+              "hint": "Don't eat으로 시작 · 5단어",
+              "tts": "Don't eat too much cheese.",
+              "tip": "too many cheese ❌ · too much cheese ✅! cheese는 셀 수 없어요. bread·butter·rice·meat도 too much예요."
+            },
+            {
+              "type": "shadow",
+              "en": "Don't eat too much cheese.",
+              "ko": "치즈를 너무 많이 먹지 마세요.",
+              "pron": "Don't는 '돈트', eat은 '이트', cheese는 '치즈' — eat too much를 '이트 투 머치'로 붙여요."
+            }
+          ]
+        }
+      ]
     }
   ];
 })(window);

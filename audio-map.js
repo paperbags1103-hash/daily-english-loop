@@ -3,6 +3,14 @@
  */
 (function (g) {
   g.AUDIO_MAP = {
+    "I studied on Duolingo.": "audio/1815e2caab.mp3",
+    "I drink too much coffee.": "audio/dba2e87c99.mp3",
+    "There are too many cats.": "audio/b96123d648.mp3",
+    "Don't spend too much money.": "audio/daadafc4d1.mp3",
+    "Don't eat too much cheese.": "audio/7fe419a576.mp3",
+    "I did Duolingo.": "audio/8191c09a81.mp3",
+    "Do not spend too much money.": "audio/d0d700922d.mp3",
+    "Do not eat too much cheese.": "audio/ffa72b19a5.mp3",
     "I don't do anything.": "audio/309a3a16db.mp3",
     "I do nothing.": "audio/3b673b1b91.mp3",
     "I am not going to do anything.": "audio/6c2ced64d1.mp3",
