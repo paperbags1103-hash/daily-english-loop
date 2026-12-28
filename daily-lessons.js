@@ -14997,8 +14997,8 @@
     {
       "id": "ai-1228",
       "date": "2026-12-28",
-      "title": "12월 28일 · I don't do anything vs I do nothing · I am not going to do anything · I am going to do nothing",
-      "subtitle": "I don't do anything. · I do nothing. · I am not going to do anything. · I am going to do nothing.",
+      "title": "12월 28일 · anything·nothing·going to · breakfast 발음 · It was cozy · Leche",
+      "subtitle": "I don't do anything. · I do nothing. · I am not going to do anything. · I am going to do nothing. · I didn't have breakfast yet. · When I was young, I played rubber band jumping. · I played the keyboard. · She always sleeps. · I like the smell of bread and coffee. · It was cozy. · I like a peaceful place. · Leche.",
       "emoji": "🤷",
       "color": "teal",
       "custom": true,
@@ -15249,6 +15249,491 @@
               "en": "I am going to do nothing.",
               "ko": "난 진짜 아무것도 안 할 거예요. (강조·단호함)",
               "pron": "I am going to는 '아임 고잉 투'처럼 이어 읽고, 줄여서 '아임 거너'라고도 해요. do nothing은 '두 낫씽'."
+            }
+          ]
+        },
+        {
+          "id": "ai-1228-l2",
+          "title": "🎙️ breakfast 발음 · It was cozy · Leche",
+          "emoji": "🎙️",
+          "intro": "12월 28일 월요일 오전 복습 통화(7분 44초)에서 함께 연습한 표현 8개를 표현당 딱 3문항으로 가볍게 모았어요. 아직 아침을 안 먹었다는 말(I didn't have breakfast yet. — breakfast는 BREK-fust, 첫 음절 강세!), 어린 시절 고무줄놀이(When I was young, I played rubber band jumping. — rubber의 R 발음), 악기 앞 the 복습(I played the keyboard.), 3인칭 단수 -s 복습(She always sleeps.), the smell of ___ 틀 복습(I like the smell of bread and coffee.), 상황·분위기에는 I 대신 It(It was cozy.), peaceful 발음과 quiet place 대체 표현(I like a peaceful place.), 그리고 스페인어 우유(Leche — 레체, lecture와 구분)까지! '지금 안 들려요'는 I can't hear you.예요 — I didn't hear you. / Can you repeat, please?와의 차이도 해설 노트에 함께 담았어요. 천천히 소리 내어 따라 말해 보세요. Great job today!",
+          "phrases": [
+            {
+              "en": "I didn't have breakfast yet.",
+              "ko": "나 아직 아침 안 먹었어요.",
+              "pron": "breakfast는 BREK-fust — 첫 음절 '브렉'에 힘을 주고 두 번째는 '퍼스트'처럼 약하게. R은 혀를 말고, f는 윗니로 아랫입술을 살짝 물어요."
+            },
+            {
+              "en": "When I was young, I played rubber band jumping.",
+              "ko": "어렸을 때 고무줄놀이를 했어요.",
+              "pron": "When I was young은 '웬 아이 워즈 영', rubber는 '러버' — 혀끝을 말아 올리는 R 소리로, L 소리로 시작하는 lover와 구분해요. band는 '밴드', jumping은 '점핑'."
+            },
+            {
+              "en": "I played the keyboard.",
+              "ko": "키보드를 쳤어요.",
+              "pron": "played는 '플레이드', the는 '더', keyboard는 '키보드'. 악기 앞에는 the를 붙여요."
+            },
+            {
+              "en": "She always sleeps.",
+              "ko": "걔는 항상 자요.",
+              "pron": "always는 '올웨이즈', sleeps는 '슬립스' — She 뒤 동사에 -s를 꼭 붙여요."
+            },
+            {
+              "en": "I like the smell of bread and coffee.",
+              "ko": "빵 냄새와 커피 냄새를 좋아해요.",
+              "pron": "the smell of는 '더 스멜 어브'로 붙여요. bread는 '브레드', coffee는 '커피'."
+            },
+            {
+              "en": "It was cozy.",
+              "ko": "아늑했어요. (분위기·날씨가 포근했어요)",
+              "pron": "It was는 '잇 워즈'로 붙이고, cozy는 '코우지'예요."
+            },
+            {
+              "en": "I like a peaceful place.",
+              "ko": "나는 조용하고 평화로운 곳을 좋아해요.",
+              "pron": "peaceful은 '피스풀', place는 '플레이스'. a peaceful place는 '어 피스풀 플레이스'예요."
+            },
+            {
+              "en": "Leche.",
+              "ko": "우유 (스페인어 · Milk)",
+              "pron": "스페인어로 '레체'. lecture('렉처')와 구분해요. h는 거의 소리 내지 않아요."
+            }
+          ],
+          "notes": [
+            {
+              "en": "\"I didn't have breakfast yet.\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 28일 오전 복습 통화에서 아침 식사 이야기로 연습한 문장이에요. 아직 안 먹었을 때 didn't와 yet을 써요.",
+              "koreanAnswer": "나 아직 아침 안 먹었어요."
+            },
+            {
+              "en": "I didn't have breakfast yet.",
+              "ko": "나 아직 아침 안 먹었어요.",
+              "tip": "didn't 뒤에는 동사원형 have! yet은 맨 끝에 붙여요. I haven't had breakfast yet.도 같은 뜻이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "breakfast",
+              "ko": "아침 식사",
+              "tip": "발음은 BREK-fust — 첫 음절 BREAK에 강세, 두 번째 fast는 약하게 '퍼스트'. R은 혀끝을 위로 말고, F는 윗니로 아랫입술을 살짝 물어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "black first",
+              "ko": "검은 것 먼저 (black + first)",
+              "tip": "black('블랙')과 first('퍼스트'), 두 단어예요. breakfast('브렉퍼스트')와 빠르게 말하면 비슷하게 들릴 수 있어요. 아침 식사는 breakfast, '브렉'을 또렷하게!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "blood work",
+              "ko": "혈액 검사 (blood + work)",
+              "tip": "blood('블러드')와 work('워크'), 두 단어예요. breakfast와 전혀 다른 말이에요. breakfast는 혀를 말아 R을 살리고 '브렉'을 또렷하게 말해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "BREAK-fast",
+              "ko": "",
+              "tip": "breakfast는 break('휴식')+fast처럼 보이지만, 아침 식사 breakfast는 BREK-fust로 첫 음절에 힘을 주고 두 번째는 약하게 읽어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"When I was young, I played rubber band jumping.\"의 뜻은?",
+              "ko": "",
+              "tip": "as a child도 같은 뜻이에요. 지난 일이라 was·played를 썼어요.",
+              "koreanAnswer": "어렸을 때 고무줄놀이를 했어요."
+            },
+            {
+              "en": "rubber",
+              "ko": "고무",
+              "tip": "R 소리 — 혀끝을 위로 말아 올려 '러버'라고 해요. L 소리는 혀끝을 윗니 뒤에 붙여요. lover('연인')처럼 L로 시작하면 다른 단어예요!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "rubber band",
+              "ko": "고무줄",
+              "tip": "rubber('러버') + band('밴드'). rubber의 R은 혀를 말아요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "rubber band jumping",
+              "ko": "고무줄놀이",
+              "tip": "rubber band('고무줄') + jumping('점핑'). play rubber band jumping하면 고무줄놀이를 해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "When I was young",
+              "ko": "어렸을 때",
+              "tip": "'웬 아이 워즈 영'처럼 붙여 읽어요. as a child와 같은 뜻이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I played the keyboard.\"의 뜻은?",
+              "ko": "",
+              "tip": "played는 '플레이드', keyboard는 '키보드'예요.",
+              "koreanAnswer": "키보드를 쳤어요."
+            },
+            {
+              "en": "the (악기 앞)",
+              "ko": "",
+              "tip": "악기 앞에는 the를 붙여요! play the keyboard, play the piano, play the guitar.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I played a keyboard. ❌ / I played keyboard. ❌",
+              "ko": "",
+              "tip": "악기 앞에는 a가 아니라 the! play the keyboard가 맞아요.",
+              "koreanAnswer": "키보드를 쳤어요."
+            },
+            {
+              "en": "\"She always sleeps.\"의 뜻은?",
+              "ko": "",
+              "tip": "She는 3인칭 단수라 동사에 -s를 붙여요.",
+              "koreanAnswer": "걔는 항상 자요."
+            },
+            {
+              "en": "sleeps",
+              "ko": "자요 (3인칭 단수)",
+              "tip": "She·He·It 뒤 동사에는 -s! sleep → sleeps('슬립스'). She always sleeps.가 맞아요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "always",
+              "ko": "항상",
+              "tip": "always는 보통 동사 앞에 와요. She always sleeps. 순서예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I like the smell of bread and coffee.\"의 뜻은?",
+              "ko": "",
+              "tip": "the smell of ~ = ~의 냄새예요.",
+              "koreanAnswer": "빵 냄새와 커피 냄새를 좋아해요."
+            },
+            {
+              "en": "the smell of ~",
+              "ko": "~의 냄새",
+              "tip": "'~의 냄새'는 the smell of ___ 틀! to가 아니라 of예요. the smell of bread and coffee.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "bread",
+              "ko": "빵",
+              "tip": "'브레드'. smell은 '스멜'이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"It was cozy.\"의 뜻은?",
+              "ko": "",
+              "tip": "상황·날씨·분위기가 포근하고 아늑할 때는 I 대신 It을 써요.",
+              "koreanAnswer": "아늑했어요. (분위기·날씨가 포근했어요)"
+            },
+            {
+              "en": "It was cozy. / I was cozy.",
+              "ko": "",
+              "tip": "상황·날씨·분위기는 It! It was cozy.가 자연스러워요. I was cozy.라고 하면 '나(사람)가 아늑했다'는 어색한 말이 돼요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "cozy",
+              "ko": "포근한, 아늑한",
+              "tip": "발음은 '코우지'. warm and comfortable과 비슷한 뜻이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I like a peaceful place.\"의 뜻은?",
+              "ko": "",
+              "tip": "peaceful은 '피스풀', place는 '플레이스'예요.",
+              "koreanAnswer": "나는 조용하고 평화로운 곳을 좋아해요."
+            },
+            {
+              "en": "peaceful",
+              "ko": "평화로운, 조용한",
+              "tip": "'피스풀' — peace('평화') + ful. baseball('베이스볼')과 첫소리가 달라요. '베이스볼 플레이스'가 아니라 '피스풀 플레이스'!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "quiet place",
+              "ko": "조용한 곳",
+              "tip": "I like a quiet place.라고 해도 같은 뜻이에요. peaceful place의 좋은 대체 표현!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"Leche\"의 뜻은?",
+              "ko": "",
+              "tip": "스페인어 Unit 1 단어예요. 우유(Milk)예요.",
+              "koreanAnswer": "우유 (스페인어 · Milk)"
+            },
+            {
+              "en": "Leche",
+              "ko": "우유 (스페인어 · Milk)",
+              "tip": "'레체'라고 읽어요. lecture('렉처', 강의)와 소리가 달라요. 스페인어로 우유는 leche!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "lecture",
+              "ko": "강의",
+              "tip": "'렉처'예요. Leche('레체')와 헷갈리지 마세요!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I can't hear you.",
+              "ko": "지금 안 들려요.",
+              "tip": "지금 들리지 않을 때는 I can't hear you.예요. 전화에서 잘 안 들릴 때 바로 쓸 수 있는 말이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I can't hear you. / I didn't hear you.",
+              "ko": "",
+              "tip": "지금 안 들리면 I can't hear you. 방금 못 들었으면 I didn't hear you. 더 공손하게 다시 부탁할 때는 Can you repeat, please?예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Can you repeat, please?",
+              "ko": "다시 말씀해 주시겠어요?",
+              "tip": "상대가 잘 안 들리거나 작게 말했을 때 공손하게 다시 부탁하는 말이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I can't hear you.",
+              "ko": "지금 안 들려요.",
+              "tip": "can't는 '캔트', hear는 '히어'. hear는 here('여기')와 소리가 같아요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Did you eat breakfast today?",
+              "ko": "오늘 아침 먹었어요?",
+              "tip": "오전 복습 통화에서 시작한 질문이에요. 대답은 I didn't have breakfast yet.이에요.",
+              "koreanAnswer": ""
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "prompt": "\"breakfast\"의 발음으로 가장 좋은 것은?",
+              "options": [
+                "BREK-fust — 첫 음절에 강세, 두 번째는 약하게",
+                "brek-FAST — 두 번째 음절에 강세",
+                "black first — 두 단어로 또박또박",
+                "blood work — '블러드 워크'"
+              ],
+              "answer": 0,
+              "explain": "breakfast는 BREK-fust('브렉퍼스트' 빠르게)예요. 첫 음절 BREAK에 힘을 주고 두 번째 fast는 '퍼스트'처럼 약하게. R은 혀를 말고, F는 윗니로 아랫입술을 살짝 물어요. black first·blood work처럼 들리지 않게 '브렉'을 또렷하게!"
+            },
+            {
+              "type": "type",
+              "prompt": "'나 아직 아침 안 먹었어요.'를 직접 써 보세요.",
+              "ko": "나 아직 아침 안 먹었어요.",
+              "answer": "I didn't have breakfast yet.",
+              "accept": [
+                "I did not have breakfast yet.",
+                "I haven't had breakfast yet.",
+                "I have not had breakfast yet."
+              ],
+              "hint": "I didn't로 시작 · 5단어",
+              "tts": "I didn't have breakfast yet.",
+              "tip": "didn't 뒤에는 동사원형 have! yet은 맨 끝에 붙여요. I haven't had breakfast yet.도 같은 뜻이에요. breakfast는 '브렉퍼스트'."
+            },
+            {
+              "type": "shadow",
+              "en": "I didn't have breakfast yet.",
+              "ko": "나 아직 아침 안 먹었어요.",
+              "pron": "breakfast는 BREK-fust — '브렉'에 힘을 주고 '퍼스트'는 약하게. R은 혀를 말고, F는 윗니로 아랫입술을 살짝 물어요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"rubber\"의 발음 설명으로 알맞은 것은?",
+              "options": [
+                "혀끝을 위로 말아 R 소리를 살려요 — '러버'",
+                "혀끝을 윗니 뒤에 붙여 L 소리를 내요 — lover",
+                "첫 음절을 길게 '루버'라고 해요",
+                "'러브'처럼 끝을 v 소리로 내요"
+              ],
+              "answer": 0,
+              "explain": "rubber는 R 소리! 혀끝을 위로 말아 올려 '러버'라고 해요. L 소리는 혀끝을 윗니 뒤에 붙이는 소리로, 철자만 비슷한 lover('연인')와 구분해요. rubber band = 고무줄."
+            },
+            {
+              "type": "type",
+              "prompt": "'어렸을 때 고무줄놀이를 했어요.'를 직접 써 보세요.",
+              "ko": "어렸을 때 고무줄놀이를 했어요.",
+              "answer": "When I was young, I played rubber band jumping.",
+              "hint": "When I was로 시작 · 9단어",
+              "tts": "When I was young, I played rubber band jumping.",
+              "tip": "지난 일이라 was·played를 써요. rubber의 R은 혀를 말아 올려 '러버'!"
+            },
+            {
+              "type": "shadow",
+              "en": "When I was young, I played rubber band jumping.",
+              "ko": "어렸을 때 고무줄놀이를 했어요.",
+              "pron": "When I was young은 '웬 아이 워즈 영', rubber band는 '러버 밴드' — R은 혀를 말고, jumping은 '점핑'."
+            },
+            {
+              "type": "choice",
+              "prompt": "'어렸을 때 키보드를 쳤어요.'를 바르게 쓴 것은?",
+              "options": [
+                "I played the keyboard.",
+                "I played a keyboard.",
+                "I played keyboard.",
+                "I did played the keyboard."
+              ],
+              "answer": 0,
+              "explain": "악기 앞에는 the를 붙여요! play the keyboard, play the piano, play the guitar. 지난 일이라 played예요."
+            },
+            {
+              "type": "type",
+              "prompt": "'키보드를 쳤어요.'를 직접 써 보세요.",
+              "ko": "키보드를 쳤어요.",
+              "answer": "I played the keyboard.",
+              "hint": "I played로 시작 · 4단어",
+              "tts": "I played the keyboard.",
+              "tip": "악기 앞에는 the! play a keyboard가 아니라 play the keyboard예요."
+            },
+            {
+              "type": "shadow",
+              "en": "I played the keyboard.",
+              "ko": "키보드를 쳤어요.",
+              "pron": "played는 '플레이드', the는 '더', keyboard는 '키보드'. 악기 앞에는 the!"
+            },
+            {
+              "type": "choice",
+              "prompt": "'걔는 항상 자요.'를 바르게 쓴 것은?",
+              "options": [
+                "She always sleeps.",
+                "She always sleep.",
+                "She always sleeping.",
+                "She sleeps always."
+              ],
+              "answer": 0,
+              "explain": "She는 3인칭 단수라 동사에 -s를 붙여 sleeps! always는 보통 동사 앞에 와요."
+            },
+            {
+              "type": "type",
+              "prompt": "'걔는 항상 자요.'를 직접 써 보세요.",
+              "ko": "걔는 항상 자요.",
+              "answer": "She always sleeps.",
+              "hint": "She로 시작 · 3단어",
+              "tts": "She always sleeps.",
+              "tip": "She 뒤 동사에는 -s! sleeps('슬립스')로 끝에 s 소리를 꼭 내요."
+            },
+            {
+              "type": "shadow",
+              "en": "She always sleeps.",
+              "ko": "걔는 항상 자요.",
+              "pron": "always는 '올웨이즈', sleeps는 '슬립스'로 끝에 s를 꼭 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "'빵 냄새와 커피 냄새를 좋아해요.'를 바르게 쓴 것은?",
+              "options": [
+                "I like the smell of bread and coffee.",
+                "I like the smell to bread and coffee.",
+                "I like smell of bread and coffee.",
+                "I like the smell bread and coffee."
+              ],
+              "answer": 0,
+              "explain": "the smell of ___ 틀! '~의 냄새'는 the smell of예요. to가 아니라 of!"
+            },
+            {
+              "type": "type",
+              "prompt": "'빵 냄새와 커피 냄새를 좋아해요.'를 직접 써 보세요.",
+              "ko": "빵 냄새와 커피 냄새를 좋아해요.",
+              "answer": "I like the smell of bread and coffee.",
+              "hint": "I like the로 시작 · 8단어",
+              "tts": "I like the smell of bread and coffee.",
+              "tip": "the smell of ~ = ~의 냄새. bread는 '브레드', coffee는 '커피'."
+            },
+            {
+              "type": "shadow",
+              "en": "I like the smell of bread and coffee.",
+              "ko": "빵 냄새와 커피 냄새를 좋아해요.",
+              "pron": "the smell of는 '더 스멜 어브'로 붙여요. bread는 '브레드', coffee는 '커피'."
+            },
+            {
+              "type": "choice",
+              "prompt": "'아늑했어요.'를 바르게 쓴 것은? (상황·분위기)",
+              "options": [
+                "It was cozy.",
+                "I was cozy.",
+                "It is cozy yesterday.",
+                "It was cozying."
+              ],
+              "answer": 0,
+              "explain": "상황·날씨·분위기는 I 대신 It! It was cozy.가 자연스러워요. I was cozy.라고 하면 '내가 아늑했다'는 어색한 말이 돼요. 지난 일이라 was."
+            },
+            {
+              "type": "type",
+              "prompt": "'아늑했어요.'를 직접 써 보세요.",
+              "ko": "아늑했어요. (분위기·날씨가 포근했어요)",
+              "answer": "It was cozy.",
+              "hint": "It was로 시작 · 3단어",
+              "tts": "It was cozy.",
+              "tip": "상황·날씨·분위기는 It! cozy는 '코우지'(포근한, 아늑한)예요."
+            },
+            {
+              "type": "shadow",
+              "en": "It was cozy.",
+              "ko": "아늑했어요. (분위기·날씨가 포근했어요)",
+              "pron": "It was는 '잇 워즈'로 붙이고, cozy는 '코우지'."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"peaceful\"의 발음으로 가장 가까운 것은?",
+              "options": [
+                "'피스풀' — 평화로운",
+                "'베이스볼' — 야구",
+                "'피스풀리' — 평화롭게",
+                "'피스틀' — 휘파람"
+              ],
+              "answer": 0,
+              "explain": "peaceful은 '피스풀'이에요. peace('평화') + ful. baseball('베이스볼')과 첫소리가 달라요."
+            },
+            {
+              "type": "type",
+              "prompt": "'나는 조용하고 평화로운 곳을 좋아해요.'를 직접 써 보세요.",
+              "ko": "나는 조용하고 평화로운 곳을 좋아해요.",
+              "answer": "I like a peaceful place.",
+              "accept": [
+                "I like a quiet place."
+              ],
+              "hint": "I like a로 시작 · 5단어",
+              "tts": "I like a peaceful place.",
+              "tip": "peaceful은 '피스풀'(평화로운). I like a quiet place.도 같은 뜻의 좋은 대체 표현이에요."
+            },
+            {
+              "type": "shadow",
+              "en": "I like a peaceful place.",
+              "ko": "나는 조용하고 평화로운 곳을 좋아해요.",
+              "pron": "peaceful은 '피스풀', place는 '플레이스'. a peaceful place는 '어 피스풀 플레이스'."
+            },
+            {
+              "type": "choice",
+              "prompt": "스페인어로 '우유(Milk)'는?",
+              "options": [
+                "Leche.",
+                "Lecture.",
+                "Lecho.",
+                "Lecha."
+              ],
+              "answer": 0,
+              "explain": "'레체' — 스페인어로 우유는 Leche.예요. lecture('렉처', 강의)와 소리가 달라요."
+            },
+            {
+              "type": "type",
+              "prompt": "스페인어로 '우유'를 직접 써 보세요.",
+              "ko": "우유 (스페인어 · Milk)",
+              "answer": "Leche.",
+              "accept": [
+                "Leche",
+                "leche",
+                "레체"
+              ],
+              "hint": "L로 시작 · 5글자",
+              "tts": "Leche.",
+              "tip": "스페인어로 '레체'. lecture('렉처')가 아니에요! leche로 써도, 레체로 써도 정답이에요."
+            },
+            {
+              "type": "shadow",
+              "en": "Leche.",
+              "ko": "우유 (스페인어 · Milk)",
+              "pron": "스페인어로 '레체'. lecture('렉처')와 달라요. h는 거의 소리 내지 않고 '레체'."
             }
           ]
         }
