@@ -16280,8 +16280,8 @@
     {
       "id": "ai-1229",
       "date": "2026-12-29",
-      "title": "12월 29일 · too much vs too many",
-      "subtitle": "I studied on Duolingo. · I drink too much coffee. · There are too many cats. · Don't spend too much money. · Don't eat too much cheese.",
+      "title": "12월 29일 · too much vs too many · I like quiet places · What do you think about me? · perro",
+      "subtitle": "I studied on Duolingo. · I drink too much coffee. · There are too many cats. · Don't spend too much money. · Don't eat too much cheese. · I like quiet places. · I like to stay home. · I need to rest. · How much is it? · What does it mean? · What do you think about me? · Perro.",
       "emoji": "⚖️",
       "color": "sky",
       "custom": true,
@@ -16584,6 +16584,433 @@
               "en": "Don't eat too much cheese.",
               "ko": "치즈를 너무 많이 먹지 마세요.",
               "pron": "Don't는 '돈트', eat은 '이트', cheese는 '치즈' — eat too much를 '이트 투 머치'로 붙여요."
+            }
+          ]
+        },
+        {
+          "id": "ai-1229-l2",
+          "title": "☀️ I like quiet places · What do you think about me? · perro",
+          "emoji": "☀️",
+          "intro": "12월 29일 화요일 오전 10시 30분 복습 통화(4분 50초)에서 1·2·3·4·5·8·10·13·15일 전 표현을 골고루 복습하고, 직접 만드신 질문과 스페인어 퀴즈까지 함께한 7개 표현을 표현당 딱 3문항으로 가볍게 모았어요. 조용한 곳(I like quiet places. — quiet place 단수에는 a를 붙여 a quiet place, 또는 복수 quiet places!), 집에 있는 걸 좋아해요(I like to stay home. — I'm going to stay home.은 계획, I like to stay home.은 취향!), 좀 쉬어야겠어요(I need to rest. — I don't do anything.과 함께 쓰는 필수 표현!), 이거 얼마예요(How much is it? — How much is this?도 둘 다 완벽!), 그게 무슨 뜻이에요(What does it mean? — 새 단어를 들으면 What does ___ mean?), 통화에서 직접 만드신 질문(What do you think about me? — 나에 대해서 어떻게 생각해요?), 그리고 듀오링고 스페인어 Unit 1 퀴즈 정답(Perro. — 스페인어로 강아지, '빼로'!)까지! 세 번씩 가볍게 반복할수록 저절로 입에 붙어요. Great job!",
+          "phrases": [
+            {
+              "en": "I like quiet places.",
+              "ko": "저는 조용한 곳들을 좋아해요.",
+              "pron": "quiet은 '콰이엇', places는 '플레이시스' — quiet places를 '콰이엇 플레이시스'로 붙여요."
+            },
+            {
+              "en": "I like to stay home.",
+              "ko": "저는 집에 있는 걸 좋아해요.",
+              "pron": "I like to는 '아이 라익 투', stay home은 '스테이 홈' — like to를 '라익 투'로 가볍게 이어요."
+            },
+            {
+              "en": "I need to rest.",
+              "ko": "좀 쉬어야겠어요.",
+              "pron": "need to는 '니드 투' — need to를 '니러'처럼 붙여도 돼요. rest는 '레스트'."
+            },
+            {
+              "en": "How much is it?",
+              "ko": "이거 얼마예요?",
+              "pron": "How much는 '하우 머치', is it은 '이즈 잇' — How much is it을 '하우 머치 이즈 잇'으로 붙여요."
+            },
+            {
+              "en": "What does it mean?",
+              "ko": "그게 무슨 뜻이에요?",
+              "pron": "What does는 '왓 더즈', it mean은 '잇 민' — What does it을 '왓 더즈 잇'으로 붙여요."
+            },
+            {
+              "en": "What do you think about me?",
+              "ko": "나에 대해서 어떻게 생각해요?",
+              "pron": "What do you는 '왓 두 유', think about은 '띵크 어바웃', me는 '미' — What do you think about me를 '왓 두 유 띵크 어바웃 미'로 붙여요."
+            },
+            {
+              "en": "Perro.",
+              "ko": "강아지 (스페인어 · Dog)",
+              "pron": "스페인어로 '빼로' — rr을 혀를 굴려 소리 내요. 고양이 gato('가토')와 헷갈리지 마세요!"
+            }
+          ],
+          "notes": [
+            {
+              "en": "\"I like quiet places.\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 29일 오전 10시 30분 복습 통화에서 '조용한 곳' 이야기를 하며 익힌 문장이에요. quiet place에서 quiet places로 -s를 붙여 고쳐 주셨어요!",
+              "koreanAnswer": "저는 조용한 곳들을 좋아해요."
+            },
+            {
+              "en": "I like quiet places.",
+              "ko": "저는 조용한 곳들을 좋아해요.",
+              "tip": "여러 곳이면 quiet places(-s)! 한 곳이면 a quiet place — quiet place만 쓰면 관사가 빠진 거예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "a quiet place",
+              "ko": "조용한 곳 하나",
+              "tip": "quiet place처럼 셀 수 있는 명사 단수에는 a를 꼭 붙여요. a quiet place ✅ · quiet place ❌ · quiet places ✅",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "quiet",
+              "ko": "조용한",
+              "tip": "'콰이엇' — 조용하고 한적한. quiet places('콰이엇 플레이시스').",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I like to stay home.\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 29일 오전 통화에서 토요일에 배운 I'm going to stay home.(계획)과 비교하며 익힌 취향 표현이에요.",
+              "koreanAnswer": "저는 집에 있는 걸 좋아해요."
+            },
+            {
+              "en": "I like to stay home.",
+              "ko": "저는 집에 있는 걸 좋아해요.",
+              "tip": "like to 뒤에는 동사원형 stay! stay home('집에 있다')에는 to를 붙이지 않아요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I'm going to stay home.",
+              "ko": "저는 집에 있을 거예요. (계획)",
+              "tip": "I'm going to stay home.은 계획! 좋아하는 취향은 I like to stay home.이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "like to + 동사원형",
+              "ko": "~하는 걸 좋아해요",
+              "tip": "I like to stay home. · I like to rest.처럼 like to 뒤에 동사원형을 넣어요. I like staying home.도 같은 뜻!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I need to rest.\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 29일 오전 통화에서 '피곤할 때 뭐 해요?' 질문에 I don't do anything.와 함께 떠올린 표현이에요.",
+              "koreanAnswer": "좀 쉬어야겠어요."
+            },
+            {
+              "en": "I need to rest.",
+              "ko": "좀 쉬어야겠어요.",
+              "tip": "피곤할 때 바로 쓰는 말! need to 뒤에는 동사원형 rest예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "need to + 동사원형",
+              "ko": "~해야겠어요",
+              "tip": "I need to rest.(쉬어야겠어요) · I need to go.(가야겠어요)처럼 need to 뒤에 동사원형을 넣어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I don't do anything.",
+              "ko": "아무것도 안 해요.",
+              "tip": "쉴 때 같이 쓰는 말! '오늘은 아무것도 안 해요'는 I don't do anything.이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"How much is it?\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 29일 오전 통화에서 가게에서 값을 물을 때 쓴 문장이에요.",
+              "koreanAnswer": "이거 얼마예요?"
+            },
+            {
+              "en": "How much is it?",
+              "ko": "이거 얼마예요?",
+              "tip": "How much is this?도 둘 다 완벽해요! 가격을 물을 때는 How much예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "How much is this?",
+              "ko": "이거 얼마예요? (같은 뜻)",
+              "tip": "it 대신 this를 써도 돼요. How much is it? = How much is this?",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "How much",
+              "ko": "얼마",
+              "tip": "값을 물을 때는 How much! How many는 셀 수 있는 개수를 물을 때예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"What does it mean?\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 29일 오전 통화에서 새 단어를 들었을 때 묻는 말로 나온 표현이에요.",
+              "koreanAnswer": "그게 무슨 뜻이에요?"
+            },
+            {
+              "en": "What does it mean?",
+              "ko": "그게 무슨 뜻이에요?",
+              "tip": "it은 3인칭 단수라 do가 아니라 does! does 뒤에는 동사원형 mean이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "What does ___ mean?",
+              "ko": "___이 무슨 뜻이에요?",
+              "tip": "새 단어를 들으면 빈칸에 그 단어를 넣어요! What does document mean? · What does perro mean?",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "What does this mean?",
+              "ko": "이게 무슨 뜻이에요? (같은 뜻)",
+              "tip": "it 대신 this를 써도 돼요. What does it mean? = What does this mean?",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"What do you think about me?\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 29일 오전 10시 30분 통화에서 직접 만드신 질문이에요! '나에 대해서 어떻게 생각해?'라고 물으셨어요.",
+              "koreanAnswer": "나에 대해서 어떻게 생각해요?"
+            },
+            {
+              "en": "What do you think about me?",
+              "ko": "나에 대해서 어떻게 생각해요?",
+              "tip": "What do you + 동사원형? 틀! about은 전치사라 뒤에 me예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "about me",
+              "ko": "나에 대해서",
+              "tip": "about 뒤에는 I가 아니라 me! What do you think about me?",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "What do you think about ___?",
+              "ko": "___에 대해서 어떻게 생각해요?",
+              "tip": "빈칸에 다른 말을 넣어 What do you think about this song?처럼 응용해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"Perro\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 29일 오전 통화 스페인어 퀴즈에서 단번에 맞히셨어요! 듀오링고 스페인어 Unit 1 단어예요.",
+              "koreanAnswer": "강아지 (스페인어 · Dog)"
+            },
+            {
+              "en": "Perro",
+              "ko": "강아지 (스페인어 · Dog)",
+              "tip": "'빼로'라고 읽어요. rr을 굴려 내는 소리! 고양이 gato('가토')와 헷갈리지 마세요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "gato",
+              "ko": "고양이 (스페인어 · Cat)",
+              "tip": "'가토' — 고양이. 스페인어로 강아지는 perro('빼로')예요!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "dog",
+              "ko": "강아지, 개 (영어)",
+              "tip": "영어로 dog, 스페인어로 perro('빼로')! 이제 둘 다 알아요.",
+              "koreanAnswer": ""
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "prompt": "\"저는 조용한 곳들을 좋아해요.\"를 바르게 쓴 것은?",
+              "options": [
+                "I like quiet places.",
+                "I like quiet place.",
+                "I like a quiet places.",
+                "I likes quiet places."
+              ],
+              "answer": 0,
+              "explain": "quiet place처럼 셀 수 있는 단수에는 a quiet place! 여러 곳이면 quiet places(-s)예요. I 뒤에는 like(동사원형)."
+            },
+            {
+              "type": "type",
+              "prompt": "\"저는 조용한 곳들을 좋아해요.\"를 직접 써 보세요.",
+              "ko": "저는 조용한 곳들을 좋아해요.",
+              "answer": "I like quiet places.",
+              "accept": [
+                "I like a quiet place."
+              ],
+              "hint": "I like quiet로 시작 · 4단어",
+              "tts": "I like quiet places.",
+              "tip": "여러 곳이면 quiet places(-s)! 한 곳이면 a quiet place — 관사 a를 꼭 붙여요."
+            },
+            {
+              "type": "shadow",
+              "en": "I like quiet places.",
+              "ko": "저는 조용한 곳들을 좋아해요.",
+              "pron": "quiet은 '콰이엇', places는 '플레이시스' — quiet places를 '콰이엇 플레이시스'로 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"저는 집에 있는 걸 좋아해요.\"를 바르게 쓴 것은?",
+              "options": [
+                "I like to stay home.",
+                "I'm going to stay home.",
+                "I like stay home.",
+                "I like to staying home."
+              ],
+              "answer": 0,
+              "explain": "취향은 I like to stay home.! I'm going to stay home.은 '집에 있을 거예요'라는 계획이에요. like 뒤에는 to + 동사원형."
+            },
+            {
+              "type": "type",
+              "prompt": "\"저는 집에 있는 걸 좋아해요.\"를 직접 써 보세요.",
+              "ko": "저는 집에 있는 걸 좋아해요.",
+              "answer": "I like to stay home.",
+              "accept": [
+                "I like staying home."
+              ],
+              "hint": "I like to stay로 시작 · 5단어",
+              "tts": "I like to stay home.",
+              "tip": "취향은 I like to stay home.(I like staying home.도 돼요) · 계획은 I'm going to stay home."
+            },
+            {
+              "type": "shadow",
+              "en": "I like to stay home.",
+              "ko": "저는 집에 있는 걸 좋아해요.",
+              "pron": "I like to는 '아이 라익 투', stay home은 '스테이 홈' — like to를 '라익 투'로 가볍게 이어요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"좀 쉬어야겠어요.\"를 바르게 쓴 것은?",
+              "options": [
+                "I need to rest.",
+                "I need to resting.",
+                "I need rest to.",
+                "I needing to rest."
+              ],
+              "answer": 0,
+              "explain": "'~해야겠어요'는 I need to + 동사원형! to 뒤에는 rest(동사원형)예요. I need to resting ❌."
+            },
+            {
+              "type": "type",
+              "prompt": "\"좀 쉬어야겠어요.\"를 직접 써 보세요.",
+              "ko": "좀 쉬어야겠어요.",
+              "answer": "I need to rest.",
+              "accept": [
+                "I need some rest."
+              ],
+              "hint": "I need to로 시작 · 4단어",
+              "tts": "I need to rest.",
+              "tip": "피곤할 때 I need to rest.와 I don't do anything.(아무것도 안 해요)을 같이 써요!"
+            },
+            {
+              "type": "shadow",
+              "en": "I need to rest.",
+              "ko": "좀 쉬어야겠어요.",
+              "pron": "need to는 '니드 투' — need to를 '니러'처럼 붙여도 돼요. rest는 '레스트'."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"이거 얼마예요?\"를 바르게 쓴 것은?",
+              "options": [
+                "How much is it?",
+                "How much it is?",
+                "How many is it?",
+                "How much are it?"
+              ],
+              "answer": 0,
+              "explain": "가격은 How much! 의문문이라 is가 it 앞으로 와요(How much it is ❌). How much is this?도 둘 다 완벽해요!"
+            },
+            {
+              "type": "type",
+              "prompt": "\"이거 얼마예요?\"를 직접 써 보세요.",
+              "ko": "이거 얼마예요?",
+              "answer": "How much is it?",
+              "accept": [
+                "How much is this?"
+              ],
+              "hint": "How much is로 시작 · 4단어",
+              "tts": "How much is it?",
+              "tip": "How much is this?도 똑같이 완벽한 표현이에요! 가격을 물을 때는 How much."
+            },
+            {
+              "type": "shadow",
+              "en": "How much is it?",
+              "ko": "이거 얼마예요?",
+              "pron": "How much는 '하우 머치', is it은 '이즈 잇' — How much is it을 '하우 머치 이즈 잇'으로 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"그게 무슨 뜻이에요?\"를 바르게 쓴 것은?",
+              "options": [
+                "What does it mean?",
+                "What do it mean?",
+                "What does it means?",
+                "What is it mean?"
+              ],
+              "answer": 0,
+              "explain": "it은 3인칭 단수라 does! does 뒤에는 동사원형 mean이에요(means ❌). 새 단어를 들었을 때 What does ___ mean?이라고 물어요."
+            },
+            {
+              "type": "type",
+              "prompt": "\"그게 무슨 뜻이에요?\"를 직접 써 보세요.",
+              "ko": "그게 무슨 뜻이에요?",
+              "answer": "What does it mean?",
+              "accept": [
+                "What does this mean?"
+              ],
+              "hint": "What does it으로 시작 · 4단어",
+              "tts": "What does it mean?",
+              "tip": "새 단어를 들었을 때 What does ___ mean? 틀에 단어를 넣어요! What does document mean?처럼요."
+            },
+            {
+              "type": "shadow",
+              "en": "What does it mean?",
+              "ko": "그게 무슨 뜻이에요?",
+              "pron": "What does는 '왓 더즈', it mean은 '잇 민' — What does it을 '왓 더즈 잇'으로 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"나에 대해서 어떻게 생각해요?\"를 바르게 쓴 것은?",
+              "options": [
+                "What do you think about me?",
+                "What do you think about I?",
+                "What you think about me?",
+                "What do you thinking about me?"
+              ],
+              "answer": 0,
+              "explain": "about은 전치사라 뒤에 me! do 뒤에는 동사원형 think예요. 12월 29일 통화에서 직접 만드신 질문이에요!"
+            },
+            {
+              "type": "type",
+              "prompt": "\"나에 대해서 어떻게 생각해요?\"를 직접 써 보세요.",
+              "ko": "나에 대해서 어떻게 생각해요?",
+              "answer": "What do you think about me?",
+              "accept": [
+                "What do you think of me?"
+              ],
+              "hint": "What do you think로 시작 · 6단어",
+              "tts": "What do you think about me?",
+              "tip": "about 뒤에는 me! What do you think about me? — 통화에서 직접 만들어 보신 질문이에요."
+            },
+            {
+              "type": "shadow",
+              "en": "What do you think about me?",
+              "ko": "나에 대해서 어떻게 생각해요?",
+              "pron": "What do you는 '왓 두 유', think about은 '띵크 어바웃', me는 '미' — What do you think about me를 '왓 두 유 띵크 어바웃 미'로 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "스페인어로 '강아지(Dog)'는?",
+              "options": [
+                "Perro.",
+                "Gato.",
+                "Pato.",
+                "Leche."
+              ],
+              "answer": 0,
+              "explain": "'빼로' — 스페인어로 강아지는 perro예요! gato는 고양이, pato는 오리, leche는 우유예요. 듀오링고 스페인어 Unit 1 퀴즈 정답!"
+            },
+            {
+              "type": "type",
+              "prompt": "스페인어로 '강아지'를 직접 써 보세요.",
+              "ko": "강아지 (스페인어 · Dog)",
+              "answer": "Perro.",
+              "accept": [
+                "perro",
+                "빼로",
+                "페로"
+              ],
+              "hint": "P로 시작 · 5글자",
+              "tts": "Perro.",
+              "tip": "스페인어로 '빼로'. gato('가토')가 고양이, perro가 강아지예요!"
+            },
+            {
+              "type": "shadow",
+              "en": "Perro.",
+              "ko": "강아지 (스페인어 · Dog)",
+              "pron": "스페인어로 '빼로' — rr을 혀를 굴려 소리 내요. 고양이 gato('가토')와 헷갈리지 마세요!"
             }
           ]
         }
