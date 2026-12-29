@@ -3,6 +3,10 @@
  */
 (function (g) {
   g.AUDIO_MAP = {
+    "prankster": "audio/cc0db2d180.mp3",
+    "He is a big prankster.": "audio/c89c8d2f7f.mp3",
+    "Don't play a prank on me!": "audio/0c7da91548.mp3",
+    "Do not play a prank on me!": "audio/01c1e42a78.mp3",
     "I studied on Duolingo.": "audio/1815e2caab.mp3",
     "I drink too much coffee.": "audio/dba2e87c99.mp3",
     "There are too many cats.": "audio/b96123d648.mp3",

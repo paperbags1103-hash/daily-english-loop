@@ -17439,6 +17439,200 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ai-1230",
+      "date": "2026-12-30",
+      "title": "12월 30일 · prankster · Don't play a prank on me!",
+      "subtitle": "prankster · He is a big prankster. · Don't play a prank on me!",
+      "emoji": "🃏",
+      "color": "purple",
+      "custom": true,
+      "lessons": [
+        {
+          "id": "ai-1230-l1",
+          "title": "🃏 prankster · Don't play a prank on me!",
+          "emoji": "🃏",
+          "intro": "12월 30일 수요일 아침 채팅에서 'prankster'라는 단어를 물어보셨어요. prankster는 '장난꾸러기, 짖궂은 장난을 잘 치는 사람'이라는 뜻이에요. prank(장난, 골탕 먹이는 짓)에 -ster(~하는 사람)가 붙은 말이고, 가벼운 농담(joke)보다 상대를 살짝 놀라게 하거나 골탕 먹이는 장난을 잘 치는 사람을 말해요. 철자는 끝까지 -ster예요! 오늘의 표현은 딱 3개, 표현당 3문항으로 가볍게 모았어요 — prankster(장난꾸러기 · prank + -ster, 끝은 -ster!), He is a big prankster.(그는 엄청난 장난꾸러기야. — big은 '엄청난'!), Don't play a prank on me!(나한테 장난치지 마! — play a prank on someone은 '~에게 장난치다'라는 숙어, '~에게'는 on!). 틀려도 괜찮아요, 세 번씩 가볍게 반복할수록 저절로 입에 붙어요! Great job!",
+          "phrases": [
+            {
+              "en": "prankster",
+              "ko": "장난꾸러기, 짖궂은 장난을 잘 치는 사람",
+              "pron": "prankster는 '프랭크스터'. prank(프랭크, 장난)에 -ster(스터, ~하는 사람)가 붙어요. 끝은 꼭 -ster로 써요."
+            },
+            {
+              "en": "He is a big prankster.",
+              "ko": "그는 엄청난 장난꾸러기야.",
+              "pron": "He is a는 '히 이즈 어'로 붙여서, big prankster는 '빅 프랭크스터'."
+            },
+            {
+              "en": "Don't play a prank on me!",
+              "ko": "나한테 장난치지 마!",
+              "pron": "Don't는 '돈트', play a prank on me는 '플레이 어 프랭크 온 미'로 붙여요."
+            }
+          ],
+          "notes": [
+            {
+              "en": "\"prankster\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 30일 아침 채팅에서 물어보신 prankster는 '장난꾸러기, 짖궂은 장난을 잘 치는 사람'이라는 뜻이에요. prank(장난)에 -ster(~하는 사람)가 붙은 말이에요.",
+              "koreanAnswer": "장난꾸러기, 짖궂은 장난을 잘 치는 사람"
+            },
+            {
+              "en": "prankster",
+              "ko": "장난꾸러기, 짖궂은 장난을 잘 치는 사람",
+              "tip": "p-r-a-n-k-s-t-e-r. prank(장난, 골탕 먹이는 짓) + -ster(~하는 사람). 끝은 꼭 -ster로 써요. '프랭크스터'라고 읽어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "prank + -ster",
+              "ko": "장난 + ~하는 사람",
+              "tip": "-ster는 '~하는 사람'을 만드는 끝말이에요. trickster(속임수를 쓰는 사람), jokester(농담꾼)처럼 사람을 나타내요. prankster는 '장난을 잘 치는 사람'이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "joke vs prank",
+              "ko": "가벼운 농담 vs 짖궂은 장난",
+              "tip": "joke는 말로 하는 가벼운 농담이고, prank는 상대를 살짝 놀라게 하거나 골탕 먹이는 장난이에요. joke는 tell a joke, prank는 play a prank on someone처럼 써요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"He is a big prankster.\"의 뜻은?",
+              "ko": "",
+              "tip": "big은 여기선 '큰'이 아니라 '엄청난'이라는 뜻이에요. '그는 엄청난 장난꾸러기야.'라는 뜻이에요.",
+              "koreanAnswer": "그는 엄청난 장난꾸러기야."
+            },
+            {
+              "en": "He is a big prankster.",
+              "ko": "그는 엄청난 장난꾸러기야.",
+              "tip": "He는 3인칭 단수라 He is! prankster는 셀 수 있는 명사라 a를 붙여 a big prankster예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "a big prankster",
+              "ko": "엄청난 장난꾸러기",
+              "tip": "사람 앞에 big을 붙이면 '엄청난, 대단한'이라는 뜻으로 쓰여요. He is a big prankster. · She is a big prankster.처럼 남녀 모두 쓸 수 있어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "He is a prankster.",
+              "ko": "그는 장난꾸러기야.",
+              "tip": "big을 빼면 '그는 장난꾸러기야.' 그냥 이 정도만 돼요. big이 '엄청난'을 더해 줘요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"Don't play a prank on me!\"의 뜻은?",
+              "ko": "",
+              "tip": "play a prank on someone은 '~에게 장난치다'라는 숙어예요. '나한테 장난치지 마!'라는 뜻이에요.",
+              "koreanAnswer": "나한테 장난치지 마!"
+            },
+            {
+              "en": "Don't play a prank on me!",
+              "ko": "나한테 장난치지 마!",
+              "tip": "play a prank on someone! '~에게'는 on을 써요(to ❌). prank는 셀 수 있는 명사라 a prank예요. Don't 뒤에는 동사원형 play!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "play a prank on someone",
+              "ko": "~에게 장난치다",
+              "tip": "'장난치다'는 play a prank on + 사람! '~에게'는 on을 붙여요. Don't play a prank on me! · He played a prank on his sister.(그는 여동생에게 장난을 쳤어요.)",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Don't + 동사원형",
+              "ko": "~하지 마",
+              "tip": "'~하지 마'는 Don't + 동사원형! Don't play(장난치지 마) · Don't playing ❌ · Don't be silly.(바보같이 굴지 마.)",
+              "koreanAnswer": ""
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "prompt": "'prankster'의 뜻은?",
+              "options": [
+                "장난꾸러기, 짖궂은 장난을 잘 치는 사람",
+                "농담을 아끼는 조용한 사람",
+                "장난을 엄청 싫어하는 사람",
+                "남을 도와주는 착한 사람"
+              ],
+              "answer": 0,
+              "explain": "prankster는 prank(장난) + -ster(~하는 사람)! 가벼운 농담(joke)보다 상대를 살짝 놀라게 하거나 골탕 먹이는 장난을 잘 치는 사람이에요. 끝은 -ster로 써요."
+            },
+            {
+              "type": "type",
+              "prompt": "'장난꾸러기, 짖궂은 장난을 잘 치는 사람'을 영어로 직접 써 보세요. p로 시작해요.",
+              "ko": "장난꾸러기, 짖궂은 장난을 잘 치는 사람",
+              "answer": "prankster",
+              "hint": "p로 시작 · 9글자",
+              "tts": "prankster",
+              "tip": "p-r-a-n-k-s-t-e-r. prank(장난) + -ster(~하는 사람). 끝은 꼭 -ster로 써요."
+            },
+            {
+              "type": "shadow",
+              "en": "prankster",
+              "ko": "장난꾸러기, 짖궂은 장난을 잘 치는 사람",
+              "pron": "prankster는 '프랭크스터'. prank(프랭크, 장난)에 -ster(스터, ~하는 사람)가 붙어요. 끝은 꼭 -ster로 써요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"그는 엄청난 장난꾸러기야.\"를 바르게 쓴 것은?",
+              "options": [
+                "He is a big prankster.",
+                "He are a big prankster.",
+                "He is a big pranksters.",
+                "He is big a prankster."
+              ],
+              "answer": 0,
+              "explain": "He는 3인칭 단수라 He is! prankster는 셀 수 있는 명사라 a big prankster예요. big은 '엄청난'이라는 뜻이에요."
+            },
+            {
+              "type": "type",
+              "prompt": "\"그는 엄청난 장난꾸러기야.\"를 직접 써 보세요.",
+              "ko": "그는 엄청난 장난꾸러기야.",
+              "answer": "He is a big prankster.",
+              "hint": "He is a big으로 시작 · 5단어",
+              "tts": "He is a big prankster.",
+              "tip": "He is + a + big prankster! big은 '엄청난'이라는 뜻이에요. He's a big prankster.도 정답이에요."
+            },
+            {
+              "type": "shadow",
+              "en": "He is a big prankster.",
+              "ko": "그는 엄청난 장난꾸러기야.",
+              "pron": "He is a는 '히 이즈 어'로 붙여서, big prankster는 '빅 프랭크스터'."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"나한테 장난치지 마!\"를 바르게 쓴 것은?",
+              "options": [
+                "Don't play a prank on me!",
+                "Don't play a prank to me!",
+                "Don't playing a prank on me!",
+                "Don't play prank on me!"
+              ],
+              "answer": 0,
+              "explain": "장난치다는 play a prank on someone! '~에게'는 on을 써요(to ❌). prank는 셀 수 있는 명사라 a prank예요. Don't 뒤에는 동사원형 play!"
+            },
+            {
+              "type": "type",
+              "prompt": "\"나한테 장난치지 마!\"를 직접 써 보세요.",
+              "ko": "나한테 장난치지 마!",
+              "answer": "Don't play a prank on me!",
+              "accept": [
+                "Do not play a prank on me!"
+              ],
+              "hint": "Don't play a prank로 시작 · 6단어",
+              "tts": "Don't play a prank on me!",
+              "tip": "play a prank on someone(~에게 장난치다)! on을 꼭 붙이고, Don't 뒤에는 동사원형 play를 써요."
+            },
+            {
+              "type": "shadow",
+              "en": "Don't play a prank on me!",
+              "ko": "나한테 장난치지 마!",
+              "pron": "Don't는 '돈트', play a prank on me는 '플레이 어 프랭크 온 미'로 붙여요."
+            }
+          ]
+        }
+      ]
     }
   ];
 })(window);
