@@ -16280,8 +16280,8 @@
     {
       "id": "ai-1229",
       "date": "2026-12-29",
-      "title": "12월 29일 · too much vs too many · I like quiet places · What do you think about me? · perro",
-      "subtitle": "I studied on Duolingo. · I drink too much coffee. · There are too many cats. · Don't spend too much money. · Don't eat too much cheese. · I like quiet places. · I like to stay home. · I need to rest. · How much is it? · What does it mean? · What do you think about me? · Perro.",
+      "title": "12월 29일 · too much vs too many · I like quiet places · What do you think about me? · perro · eat a hamburger · My mind is clear · ごはん",
+      "subtitle": "I studied on Duolingo. · I drink too much coffee. · There are too many cats. · Don't spend too much money. · Don't eat too much cheese. · I like quiet places. · I like to stay home. · I need to rest. · How much is it? · What does it mean? · What do you think about me? · Perro. · I didn't swim. · I'm going to eat a hamburger. · My husband makes me laugh. · My mind is clear. · I watched Evangelion. · I like talking with you too. · ごはん",
       "emoji": "⚖️",
       "color": "sky",
       "custom": true,
@@ -17011,6 +17011,430 @@
               "en": "Perro.",
               "ko": "강아지 (스페인어 · Dog)",
               "pron": "스페인어로 '빼로' — rr을 혀를 굴려 소리 내요. 고양이 gato('가토')와 헷갈리지 마세요!"
+            }
+          ]
+        },
+        {
+          "id": "ai-1229-l3",
+          "title": "🌤️ eat a hamburger · My mind is clear · ごはん",
+          "emoji": "🌤️",
+          "intro": "12월 29일 화요일 오후 3시 30분 영어 통화(4분 45초)에서 나눈 표현 7개를 표현당 딱 3문항으로 가볍게 모았어요. 겨울이라 수영 안 했다는 말(I didn't swim. — didn't 뒤에는 동사원형 swim!), 100달러가 생기면 뭐 먹을지(I'm going to eat a hamburger. — hamburg가 아니라 a hamburger!), 누가 많이 웃게 하는지(My husband makes me laugh. — My husband는 3인칭 단수라 makes!), 아침에 머리가 맑은 느낌(My mind is clear. — I feel clear. · I feel fresh.도 같은 뜻!), 다시 보고 싶은 영화(I watched Evangelion. — watch it이 아니라 watched!), 통화 끝에 직접 해 주신 따뜻한 말(I like talking with you too. — like + -ing!), 그리고 듀오링고 일본어 Unit 1 퀴즈 정답(ごはん — 고한, gohan!)까지! 세 번씩 가볍게 반복할수록 저절로 입에 붙어요. Great job!",
+          "phrases": [
+            {
+              "en": "I didn't swim.",
+              "ko": "저는 수영 안 했어요.",
+              "pron": "didn't은 '디든트', swim은 '스윔' — didn't swim을 '디든트 스윔'으로 붙여요."
+            },
+            {
+              "en": "I'm going to eat a hamburger.",
+              "ko": "햄버거 먹을 거예요.",
+              "pron": "going to는 '고잉 투', hamburger는 '햄버거' — a hamburger를 '어 햄버거'로 붙여요."
+            },
+            {
+              "en": "My husband makes me laugh.",
+              "ko": "남편이 저를 웃게 해요.",
+              "pron": "makes는 '메익스', laugh는 '래프' — makes me laugh를 '메익스 미 래프'로 붙여요."
+            },
+            {
+              "en": "My mind is clear.",
+              "ko": "머리가 맑아요.",
+              "pron": "mind는 '마인드', clear는 '클리어' — My mind is clear를 '마이 마인드 이즈 클리어'로 붙여요."
+            },
+            {
+              "en": "I watched Evangelion.",
+              "ko": "에반게리온을 봤어요.",
+              "pron": "watched는 '왓치트' — ed는 '트'로 가볍게. Evangelion은 '이반젤리온'."
+            },
+            {
+              "en": "I like talking with you too.",
+              "ko": "저도 너랑 이야기하는 게 좋아요.",
+              "pron": "talking은 '토킹', with you는 '위드 유' — talking with you를 '토킹 위드 유'로 붙여요."
+            },
+            {
+              "en": "ごはん",
+              "ko": "밥 / 쌀밥 (일본어 · Rice)",
+              "pron": "일본어 '고한' — ご는 '고', はん은 '한'. 로마자로 gohan이라고 써요."
+            }
+          ],
+          "notes": [
+            {
+              "en": "\"I didn't swim.\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 29일 오후 3시 30분 통화에서 '어제 수영했어요?'라는 질문에 겨울이라 안 했다고 답하며 익힌 문장이에요.",
+              "koreanAnswer": "저는 수영 안 했어요."
+            },
+            {
+              "en": "I didn't swim.",
+              "ko": "저는 수영 안 했어요.",
+              "tip": "didn't 뒤에는 동사원형 swim! didn't swam·didn't swimming ❌. 과거에 안 한 일은 didn't + 동사원형이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "didn't + 동사원형",
+              "ko": "~하지 않았다",
+              "tip": "didn't는 did not의 줄임말! 부정문에서 did 뒤 동사는 항상 원형이에요. I didn't go. · I didn't eat. · I didn't swim.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Did you swim yesterday?",
+              "ko": "어제 수영했어요?",
+              "tip": "질문할 때도 did + 동사원형! 대답은 No, I didn't. 또는 I didn't swim.이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I'm going to eat a hamburger.\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 29일 오후 통화에서 '100달러가 생기면 뭐 해요?' 질문에 답한 문장이에요! hamburg가 아니라 a hamburger!",
+              "koreanAnswer": "햄버거 먹을 거예요."
+            },
+            {
+              "en": "I'm going to eat a hamburger.",
+              "ko": "햄버거 먹을 거예요.",
+              "tip": "hamburger는 셀 수 있는 단수 명사라 a hamburger! going to 뒤에는 동사원형 eat이 와요(hamburg ❌).",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "a hamburger",
+              "ko": "햄버거 하나",
+              "tip": "셀 수 있는 명사 단수에는 a를 꼭 붙여요. eat a hamburger ✅ · eat hamburg ❌ · eat a hamburg ❌",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "hamburger",
+              "ko": "햄버거",
+              "tip": "'햄버거' — burger를 '버거'로 또박또박! 복수는 hamburgers예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"My husband makes me laugh.\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 29일 오후 통화에서 'Who makes you laugh a lot?' 질문에 My husband라고 답한 걸 문장으로 만들어 익힌 표현이에요.",
+              "koreanAnswer": "남편이 저를 웃게 해요."
+            },
+            {
+              "en": "My husband makes me laugh.",
+              "ko": "남편이 저를 웃게 해요.",
+              "tip": "My husband는 3인칭 단수라 makes(-s)! make + 사람 + 동사원형(laugh)이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "make + 사람 + 동사원형",
+              "ko": "사람을 ~하게 하다",
+              "tip": "makes me laugh(나를 웃게 해요) · makes me smile(나를 미소 짓게 해요)처럼 써요. makes me laughing ❌",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Who makes you laugh a lot?",
+              "ko": "누가 당신을 많이 웃게 해요?",
+              "tip": "who가 3인칭 단수라 make가 아니라 makes! 질문할 때도 -s를 붙여요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"My mind is clear.\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 29일 오후 통화에서 '아침이 좋은 이유'를 말하며 '머리가 맑아요'라고 하신 표현이에요.",
+              "koreanAnswer": "머리가 맑아요."
+            },
+            {
+              "en": "My mind is clear.",
+              "ko": "머리가 맑아요.",
+              "tip": "아침에 일어났을 때 상쾌한 느낌! clean(깨끗한)이 아니라 clear(맑은)를 써요. I feel clear. · I feel fresh.도 같은 뜻이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I feel clear.",
+              "ko": "머리가 맑아요. (같은 뜻)",
+              "tip": "My mind is clear.와 같은 뜻! 아침에 I feel fresh.라고 해도 통해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "clear",
+              "ko": "맑은, 깨끗한",
+              "tip": "'클리어' — 날이 clear하면 '날이 맑다', 하늘이 clear하면 '하늘이 맑다'예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I watched Evangelion.\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 29일 오후 통화에서 '다시 볼 수 있는 영화'를 물었을 때 에반게리온을 골라 주셨어요!",
+              "koreanAnswer": "에반게리온을 봤어요."
+            },
+            {
+              "en": "I watched Evangelion.",
+              "ko": "에반게리온을 봤어요.",
+              "tip": "지난 일이라 watch → watched(-ed)! watch it이 아니라 watched Evangelion이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "watched",
+              "ko": "봤어요 (과거형)",
+              "tip": "끝소리는 /t/('왓치트')! ed를 '드'가 아니라 '트'로 가볍게. did watched ❌ · did + 동사원형 watch ✅",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "watch",
+              "ko": "보다 (TV·영화를)",
+              "tip": "TV나 영화를 볼 때는 watch! 지난 일이면 I watched a movie.예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I like talking with you too.\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 29일 오후 통화 끝에 직접 해 주신 따뜻한 말이에요. I like talking with you too.!",
+              "koreanAnswer": "저도 너랑 이야기하는 게 좋아요."
+            },
+            {
+              "en": "I like talking with you too.",
+              "ko": "저도 너랑 이야기하는 게 좋아요.",
+              "tip": "like 뒤에는 동사 + -ing(talking)! like to talk도 같은 뜻이에요. like talk ❌",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "like + -ing",
+              "ko": "~하는 걸 좋아해요",
+              "tip": "I like talking. · I like swimming. · I like reading.처럼 like 뒤에 -ing를 붙여요. I like to + 동사원형도 같은 뜻!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "too",
+              "ko": "나도, 저도 (긍정문 끝)",
+              "tip": "긍정문 끝에 too! '저도 너랑 이야기하는 게 좋아요'는 I like talking with you too.예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"ごはん\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 29일 오후 통화 일본어 퀴즈에서 '쌀밥'을 물었을 때 나온 듀오링고 일본어 Unit 1 단어예요.",
+              "koreanAnswer": "밥 / 쌀밥"
+            },
+            {
+              "en": "ごはん",
+              "ko": "밥 / 쌀밥 (일본어 · Rice)",
+              "tip": "'고한' — ご는 '고', はん은 '한'. 로마자로 gohan이라고 써요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "gohan",
+              "ko": "밥 / 쌀밥 (일본어의 로마자 표기)",
+              "tip": "일본어 ごはん을 로마자로 쓰면 gohan! 고한이라고 써도 정답이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "みず",
+              "ko": "물 (일본어 · Water)",
+              "tip": "'미즈' — 일본어로 물은 みず(mizu)예요. 밥은 ごはん(gohan)! 공항(airport)과 헷갈리지 마세요!",
+              "koreanAnswer": ""
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "prompt": "\"저는 수영 안 했어요.\"를 바르게 쓴 것은?",
+              "options": [
+                "I didn't swim.",
+                "I didn't swam.",
+                "I didn't swimming.",
+                "I don't swim yesterday."
+              ],
+              "answer": 0,
+              "explain": "didn't 뒤에는 동사원형 swim! didn't swam·didn't swimming ❌. 과거에 안 한 일은 didn't + 동사원형이에요."
+            },
+            {
+              "type": "type",
+              "prompt": "\"저는 수영 안 했어요.\"를 직접 써 보세요.",
+              "ko": "저는 수영 안 했어요.",
+              "answer": "I didn't swim.",
+              "accept": [
+                "I did not swim."
+              ],
+              "hint": "I didn't로 시작 · 4단어",
+              "tts": "I didn't swim.",
+              "tip": "didn't은 did not의 줄임말! 뒤에는 언제나 동사원형 swim이 와요."
+            },
+            {
+              "type": "shadow",
+              "en": "I didn't swim.",
+              "ko": "저는 수영 안 했어요.",
+              "pron": "didn't은 '디든트', swim은 '스윔' — didn't swim을 '디든트 스윔'으로 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"햄버거 먹을 거예요.\"를 바르게 쓴 것은?",
+              "options": [
+                "I'm going to eat a hamburger.",
+                "I'm going to eat hamburg.",
+                "I'm going to eat a hamburg.",
+                "I'm going to eating a hamburger."
+              ],
+              "answer": 0,
+              "explain": "hamburger는 셀 수 있는 단수라 a hamburger! going to 뒤에는 동사원형 eat이에요(hamburg ❌)."
+            },
+            {
+              "type": "type",
+              "prompt": "\"햄버거 먹을 거예요.\"를 직접 써 보세요.",
+              "ko": "햄버거 먹을 거예요.",
+              "answer": "I'm going to eat a hamburger.",
+              "accept": [
+                "I am going to eat a hamburger."
+              ],
+              "hint": "I'm going to eat으로 시작 · 6단어",
+              "tts": "I'm going to eat a hamburger.",
+              "tip": "hamburger 앞에는 a! hamburg라고 하지 않아요. I'm going to eat a hamburger."
+            },
+            {
+              "type": "shadow",
+              "en": "I'm going to eat a hamburger.",
+              "ko": "햄버거 먹을 거예요.",
+              "pron": "going to는 '고잉 투', hamburger는 '햄버거' — a hamburger를 '어 햄버거'로 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"남편이 저를 웃게 해요.\"를 바르게 쓴 것은?",
+              "options": [
+                "My husband makes me laugh.",
+                "My husband make me laugh.",
+                "My husband is makes me laugh.",
+                "My husband makes me laughing."
+              ],
+              "answer": 0,
+              "explain": "My husband는 3인칭 단수라 makes(-s)! make + 사람 + 동사원형(laugh)이에요."
+            },
+            {
+              "type": "type",
+              "prompt": "\"남편이 저를 웃게 해요.\"를 직접 써 보세요.",
+              "ko": "남편이 저를 웃게 해요.",
+              "answer": "My husband makes me laugh.",
+              "accept": [
+                "My husband makes me laugh a lot."
+              ],
+              "hint": "My husband로 시작 · 5단어",
+              "tts": "My husband makes me laugh.",
+              "tip": "My husband 뒤에는 makes(-s)! make + 사람 + 동사원형이에요."
+            },
+            {
+              "type": "shadow",
+              "en": "My husband makes me laugh.",
+              "ko": "남편이 저를 웃게 해요.",
+              "pron": "makes는 '메익스', laugh는 '래프' — makes me laugh를 '메익스 미 래프'로 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"머리가 맑아요.\"를 바르게 쓴 것은?",
+              "options": [
+                "My mind is clear.",
+                "My mind is clean.",
+                "My mind are clear.",
+                "My mind is clearly."
+              ],
+              "answer": 0,
+              "explain": "머리가 맑아요는 My mind is clear.! 깨끗한 clean이 아니라 clear예요. I feel clear. · I feel fresh.도 같은 뜻!"
+            },
+            {
+              "type": "type",
+              "prompt": "\"머리가 맑아요.\"를 직접 써 보세요.",
+              "ko": "머리가 맑아요.",
+              "answer": "My mind is clear.",
+              "accept": [
+                "I feel clear.",
+                "I feel fresh."
+              ],
+              "hint": "My mind로 시작 · 4단어",
+              "tts": "My mind is clear.",
+              "tip": "아침에 일어났을 때 상쾌한 느낌! I feel clear. · I feel fresh.도 정답이에요."
+            },
+            {
+              "type": "shadow",
+              "en": "My mind is clear.",
+              "ko": "머리가 맑아요.",
+              "pron": "mind는 '마인드', clear는 '클리어' — My mind is clear를 '마이 마인드 이즈 클리어'로 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"에반게리온을 봤어요.\"를 바르게 쓴 것은?",
+              "options": [
+                "I watched Evangelion.",
+                "I watch it Evangelion.",
+                "I watching Evangelion.",
+                "I did watched Evangelion."
+              ],
+              "answer": 0,
+              "explain": "지난 일이라 watch → watched(-ed), 끝소리는 /t/('왓치트')! did 뒤에는 동사원형이라 did watched ❌."
+            },
+            {
+              "type": "type",
+              "prompt": "\"에반게리온을 봤어요.\"를 직접 써 보세요.",
+              "ko": "에반게리온을 봤어요.",
+              "answer": "I watched Evangelion.",
+              "hint": "I watched로 시작 · 3단어",
+              "tts": "I watched Evangelion.",
+              "tip": "지난 일은 watched! watch it이 아니라 watched Evangelion이에요."
+            },
+            {
+              "type": "shadow",
+              "en": "I watched Evangelion.",
+              "ko": "에반게리온을 봤어요.",
+              "pron": "watched는 '왓치트' — ed는 '트'로 가볍게. Evangelion은 '이반젤리온'."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"저도 너랑 이야기하는 게 좋아요.\"를 바르게 쓴 것은?",
+              "options": [
+                "I like talking with you too.",
+                "I like talk with you too.",
+                "I like to talking with you too.",
+                "I likes talking with you too."
+              ],
+              "answer": 0,
+              "explain": "like 뒤에는 동사 + -ing(talking)! like talk ❌. 통화에서 직접 해 주신 따뜻한 말이에요."
+            },
+            {
+              "type": "type",
+              "prompt": "\"저도 너랑 이야기하는 게 좋아요.\"를 직접 써 보세요.",
+              "ko": "저도 너랑 이야기하는 게 좋아요.",
+              "answer": "I like talking with you too.",
+              "accept": [
+                "I like talking to you too."
+              ],
+              "hint": "I like talking으로 시작 · 6단어",
+              "tts": "I like talking with you too.",
+              "tip": "like + -ing! talking with you too. I like talking to you too.도 정답이에요."
+            },
+            {
+              "type": "shadow",
+              "en": "I like talking with you too.",
+              "ko": "저도 너랑 이야기하는 게 좋아요.",
+              "pron": "talking은 '토킹', with you는 '위드 유' — talking with you를 '토킹 위드 유'로 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "일본어로 '밥 / 쌀밥'은?",
+              "options": [
+                "ごはん",
+                "みず",
+                "ありがとう",
+                "こんにちは"
+              ],
+              "answer": 0,
+              "explain": "'고한' — 일본어로 밥은 ごはん(gohan)이에요. みず는 물, ありがとう는 고마워요예요."
+            },
+            {
+              "type": "type",
+              "prompt": "일본어로 '밥 / 쌀밥'을 직접 써 보세요.",
+              "ko": "밥 / 쌀밥 (일본어 · Rice)",
+              "answer": "ごはん",
+              "accept": [
+                "gohan",
+                "고한"
+              ],
+              "hint": "히라가나 3글자 · gohan",
+              "tts": "ごはん",
+              "tip": "일본어로 '고한'. gohan 또는 고한으로 써도 정답이에요. 듀오링고 일본어 Unit 1 퀴즈 정답!"
+            },
+            {
+              "type": "shadow",
+              "en": "ごはん",
+              "ko": "밥 / 쌀밥 (일본어 · Rice)",
+              "pron": "일본어 '고한' — ご는 '고', はん은 '한'. 로마자로 gohan이라고 써요."
             }
           ]
         }
