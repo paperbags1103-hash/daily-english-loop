@@ -17443,8 +17443,8 @@
     {
       "id": "ai-1230",
       "date": "2026-12-30",
-      "title": "12월 30일 · prankster · Don't play a prank on me!",
-      "subtitle": "prankster · He is a big prankster. · Don't play a prank on me!",
+      "title": "12월 30일 · prankster · Don't play a prank on me! · I'm brushing my teeth · Are you happy today? · manzana",
+      "subtitle": "prankster · He is a big prankster. · Don't play a prank on me! · I'm brushing my teeth. · I am comfortable on the bed. · The music made me happy. · I like a peaceful place. · Are you happy today? · I like tea and coffee, but I prefer coffee. · manzana",
       "emoji": "🃏",
       "color": "purple",
       "custom": true,
@@ -17629,6 +17629,422 @@
               "en": "Don't play a prank on me!",
               "ko": "나한테 장난치지 마!",
               "pron": "Don't는 '돈트', play a prank on me는 '플레이 어 프랭크 온 미'로 붙여요."
+            }
+          ]
+        },
+        {
+          "id": "ai-1230-l2",
+          "title": "🪥 I'm brushing my teeth · Are you happy today? · manzana",
+          "emoji": "🪥",
+          "intro": "12월 30일 수요일 오전 10시 30분 복습 통화(9분 14초)에서 나눈 표현 7개를 표현당 딱 3문항으로 가볍게 모았어요. 통화를 시작하며 물어보신 양치(I'm brushing my teeth. — tooth 하나, teeth 여럿!), 침대에서 편하다는 말(I am comfortable on the bed. — 통화 중 직접 만든 문장!), 음악이 날 행복하게 해 줬다는 말(The music made me happy. — make의 과거형 made!), 평화로운 곳(I like a peaceful place. — peaceful는 '평화로운'!), 통화 중 직접 만든 질문(Are you happy today? — Are you + 형용사? 어순!), 차도 커피도 좋지만 커피가 더 좋다는 말(I like tea and coffee, but I prefer coffee. — prefer = 더 선호하다!), 그리고 듀오링고 스페인어 Unit 1 퀴즈 정답(manzana — 스페인어로 사과, '만사나'!)까지! 세 번씩 가볍게 반복할수록 저절로 입에 붙어요. Great job!",
+          "phrases": [
+            {
+              "en": "I'm brushing my teeth.",
+              "ko": "나 양치 중이야.",
+              "pron": "brushing은 '브러싱', teeth는 '티스' — brushing my teeth를 '브러싱 마이 티스'로 붙여요. tooth 하나, teeth 여럿!"
+            },
+            {
+              "en": "I am comfortable on the bed.",
+              "ko": "나 침대에서 편해요.",
+              "pron": "comfortable은 '컴퍼터블', on the bed는 '온 더 베드' — comfortable on을 '컴퍼터블 온'으로 붙여요."
+            },
+            {
+              "en": "The music made me happy.",
+              "ko": "그 음악이 날 행복하게 해 줬어.",
+              "pron": "made는 '메이드', happy는 '해피' — made me happy를 '메이드 미 해피'로 붙여요."
+            },
+            {
+              "en": "I like a peaceful place.",
+              "ko": "나 평화로운 곳이 좋아.",
+              "pron": "peaceful은 '피스풀', place는 '플레이스' — a peaceful place를 '어 피스풀 플레이스'로 붙여요."
+            },
+            {
+              "en": "Are you happy today?",
+              "ko": "오늘 행복해요?",
+              "pron": "Are you는 '아 유', happy today는 '해피 투데이' — Are you happy today를 '아 유 해피 투데이'로 붙여요."
+            },
+            {
+              "en": "I like tea and coffee, but I prefer coffee.",
+              "ko": "차랑 커피 다 좋아하지만, 커피가 더 좋아요.",
+              "pron": "prefer는 '프리퍼' — tea and coffee는 '티 앤 커피', but은 '벗'으로 가볍게."
+            },
+            {
+              "en": "manzana",
+              "ko": "사과 (스페인어 · Apple)",
+              "pron": "스페인어로 '만사나' — z는 'ㅆ'에 가까운 소리예요. apple = manzana!"
+            }
+          ],
+          "notes": [
+            {
+              "en": "\"I'm brushing my teeth.\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 30일 오전 10시 30분 통화를 시작하면서 '나 양치 중이야'를 영어로 물어보셨어요. 지금 하는 중이라 I'm brushing, 이는 여러 개라 teeth예요.",
+              "koreanAnswer": "나 양치 중이야."
+            },
+            {
+              "en": "I'm brushing my teeth.",
+              "ko": "나 양치 중이야.",
+              "tip": "brushing은 '브러싱', teeth는 '티스'. 양치는 brush one's teeth — 지금 하는 중이면 brushing! tooth 하나, teeth 여럿!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "tooth vs teeth",
+              "ko": "이 하나 vs 이 여러 개",
+              "tip": "이 하나는 tooth, 여러 개는 teeth예요. 양치는 이가 여러 개 닦는 거라 항상 brushing my teeth라고 해요. my tooth ❌ · my teeth ✅",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I brush my teeth.",
+              "ko": "나는 이를 닦아요. (매일 하는 일)",
+              "tip": "평소 습관은 I brush my teeth.(현재형), 지금 하고 있는 중이면 I'm brushing my teeth.(현재진행형)예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I am comfortable on the bed.\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 30일 오전 통화에서 침대에 편하게 있다는 상황 질문에 직접 만들어 보신 문장이에요. '나 침대에서 편해요.'라는 뜻이에요.",
+              "koreanAnswer": "나 침대에서 편해요."
+            },
+            {
+              "en": "I am comfortable on the bed.",
+              "ko": "나 침대에서 편해요.",
+              "tip": "comfortable은 형용사라 be동사 am 뒤에 그대로 와요. 침대라는 특정한 곳에는 the를 붙여 on the bed! on bed ❌ · on the bed ✅",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "comfortable",
+              "ko": "편한, 편안한",
+              "tip": "c-o-m-f-o-r-t-a-b-l-e. '컴퍼터블'로 읽고 가운데 or는 거의 안 내요. 통화에서 직접 만드신 문장이라 철자를 꼭 확인해요!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I'm lying down on the bed.",
+              "ko": "나 침대에 누워 있어요.",
+              "tip": "같은 상황을 I'm lying down on the bed.라고도 해요. comfortable(편해요)과 lie down(누워요)을 함께 알아 두면 좋아요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"The music made me happy.\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 30일 오전 통화에서 좋아하는 노래가 날 행복하게 해 줬다고 말한 문장이에요. '그 음악이 날 행복하게 해 줬어.'라는 뜻이에요.",
+              "koreanAnswer": "그 음악이 날 행복하게 해 줬어."
+            },
+            {
+              "en": "The music made me happy.",
+              "ko": "그 음악이 날 행복하게 해 줬어.",
+              "tip": "make의 과거형은 made! make + 사람 + 형용사(happy) 어순이에요. make me happy = 나를 행복하게 하다.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "make + 사람 + 형용사",
+              "ko": "사람을 ~하게 만들다",
+              "tip": "The music made me happy.(그 음악이 날 행복하게 해 줬어.) · This song makes me smile.(이 노래가 날 웃게 해.)처럼 make 뒤에 사람, 그다음에 형용사나 동사원형을 넣어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "made vs makes",
+              "ko": "made(과거) vs makes(현재)",
+              "tip": "지난 일은 made(과거형), 지금도 그런 일은 makes(3인칭 단수 현재형)예요. The music made me happy. · This song makes me smile.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I like a peaceful place.\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 30일 오전 통화에서 조용하고 평화로운 곳이 좋다고 말하며 복습한 문장이에요. '나 평화로운 곳이 좋아.'라는 뜻이에요.",
+              "koreanAnswer": "나 평화로운 곳이 좋아."
+            },
+            {
+              "en": "I like a peaceful place.",
+              "ko": "나 평화로운 곳이 좋아.",
+              "tip": "peaceful은 '평화로운'. place 앞에는 a를 붙여 a peaceful place! quiet(조용한)와 함께 쓰면 더 자연스러워요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "peaceful",
+              "ko": "평화로운, 평온한",
+              "tip": "'피스풀' — peace(평화) + -ful(~한). quiet('콰이엇', 조용한)와 함께 I like a quiet and peaceful place.처럼 쓸 수 있어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I like quiet places.",
+              "ko": "나는 조용한 곳들이 좋아요.",
+              "tip": "한 곳이면 a peaceful place, 여러 곳이면 peaceful places예요. place 단수 앞에 a를 빼먹지 않게 조심해요!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"Are you happy today?\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 30일 오전 통화에서 'Now, ask me a question!' 차례에 직접 만들어 물어보신 질문이에요. '오늘 행복해요?'라는 뜻이에요.",
+              "koreanAnswer": "오늘 행복해요?"
+            },
+            {
+              "en": "Are you happy today?",
+              "ko": "오늘 행복해요?",
+              "tip": "Are you + 형용사? 어순이에요. You are happy today.를 물을 때 Are를 맨 앞으로 보내요. 통화에서 직접 만드신 질문!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Are you + 형용사?",
+              "ko": "~해요? (~한가요?)",
+              "tip": "Are you happy?(행복해요?) · Are you tired?(피곤해요?) · Are you okay?(괜찮아요?)처럼 be동사 Are를 맨 앞에 두고 물어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Yes, I am happy today!",
+              "ko": "네, 오늘 행복해요!",
+              "tip": "Are you ~? 질문에는 Yes, I am. / No, I'm not.으로 답해요. Yes, I am happy today!처럼 뒤에 이유를 붙여도 좋아요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I like tea and coffee, but I prefer coffee.\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 30일 오전 통화에서 차와 커피 중 커피가 더 좋다는 질문에 답한 문장이에요. '차랑 커피 다 좋아하지만, 커피가 더 좋아요.'라는 뜻이에요.",
+              "koreanAnswer": "차랑 커피 다 좋아하지만, 커피가 더 좋아요."
+            },
+            {
+              "en": "I like tea and coffee, but I prefer coffee.",
+              "ko": "차랑 커피 다 좋아하지만, 커피가 더 좋아요.",
+              "tip": "prefer A는 'A를 더 선호하다'. 좋아하는 것과 더 좋아하는 것을 but으로 이어요. prefer 뒤에는 명사 coffee를 그대로!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "prefer",
+              "ko": "더 좋아하다, 더 선호하다",
+              "tip": "'프리퍼' — prefer A('A를 더 좋아해요'). I prefer coffee.(커피가 더 좋아요.) · I prefer tea.(차가 더 좋아요.)",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I prefer coffee.",
+              "ko": "커피가 더 좋아요.",
+              "tip": "12월 15일 복습 표현! '차보다 커피가 더 좋아'는 I prefer coffee to tea.라고도 해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"manzana\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 30일 오전 통화 끝의 듀오링고 스페인어 Unit 1 퀴즈 단어예요. '사과'라는 뜻이고 '만사나'라고 읽어요.",
+              "koreanAnswer": "사과"
+            },
+            {
+              "en": "manzana",
+              "ko": "사과 (스페인어 · Apple)",
+              "tip": "m-a-n-z-a-n-a, 7글자. '만사나' — 스페인어 z는 'ㅆ'에 가까운 소리예요. 영어 apple = 스페인어 manzana!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "apple = manzana",
+              "ko": "사과 (영어 = 스페인어)",
+              "tip": "영어 apple은 스페인어로 manzana('만사나')예요. 통화에서 banana를 말씀하셔서 바나나는 plátano('쁠라따노')야! 라고 알려 드렸어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "plátano",
+              "ko": "바나나 (스페인어 · Banana)",
+              "tip": "통화에서 banana라고 하셔서 짚어 드린 단어! 스페인어로 바나나는 plátano('쁠라따노')예요.",
+              "koreanAnswer": ""
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "prompt": "'나 양치 중이야.'를 바르게 쓴 것은?",
+              "options": [
+                "I'm brushing my teeth.",
+                "I'm brushing my tooth.",
+                "I'm brush my teeth.",
+                "I'm brushing my tooths."
+              ],
+              "answer": 0,
+              "explain": "양치는 이를 여러 개 닦는 거라 teeth! tooth(하나) → teeth(여러 개). 지금 하고 있는 중이라 I'm brushing이에요."
+            },
+            {
+              "type": "type",
+              "prompt": "\"나 양치 중이야.\"를 직접 써 보세요.",
+              "ko": "나 양치 중이야.",
+              "answer": "I'm brushing my teeth.",
+              "accept": [
+                "I am brushing my teeth."
+              ],
+              "hint": "I'm brushing으로 시작 · 4단어",
+              "tts": "I'm brushing my teeth.",
+              "tip": "tooth 하나, teeth 여럿! 양치는 brushing my teeth예요. I am brushing my teeth.도 정답이에요."
+            },
+            {
+              "type": "shadow",
+              "en": "I'm brushing my teeth.",
+              "ko": "나 양치 중이야.",
+              "pron": "brushing은 '브러싱', teeth는 '티스' — brushing my teeth를 '브러싱 마이 티스'로 붙여요. tooth 하나, teeth 여럿!"
+            },
+            {
+              "type": "choice",
+              "prompt": "\"나 침대에서 편해요.\"를 바르게 쓴 것은?",
+              "options": [
+                "I am comfortable on the bed.",
+                "I am comfortable on bed.",
+                "I am comfortable at the bed.",
+                "I am comfort on the bed."
+              ],
+              "answer": 0,
+              "explain": "comfortable은 형용사라 am 뒤에 그대로! 침대라는 특정한 곳 앞에는 the를 붙여 on the bed예요. on bed ❌"
+            },
+            {
+              "type": "type",
+              "prompt": "\"나 침대에서 편해요.\"를 직접 써 보세요.",
+              "ko": "나 침대에서 편해요.",
+              "answer": "I am comfortable on the bed.",
+              "accept": [
+                "I'm comfortable on the bed."
+              ],
+              "hint": "I am comfortable로 시작 · 6단어",
+              "tts": "I am comfortable on the bed.",
+              "tip": "comfortable은 '컴퍼터블'. on the bed — the를 빼먹지 마세요! 통화에서 직접 만드신 문장이에요."
+            },
+            {
+              "type": "shadow",
+              "en": "I am comfortable on the bed.",
+              "ko": "나 침대에서 편해요.",
+              "pron": "comfortable은 '컴퍼터블', on the bed는 '온 더 베드' — comfortable on을 '컴퍼터블 온'으로 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"그 음악이 날 행복하게 해 줬어.\"를 바르게 쓴 것은?",
+              "options": [
+                "The music made me happy.",
+                "The music make me happy.",
+                "The music made me happily.",
+                "The music made happy me."
+              ],
+              "answer": 0,
+              "explain": "make의 과거형은 made! make + 사람 + 형용사 순서라 made me happy예요. happily(부사) ❌"
+            },
+            {
+              "type": "type",
+              "prompt": "\"그 음악이 날 행복하게 해 줬어.\"를 직접 써 보세요.",
+              "ko": "그 음악이 날 행복하게 해 줬어.",
+              "answer": "The music made me happy.",
+              "hint": "The music made로 시작 · 5단어",
+              "tts": "The music made me happy.",
+              "tip": "지난 일이라 make의 과거형 made! make + me + happy 어순이에요."
+            },
+            {
+              "type": "shadow",
+              "en": "The music made me happy.",
+              "ko": "그 음악이 날 행복하게 해 줬어.",
+              "pron": "made는 '메이드', happy는 '해피' — made me happy를 '메이드 미 해피'로 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"나 평화로운 곳이 좋아.\"를 바르게 쓴 것은?",
+              "options": [
+                "I like a peaceful place.",
+                "I like peaceful place.",
+                "I like a peace place.",
+                "I like a peaceful places."
+              ],
+              "answer": 0,
+              "explain": "'평화로운'은 형용사 peaceful! place 단수 앞에는 a를 붙여 a peaceful place예요."
+            },
+            {
+              "type": "type",
+              "prompt": "\"나 평화로운 곳이 좋아.\"를 직접 써 보세요.",
+              "ko": "나 평화로운 곳이 좋아.",
+              "answer": "I like a peaceful place.",
+              "accept": [
+                "I like a quiet place."
+              ],
+              "hint": "I like a peaceful로 시작 · 5단어",
+              "tts": "I like a peaceful place.",
+              "tip": "peaceful은 '피스풀' — place 앞에 a를 빼먹지 마세요! I like a quiet place.도 같은 뜻이에요."
+            },
+            {
+              "type": "shadow",
+              "en": "I like a peaceful place.",
+              "ko": "나 평화로운 곳이 좋아.",
+              "pron": "peaceful은 '피스풀', place는 '플레이스' — a peaceful place를 '어 피스풀 플레이스'로 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"오늘 행복해요?\"를 바르게 쓴 것은?",
+              "options": [
+                "Are you happy today?",
+                "You are happy today?",
+                "Do you happy today?",
+                "Are you happy today."
+              ],
+              "answer": 0,
+              "explain": "be동사 Are를 맨 앞으로 보내 Are you + 형용사? 어순! happy는 형용사라 Do you happy ❌ — Are you happy today? 통화에서 직접 만드신 질문이에요!"
+            },
+            {
+              "type": "type",
+              "prompt": "\"오늘 행복해요?\"를 직접 써 보세요.",
+              "ko": "오늘 행복해요?",
+              "answer": "Are you happy today?",
+              "hint": "Are you로 시작 · 4단어",
+              "tts": "Are you happy today?",
+              "tip": "Are you + 형용사? — Are you happy today? 통화에서 직접 만들어 보신 질문이에요!"
+            },
+            {
+              "type": "shadow",
+              "en": "Are you happy today?",
+              "ko": "오늘 행복해요?",
+              "pron": "Are you는 '아 유', happy today는 '해피 투데이' — Are you happy today를 '아 유 해피 투데이'로 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"차랑 커피 다 좋아하지만, 커피가 더 좋아요.\"를 바르게 쓴 것은?",
+              "options": [
+                "I like tea and coffee, but I prefer coffee.",
+                "I like tea and coffee, but I prefer coffee than.",
+                "I like tea and coffee, but I am prefer coffee.",
+                "I like tea and coffee, but I prefering coffee."
+              ],
+              "answer": 0,
+              "explain": "prefer는 '더 좋아하다'라는 동사라서 I prefer coffee! I am prefer ❌ · prefering ❌. but으로 두 생각을 이어요."
+            },
+            {
+              "type": "type",
+              "prompt": "\"차랑 커피 다 좋아하지만, 커피가 더 좋아요.\"를 직접 써 보세요.",
+              "ko": "차랑 커피 다 좋아하지만, 커피가 더 좋아요.",
+              "answer": "I like tea and coffee, but I prefer coffee.",
+              "hint": "I like tea and coffee로 시작 · 9단어",
+              "tts": "I like tea and coffee, but I prefer coffee.",
+              "tip": "prefer A = A를 더 선호하다! but 앞에 쉼표를 쓰고, prefer 뒤에는 명사 coffee를 그대로 넣어요."
+            },
+            {
+              "type": "shadow",
+              "en": "I like tea and coffee, but I prefer coffee.",
+              "ko": "차랑 커피 다 좋아하지만, 커피가 더 좋아요.",
+              "pron": "prefer는 '프리퍼' — tea and coffee는 '티 앤 커피', but은 '벗'으로 가볍게."
+            },
+            {
+              "type": "choice",
+              "prompt": "스페인어로 '사과(Apple)'는?",
+              "options": [
+                "manzana",
+                "plátano",
+                "perro",
+                "gato"
+              ],
+              "answer": 0,
+              "explain": "'만사나' — 스페인어로 사과는 manzana예요! plátano는 바나나, perro는 강아지, gato는 고양이예요. 듀오링고 스페인어 Unit 1 퀴즈 정답!"
+            },
+            {
+              "type": "type",
+              "prompt": "스페인어로 '사과'를 직접 써 보세요.",
+              "ko": "사과 (스페인어 · Apple)",
+              "answer": "manzana",
+              "accept": [
+                "만사나"
+              ],
+              "hint": "m으로 시작 · 7글자",
+              "tts": "manzana",
+              "tip": "스페인어로 '만사나'. 12월 30일 통화 끝 스페인어 Unit 1 퀴즈 정답이에요!"
+            },
+            {
+              "type": "shadow",
+              "en": "manzana",
+              "ko": "사과 (스페인어 · Apple)",
+              "pron": "스페인어로 '만사나' — z는 'ㅆ'에 가까운 소리예요. apple = manzana!"
             }
           ]
         }
