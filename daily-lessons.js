@@ -18053,8 +18053,8 @@
     {
       "id": "ai-1231",
       "date": "2026-12-31",
-      "title": "12월 31일 · I haven't walked Sue yet · didn't vs haven't · Can you walk Sue? · What is the difference?",
-      "subtitle": "I haven't walked Sue yet. · I didn't walk Sue. · Can you walk Sue? · What is the difference?",
+      "title": "12월 31일 · I haven't walked Sue yet · didn't vs haven't · Can you walk Sue? · What is the difference? · I got the ick · Do you have delivery? · together",
+      "subtitle": "I haven't walked Sue yet. · I didn't walk Sue. · Can you walk Sue? · What is the difference? · We ate lunch together. · I like being with my friend. · No hard feelings. · Do you have time tomorrow? · I got the ick. · The words don't come out. · Do you have delivery? · I have two suitcases.",
       "emoji": "🐕",
       "color": "sky",
       "custom": true,
@@ -18304,6 +18304,476 @@
               "en": "What is the difference?",
               "ko": "차이가 뭐예요?",
               "pron": "difference는 '디퍼런스' — d-i-f-f-e-r-e-n-c-e. What is the는 '왓 이즈 더'로 붙여요."
+            }
+          ]
+        },
+        {
+          "id": "ai-1231-l2",
+          "title": "🎭 I got the ick · Do you have delivery? · together",
+          "emoji": "🎭",
+          "intro": "12월 31일 목요일 오전 채팅과 11분 영어 상황극 3판(연인 싸움 · 시장 불꽃놀이 · 호텔 체크인)에서 나눈 표현 8개를 표현당 딱 3문항으로 가볍게 모았어요. 채팅에서 물어보신 together(We ate lunch together. — to + get + her, 함께), being with(I like being with my friend. — 함께 있는 상태!), 실전 성공한 No hard feelings.(기분 상한 거 없어요 — e 두 개!), 직접 만든 Do you have time tomorrow?(내일 시간 있어요? — Are you free tomorrow?와 같은 뜻!), 상황극에서 고친 I got the ick.(갑자기 정 떨어졌어요 — am 없이, ick은 짧은 '익'!), The words don't come out.(말이 잘 안 나와요 — come over ❌, come out ⭕!), Do you have delivery?(배달 돼요? — Can you delivery service? ❌!) 그리고 I have two suitcases.(캐리어 두 개 있어요 — carrier·trunk 말고 suitcase!). 세 번씩 가볍게 반복할수록 저절로 입에 붙어요. Great job!",
+          "phrases": [
+            {
+              "en": "We ate lunch together.",
+              "ko": "우리 같이 점심 먹었어요.",
+              "pron": "ate는 '에이트', lunch는 '런치', together는 '투게더' — together는 t-o-g-e-t-h-e-r, 'to + get + her'로 외워요."
+            },
+            {
+              "en": "I like being with my friend.",
+              "ko": "친구랑 같이 있는 게 좋아요.",
+              "pron": "being은 '비잉', with my friend는 '위드 마이 프렌드' — being with를 '비잉 위드'로 붙여요."
+            },
+            {
+              "en": "No hard feelings.",
+              "ko": "기분 상한 거 없어요 / 앙금 없어요.",
+              "pron": "No hard feelings는 '노 하드 필링스' — feelings는 f-e-e-l-i-n-g-s, '필링스'로 끝을 살짝 올려요."
+            },
+            {
+              "en": "Do you have time tomorrow?",
+              "ko": "내일 시간 있어요?",
+              "pron": "Do you have time은 '두 유 해브 타임', tomorrow는 '투마로우' — have time을 '해브 타임'으로 붙여요."
+            },
+            {
+              "en": "I got the ick.",
+              "ko": "갑자기 정 떨어졌어요.",
+              "pron": "got은 '갓', the ick은 '디 익' — ick은 짧은 '익' 소리예요. egg('에그') 아님!"
+            },
+            {
+              "en": "The words don't come out.",
+              "ko": "말이 잘 안 나와요.",
+              "pron": "words는 '워즈', don't는 '돈트', come out은 '컴 아웃'으로 붙여요."
+            },
+            {
+              "en": "Do you have delivery?",
+              "ko": "배달 돼요?",
+              "pron": "Do you have는 '두 유 해브', delivery는 '딜리버리' — de-liv-er-y, '딜리버리'로 붙여요."
+            },
+            {
+              "en": "I have two suitcases.",
+              "ko": "캐리어 두 개 있어요.",
+              "pron": "suitcases는 '수트케이시즈', two는 '투' — two를 '투'로 가볍게 붙여요."
+            }
+          ],
+          "notes": [
+            {
+              "en": "\"We ate lunch together.\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 31일 오전 채팅에서 'togehter' 철자를 물어보셨고, 이어서 'together my friend vs being with friend' 차이도 물어보셨어요. '우리 같이 점심 먹었어요.'라는 뜻이에요.",
+              "koreanAnswer": "우리 같이 점심 먹었어요."
+            },
+            {
+              "en": "We ate lunch together.",
+              "ko": "우리 같이 점심 먹었어요.",
+              "tip": "eat의 과거형은 ate! lunch는 '점심', together는 '함께, 같이'. 행동을 같이할 때는 문장 끝에 together를 혼자 써요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "together 철자",
+              "ko": "함께, 같이",
+              "tip": "t-o-g-e-t-h-e-r! to + get + her = together(투게더). t랑 h 자리가 바뀐 togehter ❌ · together ✅",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "together my friend",
+              "ko": "틀린 말 → together with my friend",
+              "tip": "together 뒤엔 사람을 바로 못 붙여요! together my friend ❌ → together with my friend ⭕. '친구와 함께'는 with를 꼭 넣어요. We watched a movie together.처럼 문장 끝에 혼자 쓰는 건 OK!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I like being with my friend.\"의 뜻은?",
+              "ko": "",
+              "tip": "채팅에서 'being with friend'라고 물어보셨어요. 친구와 함께 있는 것 자체가 좋다는 말이에요. '친구랑 같이 있는 게 좋아요.'라는 뜻이에요.",
+              "koreanAnswer": "친구랑 같이 있는 게 좋아요."
+            },
+            {
+              "en": "I like being with my friend.",
+              "ko": "친구랑 같이 있는 게 좋아요.",
+              "tip": "like 뒤에는 동사원형이 아니라 -ing! being은 be동사에 -ing를 붙인 '~하는 것', with는 '~와 함께'예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "being with vs together",
+              "ko": "함께 있는 상태 vs 행동을 같이",
+              "tip": "행동을 같이할 땐 together(We ate lunch together.), 함께 있는 상태 자체엔 being with(I like being with my friend.). 한 줄 요약: 행동 = together, 상태 = being with!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "being with my friend",
+              "ko": "내 친구와 함께 있는 것",
+              "tip": "my를 꼭 붙여요! being with friend ❌ → being with my friend ⭕. '내 친구와 함께 있는 것'이라는 뜻이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"No hard feelings.\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 31일 채팅에서 'no hard fellings'라고 직접 써 보셨고, 오전 상황극(연인 싸움)에서도 실전으로 성공한 표현이에요. '기분 상한 거 없어요 / 앙금 없어요'라는 뜻이에요.",
+              "koreanAnswer": "기분 상한 거 없어요 / 앙금 없어요."
+            },
+            {
+              "en": "No hard feelings.",
+              "ko": "기분 상한 거 없어요 / 앙금 없어요.",
+              "tip": "hard feelings는 '상한 감정, 서운한 감정'. No hard feelings.는 '기분 상한 거 없어요, 앙금 없어요'라는 굳어진 표현이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "feelings 철자",
+              "ko": "기분, 감정",
+              "tip": "f-e-e-l-i-n-g-s! feel + -ing + -s, e가 두 개예요. fellings ❌ · feelings ✅",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "No hard feelings. 실전",
+              "ko": "상황극에서 써먹은 표현",
+              "tip": "연인 싸움 상황극에서 No offense.에 이어 No hard feelings.라고 해서 '기분 상한 거 없어요'를 직접 써먹었어요! no hard feeling(단수) ❌ · feelings(복수) ✅",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"Do you have time tomorrow?\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 31일 오전 채팅에서 직접 만들어 보내신 문장이에요. '내일 시간 있어요?'라는 뜻이에요.",
+              "koreanAnswer": "내일 시간 있어요?"
+            },
+            {
+              "en": "Do you have time tomorrow?",
+              "ko": "내일 시간 있어요?",
+              "tip": "have time = 시간이 있다. Do you have time + 언제? → Do you have time tomorrow?(내일 시간 있어요?)",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Are you free tomorrow?",
+              "ko": "같은 뜻이에요 — 내일 시간 있어요?",
+              "tip": "Are you free tomorrow?도 '내일 시간 있어요?'라는 똑같은 뜻! 채팅에서 Do you have time tomorrow?와 Are you free tomorrow?를 둘 다 완벽하게 만들어 보셨어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "tomorrow 철자",
+              "ko": "내일",
+              "tip": "t-o-m-o-r-r-o-w — m 하나, r 두 개! tomorrow는 '투마로우'로 읽어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I got the ick.\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 31일 오전 상황극(연인 싸움)에서 직접 꺼낸 표현이에요. '갑자기 정 떨어졌어요'라는 뜻이에요.",
+              "koreanAnswer": "갑자기 정 떨어졌어요."
+            },
+            {
+              "en": "I got the ick.",
+              "ko": "갑자기 정 떨어졌어요.",
+              "tip": "get the ick = 갑자기 정이 뚝 떨어지다. 과거라서 get → got! I got the ick.이라고 해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I'm got the ick.",
+              "ko": "틀린 말 → I got the ick.",
+              "tip": "상황극에서 I'm got the ick.이라고 하셨어요. am을 빼고 I got the ick.! got은 이미 동사라서 am이 필요 없어요. I got the ick. ✅ · I'm got the ick. ❌",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "ick vs egg",
+              "ko": "익 vs 에그 — short i",
+              "tip": "ick은 짧은 '익' 소리! 상황극에서 I got the egg.라고 하셔서 알려 드렸어요. egg는 음식 '계란', the ick은 '정 떨어짐'이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"The words don't come out.\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 31일 오전 상황극에서 'The words don't come over.'라고 하셔서 come out으로 고쳐 드린 문장이에요. '말이 잘 안 나와요'라는 뜻이에요.",
+              "koreanAnswer": "말이 잘 안 나와요."
+            },
+            {
+              "en": "The words don't come out.",
+              "ko": "말이 잘 안 나와요.",
+              "tip": "주어는 내가 아니라 말(the words)! 말이 밖으로 나온다 = come out. don't come out으로 부정해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "come out vs come over",
+              "ko": "밖으로 나오다 vs 건너오다",
+              "tip": "come out = (말이) 밖으로 나오다 ⭕ · come over = (남의 집·이쪽으로) 건너오다 ❌. 상황극에서 come over라고 하셔서 come out으로 고쳤어요!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "The words",
+              "ko": "복수 주어라 don't",
+              "tip": "words가 복수라서 don't! word(한 단어) 하나가 아니라 말 전체를 words로 써요. The words don't come out. — '말이 잘 안 나와요.'",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"Do you have delivery?\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 31일 오전 상황극(시장에서 불꽃놀이 사기)에서 'Can you delivery service?'라고 하셔서 알려 드린 문장이에요. '배달 돼요?'라는 뜻이에요.",
+              "koreanAnswer": "배달 돼요?"
+            },
+            {
+              "en": "Do you have delivery?",
+              "ko": "배달 돼요?",
+              "tip": "delivery는 명사 '배달'. '배달 돼요?'는 Do you have delivery? — 상황극에서 바로 고쳐 말하기 성공!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "Can you delivery service?",
+              "ko": "틀린 말 → Do you have delivery?",
+              "tip": "delivery는 명사라서 can you 뒤에 동사처럼 못 와요. Can you delivery service? ❌ → Do you have delivery? ⭕ ('배달 되나요?')",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I'll take them.",
+              "ko": "이걸로 할게요",
+              "tip": "상황극에서 I get this.라고 하신 걸 I'll take them.(이걸로 할게요)으로 알려 드렸어요. 물건이 여러 개면 them! 하나면 I'll take it.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I have two suitcases.\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 31일 오전 상황극(호텔 체크인)에서 carrier, trunk라고 하셔서 suitcase로 알려 드린 문장이에요. '캐리어 두 개 있어요'라는 뜻이에요.",
+              "koreanAnswer": "캐리어 두 개 있어요."
+            },
+            {
+              "en": "I have two suitcases.",
+              "ko": "캐리어 두 개 있어요.",
+              "tip": "여행용 캐리어는 suitcase! 하나는 suitcase, 두 개면 복수 s를 붙여 suitcases. two에는 복수! I have two suitcases.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "carrier vs suitcase",
+              "ko": "콩글리시 → suitcase",
+              "tip": "한국어 '캐리어'를 그대로 carrier라고 하면 '운반하는 사람·운송사'라는 뜻이 돼요. 상황극에서 trunk는 '자동차 트렁크'! 여행 가방은 suitcase ✅",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "two suitcases",
+              "ko": "캐리어 두 개",
+              "tip": "two 뒤에는 꼭 복수! two suitcase ❌ → two suitcases ⭕. 호텔 체크인에서 I have two suitcases.라고 말하면 돼요.",
+              "koreanAnswer": ""
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "prompt": "\"우리 같이 점심 먹었어요.\"를 바르게 쓴 것은?",
+              "options": [
+                "We ate lunch together.",
+                "We ate lunch together my friend.",
+                "We eat lunch together.",
+                "We ate lunch to get her."
+              ],
+              "answer": 0,
+              "explain": "eat의 과거형은 ate! 행동을 같이할 땐 문장 끝에 together를 혼자 써요. together 뒤에 사람을 바로 붙이려면 together with my friend처럼 with를 넣어요."
+            },
+            {
+              "type": "type",
+              "prompt": "\"우리 같이 점심 먹었어요.\"를 직접 써 보세요.",
+              "ko": "우리 같이 점심 먹었어요.",
+              "answer": "We ate lunch together.",
+              "hint": "We ate lunch together · 4단어",
+              "tts": "We ate lunch together.",
+              "tip": "eat → ate(과거형)! lunch는 '점심', together는 '함께' — 문장 끝에 together!"
+            },
+            {
+              "type": "shadow",
+              "en": "We ate lunch together.",
+              "ko": "우리 같이 점심 먹었어요.",
+              "pron": "ate는 '에이트', lunch는 '런치', together는 '투게더' — together는 t-o-g-e-t-h-e-r, 'to + get + her'로 외워요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"친구랑 같이 있는 게 좋아요.\"를 바르게 쓴 것은?",
+              "options": [
+                "I like being with my friend.",
+                "I like being with friend.",
+                "I like being together my friend.",
+                "I like be with my friend."
+              ],
+              "answer": 0,
+              "explain": "like 뒤에는 -ing 모양 being! 함께 있는 상태라 being with my friend, my를 꼭 붙여요."
+            },
+            {
+              "type": "type",
+              "prompt": "\"친구랑 같이 있는 게 좋아요.\"를 직접 써 보세요.",
+              "ko": "친구랑 같이 있는 게 좋아요.",
+              "answer": "I like being with my friend.",
+              "hint": "I like being with my friend · 6단어",
+              "tts": "I like being with my friend.",
+              "tip": "like 뒤엔 being(-ing)! with my friend — my 꼭 붙이기!"
+            },
+            {
+              "type": "shadow",
+              "en": "I like being with my friend.",
+              "ko": "친구랑 같이 있는 게 좋아요.",
+              "pron": "being은 '비잉', with my friend는 '위드 마이 프렌드' — being with를 '비잉 위드'로 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"기분 상한 거 없어요.\"에 해당하는 표현은?",
+              "options": [
+                "No hard feelings.",
+                "No hard feeling.",
+                "No hard fellings.",
+                "Not hard feelings."
+              ],
+              "answer": 0,
+              "explain": "feelings는 f-e-e-l-i-n-g-s — e 두 개! No hard feelings.처럼 feelings를 복수로 써요."
+            },
+            {
+              "type": "type",
+              "prompt": "\"기분 상한 거 없어요.\"를 직접 써 보세요.",
+              "ko": "기분 상한 거 없어요.",
+              "answer": "No hard feelings.",
+              "hint": "No hard feelings · 3단어",
+              "tts": "No hard feelings.",
+              "tip": "f-e-e-l-i-n-g-s! e 두 개, 끝에 s를 꼭!"
+            },
+            {
+              "type": "shadow",
+              "en": "No hard feelings.",
+              "ko": "기분 상한 거 없어요 / 앙금 없어요.",
+              "pron": "No hard feelings는 '노 하드 필링스' — feelings는 f-e-e-l-i-n-g-s, '필링스'로 끝을 살짝 올려요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"내일 시간 있어요?\"를 바르게 쓴 것은?",
+              "options": [
+                "Do you have time tomorrow?",
+                "Do you has time tomorrow?",
+                "You have time tomorrow?",
+                "Do you have time yesterday?"
+              ],
+              "answer": 0,
+              "explain": "Do you + 동사원형 have + time + tomorrow! have time = 시간이 있다. Are you free tomorrow?도 같은 뜻이에요."
+            },
+            {
+              "type": "type",
+              "prompt": "\"내일 시간 있어요?\"를 직접 써 보세요.",
+              "ko": "내일 시간 있어요?",
+              "answer": "Do you have time tomorrow?",
+              "accept": [
+                "Have you got time tomorrow?",
+                "Are you free tomorrow?"
+              ],
+              "hint": "Do you have time · 5단어",
+              "tts": "Do you have time tomorrow?",
+              "tip": "have time = 시간이 있다! Do you have time + tomorrow. Are you free tomorrow?도 같은 뜻!"
+            },
+            {
+              "type": "shadow",
+              "en": "Do you have time tomorrow?",
+              "ko": "내일 시간 있어요?",
+              "pron": "Do you have time은 '두 유 해브 타임', tomorrow는 '투마로우' — have time을 '해브 타임'으로 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"갑자기 정 떨어졌어요.\"를 바르게 쓴 것은?",
+              "options": [
+                "I got the ick.",
+                "I'm got the ick.",
+                "I got the egg.",
+                "I got the sick."
+              ],
+              "answer": 0,
+              "explain": "am 없이 I got the ick.! got은 이미 동사, ick은 짧은 '익' 소리예요. egg(계란)도 sick(아픈)도 아니에요."
+            },
+            {
+              "type": "type",
+              "prompt": "\"갑자기 정 떨어졌어요.\"를 직접 써 보세요.",
+              "ko": "갑자기 정 떨어졌어요.",
+              "answer": "I got the ick.",
+              "hint": "I got the ick · 4단어",
+              "tts": "I got the ick.",
+              "tip": "get → got(과거형)! am을 붙이지 않아요. ick은 짧은 '익' 소리!"
+            },
+            {
+              "type": "shadow",
+              "en": "I got the ick.",
+              "ko": "갑자기 정 떨어졌어요.",
+              "pron": "got은 '갓', the ick은 '디 익' — ick은 짧은 '익' 소리예요. egg('에그') 아님!"
+            },
+            {
+              "type": "choice",
+              "prompt": "\"말이 잘 안 나와요.\"를 바르게 쓴 것은?",
+              "options": [
+                "The words don't come out.",
+                "The words don't come over.",
+                "The word don't come out.",
+                "The words doesn't come out."
+              ],
+              "answer": 0,
+              "explain": "말이 밖으로 나온다 = come out! come over ❌. words가 복수라서 don't예요."
+            },
+            {
+              "type": "type",
+              "prompt": "\"말이 잘 안 나와요.\"를 직접 써 보세요.",
+              "ko": "말이 잘 안 나와요.",
+              "answer": "The words don't come out.",
+              "accept": [
+                "The words do not come out."
+              ],
+              "hint": "The words don't come out · 5단어",
+              "tts": "The words don't come out.",
+              "tip": "주어는 말(the words)! 복수라서 don't, 밖으로 나오는 건 come out!"
+            },
+            {
+              "type": "shadow",
+              "en": "The words don't come out.",
+              "ko": "말이 잘 안 나와요.",
+              "pron": "words는 '워즈', don't는 '돈트', come out은 '컴 아웃'으로 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"배달 돼요?\"를 바르게 쓴 것은?",
+              "options": [
+                "Do you have delivery?",
+                "Can you delivery service?",
+                "Do you have deliver?",
+                "Are you have delivery?"
+              ],
+              "answer": 0,
+              "explain": "delivery는 명사라서 Do you have delivery?처럼 have 뒤에! Can you delivery service? ❌"
+            },
+            {
+              "type": "type",
+              "prompt": "\"배달 돼요?\"를 직접 써 보세요.",
+              "ko": "배달 돼요?",
+              "answer": "Do you have delivery?",
+              "accept": [
+                "Do you deliver?"
+              ],
+              "hint": "Do you have · 4단어",
+              "tts": "Do you have delivery?",
+              "tip": "delivery는 명사! Do you have delivery? — Can you delivery service? ❌"
+            },
+            {
+              "type": "shadow",
+              "en": "Do you have delivery?",
+              "ko": "배달 돼요?",
+              "pron": "Do you have는 '두 유 해브', delivery는 '딜리버리' — de-liv-er-y, '딜리버리'로 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"캐리어 두 개 있어요.\"를 바르게 쓴 것은?",
+              "options": [
+                "I have two suitcases.",
+                "I have two suitcase.",
+                "I have two carriers.",
+                "I have two trunks."
+              ],
+              "answer": 0,
+              "explain": "여행용 캐리어는 suitcase! two 뒤에는 복수라서 suitcases예요. carrier는 '운반하는 사람', trunk는 '자동차 트렁크'!"
+            },
+            {
+              "type": "type",
+              "prompt": "\"캐리어 두 개 있어요.\"를 직접 써 보세요.",
+              "ko": "캐리어 두 개 있어요.",
+              "answer": "I have two suitcases.",
+              "hint": "I have two suitcases · 4단어",
+              "tts": "I have two suitcases.",
+              "tip": "two 뒤에는 복수 suitcases! carrier·trunk 말고 suitcase!"
+            },
+            {
+              "type": "shadow",
+              "en": "I have two suitcases.",
+              "ko": "캐리어 두 개 있어요.",
+              "pron": "suitcases는 '수트케이시즈', two는 '투' — two를 '투'로 가볍게 붙여요."
             }
           ]
         }
