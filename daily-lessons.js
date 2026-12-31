@@ -4902,7 +4902,7 @@
               tts: 'I walked Sue in the morning.',
               tip: "w-a-l-k-e-d. work가 아니라 walk예요. morning 앞에는 the를 붙여요.",
             },
-            { type: 'shadow', en: 'I walked Sue in the morning.', ko: '나 아침에 수를 산책시켰어요.', pron: "walked는 '와크트', Sue는 '수', morning은 '모닝'." },
+            { type: 'shadow', en: 'I walked Sue in the morning.', ko: '나 아침에 수를 산책시켰어요.', pron: "walked는 '웍트', Sue는 '수', morning은 '모닝'." },
             {
               type: 'choice',
               prompt: "'다시 말씀해 주시겠어요?'에 맞는 문장은?",
@@ -8202,7 +8202,7 @@
             { en: "I'm tired this morning.", ko: '오늘 아침 피곤해요.', pron: "I'm tired는 '아임 타이어드'로 붙여서, this morning은 '디스 모닝'." },
             { en: "It's a gloomy day.", ko: '날씨가 우중충해요.', pron: "gloomy는 '글루미'로 oo를 길게 '우'. grumpy('그럼피', 짜증난)와 헷갈리지 않게. It's a는 '이츠 어'로 붙여서." },
             { en: 'I got up at 2:30.', ko: '2시 반에 일어났어요.', pron: "got up은 '갓 업'으로 붙여서, at 2:30은 '앳 투 써티'. 시간 앞에 at을 꼭 넣어요." },
-            { en: "I haven't walked Sue yet.", ko: '아직 수 산책을 안 시켰어요.', pron: "haven't는 '해븐트', walked는 '와크트', Sue는 '수', yet은 '옛'. yet은 문장 맨 끝에." },
+            { en: "I haven't walked Sue yet.", ko: '아직 수 산책을 안 시켰어요.', pron: "haven't는 '해븐트', walked는 '웍트', Sue는 '수', yet은 '옛'. yet은 문장 맨 끝에." },
             { en: "It's a cloudy day.", ko: '구름 낀 날이에요.', pron: "cloudy는 '클라우디'로 두 음절, day는 '데이'. a cloudy day로 붙여서." },
             { en: 'My mood is gray.', ko: '오늘 기분은 회색이에요.', pron: "mood는 '무드', gray는 '그레이'. My mood is는 '마이 무드 이즈'." },
             { en: "It's gray.", ko: '오늘 기분은 회색이에요.', pron: "It's gray는 '이츠 그레이'로 붙여서." },
@@ -8388,7 +8388,7 @@
               answer: 0,
               explain: "통화에서 I am in the bed. Yet.이라고 하셔서 '아직 침대에 있어요'는 still을 써서 I am still in bed.라고 고쳐 드렸어요. yet은 I haven't walked Sue yet.처럼 '아직 ~안 했다'고 부정문 끝에 쓰고, still은 '아직도 ~하고 있다'고 be동사 뒤에 써요.",
             },
-            { type: 'shadow', en: "I haven't walked Sue yet.", ko: '아직 수 산책을 안 시켰어요.', pron: "haven't는 '해븐트', walked는 '와크트', Sue는 '수', yet은 '옛'." },
+            { type: 'shadow', en: "I haven't walked Sue yet.", ko: '아직 수 산책을 안 시켰어요.', pron: "haven't는 '해븐트', walked는 '웍트', Sue는 '수', yet은 '옛'." },
             {
               type: 'choice',
               prompt: "'구름 낀 날이에요.'에 맞는 문장은?",
@@ -18045,6 +18045,265 @@
               "en": "manzana",
               "ko": "사과 (스페인어 · Apple)",
               "pron": "스페인어로 '만사나' — z는 'ㅆ'에 가까운 소리예요. apple = manzana!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-1231",
+      "date": "2026-12-31",
+      "title": "12월 31일 · I haven't walked Sue yet · didn't vs haven't · Can you walk Sue? · What is the difference?",
+      "subtitle": "I haven't walked Sue yet. · I didn't walk Sue. · Can you walk Sue? · What is the difference?",
+      "emoji": "🐕",
+      "color": "sky",
+      "custom": true,
+      "lessons": [
+        {
+          "id": "ai-1231-l1",
+          "title": "🐕 I haven't walked Sue yet · didn't vs haven't",
+          "emoji": "🐕",
+          "intro": "12월 31일 목요일 오전 10시 36분 채팅에서 플래시카드 '아직 수 산책을 안 시켰어요.'(I haven't walked Sue yet.)를 보고 직접 \"I didn't walk for Sue yet.\"이라고 써 보셨어요. 이어서 'what is diffrenc'라고 물어보신 차이까지 표현 4개로 정리해 표현당 딱 3문항으로 가볍게 모았어요. ① I haven't walked Sue yet.(아직 수 산책을 안 시켰어요. — haven't + 과거분사 walked + yet, walked는 '웍트'!) ② I didn't walk Sue.(아까 수 산책을 안 시켰어요. — didn't는 과거의 한 시점!) ③ Can you walk Sue?(수 산책시켜 줄 수 있어요? — walk는 for 없이 바로 walk Sue!) ④ What is the difference?(차이가 뭐예요? — d-i-f-f-e-r-e-n-c-e!). 직접 만든 문장에서 for만 빼고 didn't를 haven't walked로 바꾸면 자연스러운 I haven't walked Sue yet.이 돼요. 세 번씩 가볍게 반복할수록 저절로 입에 붙어요. Great job!",
+          "phrases": [
+            {
+              "en": "I haven't walked Sue yet.",
+              "ko": "아직 수 산책을 안 시켰어요.",
+              "pron": "haven't는 '해븐트', walked는 '웍트', Sue는 '수', yet은 '옛'. yet은 문장 맨 끝에."
+            },
+            {
+              "en": "I didn't walk Sue.",
+              "ko": "아까 수 산책을 안 시켰어요.",
+              "pron": "didn't는 '디든트', walk는 '워크', Sue는 '수'. didn't 뒤에는 동사원형 walk."
+            },
+            {
+              "en": "Can you walk Sue?",
+              "ko": "수 산책시켜 줄 수 있어요?",
+              "pron": "Can you는 '캔 유', walk Sue는 '워크 수'로 붙여서. walk는 for 없이 바로!"
+            },
+            {
+              "en": "What is the difference?",
+              "ko": "차이가 뭐예요?",
+              "pron": "difference는 '디퍼런스' — d-i-f-f-e-r-e-n-c-e. What is the는 '왓 이즈 더'로 붙여요."
+            }
+          ],
+          "notes": [
+            {
+              "en": "\"I haven't walked Sue yet.\"의 뜻은?",
+              "ko": "",
+              "tip": "12월 31일 오전 채팅에서 플래시카드로 보고 직접 \"I didn't walk for Sue yet.\"이라고 써 보신 문장이에요. \"아직 수 산책을 안 시켰어요.\"라는 뜻이에요.",
+              "koreanAnswer": "아직 수 산책을 안 시켰어요."
+            },
+            {
+              "en": "I haven't walked Sue yet.",
+              "ko": "아직 수 산책을 안 시켰어요.",
+              "tip": "haven't + 과거분사 walked + yet! yet(아직)이 붙으면 haven't walked가 짝꿍이에요. yet은 문장 맨 끝에 써요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "haven't + 과거분사 + yet",
+              "ko": "아직 ~하지 않았다",
+              "tip": "I haven't walked Sue yet.(아직 수 산책을 안 시켰어요.) · I haven't eaten breakfast yet.(아직 아침을 안 먹었어요.)처럼 '아직까지 쭉 안 한 상태'를 말해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "walked는 '웍트'",
+              "ko": "walk의 과거형 발음",
+              "tip": "walked는 '웍트'예요. w-a-l-k-e-d, e는 소리 나지 않고 끝에 t만 가볍게 붙여요. 카드에 적혀 있던 발음 표기도 '웍트'로 고쳤어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"I didn't walk Sue.\"의 뜻은?",
+              "ko": "",
+              "tip": "아까 수 산책을 안 시켰을 때, 과거의 한 시점을 딱 짚어 말하는 문장이에요. '아까 수 산책을 안 시켰어요.'라는 뜻이에요.",
+              "koreanAnswer": "아까 수 산책을 안 시켰어요."
+            },
+            {
+              "en": "I didn't walk Sue.",
+              "ko": "아까 수 산책을 안 시켰어요.",
+              "tip": "didn't = did not, 과거의 한 시점에 안 했다는 뜻이에요. didn't 뒤에는 동사원형 walk를 써요(walked ❌).",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "didn't vs haven't",
+              "ko": "과거의 한 시점 vs 지금까지 쭉",
+              "tip": "I didn't walk Sue.(아까 안 시켰어 — 과거의 한 시점) vs I haven't walked Sue yet.(아직까지 안 시켰어 — 지금까지 쭉 안 한 상태). yet이 붙으면 haven't + 과거분사가 짝꿍이에요!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I didn't walk Sue yet.",
+              "ko": "미국 구어에서 자주 쓰는 말",
+              "tip": "미국 사람들은 말할 때 I didn't walk Sue yet.이라고도 자주 해요. 하지만 교과서·시험 표준은 I haven't walked Sue yet.이에요. for는 절대 붙이지 않아요!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"Can you walk Sue?\"의 뜻은?",
+              "ko": "",
+              "tip": "강아지 산책을 부탁할 때 쓰는 문장이에요. '수 산책시켜 줄 수 있어요?'라는 뜻이에요.",
+              "koreanAnswer": "수 산책시켜 줄 수 있어요?"
+            },
+            {
+              "en": "Can you walk Sue?",
+              "ko": "수 산책시켜 줄 수 있어요?",
+              "tip": "walk는 '~를 산책시키다'라는 뜻이라 for 없이 바로 walk Sue! Can you 뒤에는 동사원형 walk를 써요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "walk Sue vs walk for Sue",
+              "ko": "수 산책시키다 vs 수를 위해서 걷다",
+              "tip": "walk Sue = 수를 데리고 산책시키다 ⭕ · walk for Sue = 수를 위해서 (혼자) 걷다 ❌. '강아지 산책시키다'는 walk my dog, walk Sue처럼 for 없이 바로 붙여요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "I will walk Sue.",
+              "ko": "수 산책시킬 거예요.",
+              "tip": "같은 walk Sue 패턴이에요. I will walk Sue.(수 산책시킬 거예요.) · I walk my dog twice a day.(하루 두 번 강아지 산책해요.)처럼 항상 for 없이 바로 붙여요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"What is the difference?\"의 뜻은?",
+              "ko": "",
+              "tip": "채팅에서 'what is diffrenc'라고 차이를 물어보셔서 알려 드린 문장이에요. '차이가 뭐예요?'라는 뜻이에요.",
+              "koreanAnswer": "차이가 뭐예요?"
+            },
+            {
+              "en": "What is the difference?",
+              "ko": "차이가 뭐예요?",
+              "tip": "difference는 명사 '차이'. What is 뒤에는 the difference로 the를 붙여요. '디퍼런스'라고 읽어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "difference",
+              "ko": "차이, 차이점",
+              "tip": "철자는 d-i-f-f-e-r-e-n-c-e! f가 두 개, e-r-e-n-c-e예요. different(다른)와 헷갈리지 않게! diffrence ❌ · difference ✅",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "What is the difference between A and B?",
+              "ko": "A와 B의 차이가 뭐예요?",
+              "tip": "between A and B를 붙이면 'A와 B의 차이'를 물어요. What is the difference between walk and work?(walk와 work의 차이가 뭐예요?)처럼요.",
+              "koreanAnswer": ""
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "prompt": "\"아직 수 산책을 안 시켰어요.\"를 바르게 쓴 것은?",
+              "options": [
+                "I haven't walked Sue yet.",
+                "I didn't walk for Sue yet.",
+                "I haven't walk Sue yet.",
+                "I didn't walked Sue yet."
+              ],
+              "answer": 0,
+              "explain": "'아직 ~하지 않았다'는 haven't + 과거분사 walked! yet은 문장 맨 끝에 와요. walk는 for 없이 바로 Sue를 붙이고, walked는 '웍트'로 읽어요."
+            },
+            {
+              "type": "type",
+              "prompt": "\"아직 수 산책을 안 시켰어요.\"를 직접 써 보세요.",
+              "ko": "아직 수 산책을 안 시켰어요.",
+              "answer": "I haven't walked Sue yet.",
+              "accept": [
+                "I have not walked Sue yet."
+              ],
+              "hint": "I haven't walked Sue yet · 5단어",
+              "tts": "I haven't walked Sue yet.",
+              "tip": "haven't + 과거분사 walked + yet! have 뒤에는 과거분사 walked를 써요. for 없이 walk Sue, yet은 맨 끝!"
+            },
+            {
+              "type": "shadow",
+              "en": "I haven't walked Sue yet.",
+              "ko": "아직 수 산책을 안 시켰어요.",
+              "pron": "haven't는 '해븐트', walked는 '웍트', Sue는 '수', yet은 '옛'. yet은 문장 맨 끝에."
+            },
+            {
+              "type": "choice",
+              "prompt": "'아까 수 산책을 안 시켰어요.'(과거의 한 시점)를 바르게 쓴 것은?",
+              "options": [
+                "I didn't walk Sue.",
+                "I didn't walked Sue.",
+                "I haven't walk Sue.",
+                "I didn't walk for Sue."
+              ],
+              "answer": 0,
+              "explain": "didn't 뒤에는 동사원형 walk! '아까(과거 한 시점) 안 시켰다'는 I didn't walk Sue.예요. '지금까지 쭉 안 했다'는 I haven't walked Sue yet. — yet이 붙으면 haven't + 과거분사!"
+            },
+            {
+              "type": "type",
+              "prompt": "\"아까 수 산책을 안 시켰어요.\"를 직접 써 보세요.",
+              "ko": "아까 수 산책을 안 시켰어요.",
+              "answer": "I didn't walk Sue.",
+              "accept": [
+                "I did not walk Sue."
+              ],
+              "hint": "I didn't walk Sue · 4단어",
+              "tts": "I didn't walk Sue.",
+              "tip": "didn't = did not, 과거의 한 시점! didn't 뒤에는 동사원형 walk를 쓰고 for 없이 바로 Sue!"
+            },
+            {
+              "type": "shadow",
+              "en": "I didn't walk Sue.",
+              "ko": "아까 수 산책을 안 시켰어요.",
+              "pron": "didn't는 '디든트', walk는 '워크', Sue는 '수'. didn't 뒤에는 동사원형 walk."
+            },
+            {
+              "type": "choice",
+              "prompt": "'수 산책시켜 줄 수 있어요?'를 바르게 쓴 것은?",
+              "options": [
+                "Can you walk Sue?",
+                "Can you walk for Sue?",
+                "Can you walk to Sue?",
+                "Can you walking Sue?"
+              ],
+              "answer": 0,
+              "explain": "walk는 '~를 산책시키다'라는 동사라 for 없이 바로 walk Sue! Can you 뒤에는 동사원형 walk예요. walk for Sue는 '수를 위해 혼자 걷다'가 돼요."
+            },
+            {
+              "type": "type",
+              "prompt": "\"수 산책시켜 줄 수 있어요?\"를 직접 써 보세요.",
+              "ko": "수 산책시켜 줄 수 있어요?",
+              "answer": "Can you walk Sue?",
+              "accept": [
+                "Could you walk Sue?"
+              ],
+              "hint": "Can you walk Sue · 4단어",
+              "tts": "Can you walk Sue?",
+              "tip": "walk Sue — walk는 for 없이 바로 강아지 이름을 붙여요. Can you 뒤에는 동사원형 walk!"
+            },
+            {
+              "type": "shadow",
+              "en": "Can you walk Sue?",
+              "ko": "수 산책시켜 줄 수 있어요?",
+              "pron": "Can you는 '캔 유', walk Sue는 '워크 수'로 붙여서. walk는 for 없이 바로!"
+            },
+            {
+              "type": "choice",
+              "prompt": "'차이가 뭐예요?'를 바르게 쓴 것은?",
+              "options": [
+                "What is the difference?",
+                "What is the diffrence?",
+                "What is the different?",
+                "What is difference?"
+              ],
+              "answer": 0,
+              "explain": "difference는 d-i-f-f-e-r-e-n-c-e! f가 두 개예요. '차이'는 명사 difference, What is 뒤에는 the difference예요. 발음은 '디퍼런스'."
+            },
+            {
+              "type": "type",
+              "prompt": "\"차이가 뭐예요?\"를 직접 써 보세요.",
+              "ko": "차이가 뭐예요?",
+              "answer": "What is the difference?",
+              "accept": [
+                "What's the difference?"
+              ],
+              "hint": "What is the · 4단어",
+              "tts": "What is the difference?",
+              "tip": "difference 철자: d-i-f-f-e-r-e-n-c-e. f 두 개, e-r-e-n-c-e! What is the difference? 뒤에는 between A and B를 붙이기도 해요."
+            },
+            {
+              "type": "shadow",
+              "en": "What is the difference?",
+              "ko": "차이가 뭐예요?",
+              "pron": "difference는 '디퍼런스' — d-i-f-f-e-r-e-n-c-e. What is the는 '왓 이즈 더'로 붙여요."
             }
           ]
         }

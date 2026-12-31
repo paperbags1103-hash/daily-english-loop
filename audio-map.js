@@ -3,6 +3,14 @@
  */
 (function (g) {
   g.AUDIO_MAP = {
+    "I haven't walked Sue yet.": "audio/a88c7c7a5c.mp3",
+    "I didn't walk Sue.": "audio/661e1f2c7d.mp3",
+    "Can you walk Sue?": "audio/ddd542613a.mp3",
+    "What is the difference?": "audio/888644b9ea.mp3",
+    "I have not walked Sue yet.": "audio/6112a139e1.mp3",
+    "I did not walk Sue.": "audio/178a1f6e1a.mp3",
+    "Could you walk Sue?": "audio/890599b66f.mp3",
+    "What's the difference?": "audio/d5e0c2ba09.mp3",
     "prankster": "audio/cc0db2d180.mp3",
     "He is a big prankster.": "audio/c89c8d2f7f.mp3",
     "Don't play a prank on me!": "audio/0c7da91548.mp3",
@@ -230,7 +238,6 @@
     "I'm tired this morning.": "audio/37f4033927.mp3",
     "It's a gloomy day.": "audio/abcf716f89.mp3",
     "I got up at 2, 30.": "audio/8d53597d68.mp3",
-    "I haven't walked Sue yet.": "audio/a88c7c7a5c.mp3",
     "It's a cloudy day.": "audio/2acbe04d1f.mp3",
     "My mood is gray.": "audio/f75d56e8dd.mp3",
     "It's gray.": "audio/58d5b211d1.mp3",
@@ -240,7 +247,6 @@
     "I am tired this morning.": "audio/c0a72cdb45.mp3",
     "It is a gloomy day.": "audio/0296a80a7e.mp3",
     "I got up at two thirty.": "audio/4e4acfbf64.mp3",
-    "I have not walked Sue yet.": "audio/6112a139e1.mp3",
     "I didn't walk Sue yet.": "audio/8d32ef9e69.mp3",
     "It is a cloudy day.": "audio/356b832de4.mp3",
     "My mood is grey.": "audio/f7e03779a1.mp3",
