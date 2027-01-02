@@ -18778,6 +18778,439 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ai-0102",
+      "date": "2027-01-02",
+      "title": "1월 2일 · I had tteokguk · In my case · It was very nice · How was the tteokguk? · You always make me upset · Don't talk while I'm talking. · How do you know?",
+      "subtitle": "I had tteokguk. · In my case, my husband made tteokguk. · It was very nice. · How was the tteokguk? · You always make me upset. · Don't talk while I'm talking. · How do you know?",
+      "emoji": "🍲",
+      "color": "teal",
+      "custom": true,
+      "lessons": [
+        {
+          "id": "ai-0102-l1",
+          "title": "🍲 I had tteokguk · In my case · How was the tteokguk?",
+          "emoji": "🍲",
+          "intro": "1월 2일 토요일 오후 4시 9분 실시간 영어 통화에서 오늘 먹은 떡국 이야기로 나눈 표현 7개를 표현당 딱 3문항으로 가볍게 모았어요. ① I had tteokguk.(떡국을 먹었어요. — eat의 과거 had!) ② In my case, my husband made tteokguk.(저의 경우에는 남편이 떡국을 만들었어요. — '나의 경우에는' In my case, / For me,!) ③ It was very nice.(정말 맛있었어요. — 과거니까 is → was!) ④ How was the tteokguk?(떡국 어땠어요? — How was tteokguk taste? 교정!) ⑤ You always make me upset.(넌 항상 나를 화나게 해. — make + 사람 + 감정 형용사!) ⑥ Don't talk while I'm talking.(내가 말할 때는 말하지 마. — when I'm talking도 OK!) ⑦ How do you know?(어떻게 알아요?). 세 번씩 가볍게 반복할수록 저절로 입에 붙어요. Great job!",
+          "phrases": [
+            {
+              "en": "I had tteokguk.",
+              "ko": "떡국을 먹었어요.",
+              "pron": "had는 '해드', tteokguk은 '떡국'. rice cake soup는 '라이스 케이크 수프' — 한국 음식 이름 tteokguk은 그대로 써요."
+            },
+            {
+              "en": "In my case, my husband made tteokguk.",
+              "ko": "저의 경우에는 남편이 떡국을 만들었어요.",
+              "pron": "In my case는 '인 마이 케이스', made는 '메이드', tteokguk은 '떡국' — In my case 뒤에 짧게 쉼표!"
+            },
+            {
+              "en": "It was very nice.",
+              "ko": "정말 맛있었어요.",
+              "pron": "was는 '워즈', very는 '베리', nice는 '나이스' — It was를 '잇 워즈'로 붙여요."
+            },
+            {
+              "en": "How was the tteokguk?",
+              "ko": "떡국 어땠어요?",
+              "pron": "How was the는 '하우 워즈 더', tteokguk은 '떡국' — How was the를 '하우 워즈 더'로 붙여요."
+            },
+            {
+              "en": "You always make me upset.",
+              "ko": "넌 항상 나를 화나게 해.",
+              "pron": "always는 '올웨이즈', make는 '메이크', upset은 '업셋' — always를 make 앞에!"
+            },
+            {
+              "en": "Don't talk while I'm talking.",
+              "ko": "내가 말할 때는 말하지 마.",
+              "pron": "Don't는 '돈트', talk는 '톡', while I'm talking은 '와일 아임 토킹' — while과 when 둘 다 돼요."
+            },
+            {
+              "en": "How do you know?",
+              "ko": "어떻게 알아요?",
+              "pron": "How do you는 '하우 두 유', know는 '노우' — know의 k는 소리 나지 않아요!"
+            }
+          ],
+          "notes": [
+            {
+              "en": "\"I had tteokguk.\"의 뜻은?",
+              "ko": "",
+              "tip": "1월 2일 오후 실시간 통화에서 오늘 먹은 걸 말할 때 직접 만든 문장이에요. \"떡국을 먹었어요.\"라는 뜻이에요.",
+              "koreanAnswer": "떡국을 먹었어요."
+            },
+            {
+              "en": "I had tteokguk.",
+              "ko": "떡국을 먹었어요.",
+              "tip": "과거에 먹은 거라 eat의 과거형 had를 써요! eat – ate – eaten도 있지만 일상 대화에서 '먹었다'는 I had가 아주 자연스러워요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "eat → had",
+              "ko": "먹었다 (일상 표현)",
+              "tip": "I had breakfast.(아침 먹었어요.) · I had lunch.(점심 먹었어요.) · I had tteokguk.(떡국을 먹었어요.)처럼 끼니·음식을 먹었다고 할 때 had를 많이 써요. I have tteokguk.은 '지금 떡국을 갖고 있어요'가 돼서 과거 이야기와 안 맞아요!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "tteokguk = rice cake soup",
+              "ko": "떡국",
+              "tip": "떡국은 영어로 풀어서 rice cake soup(라이스 케이크 수프)라고 해요. tteokguk은 한국 음식 이름이라 그대로 써도 통해요!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"In my case, my husband made tteokguk.\"의 뜻은?",
+              "ko": "",
+              "tip": "1월 2일 오후 실시간 통화에서 '나의 경우에는'을 영어로 물어보신 뒤 직접 완성한 문장이에요. \"저의 경우에는 남편이 떡국을 만들었어요.\"라는 뜻이에요.",
+              "koreanAnswer": "저의 경우에는 남편이 떡국을 만들었어요."
+            },
+            {
+              "en": "In my case, my husband made tteokguk.",
+              "ko": "저의 경우에는 남편이 떡국을 만들었어요.",
+              "tip": "'나의 경우에는'은 In my case, 또는 For me,! 통화에서 In my case를 골라 문장 앞에 붙였어요. 만든 건 과거라 make → made!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "In my case, vs For me,",
+              "ko": "나의 경우에는 / 나는",
+              "tip": "둘 다 '나의 경우에는'이라는 뜻으로 문장 앞에 써요. In my case, my husband made tteokguk. · For me, my husband made tteokguk. 둘 다 자연스러워요. on my case ❌!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "make → made",
+              "ko": "만들었다 (과거형)",
+              "tip": "make의 과거형은 made! My husband made tteokguk.(남편이 떡국을 만들었어요.) 지금 만드는 중이면 is making, 만들 거면 will make예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"It was very nice.\"의 뜻은?",
+              "ko": "",
+              "tip": "1월 2일 오후 실시간 통화에서 떡국 맛을 말할 때 \"it's very nice\"라고 하셔서 과거 was로 고친 문장이에요. \"정말 맛있었어요.\"라는 뜻이에요.",
+              "koreanAnswer": "정말 맛있었어요."
+            },
+            {
+              "en": "It was very nice.",
+              "ko": "정말 맛있었어요.",
+              "tip": "이미 먹은 떡국 이야기라 과거 was를 써요! It is very nice.는 '지금 정말 좋아요'라는 뜻이라 먹었을 때의 느낌을 말할 땐 It was very nice.예요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "is → was",
+              "ko": "현재 vs 과거",
+              "tip": "be동사 과거는 am·is → was, are → were! It's very nice. ❌ → It was very nice. ⭕처럼 이미 지나간 일은 was로 말해요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "very nice vs very nicely",
+              "ko": "매우 좋은 vs 매우 잘",
+              "tip": "nice는 형용사라 It was very nice.처럼 be동사 뒤에 그대로 써요. nicely는 부사라 '아주 잘'이라는 뜻이 돼요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"How was the tteokguk?\"의 뜻은?",
+              "ko": "",
+              "tip": "1월 2일 오후 실시간 통화에서 시중이에게 질문할 차례에 직접 떡국 맛을 물어본 문장이에요. \"떡국 어땠어요?\"라는 뜻이에요.",
+              "koreanAnswer": "떡국 어땠어요?"
+            },
+            {
+              "en": "How was the tteokguk?",
+              "ko": "떡국 어땠어요?",
+              "tip": "음식 맛을 물을 때는 How was the ~?라고 해요. taste를 붙이지 않아요! How was tteokguk taste? ❌ → How was the tteokguk? ⭕. 이미 먹은 거라 was!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "How was + 음식?",
+              "ko": "~ 어땠어요?",
+              "tip": "How was the tteokguk?(떡국 어땠어요?) · How was the soup?(수프 어땠어요?) · How was the weather?(날씨 어땠어요?)처럼 How was the + 명사로 물어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "How did the tteokguk taste?",
+              "ko": "떡국 맛이 어땠어요?",
+              "tip": "taste를 동사로 쓰고 싶으면 How did the tteokguk taste?라고 해요. 이때는 did가 과거를 맡아서 taste는 동사원형! How was the tteokguk?도 같은 뜻이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"You always make me upset.\"의 뜻은?",
+              "ko": "",
+              "tip": "1월 2일 오후 실시간 통화에서 \"네가 나 열받게 한다고\"를 영어로 어떻게 말하는지 물어보셔서 알게 된 표현이에요. \"넌 항상 나를 화나게 해.\"라는 뜻이에요.",
+              "koreanAnswer": "넌 항상 나를 화나게 해."
+            },
+            {
+              "en": "You always make me upset.",
+              "ko": "넌 항상 나를 화나게 해.",
+              "tip": "make + 사람 + 감정 형용사! make me upset = 나를 화나게 하다. always(항상)는 보통 동사 make 앞에 와요. You make me always upset. ❌",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "make + 사람 + 형용사",
+              "ko": "사람을 ~하게 하다",
+              "tip": "You make me happy.(넌 나를 행복하게 해.) · Sad movies make me cry.(슬픈 영화는 나를 울려요.) · You make me upset.(넌 나를 화나게 해.)처럼 make 뒤에 사람, 그다음 감정을 써요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "always의 위치",
+              "ko": "보통 일반동사 앞",
+              "tip": "I always walk Sue.(난 항상 수를 산책시켜.) · You always make me upset.(넌 항상 나를 화나게 해.)처럼 always는 보통 일반동사 앞에 와요. be동사와 함께면 be동사 뒤(You are always late.)예요!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"Don't talk while I'm talking.\"의 뜻은?",
+              "ko": "",
+              "tip": "1월 2일 오후 실시간 통화에서 \"내가 말할 때는 말하지 마\"를 영어로 물어보셔서 알게 된 문장이에요. \"내가 말할 때는 말하지 마.\"라는 뜻이에요.",
+              "koreanAnswer": "내가 말할 때는 말하지 마."
+            },
+            {
+              "en": "Don't talk while I'm talking.",
+              "ko": "내가 말할 때는 말하지 마.",
+              "tip": "Don't + 동사원형 talk로 부정 명령문! while I'm talking = 내가 말하고 있는 동안. I'm talking은 I am talking을 줄인 말이에요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "while vs when",
+              "ko": "~하는 동안 / ~할 때",
+              "tip": "Don't talk while I'm talking.과 Don't talk when I'm talking. 둘 다 맞아요! 통화에서 while과 when을 모두 말해 보셨어요.",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "while I'm talking vs while I talking",
+              "ko": "be동사 빼먹지 않기",
+              "tip": "'내가 말할 때'는 I'm talking처럼 am을 꼭 넣어요. I talking ❌ · I'm talking ⭕. Don't talk while I'm talking.처럼 while 뒤에도 주어 + be동사 + -ing!",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "\"How do you know?\"의 뜻은?",
+              "ko": "",
+              "tip": "1월 2일 오후 실시간 통화에서 시중이에게 '어떻게 알아?'라고 직접 물어보셨던 질문이에요. \"어떻게 알아요?\"라는 뜻이에요.",
+              "koreanAnswer": "어떻게 알아요?"
+            },
+            {
+              "en": "How do you know?",
+              "ko": "어떻게 알아요?",
+              "tip": "How + do + you + 동사원형 know! 의문문이라 do를 넣어요. How you know? ❌ · How do you know? ⭕",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "know = 알다",
+              "ko": "발음 '노우'",
+              "tip": "know의 k는 소리 나지 않아요! '노우'로 읽어요. I know.(알아요.) · I don't know.(몰라요.) · How do you know?(어떻게 알아요?)",
+              "koreanAnswer": ""
+            },
+            {
+              "en": "How do you know?",
+              "ko": "이렇게도 대답해요",
+              "tip": "\"어떻게 알아요?\"라고 물으면 I know from books and stories.(책과 이야기에서 알아요.)처럼 from을 써서 어디서 알았는지 말할 수 있어요.",
+              "koreanAnswer": ""
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "prompt": "\"떡국을 먹었어요.\"를 바르게 쓴 것은?",
+              "options": [
+                "I had tteokguk.",
+                "I have tteokguk.",
+                "I did had tteokguk.",
+                "I am had tteokguk."
+              ],
+              "answer": 0,
+              "explain": "먹은 건 과거라 eat의 과거형 had를 써요! I have tteokguk.은 '떡국을 갖고 있어요'라는 현재 뜻이 되고, did 뒤에는 동사원형만 와요."
+            },
+            {
+              "type": "type",
+              "prompt": "\"떡국을 먹었어요.\"를 직접 써 보세요.",
+              "ko": "떡국을 먹었어요.",
+              "answer": "I had tteokguk.",
+              "accept": [
+                "I ate tteokguk.",
+                "I had rice cake soup.",
+                "I ate rice cake soup."
+              ],
+              "hint": "I had tteokguk · 3단어",
+              "tts": "I had tteokguk.",
+              "tip": "eat의 과거 had! '떡국'은 tteokguk 그대로, rice cake soup라고도 해요."
+            },
+            {
+              "type": "shadow",
+              "en": "I had tteokguk.",
+              "ko": "떡국을 먹었어요.",
+              "pron": "had는 '해드', tteokguk은 '떡국'. rice cake soup는 '라이스 케이크 수프' — 한국 음식 이름 tteokguk은 그대로 써요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"저의 경우에는 남편이 떡국을 만들었어요.\"를 바르게 쓴 것은?",
+              "options": [
+                "In my case, my husband made tteokguk.",
+                "On my case, my husband made tteokguk.",
+                "In my case, my husband make tteokguk.",
+                "In my case, my husband did made tteokguk."
+              ],
+              "answer": 0,
+              "explain": "'나의 경우에는'은 In my case, (또는 For me,)! on my case ❌. 이미 만든 과거라 make의 과거형 made를 써요."
+            },
+            {
+              "type": "type",
+              "prompt": "\"저의 경우에는 남편이 떡국을 만들었어요.\"를 직접 써 보세요.",
+              "ko": "저의 경우에는 남편이 떡국을 만들었어요.",
+              "answer": "In my case, my husband made tteokguk.",
+              "accept": [
+                "For me, my husband made tteokguk."
+              ],
+              "hint": "In my case, my husband made tteokguk · 7단어",
+              "tts": "In my case, my husband made tteokguk.",
+              "tip": "In my case,(For me,) + my husband + made(과거형) + tteokguk!"
+            },
+            {
+              "type": "shadow",
+              "en": "In my case, my husband made tteokguk.",
+              "ko": "저의 경우에는 남편이 떡국을 만들었어요.",
+              "pron": "In my case는 '인 마이 케이스', made는 '메이드', tteokguk은 '떡국' — In my case 뒤에 짧게 쉼표!"
+            },
+            {
+              "type": "choice",
+              "prompt": "\"정말 맛있었어요.\"를 바르게 쓴 것은?",
+              "options": [
+                "It was very nice.",
+                "It is very nice.",
+                "It were very nice.",
+                "It was very nicely."
+              ],
+              "answer": 0,
+              "explain": "과거에 먹은 떡국 이야기라 is → was! it은 단수라 were ❌. nice는 형용사라 nicely ❌."
+            },
+            {
+              "type": "type",
+              "prompt": "\"정말 맛있었어요.\"를 직접 써 보세요.",
+              "ko": "정말 맛있었어요.",
+              "answer": "It was very nice.",
+              "accept": [
+                "It was really nice.",
+                "It was very good."
+              ],
+              "hint": "It was very nice · 4단어",
+              "tts": "It was very nice.",
+              "tip": "과거니까 was! nice는 형용사, nicely(부사) 아님!"
+            },
+            {
+              "type": "shadow",
+              "en": "It was very nice.",
+              "ko": "정말 맛있었어요.",
+              "pron": "was는 '워즈', very는 '베리', nice는 '나이스' — It was를 '잇 워즈'로 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"떡국 어땠어요?\"를 바르게 쓴 것은?",
+              "options": [
+                "How was the tteokguk?",
+                "How was tteokguk taste?",
+                "How is the tteokguk?",
+                "How the tteokguk was?"
+              ],
+              "answer": 0,
+              "explain": "음식 맛을 물으면 How was the ~? 예요. taste를 붙이지 않아요! 이미 먹은 거라 is가 아니라 was, 그리고 the tteokguk!"
+            },
+            {
+              "type": "type",
+              "prompt": "\"떡국 어땠어요?\"를 직접 써 보세요.",
+              "ko": "떡국 어땠어요?",
+              "answer": "How was the tteokguk?",
+              "accept": [
+                "How did the tteokguk taste?"
+              ],
+              "hint": "How was the tteokguk · 4단어",
+              "tts": "How was the tteokguk?",
+              "tip": "How was the + 음식! taste 붙이지 말고, was와 the를 꼭!"
+            },
+            {
+              "type": "shadow",
+              "en": "How was the tteokguk?",
+              "ko": "떡국 어땠어요?",
+              "pron": "How was the는 '하우 워즈 더', tteokguk은 '떡국' — How was the를 '하우 워즈 더'로 붙여요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"넌 항상 나를 화나게 해.\"를 바르게 쓴 것은?",
+              "options": [
+                "You always make me upset.",
+                "You make me always upset.",
+                "You are always make me upset.",
+                "You always make me upsetting."
+              ],
+              "answer": 0,
+              "explain": "make + 사람 + 감정 형용사(happy, mad, upset)! always는 일반동사 make 앞에 와요. are는 필요 없어요."
+            },
+            {
+              "type": "type",
+              "prompt": "\"넌 항상 나를 화나게 해.\"를 직접 써 보세요.",
+              "ko": "넌 항상 나를 화나게 해.",
+              "answer": "You always make me upset.",
+              "hint": "You always make me upset · 5단어",
+              "tts": "You always make me upset.",
+              "tip": "You + always + make + me + upset! always는 make 앞, upset은 형용사!"
+            },
+            {
+              "type": "shadow",
+              "en": "You always make me upset.",
+              "ko": "넌 항상 나를 화나게 해.",
+              "pron": "always는 '올웨이즈', make는 '메이크', upset은 '업셋' — always를 make 앞에!"
+            },
+            {
+              "type": "choice",
+              "prompt": "\"내가 말할 때는 말하지 마.\"를 바르게 쓴 것은?",
+              "options": [
+                "Don't talk while I'm talking.",
+                "Don't talk while I talking.",
+                "Don't talk when I'm talk.",
+                "Not talk while I'm talking."
+              ],
+              "answer": 0,
+              "explain": "부정 명령문은 Don't + 동사원형 talk! while(또는 when) 뒤에는 주어 + be동사 + -ing: I'm talking. Not talk ❌ → Don't talk ⭕."
+            },
+            {
+              "type": "type",
+              "prompt": "\"내가 말할 때는 말하지 마.\"를 직접 써 보세요.",
+              "ko": "내가 말할 때는 말하지 마.",
+              "answer": "Don't talk while I'm talking.",
+              "accept": [
+                "Don't talk when I'm talking."
+              ],
+              "hint": "Don't talk while I'm talking · 5단어",
+              "tts": "Don't talk while I'm talking.",
+              "tip": "Don't + talk, while(또는 when) + I'm talking! am을 빼먹지 마세요."
+            },
+            {
+              "type": "shadow",
+              "en": "Don't talk while I'm talking.",
+              "ko": "내가 말할 때는 말하지 마.",
+              "pron": "Don't는 '돈트', talk는 '톡', while I'm talking은 '와일 아임 토킹' — while과 when 둘 다 돼요."
+            },
+            {
+              "type": "choice",
+              "prompt": "\"어떻게 알아요?\"를 바르게 쓴 것은?",
+              "options": [
+                "How do you know?",
+                "How you know?",
+                "How do you knows?",
+                "How are you know?"
+              ],
+              "answer": 0,
+              "explain": "How + do + you + 동사원형 know! 의문문이라 do가 필요하고, do 뒤에는 항상 동사원형이에요."
+            },
+            {
+              "type": "type",
+              "prompt": "\"어떻게 알아요?\"를 직접 써 보세요.",
+              "ko": "어떻게 알아요?",
+              "answer": "How do you know?",
+              "hint": "How do you know · 4단어",
+              "tts": "How do you know?",
+              "tip": "How do you + 동사원형 know! k는 소리 나지 않아 '노우'!"
+            },
+            {
+              "type": "shadow",
+              "en": "How do you know?",
+              "ko": "어떻게 알아요?",
+              "pron": "How do you는 '하우 두 유', know는 '노우' — know의 k는 소리 나지 않아요!"
+            }
+          ]
+        }
+      ]
     }
   ];
 })(window);

@@ -3,6 +3,21 @@
  */
 (function (g) {
   g.AUDIO_MAP = {
+    "I had tteokguk.": "audio/57c9efe92c.mp3",
+    "In my case, my husband made tteokguk.": "audio/35ea44f9fd.mp3",
+    "It was very nice.": "audio/70e18630fa.mp3",
+    "How was the tteokguk?": "audio/f844b15346.mp3",
+    "You always make me upset.": "audio/17b4d9bb7c.mp3",
+    "Don't talk while I'm talking.": "audio/baf6ce1266.mp3",
+    "How do you know?": "audio/26163e0d00.mp3",
+    "I ate tteokguk.": "audio/531296a88d.mp3",
+    "I had rice cake soup.": "audio/140a6dcb00.mp3",
+    "I ate rice cake soup.": "audio/9a4617d2b0.mp3",
+    "For me, my husband made tteokguk.": "audio/5d6db20a57.mp3",
+    "It was really nice.": "audio/aca87b975b.mp3",
+    "It was very good.": "audio/4c439cd03f.mp3",
+    "How did the tteokguk taste?": "audio/dfaa453c72.mp3",
+    "Don't talk when I'm talking.": "audio/5fec3e2ae8.mp3",
     "I haven't walked Sue yet.": "audio/a88c7c7a5c.mp3",
     "I didn't walk Sue.": "audio/661e1f2c7d.mp3",
     "Can you walk Sue?": "audio/ddd542613a.mp3",
